@@ -5,7 +5,7 @@ import { tr } from '../lang.js';
 import { foodFor, foodMapsLink } from '../data.js';
 import { aiLinks, sayButton } from './common.js';
 
-export const FOOD_KINDS = ['taiwanese', 'hotpot', 'beef_noodles', 'ramen', 'japanese', 'international', 'sweets', 'bar'];
+export const FOOD_KINDS = ['taiwanese', 'hotpot', 'beef_noodles', 'ramen', 'japanese', 'international', 'sweets', 'drinks', 'bar'];
 
 /**
  * Explore section: one collapsible block per city that has picks, open when Explore is filtered to that city.

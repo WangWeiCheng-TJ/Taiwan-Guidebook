@@ -1,0 +1,14 @@
+{
+  "city_en": "New Taipei City",
+  "city_zh": "新北市",
+  "picks": [
+    {"id": "dian-xiao-er-lu-rou-fan", "name": "店小二魯肉飯 三重", "kind": "taiwanese", "dish": {"en": "Braised pork rice", "zh_TW": "滷肉飯"}, "hint": {"en": "There is often a long queue.", "zh_TW": "常大排長龍。"}, "source": "threads:@zeke_6973"},
+    {"id": "wu-deng-jiang-pork-knuckle", "name": "五燈獎豬腳飯 三重", "kind": "taiwanese", "dish": {"en": "Pork knuckle rice", "zh_TW": "豬腳飯"}, "hint": {"en": "The Sanchong shop on Zhengyi North Road is the original; there are chain branches.", "zh_TW": "三重正義北路這家是本店，另有連鎖分店。"}, "source": "threads:@zeke_6973"},
+    {"id": "aba-taro-balls-lehua", "name": "阿爸の芋圓 樂華店", "kind": "sweets", "dish": {"en": "Taro balls, sugarcane ice, sesame ice cream", "zh_TW": "芝麻冰淇淋芋圓甘蔗冰"}, "source": "threads:@zeke_6973"},
+    {"id": "angel-chicken-cutlet-lehua", "name": "天使雞排 樂華店", "kind": "taiwanese", "dish": {"en": "Fried chicken cutlet", "zh_TW": "雞排"}, "source": "threads:@zeke_6973"},
+    {"id": "shenkeng-black-pork-dumplings", "name": "深坑黑豬肉鍋貼水餃", "kind": "taiwanese", "dish": {"en": "Black pork potstickers", "zh_TW": "黑豬肉煎餃"}, "source": "threads:@zeke_6973"},
+    {"id": "realhomie-breakfast-banqiao", "name": "REALHOMIE BREAKFAST 板橋總店", "kind": "international", "dish": {"en": "Pineapple-bun burger", "zh_TW": "菠蘿包漢堡"}, "source": "threads:@zeke_6973"},
+    {"id": "hei-dian-tamsui", "name": "黑殿飯店 淡水", "kind": "taiwanese", "dish": {"en": "Fried pork chop rice", "zh_TW": "炸排飯"}, "source": "threads:@zeke_6973"},
+    {"id": "asahi-fufu-tamsui", "name": "朝日夫婦 淡水", "kind": "sweets", "dish": {"en": "Shaved ice", "zh_TW": "刨冰"}, "source": "threads:@zeke_6973"}
+  ]
+}

@@ -502,7 +502,7 @@ function stopText({ item, place, label }) {
 
 const FOOD_KIND_EN = {
   taiwanese: 'Taiwanese local food', hotpot: 'hot pot', beef_noodles: 'beef noodles', ramen: 'ramen', japanese: 'Japanese',
-  international: 'international', sweets: 'desserts', bar: 'bar',
+  international: 'international', sweets: 'desserts', drinks: 'drinks and coffee', bar: 'bar',
 };
 
 /**

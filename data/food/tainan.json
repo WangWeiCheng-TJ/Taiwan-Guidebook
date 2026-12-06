@@ -15,7 +15,18 @@
     { "id": "e-ba-lai-qiu-chicken-rice", "name": "餓八來秋（雞飯）", "kind": "international" },
     { "id": "rou-yu-jue-xing-satay", "name": "肉 慾 覺 醒（南洋Sate_food）", "kind": "international" },
     { "id": "yi-xun-yi-hui-dessert", "name": "一旬一會甜點工作室", "kind": "sweets", "hint": {"en": "Check opening days on their Facebook page (pinned post).", "zh_TW": "營業日請看粉專置頂文。"} },
-    { "id": "key-mem-bar", "name": "岐門酒吧 KEY MEM Wine & Cocktail", "kind": "bar" }
+    { "id": "key-mem-bar", "name": "岐門酒吧 KEY MEM Wine & Cocktail", "kind": "bar" },
+    {"id": "guohua-beef-soup", "name": "國華牛肉湯", "kind": "taiwanese", "local": true, "dish": {"en": "Beef soup", "zh_TW": "牛肉湯"}, "hint": {"en": "Also open in the afternoon.", "zh_TW": "下午也有營業。"}, "source": "threads:@zeke_6973"},
+    {"id": "huxu-zhong-beef-soup", "name": "鬍鬚忠牛肉湯", "kind": "taiwanese", "local": true, "dish": {"en": "Beef soup, beef braised rice", "zh_TW": "牛肉湯、牛肉滷肉飯"}, "source": "threads:@zeke_6973"},
+    {"id": "qing-zhen-duck-geng", "name": "清珍鴨肉焿", "kind": "taiwanese", "local": true, "dish": {"en": "Duck thick soup", "zh_TW": "鴨肉焿"}, "source": "threads:@zeke_6973"},
+    {"id": "tofu-yanghang-guohua", "name": "豆腐洋行 國華店", "kind": "sweets", "dish": {"en": "Tofu pudding", "zh_TW": "豆花"}, "source": "threads:@zeke_6973"},
+    {"id": "scorpio-bbq-original", "name": "天蠍座燒烤 創始老店", "kind": "taiwanese", "dish": {"en": "Grilled skewers", "zh_TW": "燒烤"}, "source": "threads:@zeke_6973"},
+    {"id": "hei-gong-hao-grass-jelly-yule", "name": "黑工號嫩仙草 育樂店", "kind": "sweets", "dish": {"en": "Grass jelly", "zh_TW": "嫩仙草"}, "source": "threads:@zeke_6973"},
+    {"id": "rong-xing-fruit", "name": "榮興水果店", "kind": "sweets", "local": true, "dish": {"en": "Fruit ice, mango", "zh_TW": "水果冰、芒果"}, "source": "threads:@zeke_6973"},
+    {"id": "mu-zi-liang-shi", "name": "木子樑室 台南總站", "kind": "drinks", "dish": {"en": "Winter melon green tea", "zh_TW": "冬瓜青"}, "source": "threads:@zeke_6973"},
+    {"id": "feng-cha-tainan", "name": "奉茶 台南總店", "kind": "drinks", "dish": {"en": "Tea drinks", "zh_TW": "茶飲"}, "source": "threads:@zeke_6973"},
+    {"id": "yu-cheng-fruit", "name": "裕成水果行", "kind": "sweets", "local": true, "dish": {"en": "Fruit ice", "zh_TW": "水果冰"}, "source": "threads:@zeke_6973"},
+    {"id": "wu-ming-migao", "name": "無名米糕 中山路", "kind": "taiwanese", "local": true, "dish": {"en": "Sticky rice (migao)", "zh_TW": "米糕"}, "source": "threads:@zeke_6973"}
   ],
   "to_try": [
     { "id": "milkfish", "dish": {"en": "Milkfish", "zh_TW": "虱目魚"} },

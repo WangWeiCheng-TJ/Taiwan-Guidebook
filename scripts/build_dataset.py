@@ -29,7 +29,7 @@ TIPS_FILE = DATA_DIR / "tips.json"
 FOOD_DIR = DATA_DIR / "food"
 APPS_FILE = DATA_DIR / "apps.json"
 TOPICS_DIR = DATA_DIR / "topics"
-FOOD_KINDS = {"taiwanese", "hotpot", "beef_noodles", "ramen", "japanese", "international", "sweets", "bar"}
+FOOD_KINDS = {"taiwanese", "hotpot", "beef_noodles", "ramen", "japanese", "international", "sweets", "drinks", "bar"}
 # Phrase tiles of the Phrases tab except "top" (PHRASE_GROUPS in app/js/phrases.js) and the tips headings
 # (cat.<category> in app/js/lang.js); tests/core/build-sync.test.js keeps the copies in sync.
 PHRASE_CATEGORIES = ["sightseeing", "food", "transport", "shopping", "emergency", "basics"]
