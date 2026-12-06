@@ -1,7 +1,7 @@
 // The owner's food picks: a section in Explore and a detail sheet.
 
 import { esc } from '../util.js';
-import { tr } from '../lang.js';
+import { tr, localized } from '../lang.js';
 import { foodFor, foodMapsLink } from '../data.js';
 import { aiLinks, sayButton } from './common.js';
 
@@ -17,7 +17,7 @@ export function renderFoodSection(s) {
   const L = s.lang;
   const cities = (s.data.food || []).filter(c => s.exploreCity === 'all' || c.city_en === s.exploreCity);
   return cities.map(c => {
-    const name = L === 'zh_TW' ? c.city_zh : c.city_en;
+    const name = localized(c, 'city', L);
     // Local specialties first, then by kind; a pick appears once.
     const toTry = c.to_try || [];
     const groups = [['local', c.picks.filter(p => p.local)], ...FOOD_KINDS.map(k => [k, c.picks.filter(p => p.kind === k && !p.local)])]
@@ -29,10 +29,10 @@ export function renderFoodSection(s) {
       ${groups.map(([k, list]) => `
         <div class="food-kind${k === 'local' ? ' local' : ''}">${esc(label(k))}</div>
         ${list.map(p => `<button class="phrase-row" data-action="food-sheet" data-city="${esc(c.city_en)}" data-id="${esc(p.id)}">
-          <span><span class="zh-inline" lang="zh-TW">${esc(p.name)}</span>${p.dish ? ` <span class="muted small">${esc(L === 'zh_TW' ? p.dish.zh_TW : p.dish.en)}</span>` : ''}</span><span class="chev" aria-hidden="true">›</span>
+          <span><span class="zh-inline" lang="zh-TW">${esc(p.name)}</span>${p.dish ? ` <span class="muted small">${esc(localized(p, 'dish', L))}</span>` : ''}</span><span class="chev" aria-hidden="true">›</span>
         </button>`).join('')}
         ${k === 'local' ? toTry.map(d => `<button class="phrase-row" data-action="dish-sheet" data-city="${esc(c.city_en)}" data-id="${esc(d.id)}">
-          <span><span class="zh-inline" lang="zh-TW">${esc(d.dish.zh_TW)}</span>${L === 'zh_TW' ? '' : ` <span class="muted small">${esc(d.dish.en)}</span>`} <span class="badge warm">${tr(L, 'shopTbd')}</span></span><span class="chev" aria-hidden="true">›</span>
+          <span><span class="zh-inline" lang="zh-TW">${esc(d.dish.zh_TW)}</span>${L === 'zh_TW' ? '' : ` <span class="muted small">${esc(localized(d, 'dish', L))}</span>`} <span class="badge warm">${tr(L, 'shopTbd')}</span></span><span class="chev" aria-hidden="true">›</span>
         </button>`).join('') : ''}`).join('')}
     </details>`;
   }).join('');
@@ -47,11 +47,11 @@ export function renderFoodSection(s) {
  * @returns {string}
  */
 export function foodSheet(city, p, L) {
-  const hint = p.hint ? (L === 'zh_TW' ? p.hint.zh_TW : p.hint.en) : '';
+  const hint = localized(p, 'hint', L);
   return `
     <div class="big-name"><span lang="zh-TW">${esc(p.name)}</span> ${sayButton(p.name, L)}</div>
-    ${p.dish ? `<div class="dish">${L === 'zh_TW' ? esc(p.dish.zh_TW) : `${esc(p.dish.en)} (<span lang="zh-TW">${esc(p.dish.zh_TW)}</span>)`}</div>` : ''}
-    <div class="muted">${esc(p.local ? localLabel(city, L) : tr(L, `food.${p.kind}`))} · ${esc(L === 'zh_TW' ? city.city_zh : city.city_en)}</div>
+    ${p.dish ? `<div class="dish">${L === 'zh_TW' ? esc(p.dish.zh_TW) : `${esc(localized(p, 'dish', L))} (<span lang="zh-TW">${esc(p.dish.zh_TW)}</span>)`}</div>` : ''}
+    <div class="muted">${esc(p.local ? localLabel(city, L) : tr(L, `food.${p.kind}`))} · ${esc(localized(city, 'city', L))}</div>
     ${hint ? `<p>${esc(hint)}</p>` : ''}
     <div class="row" style="margin-top:12px">
       <a class="btn primary" href="${esc(foodMapsLink(p, city))}" target="_blank" rel="noopener">${tr(L, 'navigate')}</a>
@@ -85,7 +85,7 @@ function askMenuButton(city, id, kind, L) {
 export function menuShop(food, city, id, kind) {
   const c = foodFor(food, city);
   if (!c) return null;
-  const where = { city_en: c.city_en, city_zh: c.city_zh };
+  const where = { city_en: c.city_en, city_zh: c.city_zh, ...(c.city_fr ? { city_fr: c.city_fr } : {}) };
   if (kind === 'dish') {
     const d = (c.to_try || []).find(x => x.id === id);
     return d ? { ...where, dish: d.dish } : null;
@@ -147,8 +147,8 @@ export function dishSheet(city, d, L) {
   const q = encodeURIComponent(`${d.dish.zh_TW} ${city.city_zh}`);
   return `
     <div class="big-name"><span lang="zh-TW">${esc(d.dish.zh_TW)}</span> ${sayButton(d.dish.zh_TW, L)}</div>
-    ${L === 'zh_TW' ? '' : `<div class="dish">${esc(d.dish.en)}</div>`}
-    <div class="muted">${esc(localLabel(city, L))} · ${esc(L === 'zh_TW' ? city.city_zh : city.city_en)}</div>
+    ${L === 'zh_TW' ? '' : `<div class="dish">${esc(localized(d, 'dish', L))}</div>`}
+    <div class="muted">${esc(localLabel(city, L))} · ${esc(localized(city, 'city', L))}</div>
     <p>${tr(L, 'shopTbdIntro')}</p>
     <div class="row">
       <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">${tr(L, 'findNearby')}</a>
@@ -163,7 +163,7 @@ export function dishSheet(city, d, L) {
  * @returns {string}
  */
 function localLabel(city, L) {
-  return city.local_label ? (L === 'zh_TW' ? city.local_label.zh_TW : city.local_label.en) : tr(L, 'food.local');
+  return city.local_label ? localized(city, 'local_label', L) : tr(L, 'food.local');
 }
 
 /**

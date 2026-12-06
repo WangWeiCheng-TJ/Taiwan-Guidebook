@@ -2,13 +2,16 @@
   "id": "dadaocheng-dihua-street",
   "name": {
     "zh_TW": "大稻埕迪化街歷史街區",
-    "en": "Dadaocheng Dihua Street Historic District"
+    "en": "Dadaocheng Dihua Street Historic District",
+    "fr": "Quartier historique de la rue Dihua à Dadaocheng"
   },
   "location": {
     "city_zh": "臺北市",
     "city_en": "Taipei City",
+    "city_fr": "Taipei",
     "district_zh": "大同區",
     "district_en": "Datong District",
+    "district_fr": "District de Datong",
     "address_zh": "臺北市大同區迪化街一段",
     "address_en": "Sec. 1, Dihua St., Datong Dist., Taipei City",
     "coordinates": {
@@ -26,36 +29,42 @@
   "heritage_status": "Historic Settlement & Heritage Street Preservation Zone (歷史聚落與文化資產保存區)",
   "summary": {
     "zh_TW": "清末開港茶葉外銷全世界的起點，擁有全臺保存最完整的巴洛克與閩南長條街屋，匯聚中藥、南北貨、布匹與當代文創新生命。",
-    "en": "The epicenter of Taiwan's 19th-century Formosa Oolong tea boom. Home to the island's best-preserved Baroque-revival and Southern Fujianese shophouse streetscapes, bustling with Chinese herbal medicine, dried delicacies, textiles, and artisanal cafes."
+    "en": "The epicenter of Taiwan's 19th-century Formosa Oolong tea boom. Home to the island's best-preserved Baroque-revival and Southern Fujianese shophouse streetscapes, bustling with Chinese herbal medicine, dried delicacies, textiles, and artisanal cafes.",
+    "fr": "L’épicentre de l’essor du thé Formosa Oolong au XIXe siècle. On y trouve les rues de maisons-boutiques néo-baroques et du Fujian méridional les mieux préservées de l’île, animées par les herboristeries chinoises, les épiceries de produits séchés, les marchands de tissus et les cafés artisanaux."
   },
   "historical_narrative": {
     "zh_TW": "1853年艋舺爆發嚴重的『頂下郊拚』械鬥，落敗的同安人由林佑藻率領帶著霞海城隍神像撤遷至大稻埕，因臨近淡水河碼頭腹地而迅速崛起。1860年天津條約臺灣正式開港通商，英商杜德（John Dodd）引進安溪茶苗並在大稻埕設茶廠精製『福爾摩沙烏龍茶（Formosa Oolong Tea）』直銷歐美，讓大稻埕迅速成為臺灣面向世界的首富之地與各國領事洋行聚集所。日治時期實施市區改正，富裕的布商、中藥商與南北貨行家競相在迪化街興建華麗的仿巴洛克山牆與洗石子洋樓。現今迪化街完整保留了深達數十公尺、前店中坊後倉的傳統長條形街屋，並轉型為結合傳統老行號與青年文創咖啡空間的迷人街區。",
-    "en": "Following the 1853 immigrant clash in Bangka, refugees led by Lin You-zao settled along the tranquil Tamsui riverside, founding Dadaocheng ('Large Rice-Drying Field'). When the port opened to Western trade in 1860, Scottish merchant John Dodd and tea master Li Chun-sheng pioneered the export of premium Formosa Oolong tea to New York and London, sparking Taiwan's tea golden age. Dadaocheng swiftly surpassed Bangka as Taipei's richest cosmopolitan quarter, hosting European consulates, shipping firms, and opera theaters. During the Japanese colonial period, prosperous textile and herbal medicine tycoons adorned Dihua Street with elaborate Baroque-style pediments and ornate stucco relief. Today, the 3-entry deep shophouses remain vibrant living heritage."
+    "en": "Following the 1853 immigrant clash in Bangka, refugees led by Lin You-zao settled along the tranquil Tamsui riverside, founding Dadaocheng ('Large Rice-Drying Field'). When the port opened to Western trade in 1860, Scottish merchant John Dodd and tea master Li Chun-sheng pioneered the export of premium Formosa Oolong tea to New York and London, sparking Taiwan's tea golden age. Dadaocheng swiftly surpassed Bangka as Taipei's richest cosmopolitan quarter, hosting European consulates, shipping firms, and opera theaters. During the Japanese colonial period, prosperous textile and herbal medicine tycoons adorned Dihua Street with elaborate Baroque-style pediments and ornate stucco relief. Today, the 3-entry deep shophouses remain vibrant living heritage.",
+    "fr": "Après les affrontements de 1853 entre groupes d’immigrants à Bangka, des réfugiés menés par Lin You-zao s’installèrent sur la paisible rive de la rivière Tamsui et fondèrent Dadaocheng (« la grande aire de séchage du riz »). Quand le port s’ouvrit au commerce occidental en 1860, le marchand écossais John Dodd et le maître de thé Li Chun-sheng lancèrent l’exportation d’un Formosa Oolong de qualité vers New York et Londres, ouvrant l’âge d’or du thé taïwanais. Dadaocheng supplanta bientôt Bangka comme le quartier le plus riche et le plus cosmopolite de Taipei, avec ses consulats européens, ses compagnies maritimes et ses théâtres d’opéra. Pendant la période coloniale japonaise, de riches magnats du textile et de la pharmacopée ornèrent la rue Dihua de frontons de style baroque et de reliefs en stuc ouvragés. Aujourd’hui, ces profondes maisons-boutiques à trois corps de bâtiment restent un patrimoine bien vivant."
   },
   "timeline": [
     {
       "year_or_era": "1853",
       "era_category": "Late Qing",
       "event_zh": "頂下郊拚事件後，同安人移居大稻埕建街，形成中街、南街早期聚落。",
-      "event_en": "Settlers founded commercial rows following the Bangka conflict, building early shophouses."
+      "event_en": "Settlers founded commercial rows following the Bangka conflict, building early shophouses.",
+      "event_fr": "Après le conflit de Bangka, des colons fondèrent des rangées de commerces et bâtirent les premières maisons-boutiques."
     },
     {
       "year_or_era": "1869",
       "era_category": "Late Qing",
       "event_zh": "約翰·杜德載運兩艘帆船的福爾摩沙烏龍茶直銷紐約獲空前好評，開啟臺灣茶葉黃金年代。",
-      "event_en": "John Dodd shipped Formosa Oolong to New York, unleashing the global Taiwanese tea boom."
+      "event_en": "John Dodd shipped Formosa Oolong to New York, unleashing the global Taiwanese tea boom.",
+      "event_fr": "John Dodd expédia du Formosa Oolong à New York, déclenchant l’essor mondial du thé taïwanais."
     },
     {
       "year_or_era": "1895–1920",
       "era_category": "Japanese Colonial",
       "event_zh": "日治市區改正，茶商、布行與藥商興建精雕細琢之仿巴洛克洋樓立面。",
-      "event_en": "Urban redesign created grand Baroque and Art Deco stucco facades with family crests."
+      "event_en": "Urban redesign created grand Baroque and Art Deco stucco facades with family crests.",
+      "event_fr": "Le réaménagement urbain fit naître de grandes façades en stuc baroques et Art déco ornées d’emblèmes familiaux."
     },
     {
       "year_or_era": "1996",
       "era_category": "Modern Era",
       "event_zh": "發起『我愛迪化街』保存運動，成功阻止拆除拓寬，轉型為全臺首座歷史風貌保存特區。",
-      "event_en": "Citizens and architects halted demolition, establishing Taiwan's premier historic preservation zone."
+      "event_en": "Citizens and architects halted demolition, establishing Taiwan's premier historic preservation zone.",
+      "event_fr": "Citoyens et architectes stoppèrent les démolitions et obtinrent la première zone de préservation historique de Taïwan."
     }
   ],
   "cultural_significance": {
@@ -64,11 +73,15 @@
     "architectural_highlights_zh": "閩南式瓦頂街屋、仿巴洛克山牆雕飾（鮑魚勳章飾、麒麟琴棋書畫商標）、現代主義折衷洗石子立面、三進式狹長天井街屋建築。",
     "architectural_highlights_en": "Four distinct architectural styles along one corridor: Southern Fujianese brick cottages, Western Baroque pediments with ornate merchant crests, Japanese Showa-period modernism, and traditional 3-courtyard elongated shophouses featuring hidden tranquil atriums (Tianjing).",
     "intangible_culture_zh": "每年農曆年前全臺規模最大之『年貨大街』，以及台北霞海城隍廟月老牽紅線祈求良緣之信仰熱潮。",
-    "intangible_culture_en": "The exuberant Lunar New Year Market (Nianhuo Dajie) and Taipei Xiahai City God Temple, globally famous for its matchmaker deity (Yuelao) uniting souls in love."
+    "intangible_culture_en": "The exuberant Lunar New Year Market (Nianhuo Dajie) and Taipei Xiahai City God Temple, globally famous for its matchmaker deity (Yuelao) uniting souls in love.",
+    "why_it_matters_fr": "Un témoignage vivant de l’intégration de Taïwan au commerce mondial, de la rencontre des architectures d’Orient et d’Occident, et de la culture marchande.",
+    "architectural_highlights_fr": "Quatre styles architecturaux distincts dans une même rue : maisons de brique du Fujian méridional, frontons baroques occidentaux ornés d’emblèmes de marchands, modernisme japonais de l’ère Shōwa et longues maisons-boutiques traditionnelles à trois cours, avec leurs paisibles puits de lumière cachés (tianjing).",
+    "intangible_culture_fr": "L’exubérant marché du Nouvel An lunaire (Nianhuo Dajie) et le temple du dieu de la Ville de Xiahai à Taipei, connu dans le monde entier pour sa divinité des mariages (Yuelao), qui unit les âmes sœurs."
   },
   "foreign_visitor_guide": {
     "etiquette_tips_en": "Many herbal medicine and dry goods shops display free samples of dried fruit, nuts, and herbal tea—feel free to taste respectfully before purchasing. If visiting the famous Xiahai City God Temple to pray for love, follow the English guide brochure available at the reception counter.",
     "etiquette_tips_zh": "中藥南北貨老店常提供果乾茶飲試吃，請禮貌品嚐。霞海城隍廟求姻緣流程備有英文解說單，可向廟方服務處洽詢。",
+    "etiquette_tips_fr": "Beaucoup d’herboristeries et d’épiceries de produits secs proposent des dégustations gratuites de fruits secs, de noix et de tisanes : goûtez avec courtoisie avant d’acheter. Si vous allez prier pour l’amour au célèbre temple du dieu de la Ville de Xiahai, suivez la brochure explicative en anglais disponible à l’accueil.",
     "must_see_spots_en": [
       "Taipei Xiahai City God Temple (famed worldwide for the Chinese Matchmaker God Yuelao)",
       "Traditional 3-courtyard historic shophouses with hidden garden cafes and tea studios",
@@ -81,49 +94,66 @@
       "永樂布業商場（全臺最大布料批發與旗袍手工藝中心）",
       "大稻埕碼頭（PIER5貨櫃市集與淡水河夕陽自行車道）"
     ],
+    "must_see_spots_fr": [
+      "Temple du dieu de la Ville de Xiahai à Taipei (célèbre dans le monde entier pour Yuelao, le dieu chinois des mariages)",
+      "Maisons-boutiques historiques à trois cours, avec cafés et salons de thé cachés dans leurs jardins",
+      "Marché aux tissus de Yongle (le plus grand paradis du textile et des tailleurs de Taïwan)",
+      "Quai de Dadaocheng (marché de conteneurs Pier 5 et piste cyclable au coucher du soleil le long de la rivière Tamsui)"
+    ],
     "recommended_duration_min": 150,
     "transportation_en": "Take Taipei MRT Green Line to 'Beimen Station' (Exit 3) or Orange Line to 'Daqiaotou Station' (Exit 1), followed by a 7-minute stroll into Dihua Street.",
     "transportation_zh": "搭乘台北捷運松山新店線至『北門站』3號出口，或中和新蘆線至『大橋頭站』1號出口，步行約7分鐘即達迪化街商圈。",
+    "transportation_fr": "Prenez la ligne verte du métro de Taipei jusqu’à la station « Beimen » (sortie 3) ou la ligne orange jusqu’à « Daqiaotou » (sortie 1), puis marchez 7 minutes jusqu’à la rue Dihua.",
     "best_time_to_visit": "Afternoon (1:00 PM - 6:00 PM) when all heritage cafes and boutiques are bustling, followed by river sunset at Dadaocheng Wharf.",
+    "best_time_to_visit_zh": "下午（1:00–6:00）老屋咖啡館與小店都正熱鬧，之後再到大稻埕碼頭看河上夕陽。",
+    "best_time_to_visit_fr": "L’après-midi (13 h – 18 h), quand cafés et boutiques des maisons anciennes sont animés, puis le coucher de soleil sur la rivière au quai de Dadaocheng.",
     "must_see": [
       {
         "name": {
           "en": "Taipei Xiahai City God Temple (famed worldwide for the Chinese Matchmaker God Yuelao)",
-          "zh_TW": "台北霞海城隍廟（月老靈驗享譽國際）"
+          "zh_TW": "台北霞海城隍廟（月老靈驗享譽國際）",
+          "fr": "Temple du dieu de la Ville de Xiahai à Taipei (célèbre dans le monde entier pour Yuelao, le dieu chinois des mariages)"
         },
         "why": {
           "en": "Globally famous for its matchmaker deity Yuelao, where visitors come to pray for love. An English guide brochure is available at the counter to help you follow the ritual.",
-          "zh_TW": "這裡以祈求良緣的月老聞名國際。廟方服務處備有英文解說單，可引導參拜求姻緣的流程。"
+          "zh_TW": "這裡以祈求良緣的月老聞名國際。廟方服務處備有英文解說單，可引導參拜求姻緣的流程。",
+          "fr": "Célèbre dans le monde entier pour Yuelao, divinité des mariages, que les visiteurs viennent prier pour trouver l’amour. Une brochure en anglais est disponible au comptoir pour suivre le rituel."
         }
       },
       {
         "name": {
           "en": "Traditional 3-courtyard historic shophouses with hidden garden cafes and tea studios",
-          "zh_TW": "三進式長條老街屋天井文創茶館"
+          "zh_TW": "三進式長條老街屋天井文創茶館",
+          "fr": "Maisons-boutiques historiques à trois cours, avec cafés et salons de thé cachés dans leurs jardins"
         },
         "why": {
           "en": "These elongated historic shophouses run deep with tranquil central courtyards once used for workshops and storage. Today, they house artisanal cafes and tea studios.",
-          "zh_TW": "傳統長條形街屋深達數十公尺並帶有寧靜天井，過去前店中坊後倉，如今進駐了文創咖啡館與茶館。"
+          "zh_TW": "傳統長條形街屋深達數十公尺並帶有寧靜天井，過去前店中坊後倉，如今進駐了文創咖啡館與茶館。",
+          "fr": "Ces longues maisons-boutiques historiques s’étendent en profondeur autour de paisibles cours centrales, autrefois ateliers et entrepôts. Elles abritent aujourd’hui des cafés artisanaux et des salons de thé."
         }
       },
       {
         "name": {
           "en": "Yongle Fabric Market (Taiwan's largest textile and tailor paradise)",
-          "zh_TW": "永樂布業商場（全臺最大布料批發與旗袍手工藝中心）"
+          "zh_TW": "永樂布業商場（全臺最大布料批發與旗袍手工藝中心）",
+          "fr": "Marché aux tissus de Yongle (le plus grand paradis du textile et des tailleurs de Taïwan)"
         },
         "why": {
           "en": "Taiwan's largest textile and tailor center, rooted in Dadaocheng's prosperous history of textile merchants. Visitors can explore countless fabric vendors and tailoring crafts.",
-          "zh_TW": "這裡是全臺最大的布料批發與手工裁縫中心，承襲了大稻埕繁榮的布商歷史背景。"
+          "zh_TW": "這裡是全臺最大的布料批發與手工裁縫中心，承襲了大稻埕繁榮的布商歷史背景。",
+          "fr": "Le plus grand centre du textile et de la couture de Taïwan, héritier du riche passé des marchands de tissus de Dadaocheng. On peut y parcourir d’innombrables étals de tissus et ateliers de couture."
         }
       },
       {
         "name": {
           "en": "Dadaocheng Wharf (Pier 5 container market and sunset bike path along Tamsui River)",
-          "zh_TW": "大稻埕碼頭（PIER5貨櫃市集與淡水河夕陽自行車道）"
+          "zh_TW": "大稻埕碼頭（PIER5貨櫃市集與淡水河夕陽自行車道）",
+          "fr": "Quai de Dadaocheng (marché de conteneurs Pier 5 et piste cyclable au coucher du soleil le long de la rivière Tamsui)"
         },
         "why": {
           "en": "Located along the Tamsui River where Dadaocheng first grew as a trading port. It features a container market and a riverside cycling path that are ideal for watching the sunset.",
-          "zh_TW": "坐落於大稻埕發跡的淡水河畔，擁有貨櫃市集與河岸自行車道，是欣賞河岸夕陽的絕佳去處。"
+          "zh_TW": "坐落於大稻埕發跡的淡水河畔，擁有貨櫃市集與河岸自行車道，是欣賞河岸夕陽的絕佳去處。",
+          "fr": "Au bord de la rivière Tamsui, là où Dadaocheng s’est d’abord développé comme port de commerce. On y trouve un marché de conteneurs et une piste cyclable au bord de l’eau, idéale pour regarder le coucher du soleil."
         }
       }
     ]

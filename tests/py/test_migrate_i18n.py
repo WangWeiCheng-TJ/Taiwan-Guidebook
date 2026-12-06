@@ -45,6 +45,14 @@ class MergeLangPairs(unittest.TestCase):
         self.assertEqual(out["name"], {"zh_TW": "赤崁樓", "en": "Chihkan Tower"})
         self.assertEqual(src, before)
 
+    def test_french_joins_the_map(self):
+        out = merge_lang_pairs({"city_zh": "臺南市", "city_en": "Tainan City", "city_fr": "Tainan", "n": 1})
+        self.assertEqual(out, {"city": {"zh_TW": "臺南市", "en": "Tainan City", "fr": "Tainan"}, "n": 1})
+        out = merge_lang_pairs({"best": "Evening", "best_zh": "傍晚", "best_fr": "Le soir", "x_en": "y"})
+        self.assertEqual(list(out.keys()), ["best", "x"])
+        self.assertEqual(out["best"], {"zh_TW": "傍晚", "en": "Evening", "fr": "Le soir"})
+        self.assertEqual(merge_lang_pairs({"best": "Evening"}), {"best": "Evening"}, "a plain string alone stays")
+
     def test_scalars(self):
         self.assertEqual(merge_lang_pairs(5), 5)
         self.assertEqual(merge_lang_pairs("s"), "s")
@@ -55,12 +63,16 @@ class MigrateAttraction(unittest.TestCase):
         out = migrate_attraction(CHIHKAN)
         self.assertEqual(out["schema_version"], SCHEMA_VERSION)
         self.assertEqual(list(out.keys())[-1], "schema_version")
-        self.assertEqual(out["location"]["city"], {"zh_TW": "臺南市", "en": "Tainan City"})
+        self.assertEqual(out["location"]["city"], {"zh_TW": "臺南市", "en": "Tainan City", "fr": CHIHKAN["location"]["city_fr"]})
         self.assertEqual(out["location"]["coordinates"], CHIHKAN["location"]["coordinates"])
         self.assertEqual(out["timeline"][0]["event"]["en"], CHIHKAN["timeline"][0]["event_en"])
         guide = out["foreign_visitor_guide"]
         self.assertEqual(guide["must_see_spots"]["en"], CHIHKAN["foreign_visitor_guide"]["must_see_spots_en"])
-        self.assertEqual(guide["best_time_to_visit"], {"en": CHIHKAN["foreign_visitor_guide"]["best_time_to_visit"]})
+        # English in the plain field, translations in best_time_to_visit_zh / _fr: one map
+        self.assertEqual(guide["best_time_to_visit"], {
+            "zh_TW": CHIHKAN["foreign_visitor_guide"]["best_time_to_visit_zh"],
+            "en": CHIHKAN["foreign_visitor_guide"]["best_time_to_visit"],
+            "fr": CHIHKAN["foreign_visitor_guide"]["best_time_to_visit_fr"]})
         self.assertEqual(guide["recommended_duration_min"], 75)
         self.assertEqual(out["cultural_significance"]["why_it_matters"]["zh_TW"],
                          CHIHKAN["cultural_significance"]["why_it_matters_zh"])
@@ -80,7 +92,7 @@ class MigrateAttraction(unittest.TestCase):
             elif isinstance(v, list):
                 for x in v:
                     yield from keys(x)
-        leftovers = [k for k in keys(migrate_attraction(CHIHKAN)) if k.endswith(("_zh", "_en"))]
+        leftovers = [k for k in keys(migrate_attraction(CHIHKAN)) if k.endswith(("_zh", "_en", "_fr"))]
         self.assertEqual(leftovers, [])
 
 

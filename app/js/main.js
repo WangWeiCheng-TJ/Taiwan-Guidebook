@@ -603,7 +603,7 @@ const actions = {
     const L = state.lang;
     const prompt = buildPhotoPrompt(photoContext(state, shop), 'menu', L);
     const ok = await copyText(prompt);
-    remember({ kind: 'menu', subject: shop.name || localized(shop, 'dish', L), where: L === 'zh_TW' ? shop.city_zh : shop.city_en }, prompt);
+    remember({ kind: 'menu', subject: shop.name || localized(shop, 'dish', L), where: localized(shop, 'city', L) }, prompt);
     toast(copiedMsg(ok, 'copied', 'copyFailPreview'));
     sheet(tr(state.lang, 'askMenu'), menuPromptSheet(prompt, ok, state.lang));
   },
@@ -618,7 +618,7 @@ const actions = {
   },
   'show-phrase': el => {
     const ph = phraseById(el.dataset.id);
-    if (ph) big(phraseCard(ph), phraseSay(ph));
+    if (ph) big(phraseCard(ph, state.lang), phraseSay(ph));
   },
   say: el => {
     if (typeof speechSynthesis === 'undefined') return toast(tr(state.lang, 'noSpeech'));

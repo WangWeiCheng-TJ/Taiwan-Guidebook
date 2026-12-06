@@ -32,6 +32,7 @@ export const ERA_KEYS = Object.freeze({
  * @property {number|null} year   parseYear(when)
  * @property {string} event_en
  * @property {string} event_zh    read with localized(ev, 'event', lang)
+ * @property {string} [event_fr]  when the place's timeline entry has it
  * @property {Place} place        the place whose timeline it comes from
  * @property {boolean} pending    that place is still "pending owner review" (isPending)
  *
@@ -129,7 +130,7 @@ export function mergeTimeline(places) {
       if (!t || typeof t !== 'object') continue;
       const era = eventEra(t, p.eras, eras);
       const ev = { when: String(t.year_or_era ?? ''), year: parseYear(t.year_or_era), event_en: t.event_en || '',
-        event_zh: t.event_zh || '', place: p, pending: isPending(p) };
+        event_zh: t.event_zh || '', ...(t.event_fr ? { event_fr: t.event_fr } : {}), place: p, pending: isPending(p) };
       if (!byEra.has(era)) byEra.set(era, []);
       byEra.get(era).push(ev);
     }

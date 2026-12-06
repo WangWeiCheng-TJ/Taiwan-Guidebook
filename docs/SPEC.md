@@ -11,7 +11,7 @@ For any agent (human or AI) implementing tasks in this repo: the rules, the modu
 5. **Escape everything.** Any data inserted into HTML goes through `esc()` from `app/js/util.js`.
 6. **Offline.** Every new file under `app/` must be added to `SHELL` in `app/sw.js`, and `CACHE` bumped (`tg-v<N>` to `tg-v<N+1>`; the current value is in `app/sw.js`). `tests/core/sw-shell.test.js` fails if you forget the list.
 7. **No private trip data in the repo.** No travel dates, accommodation, companions, real itineraries or trip logs. The owner's shop and place recommendations are content and are fine.
-8. **Bilingual UI.** UI strings live in `app/js/lang.js` (`en` and `zh_TW` tables, read with `tr(lang, key)`; messages from pure modules with `trMsg`); `tests/core/lang.test.js` fails if an English string has no Chinese one. Content is read through `localized(obj, key, lang)` / `localizedList(...)` from `lang.js`, which handle both data formats and fall back to English.
+8. **Bilingual UI.** UI strings live in `app/js/lang.js` (`en` and `zh_TW` tables, read with `tr(lang, key)`; messages from pure modules with `trMsg`); `tests/core/lang.test.js` fails if an English string has no Chinese one. Content is read through `localized(obj, key, lang)` / `localizedList(...)` from `lang.js`, which handle both data formats (maps `{ en, zh_TW, fr }` and paired `_en` / `_zh` / `_fr` fields; a plain string such as `best_time_to_visit` is the English of its `_zh` / `_fr` siblings) and fall back to English. Content is trilingual: places, phrases (`fr`), tips (`title_fr` / `body_fr`) and food (`dish.fr`, `hint.fr`, `local_label.fr`, `city_fr`) carry French; `tests/core/french-content.test.js` fails when a text has no French (or a guide field no Chinese).
 
 ### Definition of done
 

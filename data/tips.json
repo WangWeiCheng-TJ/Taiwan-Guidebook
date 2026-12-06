@@ -6,7 +6,9 @@
     "title_en": "Emergency numbers",
     "body_en": "Police: 110. Fire and ambulance: 119. Both work from any phone.",
     "title_zh": "緊急電話",
-    "body_zh": "報警：110。消防和救護車：119。任何電話都能撥打。"
+    "body_zh": "報警：110。消防和救護車：119。任何電話都能撥打。",
+    "title_fr": "Numéros d’urgence",
+    "body_fr": "Police : 110. Pompiers et ambulance : 119. Les deux fonctionnent depuis n’importe quel téléphone."
   },
   {
     "id": "mrt-no-eating",
@@ -15,7 +17,9 @@
     "title_en": "No eating or drinking on the MRT",
     "body_en": "Past the yellow line at the ticket gates, eating, drinking (even water) and chewing gum are banned and can be fined. Finish your bubble tea before the gate.",
     "title_zh": "捷運上禁止飲食",
-    "body_zh": "過了閘門的黃線之後，禁止吃東西、喝東西（連水也不行）和嚼口香糖，違者可能被罰款。珍奶請在進站前喝完。"
+    "body_zh": "過了閘門的黃線之後，禁止吃東西、喝東西（連水也不行）和嚼口香糖，違者可能被罰款。珍奶請在進站前喝完。",
+    "title_fr": "Ni boire ni manger dans le métro (MRT)",
+    "body_fr": "Après la ligne jaune des portiques, il est interdit de manger, de boire (même de l’eau) et de mâcher du chewing-gum, sous peine d’amende. Finissez votre bubble tea avant les portiques."
   },
   {
     "id": "priority-seats",
@@ -24,7 +28,9 @@
     "title_en": "Priority seats",
     "body_en": "The dark blue seats on trains and buses are for the elderly, pregnant passengers and people with disabilities. Many locals leave them empty even when the train is full.",
     "title_zh": "博愛座",
-    "body_zh": "捷運和公車上的深藍色座位是給長者、孕婦和行動不便的人。很多人即使車廂客滿也會讓它空著。"
+    "body_zh": "捷運和公車上的深藍色座位是給長者、孕婦和行動不便的人。很多人即使車廂客滿也會讓它空著。",
+    "title_fr": "Places prioritaires",
+    "body_fr": "Les sièges bleu foncé des trains et des bus sont réservés aux personnes âgées, aux femmes enceintes et aux personnes handicapées. Beaucoup d’habitants les laissent libres même quand la rame est bondée."
   },
   {
     "id": "easycard",
@@ -33,7 +39,9 @@
     "title_en": "Get an EasyCard",
     "body_en": "A stored-value card for MRT, buses, YouBike and convenience stores. Buy and top it up at MRT stations or any 7-Eleven / FamilyMart.",
     "title_zh": "辦一張悠遊卡",
-    "body_zh": "儲值卡，可以搭捷運、公車、YouBike，也能在便利商店付款。在捷運站或任何 7-Eleven、全家都能購買和加值。"
+    "body_zh": "儲值卡，可以搭捷運、公車、YouBike，也能在便利商店付款。在捷運站或任何 7-Eleven、全家都能購買和加值。",
+    "title_fr": "Prenez une EasyCard",
+    "body_fr": "Une carte prépayée pour le métro (MRT), les bus, les YouBike et les supérettes. On l’achète et on la recharge dans les stations de métro ou dans n’importe quel 7-Eleven / FamilyMart."
   },
   {
     "id": "convenience-stores",
@@ -42,7 +50,9 @@
     "title_en": "Convenience stores do everything",
     "body_en": "7-Eleven and FamilyMart sell hot food and drinks, top up cards, have ATMs, print documents and pay bills. There is one on almost every corner.",
     "title_zh": "便利商店什麼都有",
-    "body_zh": "7-Eleven 和全家有熱食和飲料，可以加值、提款、列印文件、繳費，幾乎每個街角都有一家。"
+    "body_zh": "7-Eleven 和全家有熱食和飲料，可以加值、提款、列印文件、繳費，幾乎每個街角都有一家。",
+    "title_fr": "Les supérettes font tout",
+    "body_fr": "Les 7-Eleven et FamilyMart vendent des plats chauds et des boissons, rechargent les cartes, ont des distributeurs de billets, impriment des documents et permettent de payer des factures. Il y en a presque à chaque coin de rue."
   },
   {
     "id": "cash",
@@ -51,7 +61,9 @@
     "title_en": "Carry some cash",
     "body_en": "Night market stalls, small eateries and traditional shops are often cash only. Cards work in malls, chains and most hotels.",
     "title_zh": "身上帶點現金",
-    "body_zh": "夜市攤販、小吃店和傳統店家常常只收現金。百貨、連鎖店和大部分飯店可以刷卡。"
+    "body_zh": "夜市攤販、小吃店和傳統店家常常只收現金。百貨、連鎖店和大部分飯店可以刷卡。",
+    "title_fr": "Gardez un peu d’espèces",
+    "body_fr": "Les stands des marchés de nuit, les petites gargotes et les commerces traditionnels n’acceptent souvent que les espèces. La carte passe dans les centres commerciaux, les chaînes et la plupart des hôtels."
   },
   {
     "id": "tipping",
@@ -60,7 +72,9 @@
     "title_en": "No tipping",
     "body_en": "Tipping is not expected. Sit-down restaurants may add a 10% service charge to the bill.",
     "title_zh": "不用給小費",
-    "body_zh": "台灣沒有給小費的習慣。坐著用餐的餐廳可能會在帳單上加收 10% 服務費。"
+    "body_zh": "台灣沒有給小費的習慣。坐著用餐的餐廳可能會在帳單上加收 10% 服務費。",
+    "title_fr": "Pas de pourboire",
+    "body_fr": "Le pourboire n’est pas d’usage. Les restaurants avec service à table peuvent ajouter 10 % de frais de service à l’addition."
   },
   {
     "id": "trash",
@@ -69,7 +83,9 @@
     "title_en": "Few public bins",
     "body_en": "Public trash bins are rare. Keep a small bag for your trash; convenience stores and MRT stations usually have bins. Garbage trucks play classical music (often Für Elise) so residents know to come out.",
     "title_zh": "公共垃圾桶很少",
-    "body_zh": "路上很少有垃圾桶，隨身帶個小袋子裝垃圾；便利商店和捷運站通常有。垃圾車會播放古典音樂（常常是〈給愛麗絲〉），提醒居民出來倒垃圾。"
+    "body_zh": "路上很少有垃圾桶，隨身帶個小袋子裝垃圾；便利商店和捷運站通常有。垃圾車會播放古典音樂（常常是〈給愛麗絲〉），提醒居民出來倒垃圾。",
+    "title_fr": "Peu de poubelles publiques",
+    "body_fr": "Les poubelles publiques sont rares. Gardez un petit sac pour vos déchets ; les supérettes et les stations de métro ont généralement des poubelles. Les camions-poubelles diffusent de la musique classique (souvent la Lettre à Élise) pour que les habitants sachent qu’il faut sortir."
   },
   {
     "id": "tap-water",
@@ -78,7 +94,9 @@
     "title_en": "Don't drink from the tap",
     "body_en": "Locals boil or filter tap water. Many stations, museums and hotels have free filtered water dispensers, so bring a bottle.",
     "title_zh": "自來水不要直接喝",
-    "body_zh": "台灣人會把自來水煮開或過濾後再喝。很多車站、博物館和飯店有免費的飲水機，帶個水壺就好。"
+    "body_zh": "台灣人會把自來水煮開或過濾後再喝。很多車站、博物館和飯店有免費的飲水機，帶個水壺就好。",
+    "title_fr": "Ne buvez pas l’eau du robinet",
+    "body_fr": "Les habitants font bouillir ou filtrent l’eau du robinet. Beaucoup de gares, de musées et d’hôtels ont des fontaines d’eau filtrée gratuites : prenez une gourde."
   },
   {
     "id": "temple-etiquette",
@@ -87,7 +105,9 @@
     "title_en": "Temple basics",
     "body_en": "Step over the raised door threshold, never on it. Facing the temple, enter through the right-hand (dragon) door and leave through the left-hand (tiger) door. Ask before photographing people praying.",
     "title_zh": "寺廟基本禮儀",
-    "body_zh": "跨過門檻，不要踩在門檻上。面對廟門，從右邊（龍門）進、左邊（虎門）出。拍攝正在拜拜的人之前先詢問。"
+    "body_zh": "跨過門檻，不要踩在門檻上。面對廟門，從右邊（龍門）進、左邊（虎門）出。拍攝正在拜拜的人之前先詢問。",
+    "title_fr": "Les bases au temple",
+    "body_fr": "Enjambez le seuil surélevé de la porte, sans jamais marcher dessus. Face au temple, entrez par la porte de droite (celle du dragon) et sortez par celle de gauche (celle du tigre). Demandez avant de photographier des personnes en prière."
   },
   {
     "id": "scooters",
@@ -96,7 +116,9 @@
     "title_en": "Watch for scooters",
     "body_en": "Scooters are everywhere and turning vehicles do not always yield to pedestrians, even on a green light. Look both ways twice. Sidewalks under shop arcades can be uneven.",
     "title_zh": "小心機車",
-    "body_zh": "機車到處都是，轉彎的車輛不一定會禮讓行人，即使是綠燈也一樣。過馬路前多看兩次。騎樓下的人行道可能高低不平。"
+    "body_zh": "機車到處都是，轉彎的車輛不一定會禮讓行人，即使是綠燈也一樣。過馬路前多看兩次。騎樓下的人行道可能高低不平。",
+    "title_fr": "Attention aux scooters",
+    "body_fr": "Les scooters sont partout et les véhicules qui tournent ne cèdent pas toujours le passage aux piétons, même au feu vert. Regardez deux fois des deux côtés. Les trottoirs sous les arcades des boutiques peuvent être inégaux."
   },
   {
     "id": "queueing",
@@ -105,7 +127,9 @@
     "title_en": "Queue on the marked lines",
     "body_en": "At MRT platforms people wait in lines marked on the floor beside the doors and let passengers off first.",
     "title_zh": "照地上的線排隊",
-    "body_zh": "捷運月台上，大家會在車門兩側地上標示的線排隊，先讓車上的人下車。"
+    "body_zh": "捷運月台上，大家會在車門兩側地上標示的線排隊，先讓車上的人下車。",
+    "title_fr": "Faites la queue sur les lignes au sol",
+    "body_fr": "Sur les quais du métro, on attend en file sur les lignes tracées au sol de part et d’autre des portes, et on laisse d’abord descendre les passagers."
   },
   {
     "id": "tongs-test-clamp",
@@ -114,7 +138,9 @@
     "title_en": "Test the tongs first",
     "body_en": "When you get a pair of tongs (夾子), many Taiwanese clamp them empty a couple of times before picking up food.",
     "title_zh": "夾子先空夾兩下",
-    "body_zh": "拿到夾子，很多台灣人會先空夾兩下，再去夾食物。"
+    "body_zh": "拿到夾子，很多台灣人會先空夾兩下，再去夾食物。",
+    "title_fr": "Testez la pince d’abord",
+    "body_fr": "Quand on leur tend une pince (夾子), beaucoup de Taïwanais la font claquer à vide une ou deux fois avant de saisir la nourriture."
   },
   {
     "id": "taipei-mrt-before-bus",
@@ -123,6 +149,8 @@
     "title_en": "MRT first, bus second",
     "body_en": "Take the MRT first. Use buses only where the MRT doesn't reach.",
     "title_zh": "優先搭捷運，才搭公車",
-    "body_zh": "優先搭捷運，捷運到不了的地方再轉公車。"
+    "body_zh": "優先搭捷運，捷運到不了的地方再轉公車。",
+    "title_fr": "Le métro d’abord, le bus ensuite",
+    "body_fr": "Prenez d’abord le métro (MRT). N’utilisez le bus que là où le métro ne va pas."
   }
 ]

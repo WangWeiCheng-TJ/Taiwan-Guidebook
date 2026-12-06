@@ -28,6 +28,17 @@ export function placeName(p, lang) {
 }
 
 /**
+ * A phrase's meaning for the traveler: its French (fr) in the French UI when it has one, else its English,
+ * with the lang tag to mark it (a phrase without fr shows English, marked "en", in the French UI too).
+ * @param {import('../types.js').Phrase} ph
+ * @param {import('../lang.js').Lang} [lang]
+ * @returns {{ text: string, tag: 'en'|'fr' }}
+ */
+export function phraseMeaning(ph, lang) {
+  return lang === 'fr' && ph.fr ? { text: ph.fr, tag: 'fr' } : { text: ph.en, tag: 'en' };
+}
+
+/**
  * City name in the UI language, looked up from any guidebook place in that city.
  * @param {string} city  city_en
  * @param {import('../lang.js').Lang} lang

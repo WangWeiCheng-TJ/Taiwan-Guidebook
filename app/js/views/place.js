@@ -8,7 +8,7 @@ import { isHttps } from './apps.js';
 import { notesFor } from '../triplog.js';
 import { places } from '../state.js';
 import { tr, localized, localizedList, otherLang } from '../lang.js';
-import { placeName, sayButton, langTag } from './common.js';
+import { placeName, sayButton, langTag, phraseMeaning } from './common.js';
 import { phrasesForPlace, mainGroupForPlace } from '../phrases.js';
 import { withParty } from '../party.js';
 
@@ -129,10 +129,13 @@ function usefulPhrases(s, p) {
   const list = phrasesForPlace(p, s.data.phrases).map(ph => withParty(ph, s.party));
   if (!list.length) return '';
   return `<h2>${tr(L, 'usefulHere')}</h2>
-    ${list.map(ph => `<button class="phrase-row" data-action="phrase-sheet" data-id="${esc(ph.id)}">
-      <span><span class="zh-inline" lang="zh-TW">${esc(ph.zh_TW)}</span> <span class="muted small" lang="en">${esc(ph.en)}</span></span>
+    ${list.map(ph => {
+      const meaning = phraseMeaning(ph, L);
+      return `<button class="phrase-row" data-action="phrase-sheet" data-id="${esc(ph.id)}">
+      <span><span class="zh-inline" lang="zh-TW">${esc(ph.zh_TW)}</span> <span class="muted small" lang="${meaning.tag}">${esc(meaning.text)}</span></span>
       <span class="chev" aria-hidden="true">›</span>
-    </button>`).join('')}
+    </button>`;
+    }).join('')}
     <button class="linklike small" data-action="phrases-sheet" data-group="${mainGroupForPlace(p)}">${tr(L, 'morePhrases')}</button>`;
 }
 

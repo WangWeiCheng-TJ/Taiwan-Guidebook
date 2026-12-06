@@ -151,6 +151,23 @@ class FoodTextFields(FoodCase):
             with self.subTest(key=key), self.assertRaises(BuildError):
                 self.load(good_city(**{key: ""}))
 
+    def test_french_is_optional_but_must_be_text(self):
+        french = good_city(city_fr="Tainan", local_label={"en": "Tainan specialties", "zh_TW": "台南特色", "fr": "Spécialités de Tainan"},
+                           picks=[self.pick(dish={"en": "Oyster fritters", "zh_TW": "蚵嗲", "fr": "Beignets d'huîtres"},
+                                            hint={"en": "Closes early.", "zh_TW": "提早打烊。", "fr": "Ferme tôt."})],
+                           to_try=[{"id": "dish-c", "dish": {"en": "Danzai noodles", "zh_TW": "擔仔麵", "fr": "Nouilles danzai"}}])
+        self.assertEqual(self.load(french), [french])
+        cases = {
+            "empty city_fr": good_city(city_fr=""),
+            "empty local_label.fr": good_city(local_label={"en": "x", "zh_TW": "y", "fr": " "}),
+            "dish.fr not a string": good_city(picks=[self.pick(dish={"en": "x", "zh_TW": "y", "fr": None})], to_try=[]),
+            "empty hint.fr": good_city(picks=[self.pick(hint={"en": "x", "zh_TW": "y", "fr": ""})], to_try=[]),
+            "empty to_try dish.fr": good_city(to_try=[{"id": "d", "dish": {"en": "x", "zh_TW": "y", "fr": ""}}]),
+        }
+        for label, city in cases.items():
+            with self.subTest(label), self.assertRaises(BuildError):
+                self.load(city)
+
     def test_a_city_is_defined_in_one_file_only(self):
         write_json(self.dir / "a.json", good_city())
         write_json(self.dir / "b.json", good_city(picks=[self.pick()], to_try=[]))
@@ -158,8 +175,11 @@ class FoodTextFields(FoodCase):
             build_dataset.load_food()
 
 
-def place_in(city_en: str, city_zh: str) -> dict:
-    return {"id": "x", "location": {"city_en": city_en, "city_zh": city_zh}}
+def place_in(city_en: str, city_zh: str, city_fr: str = None) -> dict:
+    location = {"city_en": city_en, "city_zh": city_zh}
+    if city_fr:
+        location["city_fr"] = city_fr
+    return {"id": "x", "location": location}
 
 
 class FoodCities(unittest.TestCase):
@@ -178,6 +198,14 @@ class FoodCities(unittest.TestCase):
     def test_city_zh_must_be_the_places_spelling(self):
         with self.assertRaisesRegex(BuildError, "city_zh"):
             build_dataset.check_food_cities([good_city(city_zh="台南市")], self.places)
+
+    def test_city_fr_must_be_the_places_spelling(self):
+        places = [place_in("Tainan City", "臺南市", "Tainan")]
+        build_dataset.check_food_cities([good_city(city_fr="Tainan")], places)
+        build_dataset.check_food_cities([good_city()], places)  # no city_fr in food: nothing to compare
+        build_dataset.check_food_cities([good_city(city_fr="Tainan")], self.places)  # none in the places
+        with self.assertRaisesRegex(BuildError, "city_fr"):
+            build_dataset.check_food_cities([good_city(city_fr="Ville de Tainan")], places)
 
     def test_the_real_data_passes(self):
         dataset, bundle = build_dataset.compute_outputs()
@@ -271,6 +299,25 @@ class LoadPhrases(DataFileCase):
             with self.subTest(party=party), self.assertRaisesRegex(BuildError, "party"):
                 self.load(tickets(party=party))
 
+    def test_french_meaning_must_be_text(self):
+        self.assertEqual(len(self.load(tickets(fr="Deux billets, s'il vous plaît"))), 1)
+        for fr in ("", " ", None, ["Deux billets"]):
+            with self.subTest(fr=fr), self.assertRaisesRegex(BuildError, "fr"):
+                self.load(tickets(fr=fr))
+
+    def test_french_party_forms(self):
+        fr_party = {**tickets()["party"], "fr_one": "Un billet, s'il vous plaît", "fr_other": "{N} billets, s'il vous plaît"}
+        self.assertEqual(len(self.load(tickets(fr="Deux billets, s'il vous plaît", party=fr_party))), 1)
+        bad = {
+            "fr_one without fr_other": ({k: v for k, v in fr_party.items() if k != "fr_other"}, True),
+            "fr_other has no number slot": ({**fr_party, "fr_other": "Des billets"}, True),
+            "phrase has no fr": (fr_party, False),
+        }
+        for label, (party, with_fr) in bad.items():
+            phrase = tickets(party=party, **({"fr": "Deux billets, s'il vous plaît"} if with_fr else {}))
+            with self.subTest(label), self.assertRaisesRegex(BuildError, "party"):
+                self.load(phrase)
+
 
 class LoadTips(DataFileCase):
     def tip(self, **over):
@@ -290,6 +337,18 @@ class LoadTips(DataFileCase):
         for cat in ("etiquette", "daily_life", "Safety", ""):
             with self.subTest(cat=cat), self.assertRaisesRegex(BuildError, "category"):
                 self.load(self.tip(category=cat))
+
+    def test_french_title_and_body_come_together_as_text(self):
+        self.assertEqual(len(self.load(self.tip(title_fr="T", body_fr="B"))), 1)
+        bad = {
+            "title_fr alone": {"title_fr": "T"},
+            "body_fr alone": {"body_fr": "B"},
+            "empty body_fr": {"title_fr": "T", "body_fr": ""},
+            "title_zh not a string": {"title_zh": 3},
+        }
+        for label, over in bad.items():
+            with self.subTest(label), self.assertRaisesRegex(BuildError, r"'(title|body)_(fr|zh)'"):
+                self.load(self.tip(**over))
 
 
 class ValidateBasic(unittest.TestCase):

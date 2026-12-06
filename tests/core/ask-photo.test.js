@@ -123,12 +123,13 @@ test('the button escapes the city and id', () => {
 });
 
 test('menuShop: a pick with its name, dish and hint; a pick without them; a dish; nothing for unknown ones', () => {
+  const where = { city_en: 'Tainan City', city_zh: tainan.city_zh, city_fr: tainan.city_fr };
   assert.deepEqual(menuShop(guidebook.food, 'Tainan City', hotpot.id, 'pick'),
-    { city_en: 'Tainan City', city_zh: tainan.city_zh, name: hotpot.name, dish: hotpot.dish, hint: hotpot.hint });
+    { ...where, name: hotpot.name, dish: hotpot.dish, hint: hotpot.hint });
   assert.deepEqual(menuShop(guidebook.food, 'Tainan City', rujie.id, 'pick'),
-    { city_en: 'Tainan City', city_zh: tainan.city_zh, name: rujie.name, hint: rujie.hint });
+    { ...where, name: rujie.name, hint: rujie.hint });
   assert.deepEqual(menuShop(guidebook.food, 'Tainan City', milkfish.id, 'dish'),
-    { city_en: 'Tainan City', city_zh: tainan.city_zh, dish: milkfish.dish });
+    { ...where, dish: milkfish.dish });
   assert.equal(menuShop(guidebook.food, 'Tainan City', 'no-such-pick', 'pick'), null);
   assert.equal(menuShop(guidebook.food, 'Tainan City', hotpot.id, 'dish'), null, 'a pick id is not a dish');
   assert.equal(menuShop(guidebook.food, 'Atlantis', hotpot.id, 'pick'), null);

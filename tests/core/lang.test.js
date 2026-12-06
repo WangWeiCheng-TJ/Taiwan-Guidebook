@@ -76,13 +76,41 @@ test('localized reads maps, paired fields and plain strings', () => {
   assert.equal(localized(chihkan.location, 'city', 'zh_TW'), '臺南市');
   assert.equal(localized(chihkan.location, 'city', 'en'), 'Tainan City');
   const g = chihkan.foreign_visitor_guide;
-  assert.equal(localized(g, 'best_time_to_visit', 'zh_TW'), g.best_time_to_visit); // English only: as is
+  // Plain string = the English; its _zh / _fr siblings are the translations
+  assert.equal(localized(g, 'best_time_to_visit', 'en'), g.best_time_to_visit);
+  assert.equal(localized(g, 'best_time_to_visit', 'zh_TW'), g.best_time_to_visit_zh);
+  assert.equal(localized({ best: 'Evening' }, 'best', 'zh_TW'), 'Evening', 'untranslated plain string: as is');
   assert.deepEqual(localizedList(g, 'must_see_spots', 'zh_TW'), g.must_see_spots_zh);
   assert.equal(localized(chihkan.timeline[0], 'event', 'zh_TW'), chihkan.timeline[0].event_zh);
   assert.equal(localized(null, 'x', 'en'), '');
   const tip = guidebook.tips[0];
   assert.equal(localized(tip, 'title', 'zh_TW'), tip.title_zh);
   assert.equal(localized({ title_en: 'Only English' }, 'title', 'zh_TW'), 'Only English');
+});
+
+test('localized and localizedList read French from maps and _fr fields, else fall back to English', () => {
+  assert.equal(localized({ name: { en: 'Temple', zh_TW: '廟', fr: 'Temple (fr)' } }, 'name', 'fr'), 'Temple (fr)');
+  assert.equal(localized({ name: { en: 'Temple', zh_TW: '廟' } }, 'name', 'fr'), 'Temple');
+  assert.equal(localized({ title_en: 'T', title_zh: '標', title_fr: 'Titre' }, 'title', 'fr'), 'Titre');
+  assert.equal(localized({ title_en: 'T', title_zh: '標' }, 'title', 'fr'), 'T');
+  assert.equal(localized({ title_en: 'T', title_zh: '標', title_fr: '' }, 'title', 'fr'), 'T', 'an empty French string is no French');
+  assert.equal(localized({ best: 'Evening', best_fr: 'Le soir' }, 'best', 'fr'), 'Le soir');
+  assert.equal(localized({ best: 'Evening', best_fr: 'Le soir' }, 'best', 'en'), 'Evening');
+  assert.deepEqual(localizedList({ spots_en: ['a'], spots_zh: ['甲'], spots_fr: ['à'] }, 'spots', 'fr'), ['à']);
+  assert.deepEqual(localizedList({ spots_en: ['a'], spots_zh: ['甲'] }, 'spots', 'fr'), ['a']);
+  assert.deepEqual(localizedList({ spots: { en: ['a'], fr: ['à'] } }, 'spots', 'fr'), ['à']);
+
+  // The real data, French UI
+  assert.equal(localized(chihkan, 'name', 'fr'), chihkan.name.fr);
+  assert.equal(localized(chihkan, 'historical_narrative', 'fr'), chihkan.historical_narrative.fr);
+  assert.equal(localized(chihkan.location, 'city', 'fr'), chihkan.location.city_fr);
+  assert.equal(localized(chihkan.timeline[0], 'event', 'fr'), chihkan.timeline[0].event_fr);
+  const g = chihkan.foreign_visitor_guide;
+  assert.equal(localized(g, 'best_time_to_visit', 'fr'), g.best_time_to_visit_fr);
+  assert.equal(localized(g, 'transportation', 'fr'), g.transportation_fr);
+  assert.equal(localized(chihkan.cultural_significance, 'why_it_matters', 'fr'), chihkan.cultural_significance.why_it_matters_fr);
+  const tip = guidebook.tips[0];
+  assert.equal(localized(tip, 'body', 'fr'), tip.body_fr);
 });
 
 test('Chinese UI: Chinese default question and a reply-language line', () => {

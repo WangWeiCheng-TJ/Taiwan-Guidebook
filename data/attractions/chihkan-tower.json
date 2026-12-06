@@ -2,13 +2,16 @@
   "id": "chihkan-tower",
   "name": {
     "zh_TW": "赤崁樓",
-    "en": "Chihkan Tower (Fort Provintia)"
+    "en": "Chihkan Tower (Fort Provintia)",
+    "fr": "Tour Chihkan (fort Provintia)"
   },
   "location": {
     "city_zh": "臺南市",
     "city_en": "Tainan City",
+    "city_fr": "Tainan",
     "district_zh": "中西區",
     "district_en": "West Central District",
+    "district_fr": "District Centre-Ouest",
     "address_zh": "臺南市中西區民族路二段212號",
     "address_en": "No. 212, Sec. 2, Minzu Rd., West Central Dist., Tainan City",
     "coordinates": {
@@ -28,48 +31,56 @@
   "heritage_status": "National Historic Monument (國定古蹟)",
   "summary": {
     "zh_TW": "原為荷蘭人所建之普羅民遮城，歷經明鄭最高行政中樞與清代中式樓閣改建，是臺灣歷史更迭最具代表性的地標之一。",
-    "en": "Originally built by the Dutch East India Company as Fort Provintia in 1653, this landmark later served as Koxinga's supreme government center and was transformed into classical Chinese pavilions during the Qing Dynasty."
+    "en": "Originally built by the Dutch East India Company as Fort Provintia in 1653, this landmark later served as Koxinga's supreme government center and was transformed into classical Chinese pavilions during the Qing Dynasty.",
+    "fr": "Construit en 1653 par la Compagnie néerlandaise des Indes orientales sous le nom de fort Provintia, ce monument devint ensuite le siège suprême du gouvernement de Koxinga, puis fut transformé en pavillons chinois classiques sous la dynastie Qing."
   },
   "historical_narrative": {
     "zh_TW": "1653年郭懷一抗荷事件平息後，荷蘭人為了強化對漢人與原住民的防禦並掌控台江內海航道，建立了『普羅民遮城』（Fort Provintia，漢人俗稱紅毛樓或赤崁樓）。1661年鄭成功率軍東征，登陸鹿耳門後隨即攻下赤崁樓，並以此作為全島最高行政中心『承天府署』。進入清領時期後，原荷式紅毛樓建築因地震與風雨逐漸倒塌。19世紀末，清廷地方官員在荷蘭城堡的磚石殘基之上陸續興建了文昌閣、海神廟、蓬壺書院等傳統閩南風格閣樓。日治時期歷經整修與考古挖掘，使底層厚實的荷蘭磚紅基座與上方飛簷翹角的漢式樓閣融為一體。",
-    "en": "In 1653, following the Guo Huai-yi peasant rebellion, the Dutch VOC built Fort Provintia to control the inland Taijiang lagoon and administrative quarters. In 1661, General Koxinga (Zheng Chenggong) besieged the fortress, establishing his seat of government (Chengtian Prefecture). During the Qing Dynasty, earthquakes decimated the original European structures. In the late 19th century, Qing magistrates built classical Chinese pavilions—the Haishen (Sea God) Temple and Wenchang Pavilion—directly on top of the ancient Dutch red-brick bastions. The site is famous for its harmonious juxtaposition of 17th-century European bastion foundations and Qing-dynasty imperial architecture."
+    "en": "In 1653, following the Guo Huai-yi peasant rebellion, the Dutch VOC built Fort Provintia to control the inland Taijiang lagoon and administrative quarters. In 1661, General Koxinga (Zheng Chenggong) besieged the fortress, establishing his seat of government (Chengtian Prefecture). During the Qing Dynasty, earthquakes decimated the original European structures. In the late 19th century, Qing magistrates built classical Chinese pavilions—the Haishen (Sea God) Temple and Wenchang Pavilion—directly on top of the ancient Dutch red-brick bastions. The site is famous for its harmonious juxtaposition of 17th-century European bastion foundations and Qing-dynasty imperial architecture.",
+    "fr": "En 1653, après la révolte paysanne de Guo Huai-yi, la VOC néerlandaise construisit le fort Provintia pour contrôler la lagune intérieure de Taijiang et ses quartiers administratifs. En 1661, le général Koxinga (Zheng Chenggong) assiégea la forteresse et y établit son siège de gouvernement (préfecture de Chengtian). Sous la dynastie Qing, des séismes détruisirent les structures européennes d’origine. À la fin du XIXe siècle, des magistrats Qing bâtirent des pavillons chinois classiques — le temple de Haishen (dieu de la Mer) et le pavillon Wenchang — directement sur les anciens bastions néerlandais en briques rouges. Le site est célèbre pour l’harmonieuse juxtaposition de fondations de bastions européens du XVIIe siècle et d’une architecture impériale de la dynastie Qing."
   },
   "timeline": [
     {
       "year_or_era": "1653",
       "era_category": "Dutch Formosa",
       "event_zh": "荷蘭東印度公司建成普羅民遮城（Provintia），作為商業管理與防衛中心。",
-      "event_en": "Dutch East India Company erected Fort Provintia as their administrative stronghold."
+      "event_en": "Dutch East India Company erected Fort Provintia as their administrative stronghold.",
+      "event_fr": "La Compagnie néerlandaise des Indes orientales érigea le fort Provintia comme place forte administrative."
     },
     {
       "year_or_era": "1661",
       "era_category": "Kingdom of Tungning",
       "event_zh": "鄭成功收復臺灣，設赤崁樓為承天府，為治理臺灣的政治中樞。",
-      "event_en": "Koxinga captured Fort Provintia, designating it the supreme prefecture government office."
+      "event_en": "Koxinga captured Fort Provintia, designating it the supreme prefecture government office.",
+      "event_fr": "Koxinga s’empara du fort Provintia et en fit le siège de la préfecture, l’organe suprême du gouvernement."
     },
     {
       "year_or_era": "1788",
       "era_category": "Qing Dynasty",
       "event_zh": "清乾隆帝平定林爽文事件後，御製十座贔屭碑立於臺灣；其中九座原立於府城福康安、海蘭察生祠前的碑亭，約在今南門路郵局一帶。",
-      "event_en": "After the Lin Shuangwen rebellion was put down, Emperor Qianlong had ten imperial steles on bixi (turtle) bases made for Taiwan. Nine of them first stood in stele pavilions in front of the shrines to Fu Kang'an and Hailancha in Tainan, near today's Nanmen Road post office."
+      "event_en": "After the Lin Shuangwen rebellion was put down, Emperor Qianlong had ten imperial steles on bixi (turtle) bases made for Taiwan. Nine of them first stood in stele pavilions in front of the shrines to Fu Kang'an and Hailancha in Tainan, near today's Nanmen Road post office.",
+      "event_fr": "Après l’écrasement de la révolte de Lin Shuangwen, l’empereur Qianlong fit réaliser pour Taïwan dix stèles impériales posées sur des bixi (tortues). Neuf d’entre elles se dressèrent d’abord dans des pavillons à stèles devant les sanctuaires dédiés à Fu Kang’an et à Hailancha à Tainan, près de l’actuel bureau de poste de la rue Nanmen."
     },
     {
       "year_or_era": "1886",
       "era_category": "Late Qing",
       "event_zh": "台灣知縣沈受謙於荷蘭古基上改建海神廟與文昌閣。",
-      "event_en": "Magistrate Shen Shou-qian constructed Chinese classical pavilions (Sea God Temple & Wenchang Pavilion) over the ruins."
+      "event_en": "Magistrate Shen Shou-qian constructed Chinese classical pavilions (Sea God Temple & Wenchang Pavilion) over the ruins.",
+      "event_fr": "Le magistrat Shen Shou-qian fit construire des pavillons chinois classiques (temple du dieu de la Mer et pavillon Wenchang) sur les ruines."
     },
     {
       "year_or_era": "1944",
       "era_category": "Japanese Colonial",
       "event_zh": "日本學者與地方當局拆除雜建，發掘並修復荷蘭原始城壁棱堡殘跡。",
-      "event_en": "Japanese architectural historians excavated and conserved the original Dutch bastion masonry walls."
+      "event_en": "Japanese architectural historians excavated and conserved the original Dutch bastion masonry walls.",
+      "event_fr": "Des historiens japonais de l’architecture fouillèrent et consolidèrent les murs maçonnés d’origine des bastions néerlandais."
     },
     {
       "year_or_era": "1961",
       "era_category": "Modern Era",
       "event_zh": "臺南市長辛文炳籌備鄭成功復臺三百週年慶典時，把1930年起安置在大南門甕城內的九座贔屭碑遷到赤崁樓，此後留在這裡至今。",
-      "event_en": "Preparing for the 300th anniversary of Koxinga's arrival, Tainan mayor Hsin Wen-ping (辛文炳) had the nine bixi steles moved to Chihkan Tower from the Great South Gate enclosure, where they had stood since 1930. They have stayed here since."
+      "event_en": "Preparing for the 300th anniversary of Koxinga's arrival, Tainan mayor Hsin Wen-ping (辛文炳) had the nine bixi steles moved to Chihkan Tower from the Great South Gate enclosure, where they had stood since 1930. They have stayed here since.",
+      "event_fr": "En vue du 300e anniversaire de l’arrivée de Koxinga, le maire de Tainan Hsin Wen-ping (辛文炳) fit transférer les neuf stèles à bixi à la tour Chihkan depuis l’enceinte de la Grande Porte Sud, où elles se trouvaient depuis 1930. Elles n’en ont plus bougé."
     }
   ],
   "cultural_significance": {
@@ -78,11 +89,15 @@
     "architectural_highlights_zh": "現存珍貴荷蘭原始紅磚稜堡遺跡（以糯米、糖水、蚵灰三合土砌築）、九座乾隆御賜贔屭御碑、文昌閣魁星爺雕像、瓶形門與斷足石馬。",
     "architectural_highlights_en": "Key features include the surviving Dutch bastion wall constructed with traditional mortar composed of glutinous rice, sugar syrup, and crushed oyster shells; nine majestic Imperial Qianlong Bixi (dragon-headed turtle) granite steles; and the intricately carved Kuixing deity shrine worshiped by students for academic success.",
     "intangible_culture_zh": "全臺考生祈求魁星爺金榜題名的信仰中心，以及台南中西區文史小吃聚落的核心源頭。",
-    "intangible_culture_en": "A revered pilgrimage spot where students and scholars pray to the God of Examinations (Kuixing) for academic and career breakthroughs."
+    "intangible_culture_en": "A revered pilgrimage spot where students and scholars pray to the God of Examinations (Kuixing) for academic and career breakthroughs.",
+    "why_it_matters_fr": "La tour Chihkan est l’emblème culturel par excellence de Tainan : elle condense trois époques fondatrices de Taïwan, l’empire maritime néerlandais, le bastion loyaliste des Ming du Sud de Koxinga et l’administration impériale des Qing.",
+    "architectural_highlights_fr": "On y voit notamment le mur de bastion néerlandais qui subsiste, bâti avec un mortier traditionnel de riz gluant, de sirop de sucre et de coquilles d’huîtres broyées ; neuf majestueuses stèles impériales de Qianlong en granit portées par des bixi (tortues à tête de dragon) ; et le sanctuaire finement sculpté de la divinité Kuixing, que les étudiants prient pour réussir leurs études.",
+    "intangible_culture_fr": "Un lieu de pèlerinage vénéré où étudiants et lettrés prient le dieu des Examens (Kuixing) pour réussir leurs études et leur carrière."
   },
   "foreign_visitor_guide": {
     "etiquette_tips_en": "When visiting the Wenchang Pavilion on the second floor, speak quietly out of respect for worshippers. Rubbing the nose of the Qianlong turtle steles is traditionally believed to bring luck, but please touch gently without scratching the stone surfaces.",
     "etiquette_tips_zh": "參觀二樓文昌閣與魁星殿時請放低音量以示尊重。園區草坪與古蹟本體請愛護維護。",
+    "etiquette_tips_fr": "Au pavillon Wenchang, au premier étage, parlez à voix basse par respect pour les fidèles. Selon la tradition, frotter le nez des tortues des stèles de Qianlong porte chance, mais touchez-les doucement, sans rayer la pierre.",
     "must_see_spots_en": [
       "Original 17th-century Dutch brick bastion gate and the entrance to a legendary secret tunnel",
       "Row of 9 imperial dragon-turtle (Bixi) steles granted by Emperor Qianlong",
@@ -95,49 +110,66 @@
       "二樓文昌閣魁星爺神像與祈願魁星筆",
       "蓬壺書院遺存門廳與清代儒學講堂遺跡"
     ],
+    "must_see_spots_fr": [
+      "Porte d’origine du bastion néerlandais en briques (XVIIe siècle) et entrée d’un légendaire tunnel secret",
+      "Rangée de 9 stèles impériales sur tortues-dragons (bixi) offertes par l’empereur Qianlong",
+      "Statue et sanctuaire de Kuixing tenant un pinceau de calligraphie, debout sur un poisson Ao",
+      "Porte de l’académie Penghu (Penghu Shuyuan) et structure en bois d’époque Qing qui subsiste"
+    ],
     "recommended_duration_min": 75,
     "transportation_en": "From Tainan Railway Station, walk 15 minutes down Chenggong Road or take City Bus No. 3, 5, 88, or 99 directly to 'Chihkan Tower' (赤崁樓) stop.",
     "transportation_zh": "由臺南火車站前站出發，步行約15分鐘，或搭乘大台南公車3路、5路、88路、99路至『赤崁樓』站即達。",
+    "transportation_fr": "Depuis la gare de Tainan, comptez 15 minutes à pied par la rue Chenggong, ou prenez les bus urbains 3, 5, 88 ou 99 jusqu’à l’arrêt « Chihkan Tower » (赤崁樓).",
     "best_time_to_visit": "Late afternoon leading into nightfall; the complex is beautifully illuminated with atmospheric spotlights after 6:00 PM.",
+    "best_time_to_visit_zh": "傍晚到入夜；晚上 6 點以後，園區打上燈光，氣氛很美。",
+    "best_time_to_visit_fr": "En fin d’après-midi, jusqu’à la tombée de la nuit : après 18 h, le site est joliment mis en lumière.",
     "must_see": [
       {
         "name": {
           "en": "Original 17th-century Dutch brick bastion gate and the entrance to a legendary secret tunnel",
-          "zh_TW": "荷蘭時代原始普羅民遮城紅磚城門與神秘地道傳說入口"
+          "zh_TW": "荷蘭時代原始普羅民遮城紅磚城門與神秘地道傳說入口",
+          "fr": "Porte d’origine du bastion néerlandais en briques (XVIIe siècle) et entrée d’un légendaire tunnel secret"
         },
         "why": {
           "en": "What survives of the 1653 Dutch fort. Its walls were laid with a mortar of glutinous rice, sugar syrup and crushed oyster shells.",
-          "zh_TW": "1653 年荷蘭普羅民遮城留存至今的部分。城牆用糯米、糖水和蚵殼灰調成的灰漿砌成。"
+          "zh_TW": "1653 年荷蘭普羅民遮城留存至今的部分。城牆用糯米、糖水和蚵殼灰調成的灰漿砌成。",
+          "fr": "Ce qui subsiste du fort néerlandais de 1653. Ses murs furent maçonnés avec un mortier de riz gluant, de sirop de sucre et de coquilles d’huîtres broyées."
         }
       },
       {
         "name": {
           "en": "Row of 9 imperial dragon-turtle (Bixi) steles granted by Emperor Qianlong",
-          "zh_TW": "乾隆御製九座贔屭馱碑群"
+          "zh_TW": "乾隆御製九座贔屭馱碑群",
+          "fr": "Rangée de 9 stèles impériales sur tortues-dragons (bixi) offertes par l’empereur Qianlong"
         },
         "why": {
           "en": "Granted by Emperor Qianlong after the Lin Shuangwen rebellion was put down (1788). Each stele rides on a bixi, the turtle-like son of the dragon. Rubbing its nose is said to bring luck; touch gently.",
-          "zh_TW": "清乾隆皇帝在平定林爽文事件後（1788 年）御賜。每座石碑由形似烏龜的贔屭馱著。據說摸贔屭的鼻子會帶來好運，請輕輕摸。"
+          "zh_TW": "清乾隆皇帝在平定林爽文事件後（1788 年）御賜。每座石碑由形似烏龜的贔屭馱著。據說摸贔屭的鼻子會帶來好運，請輕輕摸。",
+          "fr": "Offertes par l’empereur Qianlong après l’écrasement de la révolte de Lin Shuangwen (1788). Chaque stèle repose sur un bixi, le fils du dragon à l’allure de tortue. Frotter son nez porterait chance ; touchez doucement."
         }
       },
       {
         "name": {
           "en": "Statue and shrine of Kui Xing holding a calligraphy brush atop an Ao fish",
-          "zh_TW": "二樓文昌閣魁星爺神像與祈願魁星筆"
+          "zh_TW": "二樓文昌閣魁星爺神像與祈願魁星筆",
+          "fr": "Statue et sanctuaire de Kuixing tenant un pinceau de calligraphie, debout sur un poisson Ao"
         },
         "why": {
           "en": "Kuixing is the god of examinations. Students come to pray for good results before exams, so you will often see offerings here. Keep your voice down.",
-          "zh_TW": "魁星爺掌管考運，考生會在考前來祈求金榜題名，常看得到供品。參觀時請放低音量。"
+          "zh_TW": "魁星爺掌管考運，考生會在考前來祈求金榜題名，常看得到供品。參觀時請放低音量。",
+          "fr": "Kuixing est le dieu des examens. Les étudiants viennent le prier avant leurs examens, si bien qu’on voit souvent des offrandes ici. Parlez à voix basse."
         }
       },
       {
         "name": {
           "en": "Penghu Academy (Penghu Shuyuan) gate and surviving Qing wooden structure",
-          "zh_TW": "蓬壺書院遺存門廳與清代儒學講堂遺跡"
+          "zh_TW": "蓬壺書院遺存門廳與清代儒學講堂遺跡",
+          "fr": "Porte de l’académie Penghu (Penghu Shuyuan) et structure en bois d’époque Qing qui subsiste"
         },
         "why": {
           "en": "What remains of a Qing-dynasty academy built on the site: the fort later became a place of Confucian learning.",
-          "zh_TW": "清代在此興建的蓬壺書院所留下的門廳，見證這裡後來成為儒學教育的場所。"
+          "zh_TW": "清代在此興建的蓬壺書院所留下的門廳，見證這裡後來成為儒學教育的場所。",
+          "fr": "Ce qui reste d’une académie d’époque Qing bâtie sur le site : le fort devint plus tard un lieu d’enseignement confucéen."
         }
       }
     ]

@@ -2,13 +2,16 @@
   "id": "jiufen-gold-mountain",
   "name": {
     "zh_TW": "九份山城與金瓜石礦業遺址",
-    "en": "Jiufen Old Street & Jinguashi Gold Mountain"
+    "en": "Jiufen Old Street & Jinguashi Gold Mountain",
+    "fr": "Vieille rue de Jiufen et montagne d’or de Jinguashi"
   },
   "location": {
     "city_zh": "新北市",
     "city_en": "New Taipei City",
+    "city_fr": "Nouveau Taipei",
     "district_zh": "瑞芳區",
     "district_en": "Ruifang District",
+    "district_fr": "District de Ruifang",
     "address_zh": "新北市瑞芳區基山街、豎崎路與金光路",
     "address_en": "Jishan St., Shuqi Rd. & Jinguang Rd., Ruifang Dist., New Taipei City",
     "coordinates": {
@@ -26,42 +29,49 @@
   "heritage_status": "Cultural Heritage Landscape & World Heritage Potential Site (臺灣世界遺產潛力點)",
   "summary": {
     "zh_TW": "從清末築鐵路意外發現金沙，到日治時期成為東亞第一金都『小香港』，現為依山傍海、茶香繚繞的懷舊文化山城。",
-    "en": "From late Qing railway workers discovering placer gold in 1890 to becoming 'Asia's Gold Capital' during the Japanese era, this mist-shrouded mountain settlement now captivates global travelers with its vertical stairways, teahouse culture, and cinematic nostalgia."
+    "en": "From late Qing railway workers discovering placer gold in 1890 to becoming 'Asia's Gold Capital' during the Japanese era, this mist-shrouded mountain settlement now captivates global travelers with its vertical stairways, teahouse culture, and cinematic nostalgia.",
+    "fr": "Des ouvriers du chemin de fer de la fin des Qing y découvrirent de l’or alluvionnaire en 1890 ; à l’époque japonaise, le site devint la « capitale de l’or de l’Asie ». Aujourd’hui, ce village de montagne noyé dans la brume séduit les voyageurs du monde entier avec ses escaliers vertigineux, sa culture des maisons de thé et sa nostalgie de cinéma."
   },
   "historical_narrative": {
     "zh_TW": "『九份』之名源自清代此地原本僅有九戶人家，每次對外採買日常物資皆需均分『九份』。1890年（光緒十六年），劉銘傳修築臺北至基隆鐵路工人於基隆河下游發現沙金，隨即掀起淘金熱潮，沿河上溯發現九份小金瓜金脈。1895年日本統治臺灣後，以基隆山為界將礦權劃分給藤田組（九份）與田中組（金瓜石）；九份的瑞芳礦山其後由顏雲年承租、1918年買下，1920年併入其『臺陽礦業』。這段期間引進現代化坑道爆破與浮選冶煉技術，金瓜石與九份產金量躍居亞洲之冠，贏得『東亞第一金都』與入夜不夜城『小香港』稱號。1970年代金礦開採殆盡後一度沉寂，直到侯孝賢導演以此為背景拍攝威尼斯影展金獅獎電影《悲情城市》，以獨特的多雨石階梯、紅燈籠老茶樓與無敵山海景致重新驚豔全球。",
-    "en": "Originally a sleepy camphor-farming hamlet of just nine households ('Jiu Fen' literally means 'Nine Portions'), the area was transformed overnight in 1890 when railway workers building the Taipei-Keelung line stumbled upon placer gold flakes. During Japanese colonial rule, industrial extraction by the Japanese firms Fujita-gumi (Jiufen) and Tanaka-gumi (Jinguashi), and later at Jiufen by Yen Yun-nien's Taiyang Mining Company, yielded unprecedented gold and copper tonnage, elevating Jinguashi-Jiufen to the premier gold producer in East Asia. After mines depleted in the 1970s, the mountain town gained global fame when visionary film director Hou Hsiao-hsien filmed the Venice Golden Lion winner 'A City of Sadness' (1989) here, celebrating its atmospheric staircases, lantern-lit hillside teahouses, and cinematic coastal mist."
+    "en": "Originally a sleepy camphor-farming hamlet of just nine households ('Jiu Fen' literally means 'Nine Portions'), the area was transformed overnight in 1890 when railway workers building the Taipei-Keelung line stumbled upon placer gold flakes. During Japanese colonial rule, industrial extraction by the Japanese firms Fujita-gumi (Jiufen) and Tanaka-gumi (Jinguashi), and later at Jiufen by Yen Yun-nien's Taiyang Mining Company, yielded unprecedented gold and copper tonnage, elevating Jinguashi-Jiufen to the premier gold producer in East Asia. After mines depleted in the 1970s, the mountain town gained global fame when visionary film director Hou Hsiao-hsien filmed the Venice Golden Lion winner 'A City of Sadness' (1989) here, celebrating its atmospheric staircases, lantern-lit hillside teahouses, and cinematic coastal mist.",
+    "fr": "D’abord paisible hameau de culture du camphre de seulement neuf foyers (« Jiu Fen » signifie littéralement « neuf parts »), le site fut transformé du jour au lendemain en 1890, quand des ouvriers construisant la ligne Taipei-Keelung tombèrent sur des paillettes d’or alluvionnaire. Sous la domination coloniale japonaise, l’exploitation industrielle par les sociétés japonaises Fujita-gumi (Jiufen) et Tanaka-gumi (Jinguashi), puis à Jiufen par la Taiyang Mining Company de Yen Yun-nien, produisit des tonnages d’or et de cuivre sans précédent et fit de Jinguashi-Jiufen le premier producteur d’or d’Asie de l’Est. Après l’épuisement des mines dans les années 1970, la ville de montagne connut une renommée mondiale quand le cinéaste visionnaire Hou Hsiao-hsien y tourna « La Cité des douleurs » (1989), Lion d’or à Venise, qui célèbre ses escaliers pleins d’atmosphère, ses maisons de thé à flanc de colline éclairées de lanternes et sa brume côtière digne du cinéma."
   },
   "timeline": [
     {
       "year_or_era": "1890",
       "era_category": "Qing Dynasty",
       "event_zh": "基隆河工人在七堵鐵橋下發現砂金，開啟九份金瓜石淘金熱潮。",
-      "event_en": "Railway laborers discovered gold flakes in the river, sparking the Great Gold Rush."
+      "event_en": "Railway laborers discovered gold flakes in the river, sparking the Great Gold Rush.",
+      "event_fr": "Des ouvriers du chemin de fer découvrirent des paillettes d’or dans la rivière, déclenchant la grande ruée vers l’or."
     },
     {
       "year_or_era": "1896",
       "era_category": "Japanese Colonial",
       "event_zh": "日本政府頒布臺灣鑛業規則，以基隆山為界，九份礦權歸藤田組、金瓜石礦權歸田中組，兩組進駐現代化機械開採。",
-      "event_en": "Under Taiwan's new mining rules, the rights were split at Keelung Mountain: Fujita-gumi took Jiufen and Tanaka-gumi took Jinguashi, bringing in mechanized mining."
+      "event_en": "Under Taiwan's new mining rules, the rights were split at Keelung Mountain: Fujita-gumi took Jiufen and Tanaka-gumi took Jinguashi, bringing in mechanized mining.",
+      "event_fr": "Selon le nouveau règlement minier de Taïwan, les droits furent partagés au niveau du mont Keelung : Fujita-gumi obtint Jiufen et Tanaka-gumi Jinguashi, qui y introduisirent l’exploitation mécanisée."
     },
     {
       "year_or_era": "1914",
       "era_category": "Japanese Colonial",
       "event_zh": "顏雲年向日商藤田組承租整座瑞芳礦山（九份），以三級租包制轉租給其他採金者，奠定臺灣本土採礦龍頭『臺陽礦業』王國。",
-      "event_en": "Industrialist Yen Yun-nien leased Fujita-gumi's entire Ruifang mine at Jiufen and sublet its workings to other miners, laying the foundation of his Taiyang Mining empire."
+      "event_en": "Industrialist Yen Yun-nien leased Fujita-gumi's entire Ruifang mine at Jiufen and sublet its workings to other miners, laying the foundation of his Taiyang Mining empire.",
+      "event_fr": "L’industriel Yen Yun-nien prit à bail toute la mine de Ruifang de Fujita-gumi à Jiufen et en sous-loua les chantiers à d’autres mineurs, posant les bases de son empire, la Taiyang Mining."
     },
     {
       "year_or_era": "1971",
       "era_category": "Post-WWII",
       "event_zh": "金礦產量枯竭，台金公司與臺陽礦業陸續停採，山城歸於平靜。",
-      "event_en": "Mining operations ceased, entering a quiet two-decade interlude."
+      "event_en": "Mining operations ceased, entering a quiet two-decade interlude.",
+      "event_fr": "L’exploitation minière s’arrêta, ouvrant une parenthèse paisible de deux décennies."
     },
     {
       "year_or_era": "1989",
       "era_category": "Modern Era",
       "event_zh": "電影《悲情城市》榮獲威尼斯影展金獅獎，帶動九份國際觀光文藝復興。",
-      "event_en": "Hou Hsiao-hsien's film 'A City of Sadness' won the Venice Golden Lion, sparking a global renaissance."
+      "event_en": "Hou Hsiao-hsien's film 'A City of Sadness' won the Venice Golden Lion, sparking a global renaissance.",
+      "event_fr": "« La Cité des douleurs », le film de Hou Hsiao-hsien, remporta le Lion d’or à Venise et offrit au village une renaissance mondiale."
     }
   ],
   "cultural_significance": {
@@ -70,11 +80,15 @@
     "architectural_highlights_zh": "依山面海的階梯式立體聚落、黑色油毛氈『黑紙頂』防雨屋頂、豎崎路陡峭石階與兩側紅燈籠老茶樓、金瓜石日式木造四連棟宿舍群。",
     "architectural_highlights_en": "Steep hillside terraces connected by 300+ vertical stone steps; black asphalt tar-paper roofs (Hei Zhi Ding) designed to repel torrential monsoon rains; glowing red silk lanterns; and preserved 1930s Japanese timber official residences at the Gold Museum.",
     "intangible_culture_zh": "九份獨特的慢活品茗茶藝文化、芋圓傳統手工點心與金瓜石煉金淘金工藝傳承。",
-    "intangible_culture_en": "Gongfu tea brewing traditions overlooking the Pacific, handmade taro balls (Yu Yuan), and gold-panning demonstrations."
+    "intangible_culture_en": "Gongfu tea brewing traditions overlooking the Pacific, handmade taro balls (Yu Yuan), and gold-panning demonstrations.",
+    "why_it_matters_fr": "Un rare paysage minier préservé, qui témoigne de la résilience industrielle de Taïwan, de son architecture vernaculaire à flanc de colline et de son patrimoine cinématographique.",
+    "architectural_highlights_fr": "Des terrasses escarpées reliées par plus de 300 marches de pierre ; des toits de papier goudronné noir (Hei Zhi Ding) conçus pour résister aux pluies torrentielles de la mousson ; des lanternes de soie rouge illuminées ; et, au musée de l’Or, des résidences officielles japonaises en bois des années 1930 préservées.",
+    "intangible_culture_fr": "La tradition du thé gongfu face au Pacifique, les boulettes de taro faites main (yu yuan) et des démonstrations d’orpaillage."
   },
   "foreign_visitor_guide": {
     "etiquette_tips_en": "Jiufen's famous Shuqi Road consists of over 300 steep stone steps that can become slippery on rainy days. Wear non-slip walking shoes and bring an umbrella. Traditional teahouses generally charge a nominal table/tea fee per person for an authentic Gongfu tea ceremony experience.",
     "etiquette_tips_zh": "豎崎路皆為陡峭石階，雨天路面濕滑請務必穿著防滑平底鞋並備雨具。茶藝館多依人頭計茶水費，可體驗正統功夫茶道。",
+    "etiquette_tips_fr": "La célèbre rue Shuqi de Jiufen compte plus de 300 marches de pierre raides, qui deviennent glissantes par temps de pluie. Portez des chaussures antidérapantes et prenez un parapluie. Les maisons de thé traditionnelles facturent en général un modeste droit de table ou de thé par personne pour une véritable cérémonie du thé gongfu.",
     "must_see_spots_en": [
       "Shuqi Road stone stairways illuminated by glowing red lanterns at twilight",
       "A-Mei Teahouse (famed for its nostalgic tiered wooden structure overlooking the sea)",
@@ -87,49 +101,66 @@
       "昇平戲院（1934年建造）",
       "金瓜石黃金博物館（親手觸摸220公斤999純金大金磚與日式四連棟）"
     ],
+    "must_see_spots_fr": [
+      "Escaliers de pierre de la rue Shuqi, éclairés de lanternes rouges au crépuscule",
+      "Maison de thé A-Mei (célèbre pour sa nostalgique structure en bois à étages face à la mer)",
+      "Théâtre Shengping (construit en 1934)",
+      "Musée de l’Or de Jinguashi (touchez un lingot d’or massif de 220 kg pur à 99,9 %)"
+    ],
     "recommended_duration_min": 180,
     "transportation_en": "Take Taipei MRT Blue/Brown Line to 'Zhongxiao Fuxing Station' (Exit 2) and ride Keelung Bus 1062 directly to Jiufen Old Street (approx. 70 mins), or take TRA Train to Ruifang Station and transfer to Bus 788, 827, or 965.",
     "transportation_zh": "搭乘台北捷運至『忠孝復興站』2號出口轉乘基隆客運1062直達九份老街；或搭火車至瑞芳站轉乘公車788、827、965號。",
+    "transportation_fr": "Prenez le métro de Taipei (ligne bleue ou marron) jusqu’à la station « Zhongxiao Fuxing » (sortie 2), puis le bus Keelung 1062 directement jusqu’à la vieille rue de Jiufen (environ 70 min) ; ou prenez le train TRA jusqu’à la gare de Ruifang, puis les bus 788, 827 ou 965.",
     "best_time_to_visit": "Late afternoon (4:00 PM - 8:00 PM) to watch sunset turn into twilight when red lanterns illuminate the mountain.",
+    "best_time_to_visit_zh": "傍晚（下午 4:00–8:00），看夕陽轉為暮色、紅燈籠點亮整座山城。",
+    "best_time_to_visit_fr": "En fin d’après-midi (16 h – 20 h), pour voir le coucher du soleil céder la place au crépuscule, quand les lanternes rouges illuminent la montagne.",
     "must_see": [
       {
         "name": {
           "en": "Shuqi Road stone stairways illuminated by glowing red lanterns at twilight",
-          "zh_TW": "豎崎路陡峭階梯與傍晚點亮之紅燈籠"
+          "zh_TW": "豎崎路陡峭階梯與傍晚點亮之紅燈籠",
+          "fr": "Escaliers de pierre de la rue Shuqi, éclairés de lanternes rouges au crépuscule"
         },
         "why": {
           "en": "A steep hillside walkway of over 300 stone steps lined with traditional teahouses. At twilight, the glowing red lanterns create Jiufen's signature cinematic atmosphere.",
-          "zh_TW": "由三百多階陡峭石階組成的山城步道，兩側林立著老茶樓。傍晚紅燈籠點亮時，營造出九份經典的電影氛圍。"
+          "zh_TW": "由三百多階陡峭石階組成的山城步道，兩側林立著老茶樓。傍晚紅燈籠點亮時，營造出九份經典的電影氛圍。",
+          "fr": "Une allée à flanc de colline de plus de 300 marches de pierre raides, bordée de maisons de thé traditionnelles. Au crépuscule, les lanternes rouges illuminées créent l’atmosphère de cinéma qui fait la signature de Jiufen."
         }
       },
       {
         "name": {
           "en": "A-Mei Teahouse (famed for its nostalgic tiered wooden structure overlooking the sea)",
-          "zh_TW": "阿妹茶樓與九份海景品茗時光"
+          "zh_TW": "阿妹茶樓與九份海景品茗時光",
+          "fr": "Maison de thé A-Mei (célèbre pour sa nostalgique structure en bois à étages face à la mer)"
         },
         "why": {
           "en": "A nostalgic tiered wooden teahouse facing the sea, iconic to Jiufen. Visitors can enjoy traditional Gongfu tea brewing while taking in panoramic ocean and mountain views.",
-          "zh_TW": "依山面海的經典木造茶樓，是九份的代表性地標。旅客可在此體驗正統功夫茶道，同時飽覽山海美景。"
+          "zh_TW": "依山面海的經典木造茶樓，是九份的代表性地標。旅客可在此體驗正統功夫茶道，同時飽覽山海美景。",
+          "fr": "Une nostalgique maison de thé en bois à étages, face à la mer, emblématique de Jiufen. On peut y déguster un thé gongfu préparé dans les règles en profitant d’une vue panoramique sur l’océan et les montagnes."
         }
       },
       {
         "name": {
           "en": "Shengping Theater (built in 1934)",
-          "zh_TW": "昇平戲院（1934年建造）"
+          "zh_TW": "昇平戲院（1934年建造）",
+          "fr": "Théâtre Shengping (construit en 1934)"
         },
         "why": {
           "en": "Built in 1934 as the Shengping-za, its 600 seats once filled for films, Taiwanese opera and glove puppet shows. It stands as a reminder of Jiufen's heyday as Asia's gold capital.",
-          "zh_TW": "建於1934年，原名『昇平座』，全盛時期600個座位常告客滿，上演電影、歌仔戲與布袋戲，見證了九份在淘金全盛時期作為東亞金都的繁華歲月。"
+          "zh_TW": "建於1934年，原名『昇平座』，全盛時期600個座位常告客滿，上演電影、歌仔戲與布袋戲，見證了九份在淘金全盛時期作為東亞金都的繁華歲月。",
+          "fr": "Construit en 1934 sous le nom de Shengping-za, il remplissait autrefois ses 600 places pour des films, de l’opéra taïwanais et des spectacles de marionnettes à gaine. Il rappelle l’apogée de Jiufen, alors capitale de l’or de l’Asie."
         }
       },
       {
         "name": {
           "en": "Jinguashi Gold Museum (touch a 220kg 99.9% pure solid gold bullion ingot)",
-          "zh_TW": "金瓜石黃金博物館（親手觸摸220公斤999純金大金磚與日式四連棟）"
+          "zh_TW": "金瓜石黃金博物館（親手觸摸220公斤999純金大金磚與日式四連棟）",
+          "fr": "Musée de l’Or de Jinguashi (touchez un lingot d’or massif de 220 kg pur à 99,9 %)"
         },
         "why": {
           "en": "Showcases the mining heritage of the area, where visitors can touch a 220-kilogram 99.9% pure gold ingot. The grounds also feature preserved 1930s Japanese timber residences.",
-          "zh_TW": "展示當地的採礦與煉金歷史，館內可親手觸摸220公斤的純金磚，園區並保存了1930年代的日式木造四連棟宿舍。"
+          "zh_TW": "展示當地的採礦與煉金歷史，館內可親手觸摸220公斤的純金磚，園區並保存了1930年代的日式木造四連棟宿舍。",
+          "fr": "Il présente le patrimoine minier de la région ; on peut y toucher un lingot d’or pur à 99,9 % de 220 kilogrammes. Le site conserve aussi des résidences japonaises en bois des années 1930."
         }
       }
     ]

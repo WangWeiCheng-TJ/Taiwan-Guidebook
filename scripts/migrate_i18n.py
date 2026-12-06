@@ -24,16 +24,27 @@ SCHEMA_VERSION = 2
 # Fields that exist only in English in the old format and must become {"en": ...}
 ENGLISH_ONLY_FIELDS = {"best_time_to_visit"}
 
+# Key suffix -> language in the per-language map
+LANG_SUFFIXES = (("_zh", "zh_TW"), ("_en", "en"), ("_fr", "fr"))
+
+
+def _suffix_base(key: str):
+    """"X" for a language-suffixed key "X_zh" / "X_en" / "X_fr", else None."""
+    if len(key) > 3 and key.endswith(tuple(s for s, _ in LANG_SUFFIXES)):
+        return key[:-3]
+    return None
+
 
 def merge_lang_pairs(value: Any) -> Any:
     """Recursively rewrite language-suffixed keys into maps. Returns a new object; input is not modified.
 
     Within every dict (at any depth, including dicts inside lists):
-      - "X_zh" and "X_en" both present  -> "X": {"zh_TW": <X_zh>, "en": <X_en>}
-      - only "X_en"                      -> "X": {"en": <X_en>}
-      - only "X_zh"                      -> "X": {"zh_TW": <X_zh>}
+      - "X_zh", "X_en", "X_fr" (any of them) -> "X": {"zh_TW": <X_zh>, "en": <X_en>, "fr": <X_fr>}, with only
+        the languages present
+      - a plain string "X" next to "X_zh" / "X_fr" but no "X_en" is the English of the same map
+        (best_time_to_visit with best_time_to_visit_zh): "X": {"zh_TW": ..., "en": <X>, "fr": ...}
       - every other key is copied unchanged (after recursing into its value)
-    The new key takes the position of the first of the pair in key order.
+    The new key takes the position of the first of the group in key order.
     Values may be strings or lists (e.g. must_see_spots_en is a list of strings).
     Keys that already hold a map such as "name": {"zh_TW", "en"} are left as they are.
     Non-dict, non-list values are returned unchanged.
@@ -43,37 +54,24 @@ def merge_lang_pairs(value: Any) -> Any:
     if not isinstance(value, dict):
         return value
 
+    bases = {b for b in map(_suffix_base, value) if b}
     result = {}
-    processed_bases = set()
-
     for k, v in value.items():
-        if len(k) > 3 and k.endswith(("_zh", "_en")):
-            base = k[:-3]
-            if base in processed_bases:
-                continue
-            zh_key = f"{base}_zh"
-            en_key = f"{base}_en"
-            has_zh = zh_key in value
-            has_en = en_key in value
-
-            if has_zh and has_en:
-                result[base] = {
-                    "zh_TW": merge_lang_pairs(value[zh_key]),
-                    "en": merge_lang_pairs(value[en_key]),
-                }
-                processed_bases.add(base)
-            elif has_zh:
-                result[base] = {
-                    "zh_TW": merge_lang_pairs(value[zh_key]),
-                }
-                processed_bases.add(base)
-            elif has_en:
-                result[base] = {
-                    "en": merge_lang_pairs(value[en_key]),
-                }
-                processed_bases.add(base)
-        else:
+        base = _suffix_base(k)
+        if base is None and k in bases and isinstance(v, str) and f"{k}_en" not in value:
+            base = k  # the plain English of a translated field
+        if base is None:
             result[k] = merge_lang_pairs(v)
+            continue
+        if base in result:
+            continue
+        merged = {}
+        for suffix, lang in LANG_SUFFIXES:
+            if f"{base}{suffix}" in value:
+                merged[lang] = merge_lang_pairs(value[f"{base}{suffix}"])
+            elif lang == "en" and isinstance(value.get(base), str):
+                merged[lang] = value[base]
+        result[base] = merged
 
     return result
 

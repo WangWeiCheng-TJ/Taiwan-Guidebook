@@ -541,10 +541,24 @@ export function trMsg(lang, msg) {
 }
 
 /**
+ * The per-language map of a content field: obj[key] when it is a map (or a list), else the paired fields
+ * obj[key + '_en' | '_zh' | '_fr'], with a plain-string obj[key] standing for the English
+ * (best_time_to_visit: English in obj[key], the translations in best_time_to_visit_zh / _fr).
+ * @param {Record<string, any>} obj
+ * @param {string} key
+ * @returns {any}
+ */
+function contentMap(obj, key) {
+  const v = obj[key];
+  if (v != null && typeof v === 'object') return v;
+  return { en: obj[`${key}_en`] ?? v, zh_TW: obj[`${key}_zh`], fr: obj[`${key}_fr`] };
+}
+
+/**
  * Content text in the chosen language. Works with both data formats:
- * - per-language map:  obj[key] = { en, zh_TW, ... }   (schema v2, and name/summary today)
- * - paired fields:     obj[key + '_en'], obj[key + '_zh'] (schema v1)
- * - plain string:      obj[key] (not translated) is returned as is
+ * - per-language map:  obj[key] = { en, zh_TW, fr }      (name, summary, historical_narrative, must_see items)
+ * - paired fields:     obj[key + '_en'], obj[key + '_zh'], obj[key + '_fr'] (timeline, tips, guide, food cities)
+ * - plain string:      obj[key] is the English; its _zh / _fr siblings, when present, the translations
  * Falls back to English, then any language.
  * @param {Record<string, any>|null|undefined} obj
  * @param {string} key
@@ -553,8 +567,7 @@ export function trMsg(lang, msg) {
  */
 export function localized(obj, key, lang) {
   if (!obj) return '';
-  if (obj[key] !== undefined) return t(obj[key], lang);
-  return t({ en: obj[`${key}_en`], zh_TW: obj[`${key}_zh`] }, lang);
+  return t(contentMap(obj, key), lang);
 }
 
 /**
@@ -566,8 +579,7 @@ export function localized(obj, key, lang) {
  */
 export function localizedList(obj, key, lang) {
   if (!obj) return [];
-  if (obj[key] !== undefined) return tList(obj[key], lang);
-  return tList({ en: obj[`${key}_en`], zh_TW: obj[`${key}_zh`] }, lang);
+  return tList(contentMap(obj, key), lang);
 }
 
 /**

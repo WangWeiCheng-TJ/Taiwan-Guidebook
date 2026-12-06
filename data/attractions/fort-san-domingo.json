@@ -2,13 +2,16 @@
   "id": "fort-san-domingo",
   "name": {
     "zh_TW": "淡水紅毛城",
-    "en": "Fort San Domingo"
+    "en": "Fort San Domingo",
+    "fr": "Fort San Domingo"
   },
   "location": {
     "city_zh": "新北市",
     "city_en": "New Taipei City",
+    "city_fr": "Nouveau Taipei",
     "district_zh": "淡水區",
     "district_en": "Tamsui District",
+    "district_fr": "District de Tamsui",
     "address_zh": "新北市淡水區中正路28巷1號",
     "address_en": "No. 1, Ln. 28, Zhongzheng Rd., Tamsui Dist., New Taipei City",
     "coordinates": {
@@ -27,48 +30,56 @@
   "heritage_status": "National Historic Monument (國定古蹟)",
   "summary": {
     "zh_TW": "坐落於淡水河口的戰略堡壘，見證近四百年大航海時代以來的政權更迭與北台灣對外貿易興衰。",
-    "en": "A legendary strategic fortress overlooking the Tamsui River mouth, witnessing nearly 400 years of geopolitical shifts, naval battles, and international diplomacy since the Age of Discovery."
+    "en": "A legendary strategic fortress overlooking the Tamsui River mouth, witnessing nearly 400 years of geopolitical shifts, naval battles, and international diplomacy since the Age of Discovery.",
+    "fr": "Une forteresse stratégique légendaire dominant l’embouchure de la rivière Tamsui, témoin de près de 400 ans de bouleversements géopolitiques, de batailles navales et de diplomatie internationale depuis l’époque des Grandes Découvertes."
   },
   "historical_narrative": {
     "zh_TW": "淡水紅毛城最早由西班牙人於1628年建立，名為聖多明哥城（Fort San Domingo），作為鞏固北臺灣統治與貿易的據點。1642年荷蘭人將西班牙人逐出北臺灣後，在原地以堅固石材重建並命名為安東尼堡（Fort Antonio）。由於當時漢人稱荷蘭人為『紅毛番』，此堡壘遂被稱為『紅毛城』。歷經明鄭、清代改建並增設城門砲台，1867年英國政府向清廷租借該處作為英國領事館，並於主堡旁擴建紅磚拱廊洋樓作為領事官邸。這座古堡先後飄揚過西班牙、荷蘭、明鄭、清朝、英國、日本、澳大利亞、美國及中華民國共9面旗幟，堪稱臺灣近代史的縮影。",
-    "en": "Fort San Domingo was originally constructed with wood and earth in 1628 by the Spanish empire as a Northern Taiwan outpost to protect trade routes between Manila and Japan. In 1642, the Dutch East India Company expelled the Spanish and rebuilt a stone bastion named Fort Antonio in 1644. Taiwanese locals called the red-haired Dutch 'Hongmao', giving rise to the site's enduring moniker 'Hongmao Castle' (Red Hair Fort). Through the Qing Dynasty, it served as maritime coastal defense. In 1867, the British Empire leased the compound as their British Consulate, later erecting a stately Victorian red-brick consular residence with Victorian tilework. Nine sovereign flags have flown over this strategic hilltop across nearly four centuries."
+    "en": "Fort San Domingo was originally constructed with wood and earth in 1628 by the Spanish empire as a Northern Taiwan outpost to protect trade routes between Manila and Japan. In 1642, the Dutch East India Company expelled the Spanish and rebuilt a stone bastion named Fort Antonio in 1644. Taiwanese locals called the red-haired Dutch 'Hongmao', giving rise to the site's enduring moniker 'Hongmao Castle' (Red Hair Fort). Through the Qing Dynasty, it served as maritime coastal defense. In 1867, the British Empire leased the compound as their British Consulate, later erecting a stately Victorian red-brick consular residence with Victorian tilework. Nine sovereign flags have flown over this strategic hilltop across nearly four centuries.",
+    "fr": "Le fort San Domingo fut d’abord construit en bois et en terre en 1628 par l’Empire espagnol, comme avant-poste du nord de Taïwan destiné à protéger les routes commerciales entre Manille et le Japon. En 1642, la Compagnie néerlandaise des Indes orientales chassa les Espagnols et rebâtit en 1644 un bastion de pierre baptisé fort Antonio. Les habitants de Taïwan appelaient les Hollandais aux cheveux roux « Hongmao », d’où le surnom durable du site, « château Hongmao » (le fort des Cheveux-Roux). Sous la dynastie Qing, il servit à la défense côtière. En 1867, l’Empire britannique loua l’ensemble pour y installer son consulat, puis y éleva une imposante résidence consulaire victorienne en briques rouges, ornée de carreaux victoriens. Neuf drapeaux souverains ont flotté sur cette colline stratégique en près de quatre siècles."
   },
   "timeline": [
     {
       "year_or_era": "1628",
       "era_category": "Spanish Colonial",
       "event_zh": "西班牙人進駐淡水，建立木造聖多明哥城（San Domingo）。",
-      "event_en": "Spanish conquistadors landed in Tamsui and erected the wooden Fort San Domingo."
+      "event_en": "Spanish conquistadors landed in Tamsui and erected the wooden Fort San Domingo.",
+      "event_fr": "Les conquistadors espagnols débarquèrent à Tamsui et y élevèrent le fort San Domingo, en bois."
     },
     {
       "year_or_era": "1644",
       "era_category": "Dutch Formosa",
       "event_zh": "荷蘭人擊退西班牙人後，以厚重石材重建安東尼堡（Fort Antonio）。",
-      "event_en": "Dutch East India Company rebuilt the stone fortification and named it Fort Antonio."
+      "event_en": "Dutch East India Company rebuilt the stone fortification and named it Fort Antonio.",
+      "event_fr": "La Compagnie néerlandaise des Indes orientales reconstruisit la fortification en pierre et la nomma fort Antonio."
     },
     {
       "year_or_era": "1724",
       "era_category": "Qing Dynasty",
       "event_zh": "淡水廳同知王汧重修紅毛城，並增築南門與東門等外牆防禦設施。",
-      "event_en": "Qing officials refurbished the fort, adding defensive perimeter walls and gates."
+      "event_en": "Qing officials refurbished the fort, adding defensive perimeter walls and gates.",
+      "event_fr": "Des fonctionnaires Qing restaurèrent le fort et y ajoutèrent une enceinte défensive et des portes."
     },
     {
       "year_or_era": "1867",
       "era_category": "Qing / British Lease",
       "event_zh": "英國政府簽署永久租約作為領事館，並將外牆粉刷為現今醒目的紅色。",
-      "event_en": "British Empire signed a perpetual lease for the compound as a consular headquarters."
+      "event_en": "British Empire signed a perpetual lease for the compound as a consular headquarters.",
+      "event_fr": "L’Empire britannique signa un bail perpétuel pour faire de l’ensemble le siège de son consulat."
     },
     {
       "year_or_era": "1891",
       "era_category": "Late Qing",
       "event_zh": "英國領事官邸落成，展現維多利亞紅磚迴廊建築美學。",
-      "event_en": "The two-story Victorian consular residence with colonial verandahs was completed."
+      "event_en": "The two-story Victorian consular residence with colonial verandahs was completed.",
+      "event_fr": "Achèvement de la résidence consulaire victorienne à deux niveaux et à vérandas coloniales."
     },
     {
       "year_or_era": "1980",
       "era_category": "Modern Era",
       "event_zh": "產權由中華民國政府正式收回，現開放為新北市立淡水古蹟博物館。",
-      "event_en": "The property was officially returned to Taiwan and opened to the public as a living museum."
+      "event_en": "The property was officially returned to Taiwan and opened to the public as a living museum.",
+      "event_fr": "Le domaine fut officiellement rendu à Taïwan et ouvert au public comme musée vivant."
     }
   ],
   "cultural_significance": {
@@ -77,11 +88,15 @@
     "architectural_highlights_zh": "主堡牆厚達1.9公尺，具備防砲轟拱頂與牢房；領事官邸則呈現精湛的英國維多利亞風格，包括清水紅磚、綠釉花瓶欄杆、VR1891維多利亞女王徽號磚雕以及引進自英國的Minton地磚。",
     "architectural_highlights_en": "The main fortress features 1.9-meter-thick stone walls with bombproof barrel-vaulted ceilings. The consular residence boasts classic British Victorian verandah architecture, VR 1891 monogram brick carvings, green glazed bottle balustrades, and authentic Victorian encaustic tiles imported from Britain.",
     "intangible_culture_zh": "見證淡水夕照與淡江水運的人文記憶，是淡水開港歷史的核心符號。",
-    "intangible_culture_en": "Symbolizes Tamsui's transformation from an aboriginal river port to an international tea and camphor export harbor."
+    "intangible_culture_en": "Symbolizes Tamsui's transformation from an aboriginal river port to an international tea and camphor export harbor.",
+    "why_it_matters_fr": "Le fort San Domingo est l’un des plus anciens ensembles architecturaux encore debout à Taïwan. Il résume le mercantilisme européen du XVIIe siècle, la géopolitique des Grandes Découvertes et l’héritage diplomatique colonial du XIXe siècle.",
+    "architectural_highlights_fr": "Le fort principal a des murs de pierre de 1,9 mètre d’épaisseur et des plafonds voûtés en berceau à l’épreuve des bombes. La résidence consulaire offre une architecture victorienne britannique classique à vérandas, des monogrammes « VR 1891 » sculptés dans la brique, des balustrades à balustres vernissés verts et d’authentiques carreaux victoriens incrustés importés de Grande-Bretagne.",
+    "intangible_culture_fr": "Symbole de la transformation de Tamsui, d’un port fluvial autochtone en port international d’exportation de thé et de camphre."
   },
   "foreign_visitor_guide": {
     "etiquette_tips_en": "Wear comfortable walking shoes as the estate is built on a gentle slope with cobblestones. Photography is allowed, but flash is prohibited inside historic rooms. Preserved historical interior floors require shoe covers or adherence to designated pathways.",
     "etiquette_tips_zh": "園區包含坡道與石階步道，建議穿著舒適步行鞋。室內古蹟展廳禁止使用閃光燈，請依循導覽動線參觀。",
+    "etiquette_tips_fr": "Portez de bonnes chaussures de marche : le domaine s’étend sur une pente douce pavée. Les photos sont autorisées, mais le flash est interdit dans les salles historiques. Les sols intérieurs anciens imposent des surchaussures ou de rester sur les parcours indiqués.",
     "must_see_spots_en": [
       "British consular jail cells and heavy barrel-vaulted structure",
       "Victorian consular dining room with English fireplace and Minton floor tiles",
@@ -94,49 +109,66 @@
       "主堡與領事官邸旁的一排17至19世紀古砲",
       "俯瞰淡水河口與觀音山日落的眺望平台"
     ],
+    "must_see_spots_fr": [
+      "Cellules de la prison consulaire britannique et lourde structure voûtée en berceau",
+      "Salle à manger consulaire victorienne avec cheminée anglaise et carreaux Minton",
+      "Rangée de canons à chargement par la bouche des XVIIe–XIXe siècles, près du fort principal et de la résidence consulaire",
+      "Belvédère panoramique sur la colline, face à l’embouchure de la rivière Tamsui et au mont Guanyin"
+    ],
     "recommended_duration_min": 90,
     "transportation_en": "Take Taipei Metro (MRT) Red Line to the terminal 'Tamsui Station', then transfer to Bus R26, 836, or 857 to 'Fort San Domingo (紅毛城)' stop, or enjoy a scenic 15-minute riverside walk from the station.",
     "transportation_zh": "搭乘台北捷運淡水信義線至『淡水站』，轉乘公車紅26、836至『紅毛城(真理大學)站』，或沿淡水金色水岸步道步行約15分鐘。",
+    "transportation_fr": "Prenez la ligne rouge du métro de Taipei (MRT) jusqu’au terminus « Tamsui », puis les bus R26, 836 ou 857 jusqu’à l’arrêt « Fort San Domingo (紅毛城) », ou faites une belle promenade de 15 minutes le long de la rivière depuis la station.",
     "best_time_to_visit": "Late afternoon (3:30 PM - 5:30 PM) to catch the golden hour light on the red bricks and the famous Tamsui sunset.",
+    "best_time_to_visit_zh": "傍晚前（下午 3:30–5:30），可以看到夕陽金光灑在紅磚上，還有著名的淡水夕照。",
+    "best_time_to_visit_fr": "En fin d’après-midi (15 h 30 – 17 h 30), pour la lumière dorée sur les briques rouges et le célèbre coucher de soleil de Tamsui.",
     "must_see": [
       {
         "name": {
           "en": "British consular jail cells and heavy barrel-vaulted structure",
-          "zh_TW": "主堡英國領事館牢房與厚重穹頂結構"
+          "zh_TW": "主堡英國領事館牢房與厚重穹頂結構",
+          "fr": "Cellules de la prison consulaire britannique et lourde structure voûtée en berceau"
         },
         "why": {
           "en": "The Dutch rebuilt the fort in 1644 as a square main fort with barrel vaults on both floors. After leasing it, the British consulate used the upper floor as offices and turned the ground floor into four jail cells and a yard, where foreigners who broke the law in Taiwan were held for a time under consular jurisdiction.",
-          "zh_TW": "荷蘭人於1644年重建此城，主堡外石內磚，內分上下兩層，採半圓筒形穹窿結構。英國租用為領事館後，將二樓改為辦公室，底樓設4間牢房及放封院，依領事裁判權暫時拘留在臺灣犯罪的外國人。"
+          "zh_TW": "荷蘭人於1644年重建此城，主堡外石內磚，內分上下兩層，採半圓筒形穹窿結構。英國租用為領事館後，將二樓改為辦公室，底樓設4間牢房及放封院，依領事裁判權暫時拘留在臺灣犯罪的外國人。",
+          "fr": "Les Hollandais rebâtirent le fort en 1644 sous la forme d’un fort principal carré, voûté en berceau à ses deux niveaux. Après l’avoir loué, le consulat britannique installa ses bureaux à l’étage et transforma le rez-de-chaussée en quatre cellules et une cour, où les étrangers ayant enfreint la loi à Taïwan étaient détenus un temps, sous juridiction consulaire."
         }
       },
       {
         "name": {
           "en": "Victorian consular dining room with English fireplace and Minton floor tiles",
-          "zh_TW": "英國領事官邸壁爐、僕役呼叫鈴與英國進口彩釉地磚"
+          "zh_TW": "英國領事官邸壁爐、僕役呼叫鈴與英國進口彩釉地磚",
+          "fr": "Salle à manger consulaire victorienne avec cheminée anglaise et carreaux Minton"
         },
         "why": {
           "en": "Completed in 1891 as a British consular residence, showcasing Victorian verandah architecture. It preserves an English fireplace, servant call bells, and imported British Minton floor tiles.",
-          "zh_TW": "英國領事官邸落成於1891年，展現維多利亞建築美學，保存了英式壁爐、僕役呼叫鈴與英國進口彩釉地磚。"
+          "zh_TW": "英國領事官邸落成於1891年，展現維多利亞建築美學，保存了英式壁爐、僕役呼叫鈴與英國進口彩釉地磚。",
+          "fr": "Achevée en 1891 comme résidence consulaire britannique, elle illustre l’architecture victorienne à vérandas. Elle conserve une cheminée anglaise, des sonnettes pour appeler les domestiques et des carreaux Minton importés de Grande-Bretagne."
         }
       },
       {
         "name": {
           "en": "Row of 17th–19th-century muzzle-loading cannons beside the main fort and consular residence",
-          "zh_TW": "主堡與領事官邸旁的一排17至19世紀古砲"
+          "zh_TW": "主堡與領事官邸旁的一排17至19世紀古砲",
+          "fr": "Rangée de canons à chargement par la bouche des XVIIe–XIXe siècles, près du fort principal et de la résidence consulaire"
         },
         "why": {
           "en": "A row of Chinese and Western muzzle-loading smooth-bore guns from the 17th to the 19th century. The cannon whose barrel is inscribed as cast in the summer of the 18th year of the Jiaqing reign (1813) for the Tamsui garrison was left by the Qing naval garrison stationed in Tamsui, a trace of the town's military past.",
-          "zh_TW": "一排17至19世紀的中西式前膛滑膛古砲。其中砲身鑄有「嘉慶十八年夏奉憲鑄造臺灣北路淡水營大砲」字樣的古砲，為清嘉慶年間駐防淡水的水師守備營所遺留，見證淡水軍事發展的過往。"
+          "zh_TW": "一排17至19世紀的中西式前膛滑膛古砲。其中砲身鑄有「嘉慶十八年夏奉憲鑄造臺灣北路淡水營大砲」字樣的古砲，為清嘉慶年間駐防淡水的水師守備營所遺留，見證淡水軍事發展的過往。",
+          "fr": "Une rangée de canons à âme lisse et à chargement par la bouche, chinois et occidentaux, du XVIIe au XIXe siècle. Celui dont le fût porte l’inscription indiquant qu’il fut fondu à l’été de la 18e année du règne de Jiaqing (1813) pour la garnison de Tamsui a été laissé par la garnison navale Qing stationnée à Tamsui : une trace du passé militaire de la ville."
         }
       },
       {
         "name": {
           "en": "Hilltop panoramic lookout facing the Tamsui River mouth and Mount Guanyin",
-          "zh_TW": "俯瞰淡水河口與觀音山日落的眺望平台"
+          "zh_TW": "俯瞰淡水河口與觀音山日落的眺望平台",
+          "fr": "Belvédère panoramique sur la colline, face à l’embouchure de la rivière Tamsui et au mont Guanyin"
         },
         "why": {
           "en": "This scenic vantage point overlooks the mouth of the Tamsui River and Mount Guanyin. It offers one of the best locations to view the famous Tamsui sunset.",
-          "zh_TW": "此處可俯瞰淡水河口與對岸觀音山，是欣賞著名的淡水夕陽與河海景致的絕佳平台。"
+          "zh_TW": "此處可俯瞰淡水河口與對岸觀音山，是欣賞著名的淡水夕陽與河海景致的絕佳平台。",
+          "fr": "Ce beau point de vue domine l’embouchure de la rivière Tamsui et le mont Guanyin. C’est l’un des meilleurs endroits pour admirer le célèbre coucher de soleil de Tamsui."
         }
       }
     ]

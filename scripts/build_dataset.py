@@ -231,8 +231,17 @@ def is_text(value) -> bool:
 
 
 def is_bilingual(value) -> bool:
-    """An {en, zh_TW} object whose two values are non-empty strings (the app calls string methods on them)."""
-    return isinstance(value, dict) and is_text(value.get("en")) and is_text(value.get("zh_TW"))
+    """An {en, zh_TW} object whose two values are non-empty strings (the app calls string methods on them).
+
+    French is optional: when the object has 'fr', it must be a non-empty string too (the French UI shows it).
+    """
+    return (isinstance(value, dict) and is_text(value.get("en")) and is_text(value.get("zh_TW"))
+            and ("fr" not in value or is_text(value["fr"])))
+
+
+def optional_text_problems(obj: dict, keys) -> list[str]:
+    """Keys of obj that are present but not non-empty strings (optional translations such as title_fr)."""
+    return [f"'{key}' must be a non-empty string when present" for key in keys if key in obj and not is_text(obj[key])]
 
 
 def food_pick_problems(pick, seen: set) -> list[str]:
@@ -250,9 +259,9 @@ def food_pick_problems(pick, seen: set) -> list[str]:
         problems.append(f"'kind' {pick.get('kind')!r} is not one of {sorted(FOOD_KINDS)}")
     if not isinstance(pick.get("local", False), bool):
         problems.append("'local' must be true or false")
-    for key in ("dish", "hint"):  # the Ask AI prompt and the food sheet read .en and .zh_TW of both
+    for key in ("dish", "hint"):  # the Ask AI prompt and the food sheet read .en and .zh_TW of both (and .fr if any)
         if key in pick and not is_bilingual(pick[key]):
-            problems.append(f"'{key}' must be an object with non-empty 'en' and 'zh_TW' strings")
+            problems.append(f"'{key}' must be an object with non-empty 'en' and 'zh_TW' strings (and 'fr', if present)")
     return problems
 
 
@@ -279,14 +288,22 @@ def party_problems(phrase: dict) -> list[str]:
         problems.append(f"party.pinyin {party['pinyin']!r} does not occur in pinyin {phrase['pinyin']!r}")
     if "{n}" not in party["en_other"] and "{N}" not in party["en_other"]:
         problems.append("party.en_other needs {n} or {N} where the number goes")
+    # French: withParty() changes fr only with both fr_one and fr_other, so a lone one is a mistake
+    if "fr_one" in party or "fr_other" in party:
+        if not (is_text(party.get("fr_one")) and is_text(party.get("fr_other"))):
+            problems.append("party.fr_one and party.fr_other must both be non-empty strings")
+        elif "{n}" not in party["fr_other"] and "{N}" not in party["fr_other"]:
+            problems.append("party.fr_other needs {n} or {N} where the number goes")
+        if not is_text(phrase.get("fr")):
+            problems.append("party.fr_one / fr_other need the phrase's own fr")
     return problems
 
 
 def load_phrases() -> list[dict]:
-    """data/phrases.json: required keys and unique ids, a known category, and a usable `party` when present."""
+    """data/phrases.json: required keys and unique ids, a known category, a text `fr` and a usable `party` when present."""
     phrases = load_list(PHRASES_FILE, ["id", "category", "en", "zh_TW", "zhuyin", "pinyin"])
     for phrase in phrases:
-        problems = []
+        problems = optional_text_problems(phrase, ["fr"])
         if phrase["category"] not in PHRASE_CATEGORIES:
             problems.append(f"category {phrase['category']!r} is not one of {PHRASE_CATEGORIES}")
         if "party" in phrase:
@@ -297,12 +314,18 @@ def load_phrases() -> list[dict]:
 
 
 def load_tips() -> list[dict]:
-    """data/tips.json: required keys and unique ids, and a category that has a heading in the app."""
+    """data/tips.json: required keys and unique ids, a category that has a heading in the app, and text
+    translations (title_zh / body_zh, title_fr / body_fr) when present, French title and body together."""
     tips = load_list(TIPS_FILE, ["id", "scope", "category", "title_en", "body_en"])
     for tip in tips:
         if tip["category"] not in TIP_CATEGORIES:
             raise BuildError(f"[INVALID] {TIPS_FILE.name}: tip {tip['id']}: category {tip['category']!r} "
                              f"is not one of {TIP_CATEGORIES}")
+        problems = optional_text_problems(tip, ["title_zh", "body_zh", "title_fr", "body_fr"])
+        if ("title_fr" in tip) != ("body_fr" in tip):
+            problems.append("'title_fr' and 'body_fr' go together")
+        if problems:
+            raise BuildError(f"[INVALID] {TIPS_FILE.name}: tip {tip['id']}: " + "; ".join(problems))
     return tips
 
 
@@ -325,11 +348,14 @@ def load_food() -> list[dict]:
         for key in ("city_en", "city_zh"):
             if not is_text(city[key]):
                 raise BuildError(f"[INVALID] {path.name}: {key} must be a non-empty string")
+        if optional_text_problems(city, ["city_fr"]):
+            raise BuildError(f"[INVALID] {path.name}: city_fr must be a non-empty string when present")
         if city["city_en"] in seen_cities:
             raise BuildError(f"[INVALID] {path.name}: city_en {city['city_en']!r} is already used by {seen_cities[city['city_en']]}")
         seen_cities[city["city_en"]] = path.name
         if "local_label" in city and not is_bilingual(city["local_label"]):
-            raise BuildError(f"[INVALID] {path.name}: local_label must be an object with non-empty 'en' and 'zh_TW' strings")
+            raise BuildError(f"[INVALID] {path.name}: local_label must be an object with non-empty 'en' and 'zh_TW' "
+                             "strings (and 'fr', if present)")
         if not isinstance(city["picks"], list):
             raise BuildError(f"[INVALID] {path.name}: picks must be a list")
         seen = set()
@@ -449,13 +475,17 @@ def check_food_cities(food: list[dict], attractions: list[dict]) -> None:
 
     The app matches city_en as an exact string (Explore filter, Ask AI) and shows city_zh next to the
     places' own, so "Taipei" in food next to "Taipei City" in the places would drop the picks silently.
+    A city_fr, when both sides have one, must be spelled as the places' too.
     Raises BuildError.
     """
     zh_by_en = {}
+    fr_by_en = {}
     for place in attractions:
         loc = place.get("location") or {}
         if loc.get("city_en"):
             zh_by_en.setdefault(loc["city_en"], set()).add(loc.get("city_zh"))
+            if loc.get("city_fr"):
+                fr_by_en.setdefault(loc["city_en"], set()).add(loc["city_fr"])
     for city in food:
         en, zh = city["city_en"], city["city_zh"]
         if en not in zh_by_en:
@@ -464,6 +494,9 @@ def check_food_cities(food: list[dict], attractions: list[dict]) -> None:
         if zh not in zh_by_en[en]:
             raise BuildError(f"[INVALID] food {en!r}: city_zh {zh!r} differs from the places' "
                              f"{sorted(z for z in zh_by_en[en] if z)}")
+        fr = city.get("city_fr")
+        if fr and en in fr_by_en and fr not in fr_by_en[en]:
+            raise BuildError(f"[INVALID] food {en!r}: city_fr {fr!r} differs from the places' {sorted(fr_by_en[en])}")
 
 
 def content_version(content: dict) -> str:

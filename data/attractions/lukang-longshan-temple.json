@@ -2,13 +2,16 @@
   "id": "lukang-longshan-temple",
   "name": {
     "zh_TW": "鹿港龍山寺",
-    "en": "Lukang Longshan Temple"
+    "en": "Lukang Longshan Temple",
+    "fr": "Temple Longshan de Lukang"
   },
   "location": {
     "city_zh": "彰化縣",
     "city_en": "Changhua County",
+    "city_fr": "Comté de Changhua",
     "district_zh": "鹿港鎮",
     "district_en": "Lukang Township",
+    "district_fr": "Bourg de Lukang",
     "address_zh": "彰化縣鹿港鎮金門街81號",
     "address_en": "No. 81, Jinmen St., Lukang Township, Changhua County",
     "coordinates": {
@@ -26,36 +29,42 @@
   "heritage_status": "National Historic Monument (國定古蹟)",
   "summary": {
     "zh_TW": "臺灣現存規模最宏偉、工藝最精湛的清代閩南木構佛寺，享有『臺灣紫禁城』與『民間藝術殿堂』之盛譽。",
-    "en": "Taiwan's most intact, magnificent, and artistically sophisticated Qing-dynasty Southern Fujianese Buddhist temple, widely acclaimed as the 'Forbidden City of Taiwan'."
+    "en": "Taiwan's most intact, magnificent, and artistically sophisticated Qing-dynasty Southern Fujianese Buddhist temple, widely acclaimed as the 'Forbidden City of Taiwan'.",
+    "fr": "Le temple bouddhiste d’époque Qing de style du Fujian méridional le plus intact, le plus majestueux et le plus raffiné de Taïwan, salué comme la « Cité interdite de Taïwan »."
   },
   "historical_narrative": {
     "zh_TW": "鹿港在清領乾隆至道光年間為臺灣中部最繁華的對渡商港，有『一府二鹿三艋舺』之美譽。西元1786年（乾隆五十一年），泉州泉安移民將原大有街之舊廟遷建至現金門街現址，延聘泉州惠安頂級木雕大師與匠師，採用珍貴福建杉木、泉州白石與青斗石精心營建。龍山寺主祀觀世音菩薩，全寺格局三進二院，佔地一千六百多坪，寺內的戲台八卦藻井更是臺灣現存年代最早且跨距最大的頂級木作藻井藝術，全程不耗一釘一鐵，純以精密榫卯斗栱懸臂疊組而成。",
-    "en": "During the 18th and 19th centuries, Lukang was Taiwan's premier trading port with mainland China, giving rise to the famous historical adage: 'First Tainan, Second Lukang, Third Bangka (Taipei)'. In 1786, Quanzhou settlers answered a call to move Longshan Temple to its current site. Master craftsmen from Quanzhou, Fujian were commissioned to construct this temple compound using imported granite, bluestone, and aged Chinese fir timbers. Dedicated to Guanyin (Avalokiteshvara), the complex spans over 5,000 square meters. Its theatrical stage features a world-renowned Octagonal Caisson Ceiling (Zaojing) assembled entirely with interlocking mortise-and-tenon joints without a single metallic nail."
+    "en": "During the 18th and 19th centuries, Lukang was Taiwan's premier trading port with mainland China, giving rise to the famous historical adage: 'First Tainan, Second Lukang, Third Bangka (Taipei)'. In 1786, Quanzhou settlers answered a call to move Longshan Temple to its current site. Master craftsmen from Quanzhou, Fujian were commissioned to construct this temple compound using imported granite, bluestone, and aged Chinese fir timbers. Dedicated to Guanyin (Avalokiteshvara), the complex spans over 5,000 square meters. Its theatrical stage features a world-renowned Octagonal Caisson Ceiling (Zaojing) assembled entirely with interlocking mortise-and-tenon joints without a single metallic nail.",
+    "fr": "Aux XVIIIe et XIXe siècles, Lukang était le premier port de commerce de Taïwan avec la Chine continentale, d’où le célèbre dicton historique : « D’abord Tainan, ensuite Lukang, puis Bangka (Taipei) ». En 1786, des colons de Quanzhou répondirent à un appel à transférer le temple Longshan sur son site actuel. Des maîtres artisans de Quanzhou, au Fujian, furent chargés de bâtir l’ensemble avec du granit importé, de la pierre bleue et de vieux bois de sapin de Chine. Dédié à Guanyin (Avalokiteshvara), l’ensemble couvre plus de 5 000 mètres carrés. Sa scène de théâtre est surmontée d’un plafond à caissons octogonal (zaojing) de renommée mondiale, entièrement assemblé à tenons et mortaises, sans un seul clou de métal."
   },
   "timeline": [
     {
       "year_or_era": "1646–1661",
       "era_category": "Late Ming",
       "event_zh": "相傳明永曆年間，泉州移民迎請觀音菩薩，於鹿港舊河道邊（今大有街一帶）結廬為寺；此說無史料可考。",
-      "event_en": "By tradition, settlers from Quanzhou brought an image of Guanyin and built a simple shrine beside the old river channel (today's Dayou Street) during the Ming Yongli era; no records confirm this account."
+      "event_en": "By tradition, settlers from Quanzhou brought an image of Guanyin and built a simple shrine beside the old river channel (today's Dayou Street) during the Ming Yongli era; no records confirm this account.",
+      "event_fr": "Selon la tradition, des colons de Quanzhou apportèrent une image de Guanyin et bâtirent un simple sanctuaire au bord de l’ancien lit de la rivière (l’actuelle rue Dayou) pendant l’ère Yongli des Ming ; aucun document ne confirme ce récit."
     },
     {
       "year_or_era": "1786",
       "era_category": "Qing Dynasty",
       "event_zh": "泉州移民響應倡議，將龍山寺遷建於現址。",
-      "event_en": "Quanzhou settlers answered a call to move the temple to its current site."
+      "event_en": "Quanzhou settlers answered a call to move the temple to its current site.",
+      "event_fr": "Des colons de Quanzhou répondirent à un appel à transférer le temple sur son site actuel."
     },
     {
       "year_or_era": "1831",
       "era_category": "Qing Dynasty",
       "event_zh": "大規模擴建拜殿、戲台及八卦藻井，集結兩岸頂尖唐山匠師施作。",
-      "event_en": "Major expansion constructed the grand prayer pavilion and the masterpiece octagonal caisson ceiling."
+      "event_en": "Major expansion constructed the grand prayer pavilion and the masterpiece octagonal caisson ceiling.",
+      "event_fr": "Un grand agrandissement donna naissance au vaste pavillon de prière et au chef-d’œuvre qu’est le plafond à caissons octogonal."
     },
     {
       "year_or_era": "1999",
       "era_category": "Modern Era",
       "event_zh": "九二一大地震受損，隨後展開歷時數年、被譽為臺灣古蹟修復典範的跨國修復工程。",
-      "event_en": "Underwent landmark heritage restoration following the 1999 Jiji Earthquake, setting national conservation standards."
+      "event_en": "Underwent landmark heritage restoration following the 1999 Jiji Earthquake, setting national conservation standards.",
+      "event_fr": "Après le séisme de Jiji de 1999, le temple fit l’objet d’une restauration patrimoniale exemplaire, devenue une référence nationale en matière de conservation."
     }
   ],
   "cultural_significance": {
@@ -64,11 +73,15 @@
     "architectural_highlights_zh": "戲台上方懸臂式十六組斗栱旋轉交疊形成的八卦藻井、三川殿五門木雕隔扇花鳥人物、清代彩繪大師郭新林之門神彩繪、泉州石雕龍柱與青斗石石獅。",
     "architectural_highlights_en": "The gravity-defying Octagonal Spiderweb Caisson Ceiling above the theatrical stage; exquisite Qing openwork latticed timber screens depicting floral and mythological motifs; authentic hand-painted Door Gods by master painter Guo Xin-lin; and hand-carved 18th-century Quanzhou bluestone dragon pillars.",
     "intangible_culture_zh": "鹿港雅正優雅的南管音樂演奏發源地之一，伴隨古剎暮鼓晨鐘悠揚迴盪。",
-    "intangible_culture_en": "Traditional Nanguan (Southern Pipes) classical chamber music is frequently performed here, harmonizing with gentle temple gongs."
+    "intangible_culture_en": "Traditional Nanguan (Southern Pipes) classical chamber music is frequently performed here, harmonizing with gentle temple gongs.",
+    "why_it_matters_fr": "Le sommet absolu de l’ingénierie traditionnelle chinoise en charpente de bois et des arts décoratifs religieux à Taïwan, préservé avec une authenticité étonnante.",
+    "architectural_highlights_fr": "Le plafond à caissons octogonal « en toile d’araignée », qui semble défier la gravité au-dessus de la scène de théâtre ; de délicats panneaux de bois ajourés d’époque Qing aux motifs floraux et mythologiques ; d’authentiques dieux des portes peints à la main par le maître Guo Xin-lin ; et des colonnes aux dragons sculptées à la main au XVIIIe siècle dans la pierre bleue de Quanzhou.",
+    "intangible_culture_fr": "On y joue souvent le nanguan (« tuyaux du Sud »), musique de chambre classique traditionnelle, en harmonie avec les doux gongs du temple."
   },
   "foreign_visitor_guide": {
     "etiquette_tips_en": "Longshan Temple is an active Buddhist sanctuary. Speak in hushed tones. When entering any threshold, step OVER the wooden threshold bar—never step ON it (stepping on thresholds is considered disrespectful in East Asian architecture).",
     "etiquette_tips_zh": "請放低交談音量。跨越門檻時切勿踩踏門檻（踩門檻在東方習俗代表不敬），請直接跨步而過。",
+    "etiquette_tips_fr": "Le temple Longshan est un sanctuaire bouddhiste en activité. Parlez à voix basse. Pour franchir une porte, enjambez la barre de seuil en bois, sans jamais marcher DESSUS (marcher sur un seuil est considéré comme irrespectueux dans l’architecture d’Asie orientale).",
     "must_see_spots_en": [
       "The jaw-dropping Octagonal Caisson Ceiling (look straight up beneath the theater stage)",
       "Three-Bay Five-Door Front Hall featuring intricate openwork wood relief panels",
@@ -81,49 +94,66 @@
       "三川殿前清代青斗石刻抱鼓石與石獅",
       "後殿寧靜後花園與古井庭院"
     ],
+    "must_see_spots_fr": [
+      "L’époustouflant plafond à caissons octogonal (levez les yeux sous la scène de théâtre)",
+      "Salle d’entrée à trois travées et cinq portes, ornée de panneaux de bois finement ajourés",
+      "Lions gardiens d’époque Qing en pierre bleue massive, aux expressions souriantes masculine et féminine",
+      "La paisible cour de la salle arrière, avec ses vieux banians et ses citernes de pierre"
+    ],
     "recommended_duration_min": 75,
     "transportation_en": "Take Taiwan High Speed Rail to Taichung Station, then transfer to Changhua Bus No. 6936 (Taiwan Tourist Shuttle Lukang Line) directly to Lukang, followed by a 10-minute walk through the heritage alleyways.",
     "transportation_zh": "搭乘高鐵至台中站，轉乘彰化客運6936（台灣好行鹿港祈福線）至鹿港，步行約10分鐘即可到達。",
+    "transportation_fr": "Prenez le TGV taïwanais (THSR) jusqu’à la gare de Taichung, puis le bus Changhua 6936 (navette Taiwan Tourist Shuttle, ligne Lukang) directement jusqu’à Lukang, et marchez 10 minutes dans les ruelles historiques.",
     "best_time_to_visit": "Mid-morning (9:00 AM - 11:30 AM) when gentle sunlight beams filter through the incense smoke and timber latticework.",
+    "best_time_to_visit_zh": "上午（9:00–11:30），柔和的陽光穿過香煙與木雕窗格灑進殿內。",
+    "best_time_to_visit_fr": "En milieu de matinée (9 h – 11 h 30), quand de doux rayons de soleil filtrent à travers la fumée d’encens et les claustras de bois.",
     "must_see": [
       {
         "name": {
           "en": "The jaw-dropping Octagonal Caisson Ceiling (look straight up beneath the theater stage)",
-          "zh_TW": "戲台正上方八卦八角迴旋式懸臂藻井（臺灣木構極品）"
+          "zh_TW": "戲台正上方八卦八角迴旋式懸臂藻井（臺灣木構極品）",
+          "fr": "L’époustouflant plafond à caissons octogonal (levez les yeux sous la scène de théâtre)"
         },
         "why": {
           "en": "Taiwan's earliest and largest surviving wooden caisson ceiling, assembled above the theater stage with interlocking bracket joints without using a single nail.",
-          "zh_TW": "位於戲台正上方，全由精密榫卯斗栱懸臂疊組而成，不耗一釘一鐵，是臺灣現存年代最早且跨距最大的木作藻井。"
+          "zh_TW": "位於戲台正上方，全由精密榫卯斗栱懸臂疊組而成，不耗一釘一鐵，是臺灣現存年代最早且跨距最大的木作藻井。",
+          "fr": "Le plus ancien et le plus grand plafond à caissons en bois conservé à Taïwan, assemblé au-dessus de la scène de théâtre par des consoles imbriquées, sans un seul clou."
         }
       },
       {
         "name": {
           "en": "Three-Bay Five-Door Front Hall featuring intricate openwork wood relief panels",
-          "zh_TW": "三川殿五門木雕隔扇鏤空透雕"
+          "zh_TW": "三川殿五門木雕隔扇鏤空透雕",
+          "fr": "Salle d’entrée à trois travées et cinq portes, ornée de panneaux de bois finement ajourés"
         },
         "why": {
           "en": "Crafted by master woodcarvers from Quanzhou using aged Chinese fir. The screens feature intricate Qing-dynasty openwork carvings of flowers, figures, and birds.",
-          "zh_TW": "由泉州惠安名匠以福建杉木精雕而成，五門木雕隔扇呈現精湛的花鳥與人物鏤空透雕工藝。"
+          "zh_TW": "由泉州惠安名匠以福建杉木精雕而成，五門木雕隔扇呈現精湛的花鳥與人物鏤空透雕工藝。",
+          "fr": "Œuvre de maîtres sculpteurs de Quanzhou, dans du vieux sapin de Chine. Les panneaux offrent de délicates sculptures ajourées d’époque Qing représentant fleurs, personnages et oiseaux."
         }
       },
       {
         "name": {
           "en": "Qing-dynasty solid bluestone guardian lions with smiling masculine/feminine expressions",
-          "zh_TW": "三川殿前清代青斗石刻抱鼓石與石獅"
+          "zh_TW": "三川殿前清代青斗石刻抱鼓石與石獅",
+          "fr": "Lions gardiens d’époque Qing en pierre bleue massive, aux expressions souriantes masculine et féminine"
         },
         "why": {
           "en": "Carved from imported Quanzhou bluestone during the Qing Dynasty. These guardian lions and drum stones stand in front of the front hall with expressive, smiling facial features.",
-          "zh_TW": "立於三川殿前，由清代泉州青斗石雕琢而成，帶有生動微笑表情，包含石獅與抱鼓石雕刻。"
+          "zh_TW": "立於三川殿前，由清代泉州青斗石雕琢而成，帶有生動微笑表情，包含石獅與抱鼓石雕刻。",
+          "fr": "Sculptés sous les Qing dans de la pierre bleue importée de Quanzhou, ces lions gardiens et ces pierres en forme de tambour se dressent devant la salle d’entrée, avec des visages expressifs et souriants."
         }
       },
       {
         "name": {
           "en": "The peaceful Rear Hall courtyard with ancient banyan trees and stone water cisterns",
-          "zh_TW": "後殿寧靜後花園與古井庭院"
+          "zh_TW": "後殿寧靜後花園與古井庭院",
+          "fr": "La paisible cour de la salle arrière, avec ses vieux banians et ses citernes de pierre"
         },
         "why": {
           "en": "A tranquil Buddhist sanctuary located at the rear of the three-hall complex. Ancient trees and historic stone cisterns offer a quiet space for contemplation.",
-          "zh_TW": "位於三進院落後方的寧靜庭院，有老樹與古井相伴，為這座佛教聖剎提供了清幽沉靜的氛圍。"
+          "zh_TW": "位於三進院落後方的寧靜庭院，有老樹與古井相伴，為這座佛教聖剎提供了清幽沉靜的氛圍。",
+          "fr": "Un sanctuaire bouddhiste paisible, à l’arrière de l’ensemble aux trois salles. De vieux arbres et d’anciennes citernes de pierre y offrent un lieu calme propice au recueillement."
         }
       }
     ]

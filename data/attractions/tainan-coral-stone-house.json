@@ -2,13 +2,16 @@
   "id": "tainan-coral-stone-house",
   "name": {
     "zh_TW": "台南硓𥑮石芳宅",
-    "en": "Tainan Coral Stone House (former Huang Residence)"
+    "en": "Tainan Coral Stone House (former Huang Residence)",
+    "fr": "Maison de pierre de corail de Tainan (ancienne résidence Huang)"
   },
   "location": {
     "city_zh": "臺南市",
     "city_en": "Tainan City",
+    "city_fr": "Tainan",
     "district_zh": "中西區",
     "district_en": "West Central District",
+    "district_fr": "District Centre-Ouest",
     "address_zh": "臺南市中西區信義街46巷",
     "address_en": "Lane 46, Xinyi St., West Central Dist., Tainan City",
     "coordinates": {
@@ -24,30 +27,35 @@
   "established_year": 1926,
   "summary": {
     "zh_TW": "日治時期由黃氏家族興建的宅邸，以咾咕石、紅磚與洗石子為主要建材，中央是四合院、兩側是街屋，立面帶西式裝飾。荒廢多年後以「最小介入」方式修復，2025年6月以建築展覽空間重新開放。目前暫時關閉，開放時間公告於官方社群。",
-    "en": "A family house built by the Huang family in the Japanese era from coral stone, red brick and washed terrazzo: a courtyard house in the middle, shophouses on each side and a Western-style decorated front. Left empty for years, it was restored with minimal intervention and reopened in June 2025 as an architecture exhibition space. It is temporarily closed for now; opening times are posted on its official social media."
+    "en": "A family house built by the Huang family in the Japanese era from coral stone, red brick and washed terrazzo: a courtyard house in the middle, shophouses on each side and a Western-style decorated front. Left empty for years, it was restored with minimal intervention and reopened in June 2025 as an architecture exhibition space. It is temporarily closed for now; opening times are posted on its official social media.",
+    "fr": "Une maison familiale bâtie par la famille Huang à l’époque japonaise, en pierre de corail, brique rouge et granito lavé : une maison à cour carrée au centre, des maisons-boutiques de chaque côté et une façade ornée à l’occidentale. Restée vide pendant des années, elle a été restaurée avec une intervention minimale et a rouvert en juin 2025 comme espace d’exposition d’architecture. Elle est pour l’instant temporairement fermée ; les horaires d’ouverture sont publiés sur ses réseaux sociaux officiels."
   },
   "historical_narrative": {
     "zh_TW": "這裡位在清代五條港的新港墘一帶。來自屏東林邊的黃孫快家族在此落腳、購地建宅，起造於1926年（另有報導說是1930年代的昭和年間）。原址本來有兩棟狹長的二進街屋和一座三合院，黃家大幅改建：保留左右兩側的街屋形式作為店面，中央蓋起四合院作為家族起居空間。進入21世紀後黃家後代遷離，宅邸逐漸荒廢，之後由義昌文教基金會董事長許志鋒購得，委由原型建築修復。修復以最低限度補強、新舊共生為原則，新增木構屋頂，取消原有樓梯、改以兩座紅色迴旋梯連通上下樓，並保留原本的木門窗與鐵花窗。2025年6月重新開放，以展覽與講座為主，首展由成功大學建築系策劃。",
-    "en": "The house stands in the old Xingangkan area of the Qing-era Five Canals. The Huang family, led by Huang Sun-kuai from Linbian in Pingtung, settled here and built it from 1926 (one report places it in the 1930s, the Showa era). The site already held two long, narrow two-section shophouses and a three-sided courtyard house. The Huangs rebuilt it: they kept the shophouse fronts on both sides as shops and put a four-sided courtyard house in the middle for the family. In the 21st century the family moved away and the house fell into disrepair, until Hsu Chih-feng (許志鋒), chairman of the 義昌 Cultural and Educational Foundation, bought it and had it restored by the architecture firm 原型建築. The restoration used minimal reinforcement and let old and new coexist: a new timber roof, the old staircase replaced by two red spiral stairs, and the original wooden doors, windows and iron window grilles kept. It reopened in June 2025 for exhibitions and talks, with a first show curated by the architecture department of National Cheng Kung University."
+    "en": "The house stands in the old Xingangkan area of the Qing-era Five Canals. The Huang family, led by Huang Sun-kuai from Linbian in Pingtung, settled here and built it from 1926 (one report places it in the 1930s, the Showa era). The site already held two long, narrow two-section shophouses and a three-sided courtyard house. The Huangs rebuilt it: they kept the shophouse fronts on both sides as shops and put a four-sided courtyard house in the middle for the family. In the 21st century the family moved away and the house fell into disrepair, until Hsu Chih-feng (許志鋒), chairman of the 義昌 Cultural and Educational Foundation, bought it and had it restored by the architecture firm 原型建築. The restoration used minimal reinforcement and let old and new coexist: a new timber roof, the old staircase replaced by two red spiral stairs, and the original wooden doors, windows and iron window grilles kept. It reopened in June 2025 for exhibitions and talks, with a first show curated by the architecture department of National Cheng Kung University.",
+    "fr": "La maison se trouve dans l’ancien quartier de Xingangkan, l’un des Cinq Canaux de l’époque Qing. La famille Huang, menée par Huang Sun-kuai, originaire de Linbian dans le Pingtung, s’y installa et la bâtit à partir de 1926 (un article la situe dans les années 1930, à l’ère Shōwa). Le terrain comptait déjà deux longues et étroites maisons-boutiques à deux sections et une maison à cour sur trois côtés. Les Huang la reconstruisirent : ils gardèrent les façades de maisons-boutiques des deux côtés comme commerces et élevèrent au centre une maison à cour carrée pour la famille. Au XXIe siècle, la famille partit et la maison se dégrada, jusqu’à ce que Hsu Chih-feng (許志鋒), président de la fondation culturelle et éducative 義昌, l’achète et la fasse restaurer par le cabinet d’architectes 原型建築. La restauration s’est limitée au renforcement minimal et a fait coexister l’ancien et le neuf : une nouvelle toiture en bois, l’ancien escalier remplacé par deux escaliers en colimaçon rouges, et les portes et fenêtres en bois ainsi que les grilles de fenêtre en fer d’origine conservées. Elle a rouvert en juin 2025 pour des expositions et des conférences, avec une première exposition conçue par le département d’architecture de l’université nationale Cheng Kung."
   },
   "timeline": [
     {
       "year_or_era": "1926",
       "era_category": "Japanese Colonial",
       "event_zh": "黃孫快家族購地建宅（另有報導記為1930年代）。",
-      "event_en": "The Huang family buys the land and builds the house (one report says the 1930s)."
+      "event_en": "The Huang family buys the land and builds the house (one report says the 1930s).",
+      "event_fr": "La famille Huang achète le terrain et bâtit la maison (un article parle des années 1930)."
     },
     {
       "year_or_era": "2000s",
       "era_category": "Modern Era",
       "event_zh": "黃家後代遷離，宅邸逐漸荒廢。",
-      "event_en": "The family moves away and the house falls into disrepair."
+      "event_en": "The family moves away and the house falls into disrepair.",
+      "event_fr": "La famille part et la maison se dégrade."
     },
     {
       "year_or_era": "2025",
       "era_category": "Modern Era",
       "event_zh": "修復完成，6月以建築展覽空間重新開放。",
-      "event_en": "Restoration complete; reopens in June as an architecture exhibition space."
+      "event_en": "Restoration complete; reopens in June as an architecture exhibition space.",
+      "event_fr": "Fin de la restauration ; réouverture en juin comme espace d’exposition d’architecture."
     }
   ],
   "cultural_significance": {
@@ -56,11 +64,15 @@
     "architectural_highlights_zh": "主要建材為咾咕石、紅磚與洗石子；正身為鋼筋混凝土加強磚造，立面採用西式裝飾。一樓為客廳，二樓有公媽廳與臥室，屋後有八角形水池。修復新增的木構屋頂引入自然光，兩座紅色迴旋梯連通上下樓。",
     "architectural_highlights_en": "Built mainly of coral stone, red brick and washed terrazzo, with a reinforced brick main block and Western-style decoration on the front. Living room downstairs, ancestral hall and bedrooms upstairs, and an octagonal pond at the back. The restoration added a timber roof that lets daylight in and two red spiral staircases.",
     "intangible_culture_zh": "據說屋內的幾座花崗石花架可能來自清代武舉人胡澄淵的舊居。",
-    "intangible_culture_en": "A few granite flower stands in the house are said to have come from the former home of Hu Cheng-yuan, a Qing-dynasty military degree holder."
+    "intangible_culture_en": "A few granite flower stands in the house are said to have come from the former home of Hu Cheng-yuan, a Qing-dynasty military degree holder.",
+    "why_it_matters_fr": "Une ancienne maison de famille devenue galerie d’architecture, restaurée de sorte que structures anciennes et nouvelles se côtoient : un bon endroit pour voir comment Tainan redonne vie à ses vieilles maisons.",
+    "architectural_highlights_fr": "Bâtie surtout en pierre de corail, brique rouge et granito lavé, avec un corps principal en brique renforcée et une décoration de style occidental en façade. Salon au rez-de-chaussée, salle des ancêtres et chambres à l’étage, et un bassin octogonal à l’arrière. La restauration a ajouté une toiture en bois qui laisse entrer la lumière du jour et deux escaliers en colimaçon rouges.",
+    "intangible_culture_fr": "Quelques supports à fleurs en granit de la maison proviendraient de l’ancienne demeure de Hu Cheng-yuan, lauréat des examens militaires sous les Qing."
   },
   "foreign_visitor_guide": {
     "etiquette_tips_en": "Temporarily closed for now; check its official social media for opening times before you go. When open, it is an exhibition space: follow the staff's guidance on photos.",
     "etiquette_tips_zh": "目前暫時關閉，出發前請先看官方社群公告的開放時間。開放時是展覽空間，拍照請依現場人員指示。",
+    "etiquette_tips_fr": "Temporairement fermée pour l’instant : consultez ses réseaux sociaux officiels pour les horaires avant d’y aller. Quand elle est ouverte, c’est un espace d’exposition : suivez les consignes du personnel pour les photos.",
     "must_see_spots_en": [
       "Two red spiral staircases",
       "New timber roof letting in daylight",
@@ -73,28 +85,37 @@
       "咾咕石、紅磚與洗石子牆面",
       "屋後的八角形水池"
     ],
+    "must_see_spots_fr": [
+      "Deux escaliers en colimaçon rouges",
+      "Nouvelle toiture en bois qui laisse entrer la lumière",
+      "Murs de pierre de corail, de brique rouge et de granito",
+      "Bassin octogonal à l’arrière"
+    ],
     "must_see": [
       {
-        "name": { "en": "Two red spiral staircases", "zh_TW": "兩座紅色迴旋梯" },
-        "why": { "en": "They replaced the original staircase in the restoration, the most visible sign of its new-and-old approach.", "zh_TW": "修復時取代原本的樓梯，是新舊共生手法最醒目的地方。" }
+        "name": { "en": "Two red spiral staircases", "zh_TW": "兩座紅色迴旋梯", "fr": "Deux escaliers en colimaçon rouges" },
+        "why": { "en": "They replaced the original staircase in the restoration, the most visible sign of its new-and-old approach.", "zh_TW": "修復時取代原本的樓梯，是新舊共生手法最醒目的地方。", "fr": "Ils ont remplacé l’escalier d’origine lors de la restauration : c’est le signe le plus visible de son parti pris mêlant l’ancien et le neuf." }
       },
       {
-        "name": { "en": "New timber roof letting in daylight", "zh_TW": "引入自然光的新木構屋頂" },
-        "why": { "en": "Added in the restoration on top of the old structure, it brings natural light into the upper floor.", "zh_TW": "修復時在舊結構上新增的木構屋頂，把自然光引進二樓。" }
+        "name": { "en": "New timber roof letting in daylight", "zh_TW": "引入自然光的新木構屋頂", "fr": "Nouvelle toiture en bois qui laisse entrer la lumière" },
+        "why": { "en": "Added in the restoration on top of the old structure, it brings natural light into the upper floor.", "zh_TW": "修復時在舊結構上新增的木構屋頂，把自然光引進二樓。", "fr": "Ajoutée lors de la restauration au-dessus de l’ancienne structure, elle fait entrer la lumière naturelle à l’étage." }
       },
       {
-        "name": { "en": "Coral stone, red brick and terrazzo walls", "zh_TW": "咾咕石、紅磚與洗石子牆面" },
-        "why": { "en": "The house's main building materials, and where its coral-stone name comes from.", "zh_TW": "老宅的主要建材，也是「硓𥑮石」這個名字的由來。" }
+        "name": { "en": "Coral stone, red brick and terrazzo walls", "zh_TW": "咾咕石、紅磚與洗石子牆面", "fr": "Murs de pierre de corail, de brique rouge et de granito" },
+        "why": { "en": "The house's main building materials, and where its coral-stone name comes from.", "zh_TW": "老宅的主要建材，也是「硓𥑮石」這個名字的由來。", "fr": "Les principaux matériaux de la maison, d’où vient aussi son nom de « pierre de corail »." }
       },
       {
-        "name": { "en": "Octagonal pond at the back", "zh_TW": "屋後的八角形水池" },
-        "why": { "en": "An original feature of the family house behind the courtyard.", "zh_TW": "黃家宅邸原有的設計，位在四合院後方。" }
+        "name": { "en": "Octagonal pond at the back", "zh_TW": "屋後的八角形水池", "fr": "Bassin octogonal à l’arrière" },
+        "why": { "en": "An original feature of the family house behind the courtyard.", "zh_TW": "黃家宅邸原有的設計，位在四合院後方。", "fr": "Un élément d’origine de la maison familiale, derrière la cour." }
       }
     ],
     "recommended_duration_min": 45,
     "transportation_en": "In a lane off Xinyi Street, a short walk from Duiyue Gate at the street's west end.",
     "transportation_zh": "位在信義街的巷子裡，從信義街西端的兌悅門步行不遠。",
-    "best_time_to_visit": "Check opening times on its official social media first: it is temporarily closed."
+    "transportation_fr": "Dans une ruelle donnant sur la rue Xinyi, à quelques pas de la porte Duiyue, à l’extrémité ouest de la rue.",
+    "best_time_to_visit": "Check opening times on its official social media first: it is temporarily closed.",
+    "best_time_to_visit_zh": "目前暫時關閉，請先到官方社群確認開放時間。",
+    "best_time_to_visit_fr": "Vérifiez d’abord les horaires sur ses réseaux sociaux officiels : elle est temporairement fermée."
   },
   "tags": [
     "old_house_revival",

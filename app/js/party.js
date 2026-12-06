@@ -16,6 +16,8 @@ const ZH = ['一', '兩', '三', '四', '五', '六', '七', '八', '九', '十'
 const ZHUYIN = ['ㄧ', 'ㄌㄧㄤˇ', 'ㄙㄢ', 'ㄙˋ', 'ㄨˇ', 'ㄌㄧㄡˋ', 'ㄑㄧ', 'ㄅㄚ', 'ㄐㄧㄡˇ', 'ㄕˊ'];
 const PINYIN = ['yī', 'liǎng', 'sān', 'sì', 'wǔ', 'liù', 'qī', 'bā', 'jiǔ', 'shí'];
 const WORDS = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+// French for 1..10 in fr_other; n = 1 uses fr_one instead, since un / une depends on the noun.
+const WORDS_FR = ['un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix'];
 
 /**
  * A usable party size: numbers are rounded and kept within PARTY_MIN..PARTY_MAX; anything else
@@ -52,6 +54,7 @@ export function numberWord(n) {
  * The phrase said for a party of n. A phrase without `party` comes back unchanged (same object).
  * Otherwise a copy where the first party.zh_TW / party.zhuyin syllable / party.pinyin is replaced by
  * the number for n, and en is party.en_one (n = 1) or party.en_other with {n} = "three" and {N} = "Three".
+ * When the phrase has fr and the party has fr_one and fr_other, fr changes the same way ({n} = "trois").
  * 一 is written yí before a 4th-tone syllable, yì before tones 1-3 and yī otherwise, as spokenTones
  * says it, judged by the Zhuyin syllable after the number. n is clamped with clampParty.
  * @param {Phrase} phrase
@@ -67,14 +70,24 @@ export function withParty(phrase, n) {
   if (at >= 0) syl[at] = ZHUYIN[k];
   const next = at >= 0 ? parseSyllable(syl[at + 1] ?? '') : null;
   const one = !next || next.tone === 5 ? 'yī' : next.tone === 4 ? 'yí' : 'yì';
-  const word = WORDS[k];
   const out = {
     ...phrase,
     zh_TW: phrase.zh_TW.replace(p.zh_TW, ZH[k]),
     zhuyin: syl.join(' '),
     pinyin: phrase.pinyin.replace(p.pinyin, k === 0 ? one : PINYIN[k]),
-    en: k === 0 ? p.en_one : p.en_other.replace(/\{n\}/g, word).replace(/\{N\}/g, word[0].toUpperCase() + word.slice(1)),
+    en: k === 0 ? p.en_one : fillNumber(p.en_other, WORDS[k]),
   };
+  if (phrase.fr && p.fr_one && p.fr_other) out.fr = k === 0 ? p.fr_one : fillNumber(p.fr_other, WORDS_FR[k]);
   if (phrase.tts) out.tts = phrase.tts.replace(p.zh_TW, ZH[k]);
   return out;
+}
+
+/**
+ * text with {n} replaced by word and {N} by word capitalized.
+ * @param {string} text
+ * @param {string} word
+ * @returns {string}
+ */
+function fillNumber(text, word) {
+  return text.replace(/\{n\}/g, word).replace(/\{N\}/g, word[0].toUpperCase() + word.slice(1));
 }

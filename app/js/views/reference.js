@@ -5,6 +5,7 @@ import { tr, localized } from '../lang.js';
 import { alignZhuyin, spokenTones } from '../zhuyin.js';
 import { PHRASE_GROUPS, phrasesIn } from '../phrases.js';
 import { PARTY_MIN, PARTY_MAX, withParty } from '../party.js';
+import { phraseMeaning } from './common.js';
 
 const TONE_MARK = { 1: '', 2: 'ˊ', 3: 'ˇ', 4: 'ˋ', 5: '˙' };
 
@@ -123,9 +124,10 @@ export function partyControl(L, n) {
  */
 export function phraseCardFull(ph, L) {
   const canSpeak = typeof speechSynthesis !== 'undefined';
+  const meaning = phraseMeaning(ph, L);
   return `<div class="card phrase">
     <div class="row spread">
-      <span class="meta" lang="en">${esc(ph.en)}</span>
+      <span class="meta" lang="${meaning.tag}">${esc(meaning.text)}</span>
       <span class="row">
         ${canSpeak ? `<button class="btn small" data-action="speak" data-id="${esc(ph.id)}">${tr(L, 'play')}</button>` : ''}
         <button class="btn small" data-action="show-phrase" data-id="${esc(ph.id)}">${tr(L, 'show')}</button>
@@ -136,12 +138,15 @@ export function phraseCardFull(ph, L) {
 }
 
 /**
- * Markup for a phrase on the big card: the Chinese and its English meaning, each with its lang attribute.
+ * Markup for a phrase on the big card: the Chinese and its meaning (French in the French UI when the phrase
+ * has it, else English), each with its lang attribute.
  * @param {import('../types.js').Phrase & { zhuyin: string }} ph
+ * @param {import('../lang.js').Lang} [L]  UI language; English meaning when left out
  * @returns {string}
  */
-export function phraseCard(ph) {
-  return `<div class="big" lang="zh-TW">${esc(ph.zh_TW)}</div><div class="hint" lang="en">${esc(ph.en)}</div>`;
+export function phraseCard(ph, L) {
+  const meaning = phraseMeaning(ph, L);
+  return `<div class="big" lang="zh-TW">${esc(ph.zh_TW)}</div><div class="hint" lang="${meaning.tag}">${esc(meaning.text)}</div>`;
 }
 
 /**
@@ -185,7 +190,7 @@ export function renderTips(s) {
   const cities = [...new Set(s.data.tips.filter(t => !scopesOf(t).includes('global')).flatMap(scopesOf))];
   const cityName = en => {
     const p = s.data.places.find(x => x.location.city_en === en);
-    return p ? (L === 'zh_TW' ? p.location.city_zh : p.location.city_en) : en;
+    return p ? localized(p.location, 'city', L) : en;
   };
   return `
     <h1>${tr(L, 'tips')}</h1>

@@ -3,14 +3,15 @@
 // Changing a shape here is a contract change: update docs/SPEC.md and the tests with it.
 
 /**
- * @typedef {{ zh_TW: string, en: string }} Bilingual
+ * @typedef {{ zh_TW: string, en: string, fr?: string }} Bilingual   fr: French, when translated (read with localized())
  *
  * @typedef {Object} Place
  *   One attraction, exactly as in data/attractions/*.json (schema/attraction.schema.json).
+ *   Every *_en / *_zh text field may have a *_fr sibling, and every Bilingual an fr: the French UI shows them.
  * @property {string} id                       kebab-case, unique
  * @property {Bilingual} name
- * @property {{ city_zh: string, city_en: string, district_zh: string, district_en: string,
- *              address_zh: string, address_en: string, coordinates: LatLng }} location
+ * @property {{ city_zh: string, city_en: string, city_fr?: string, district_zh: string, district_en: string,
+ *              district_fr?: string, address_zh: string, address_en: string, coordinates: LatLng }} location
  * @property {string} category   one of the schema enum: historical_fortress, temple_shrine, colonial_architecture,
  *                               historic_street_district, industrial_heritage, indigenous_cultural_site,
  *                               memorial_museum, traditional_residence, natural_cultural_landscape
@@ -19,7 +20,7 @@
  * @property {string} [heritage_status]
  * @property {Bilingual} summary
  * @property {Bilingual} historical_narrative
- * @property {{ year_or_era: string, era_category: string, event_zh: string, event_en: string }[]} timeline
+ * @property {{ year_or_era: string, era_category: string, event_zh: string, event_en: string, event_fr?: string }[]} timeline
  * @property {CulturalSignificance} cultural_significance
  * @property {VisitorGuide} foreign_visitor_guide
  * @property {string[]} tags                  also link the place to knowledge topics (topics.js)
@@ -50,13 +51,13 @@
  * @property {number} recommended_duration_min
  * @property {string} transportation_en
  * @property {string} [transportation_zh]
- * @property {string} [best_time_to_visit] English only
+ * @property {string} [best_time_to_visit] English (prompts read it); best_time_to_visit_zh / _fr hold the translations
  * @property {boolean} [free_entry]        true only when a source says visiting is free; free places get no ticket phrases
  * @property {boolean} [always_open]       open all day, every day (a gate, a street): no opening-hours phrases
  *
  * @typedef {Object} MustSee
- * @property {{ en: string, zh_TW?: string }} name
- * @property {{ en: string, zh_TW?: string }} [why]   why it is worth seeing
+ * @property {{ en: string, zh_TW?: string, fr?: string }} name
+ * @property {{ en: string, zh_TW?: string, fr?: string }} [why]   why it is worth seeing
  *
  * @typedef {Object} PlaceMetadata
  * @property {string} [generated_by]     who wrote the entry
@@ -69,6 +70,7 @@
  * @property {string} id
  * @property {string} category   basics | food | transport | shopping | emergency | sightseeing
  * @property {string} en
+ * @property {string} [fr]       French meaning, shown in the French UI (views/common.js phraseMeaning)
  * @property {string} zh_TW
  * @property {string} pinyin
  * @property {string} zhuyin   one syllable per Han character, space-separated (source of truth for pronunciation)
@@ -85,6 +87,8 @@
  * @property {string} pinyin    the same syllable in pinyin, e.g. "liǎng"
  * @property {string} en_one    English for one, e.g. "One ticket, please"
  * @property {string} en_other  English for 2..10: {n} = number word ("two"), {N} = capitalized ("Two")
+ * @property {string} [fr_one]   French for one, e.g. "Un billet, s'il vous plaît" (with fr_other, when the phrase has fr)
+ * @property {string} [fr_other] French for 2..10: {n} = "deux", {N} = "Deux"
  *
  * @typedef {Object} Tip
  * @property {string} id
@@ -94,6 +98,8 @@
  * @property {string} title_zh
  * @property {string} body_en
  * @property {string} body_zh
+ * @property {string} [title_fr]
+ * @property {string} [body_fr]
  *
  * @typedef {Object} FoodPick    One shop the owner recommends (data/food/<city>.json picks[])
  * @property {string} id         kebab-case, unique within the city
@@ -110,6 +116,7 @@
  * @typedef {Object} FoodCity    data/food/<city>.json
  * @property {string} city_en    matches Place.location.city_en
  * @property {string} city_zh
+ * @property {string} [city_fr]  as the places' location.city_fr
  * @property {Bilingual} [local_label]  name of the local specialties group; default tr('food.local')
  * @property {FoodPick[]} picks
  * @property {FoodDish[]} [to_try]

@@ -36,6 +36,11 @@
         "en": {
           "type": "string",
           "description": "English name"
+        },
+        "fr": {
+          "type": "string",
+          "minLength": 1,
+          "description": "French name (optional; the French UI falls back to English)"
         }
       }
     },
@@ -57,11 +62,19 @@
         "city_en": {
           "type": "string"
         },
+        "city_fr": {
+          "type": "string",
+          "minLength": 1
+        },
         "district_zh": {
           "type": "string"
         },
         "district_en": {
           "type": "string"
+        },
+        "district_fr": {
+          "type": "string",
+          "minLength": 1
         },
         "address_zh": {
           "type": "string"
@@ -142,6 +155,10 @@
         },
         "en": {
           "type": "string"
+        },
+        "fr": {
+          "type": "string",
+          "minLength": 1
         }
       }
     },
@@ -159,6 +176,11 @@
         "en": {
           "type": "string",
           "description": "In-depth historical narrative contextualized for international readers"
+        },
+        "fr": {
+          "type": "string",
+          "minLength": 1,
+          "description": "French translation of the English narrative"
         }
       }
     },
@@ -183,6 +205,10 @@
           },
           "event_en": {
             "type": "string"
+          },
+          "event_fr": {
+            "type": "string",
+            "minLength": 1
           }
         }
       },
@@ -214,6 +240,18 @@
         },
         "intangible_culture_zh": {
           "type": "string"
+        },
+        "why_it_matters_fr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "architectural_highlights_fr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "intangible_culture_fr": {
+          "type": "string",
+          "minLength": 1
         }
       }
     },
@@ -254,7 +292,30 @@
           "type": "string"
         },
         "best_time_to_visit": {
-          "type": "string"
+          "type": "string",
+          "description": "English (prompts read it); translations in best_time_to_visit_zh / best_time_to_visit_fr"
+        },
+        "best_time_to_visit_zh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "best_time_to_visit_fr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "etiquette_tips_fr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "transportation_fr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "must_see_spots_fr": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         },
         "must_see": {
           "type": "array",
@@ -276,6 +337,10 @@
                   },
                   "zh_TW": {
                     "type": "string"
+                  },
+                  "fr": {
+                    "type": "string",
+                    "minLength": 1
                   }
                 }
               },
@@ -290,6 +355,10 @@
                   },
                   "zh_TW": {
                     "type": "string"
+                  },
+                  "fr": {
+                    "type": "string",
+                    "minLength": 1
                   }
                 }
               }
