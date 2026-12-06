@@ -1,0 +1,192 @@
+{
+  "id": "yilan-lanyang-museum",
+  "name": {
+    "zh_TW": "蘭陽博物館",
+    "en": "Lanyang Museum",
+    "fr": "Musée de Lanyang"
+  },
+  "location": {
+    "city_zh": "宜蘭縣",
+    "city_en": "Yilan County",
+    "city_fr": "Comté de Yilan",
+    "district_zh": "頭城鎮",
+    "district_en": "Toucheng Township",
+    "district_fr": "Canton de Toucheng",
+    "address_zh": "宜蘭縣頭城鎮青雲路三段750號",
+    "address_en": "No. 750, Sec. 3, Qingyun Rd., Toucheng Township, Yilan County",
+    "coordinates": {
+      "lat": 24.8686,
+      "lng": 121.8311
+    }
+  },
+  "category": "memorial_museum",
+  "eras": [
+    "Prehistoric & Indigenous",
+    "Qing Dynasty (1683–1895)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 2010,
+  "summary": {
+    "zh_TW": "宜蘭的縣立博物館，一座傾斜、外覆石材的建築，立在烏石港的潟湖旁；烏石港正是漢人移民登岸的舊港。展覽從山、平原一路走到海，也介紹最早住在這裡的噶瑪蘭族。",
+    "en": "Yilan's county museum, a tilted stone-clad building rising from the lagoon of Wushi Harbour, the old port where Han settlers landed. Its galleries follow the county from the mountains across the Lanyang Plain to the sea, including the Kavalan people who lived here first.",
+    "fr": "Le musée du comté de Yilan, un bâtiment incliné revêtu de pierre qui s’élève de la lagune du port de Wushi, l’ancien port où débarquèrent les colons han. Ses salles suivent le comté des montagnes à la mer en traversant la plaine de Lanyang, sans oublier les Kavalan, premiers habitants des lieux."
+  },
+  "historical_narrative": {
+    "zh_TW": "早在漢人入墾之前，蘭陽平原是噶瑪蘭族的家園，山區則住著泰雅族。1796年，吳沙率領移民從臺北一側翻山進入平原，建立頭圍，也就是今天的頭城；烏石港成為平原對大陸輸出米糧與貨物的港口。清廷在1812年設噶瑪蘭廳，這個名稱至今在宜蘭隨處可見。烏石港後來淤積，失去貿易功能。由建築師姚仁喜設計的蘭陽博物館，2010年在舊港邊開館。建築外型取自附近北關海岸的單面山：一側緩緩傾斜，另一側陡降。",
+    "en": "Long before Han settlement, the Lanyang Plain was home to the Kavalan (噶瑪蘭) people, with the Atayal in the mountains. In 1796 Wu Sha (吳沙) led settlers over the mountains from the Taipei side and founded Touwei, today's Toucheng, and Wushi Harbour became the plain's port for shipping rice and goods to the mainland. The Qing government set up the Kavalan Subprefecture in 1812, a name that still appears all over Yilan. The harbour later silted up and lost its trade. The county's museum, designed by architect Kris Yao (姚仁喜), opened beside the old harbour in 2010. Its shape follows the cuesta rocks (單面山) of the nearby Beiguan coast: one side slopes gently, the other drops steeply.",
+    "fr": "Bien avant la colonisation han, la plaine de Lanyang était le territoire des Kavalan (噶瑪蘭), les Atayal vivant dans les montagnes. En 1796, Wu Sha (吳沙) mena des colons à travers les montagnes depuis la région de Taipei et fonda Touwei, l’actuelle Toucheng ; le port de Wushi devint le port d’où la plaine expédiait riz et marchandises vers le continent. Le gouvernement Qing créa la sous-préfecture de Kavalan en 1812, un nom que l’on retrouve encore partout à Yilan. Le port s’envasa ensuite et perdit son commerce. Le musée du comté, conçu par l’architecte Kris Yao (姚仁喜), a ouvert à côté de l’ancien port en 2010. Sa forme reprend les cuestas (單面山) de la côte voisine de Beiguan : un côté en pente douce, l’autre abrupt."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Before 1796",
+      "era_category": "Prehistoric & Indigenous",
+      "event_zh": "噶瑪蘭族居住在蘭陽平原，泰雅族居住在周圍山區。",
+      "event_en": "The Kavalan live on the Lanyang Plain and the Atayal in the mountains around it.",
+      "event_fr": "Les Kavalan vivent dans la plaine de Lanyang, les Atayal dans les montagnes qui l’entourent."
+    },
+    {
+      "year_or_era": "1796",
+      "era_category": "Qing Dynasty",
+      "event_zh": "吳沙率眾入墾，建立頭圍（頭城），烏石港成為對外港口。",
+      "event_en": "Wu Sha leads settlers into the plain and founds Touwei (Toucheng); Wushi Harbour becomes its port.",
+      "event_fr": "Wu Sha mène des colons dans la plaine et fonde Touwei (Toucheng) ; le port de Wushi devient son débouché."
+    },
+    {
+      "year_or_era": "1812",
+      "era_category": "Qing Dynasty",
+      "event_zh": "清廷設噶瑪蘭廳。",
+      "event_en": "The Qing government sets up the Kavalan Subprefecture (噶瑪蘭廳).",
+      "event_fr": "Le gouvernement Qing crée la sous-préfecture de Kavalan (噶瑪蘭廳)."
+    },
+    {
+      "year_or_era": "Late 19th century",
+      "era_category": "Qing Dynasty",
+      "event_zh": "烏石港淤積，失去貿易功能。",
+      "event_en": "Wushi Harbour silts up and loses its trade.",
+      "event_fr": "Le port de Wushi s’envase et perd son commerce."
+    },
+    {
+      "year_or_era": "2010",
+      "era_category": "Modern Era",
+      "event_zh": "蘭陽博物館在烏石港舊址旁開館。",
+      "event_en": "The Lanyang Museum opens beside the old harbour.",
+      "event_fr": "Le musée de Lanyang ouvre à côté de l’ancien port."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "在宜蘭四處走之前，先來這裡最快搞懂宜蘭：一座館講完山、平原和海岸，也講清楚各地地名背後的噶瑪蘭族與移民歷史。",
+    "why_it_matters_en": "The quickest way to understand Yilan before travelling around it: one building covers the mountains, plain and coast, and the Kavalan and settler history behind the place names you will see.",
+    "architectural_highlights_zh": "姚仁喜（大元建築）以北關海岸的單面山為原型設計：一側屋頂緩斜，另一側牆面陡降。立面以石材和玻璃不規則拼成，建築立在舊港潟湖的濕地中。",
+    "architectural_highlights_en": "Designed by Kris Yao (Artech Architects) after the cuesta rocks of the Beiguan coast: the roof slopes gently on one side and the wall drops steeply on the other. The facade is clad in stone and glass in an irregular pattern, and the building stands in the wetland of the old harbour lagoon.",
+    "intangible_culture_zh": "噶瑪蘭族文化（包括香蕉絲織布），以及頭城在農曆七月舉行的搶孤。",
+    "intangible_culture_en": "Kavalan culture, including banana-fibre weaving, and the Qianggu (搶孤, 'grappling with ghosts') pole-climbing contest held in Toucheng in the seventh lunar month.",
+    "why_it_matters_fr": "Le moyen le plus rapide de comprendre Yilan avant de la parcourir : un seul bâtiment couvre les montagnes, la plaine et la côte, ainsi que l’histoire kavalan et coloniale derrière les noms de lieux que vous croiserez.",
+    "architectural_highlights_fr": "Conçu par Kris Yao (Artech Architects) d’après les cuestas de la côte de Beiguan : le toit descend en pente douce d’un côté, le mur tombe à pic de l’autre. La façade associe pierre et verre selon un motif irrégulier, et le bâtiment se dresse dans la zone humide de l’ancienne lagune portuaire.",
+    "intangible_culture_fr": "La culture kavalan, dont le tissage de fibre de bananier, et le Qianggu (搶孤, « la lutte avec les fantômes »), concours d’escalade de mâts organisé à Toucheng au septième mois lunaire."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Photo rules differ by gallery; follow the signs. Keep food and drink outside the galleries.",
+    "etiquette_tips_zh": "各展區的拍照規定不同，請依標示。展區內請勿飲食。",
+    "etiquette_tips_fr": "Les règles pour les photos varient selon les salles ; suivez les panneaux. Ne mangez ni ne buvez dans les salles.",
+    "must_see_spots_en": [
+      "The building seen from the lagoon",
+      "Mountain, plain and ocean galleries",
+      "Kavalan culture section",
+      "Wushi Harbour and the view of Turtle Island"
+    ],
+    "must_see_spots_zh": [
+      "從潟湖畔看建築",
+      "山、平原、海洋展區",
+      "噶瑪蘭文化展區",
+      "烏石港與龜山島景觀"
+    ],
+    "must_see_spots_fr": [
+      "Le bâtiment vu depuis la lagune",
+      "Les salles de la montagne, de la plaine et de l’océan",
+      "La section consacrée aux Kavalan",
+      "Le port de Wushi et la vue sur l’île de la Tortue"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "The building seen from the lagoon",
+          "zh_TW": "從潟湖畔看建築",
+          "fr": "Le bâtiment vu depuis la lagune"
+        },
+        "why": {
+          "en": "Walk around the pond before going in: from the side, the museum looks like the tilted cuesta rocks of the Beiguan coast it was modelled on.",
+          "zh_TW": "進館前先繞池塘走一圈：從側面看，博物館就像它所模仿的北關單面山。",
+          "fr": "Faites le tour du bassin avant d’entrer : de profil, le musée ressemble aux cuestas inclinées de la côte de Beiguan qui l’ont inspiré."
+        }
+      },
+      {
+        "name": {
+          "en": "Mountain, plain and ocean galleries",
+          "zh_TW": "山、平原、海洋展區",
+          "fr": "Les salles de la montagne, de la plaine et de l’océan"
+        },
+        "why": {
+          "en": "The exhibition follows Yilan from the mountains down to the plain and the sea, the way its rivers run. Start at the top.",
+          "zh_TW": "展覽順著宜蘭的河流走向，從山到平原再到海。從最上層開始看。",
+          "fr": "L’exposition suit Yilan des montagnes à la plaine puis à la mer, comme ses rivières. Commencez par le haut."
+        }
+      },
+      {
+        "name": {
+          "en": "Kavalan culture section",
+          "zh_TW": "噶瑪蘭文化展區",
+          "fr": "La section consacrée aux Kavalan"
+        },
+        "why": {
+          "en": "Shows the plain's first people and their banana-fibre weaving, and explains the names Kavalan and Lanyang you will keep seeing in Yilan.",
+          "zh_TW": "介紹平原最早的住民和香蕉絲織布，也說明在宜蘭到處看得到的「噶瑪蘭」「蘭陽」這些名稱。",
+          "fr": "Présente les premiers habitants de la plaine et leur tissage de fibre de bananier, et explique les noms Kavalan et Lanyang que vous verrez partout à Yilan."
+        }
+      },
+      {
+        "name": {
+          "en": "Wushi Harbour and the view of Turtle Island",
+          "zh_TW": "烏石港與龜山島景觀",
+          "fr": "Le port de Wushi et la vue sur l’île de la Tortue"
+        },
+        "why": {
+          "en": "The coast by the museum looks out to Turtle Island (龜山島); boats for the island and for whale watching leave from the harbour.",
+          "zh_TW": "博物館旁的海岸可以眺望龜山島；登島和賞鯨的船都從烏石港出發。",
+          "fr": "La côte près du musée fait face à l’île de la Tortue (龜山島) ; les bateaux pour l’île et pour l’observation des baleines partent du port."
+        }
+      }
+    ],
+    "recommended_duration_min": 120,
+    "transportation_en": "From Taipei, take a bus to Toucheng or a train to Toucheng Station, then walk about 20 minutes or take a short taxi ride to the museum by Wushi Harbour.",
+    "transportation_zh": "從臺北搭客運到頭城，或搭火車到頭城站，再步行約20分鐘或搭計程車到烏石港旁的博物館。",
+    "transportation_fr": "Depuis Taipei, prenez un car pour Toucheng ou un train jusqu’à la gare de Toucheng, puis marchez une vingtaine de minutes ou prenez un taxi jusqu’au musée, près du port de Wushi.",
+    "best_time_to_visit": "A clear day, to see Turtle Island from the harbour. Check the closing day before you go.",
+    "best_time_to_visit_zh": "選天氣晴朗的日子，才看得到龜山島。出發前先確認休館日。",
+    "best_time_to_visit_fr": "Un jour de beau temps, pour voir l’île de la Tortue depuis le port. Vérifiez le jour de fermeture avant d’y aller."
+  },
+  "tags": [
+    "kavalan",
+    "lanyang_plain",
+    "wushi_harbour",
+    "contemporary_architecture",
+    "turtle_island",
+    "wu_sha"
+  ],
+  "metadata": {
+    "source": "Lanyang Museum website and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://www.lym.gov.tw/",
+      "https://zh.wikipedia.org/wiki/%E8%98%AD%E9%99%BD%E5%8D%9A%E7%89%A9%E9%A4%A8",
+      "https://zh.wikipedia.org/wiki/%E7%83%8F%E7%9F%B3%E6%B8%AF"
+    ],
+    "to_verify": [
+      "Opening date (2010?) and the architect's firm name",
+      "Whether visitors start at the top floor",
+      "When Wushi Harbour silted up",
+      "Opening hours, closing day and ticket price (not in the draft; add with a source)",
+      "Walking time from Toucheng Station, and coordinates"
+    ]
+  }
+}

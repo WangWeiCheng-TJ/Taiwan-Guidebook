@@ -6,6 +6,12 @@ The one place that tracks status: what is built, what is next, what waits for th
 
 Built (on `main`; live at https://taiwan-guidebook.vercel.app and https://wangweicheng-tj.github.io/Taiwan-Guidebook/app/, both redeployed on every push to `main`, see Infra):
 
+- Attraction drafts for Keelung, Taoyuan, Kaohsiung, Yilan and Hualien in [drafts/](drafts/README.md), not published: they wait for the owner's review (see Needs the owner).
+- Knowledge topics and recommended apps: six topics in `data/topics/` (folk religion and temples, Wenchang / Kuixing, temple architecture, layered history in architecture, ordering street food, tea and drinks) and 10 apps in `data/apps.json`, in English, 繁中 and French. The topics are marked as Claude drafts whose sources are not yet checked.
+- Numbers and prices helper (`#/phrases/numbers`): type up to six digits, see the number in large Chinese with zhuyin, hear it, show it big; read as a plain number, NT$ (塊), people, items or digit by digit, with 兩 before 百/千/萬 and measure words.
+- Food picks: search (shop, dish, city, kind, in every language) and kind filter chips; a theme switch (auto, light, dark) in the top bar.
+- French: a third UI and content language across the data (`fr` fields, optional, the French UI falls back to English), the build and the views.
+- UI redesign: Taiwanese glass and ironwork look (tokens, cards, tab bar), with the contrast and tap-target rules of `tests/core/css.test.js` kept.
 - POC: offline PWA, places with distance sort, place detail, show-to-driver, navigation links, trip log with export/import, phrases, tips, Ask AI (near me / plan a day).
 - Itineraries (T1 to T3): `?trip=<https url>` links, paste an AI's plan back, the plan on My trip and Explore and in Ask AI prompts.
 - Two languages: i18n building blocks (T4a) and the English / 繁中 switch for UI and content.
@@ -29,10 +35,10 @@ Built (on `main`; live at https://taiwan-guidebook.vercel.app and https://wangwe
 
 Planned (design in [ARCHITECTURE.md](ARCHITECTURE.md)):
 
-- Knowledge topics content (Taiwanese folk religion, Wenchang / Kuixing, temple layout...): the Learn pages and the build loader for `data/topics/<id>.json` exist (the build validates them and bundles them when present); the topics themselves, and `data/apps.json` for Recommended apps, are still to be written.
+- More knowledge topics (the first six are under Status).
 - T4b: per-language data across schema, build, generator and app (not before it is planned; see SPEC.md, "Not in scope yet").
 - A `story` content type linking several places.
-- More UI and content languages.
+- More UI and content languages (French is done).
 
 ## Feature ideas waiting for the owner
 
@@ -48,7 +54,6 @@ From a research pass over how other travel apps work (ranked by value, fit and r
 - **Ate here / want to go for food picks**: a log link per pick and a want-to-go list. Needs: approval of the `LogEntry` change (food ref, name snapshot) and whether the list goes into the export.
 - **Opening hours with a checked date**: `hours`, closed days and a source per place, with a closed-day warning in the plan. Needs: hours, closing days and an official source for the 8 places with the check date, and a re-check cadence. (`always_open` for 兌悅門 exists.)
 - **Eating-route day plan**: a "Food day" preset whose stops link to picks. Needs: approval of the `TripItem` change (food ref); works best after meal slots exist.
-- **Numbers and prices helper**: type digits, get large Chinese, zhuyin and 🔊 for prices, counts, bus numbers and times. Needs: Taiwanese usage confirmed (塊 vs 元, 兩 before 百/千/萬, how a 1 is read in bus and room numbers) and the "please write it down" phrase with zhuyin.
 - **Save to an offline map app (KML/GPX)**: export places and the day plan for Organic Maps or OsmAnd. Needs: a try-out of Organic Maps on his phone (Taiwan offline walking and transit routing are unverified), the decision to recommend it in `data/apps.json`, and coordinates for any food pick that should appear.
 - **Before-you-fly checklist and "ready offline" check**: a checklist and a status line on Explore. Needs: iOS and Android install wording, every factual line verified (Google Maps offline areas, Translate packs, the iOS storage rule), `data/apps.json`, where it appears, and a test on real phones (hosted URLs under Status).
 - **Dish glossary with "contains" flags**: pork, beef, seafood, organ, blood and peanut flags per dish and an owner-picked glossary. Needs: 20 to 30 dishes with descriptions, each flag checked against a source (unknowns left empty), zhuyin if dishes get pronunciation blocks.
@@ -60,6 +65,8 @@ From a research pass over how other travel apps work (ranked by value, fit and r
 - **Review the two places marked "pending owner review"**: `duiyue-gate`, `tainan-coral-stone-house`. Once reviewed, the marker can be dropped from `metadata.generated_by`.
   - 兌悅門: the heritage question is resolved. The Ministry of Culture announced on 2023-01-11 that six gate and wall sites were merged into the national monument, renamed 臺灣府城城門及城垣殘蹟 (per a Tainan City Cultural Affairs Bureau report, added to the place's sources). The note in [notes/tainan.md](notes/tainan.md) already says so.
   - 硓𥑮石芳宅: still open are the build year (1926 or the 1930s), the house number (15 or 17) and the coordinates, which are approximated from 兌悅門. See [notes/tainan.md](notes/tainan.md).
+- **Review the five attraction drafts** in [drafts/](drafts/README.md) (基隆廟口・奠濟宮, 大溪老街, 駁二・哈瑪星, 蘭陽博物館, 松園別館): written by Claude from general knowledge, sources not yet opened; each lists its doubtful claims in `metadata.to_verify`. A reviewed draft moves to `data/attractions/`, which also lets that city get a `data/food/` file.
+- **Numbers helper usage**: confirm the Taiwanese usage it encodes (塊 vs 元, 兩 before 百/千/萬, how a 1 is read in bus and room numbers) and add a "please write it down" phrase with zhuyin.
 - **Most-used phrase list** (8 phrases, `"top": true` in `data/phrases.json`).
 - City items to decide: see [notes/tainan.md](notes/tainan.md), [notes/taipei.md](notes/taipei.md), [notes/changhua.md](notes/changhua.md).
 
@@ -85,7 +92,6 @@ From a research pass over how other travel apps work (ranked by value, fit and r
 
 - Test on real phones: install from a URL under Status on an iPhone and an Android phone and open it offline; the other "on a real phone" checks (zhuyin size, device voices) can go along.
 - The place page can show a photo, but no place has one yet: add `photo` `{ src, author, license, ... }` per place (licensing; the credit is mandatory).
-- Learn and Apps pages are built but empty: `data/topics/<id>.json` and `data/apps.json` are still to be written.
 
 ## Infra
 

@@ -1,0 +1,196 @@
+{
+  "id": "taoyuan-daxi-old-street",
+  "name": {
+    "zh_TW": "大溪老街",
+    "en": "Daxi Old Street",
+    "fr": "Vieille rue de Daxi"
+  },
+  "location": {
+    "city_zh": "桃園市",
+    "city_en": "Taoyuan City",
+    "city_fr": "Taoyuan",
+    "district_zh": "大溪區",
+    "district_en": "Daxi District",
+    "district_fr": "District de Daxi",
+    "address_zh": "桃園市大溪區和平路",
+    "address_en": "Heping Rd., Daxi Dist., Taoyuan City",
+    "coordinates": {
+      "lat": 24.8847,
+      "lng": 121.2869
+    }
+  },
+  "category": "historic_street_district",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "summary": {
+    "zh_TW": "大漢溪畔的河港老街，清代商人從這裡把樟腦和茶葉運往下游。日治時期街道改建，店屋換上華麗的巴洛克式立面；大溪至今仍以木藝、豆干和關聖帝君聖誕繞境聞名。",
+    "en": "A river-port street above the Dahan River, where Qing-era merchants shipped camphor and tea downstream. Its shophouses got their ornate baroque-style facades when the street was rebuilt under Japanese rule, and the town is still known for woodwork, dried tofu and the procession for Guan Gong's birthday.",
+    "fr": "Une rue de port fluvial au-dessus de la rivière Dahan, d’où les marchands de l’époque Qing expédiaient camphre et thé vers l’aval. Ses maisons-boutiques ont reçu leurs façades ornées de style baroque lors de la reconstruction de la rue sous la domination japonaise, et la ville reste connue pour son travail du bois, son tofu séché et la procession de l’anniversaire de Guan Gong."
+  },
+  "historical_narrative": {
+    "zh_TW": "大溪舊稱「大嵙崁」，一般認為源自當地原住民的地名。19世紀初，後來成為北臺灣首富的林本源家族曾在此落腳，之後才遷往板橋。船隻把山區的樟腦、茶葉等貨物沿大漢溪運到艋舺和大稻埕，大嵙崁因此成為大漢溪上游最重要的商業市鎮。日治時期，1920年改名為大溪，街道改建拓寬了和平路，店主把店面改建成巴洛克式的灰泥立面，並在山牆上寫上家號或店號。後來河道淤積、公路取代水運，河港貿易沒落，老街也因此大致保留下來。",
+    "en": "Daxi was long called Dakekan (大嵙崁), a name usually traced to the Indigenous people of the area. In the early 19th century the Lin Ben Yuan family (林本源), later the richest family in northern Taiwan, settled here for a time before moving to Banqiao. Boats carried camphor, tea and other goods from the hills down the Dahan River to Bangka (Wanhua) and Dadaocheng, and Dakekan became the main trading town of the upper river. Under Japanese rule the town was renamed Daxi in 1920, and street rebuilding widened Heping Road; owners rebuilt their shop fronts with baroque-style plaster facades carrying their family or shop names. As the river silted up and roads took over, the river trade ended, which left the old streets largely as they were.",
+    "fr": "Daxi s’est longtemps appelée Dakekan (大嵙崁), un nom que l’on fait généralement remonter aux peuples autochtones de la région. Au début du XIXe siècle, la famille Lin Ben Yuan (林本源), plus tard la plus riche du nord de Taïwan, s’y installa un temps avant de partir pour Banqiao. Des bateaux descendaient la rivière Dahan chargés de camphre, de thé et d’autres marchandises des collines jusqu’à Bangka (Wanhua) et Dadaocheng, et Dakekan devint la principale ville marchande du cours supérieur. Sous la domination japonaise, la ville fut rebaptisée Daxi en 1920, et la reconstruction des rues élargit la rue Heping ; les propriétaires refirent leurs devantures avec des façades de plâtre de style baroque portant le nom de leur famille ou de leur commerce. Avec l’envasement de la rivière et l’arrivée des routes, le commerce fluvial cessa, ce qui laissa les vieilles rues en grande partie intactes."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Early 19th century",
+      "era_category": "Qing Dynasty",
+      "event_zh": "林本源家族曾在大嵙崁落腳，大漢溪河運逐漸興盛。",
+      "event_en": "The Lin Ben Yuan family settles in Dakekan for a time; river trade on the Dahan River grows.",
+      "event_fr": "La famille Lin Ben Yuan s’installe un temps à Dakekan ; le commerce sur la rivière Dahan se développe."
+    },
+    {
+      "year_or_era": "Late 19th century",
+      "era_category": "Qing Dynasty",
+      "event_zh": "樟腦與茶葉貿易讓大嵙崁成為大漢溪上游的商業重鎮。",
+      "event_en": "Camphor and tea make Dakekan the main trading town of the upper Dahan River.",
+      "event_fr": "Le camphre et le thé font de Dakekan la principale ville marchande du cours supérieur de la Dahan."
+    },
+    {
+      "year_or_era": "1910s–1920s",
+      "era_category": "Japanese Colonial",
+      "event_zh": "街道改建拓寬和平路，店主改建巴洛克式立面。",
+      "event_en": "Street rebuilding widens Heping Road; shop owners put up baroque-style facades.",
+      "event_fr": "La reconstruction des rues élargit la rue Heping ; les commerçants érigent des façades de style baroque."
+    },
+    {
+      "year_or_era": "1920",
+      "era_category": "Japanese Colonial",
+      "event_zh": "地方制度改正，大嵙崁改名為大溪。",
+      "event_en": "Dakekan is renamed Daxi (大溪) in the local government reform.",
+      "event_fr": "Lors de la réforme de l’administration locale, Dakekan est rebaptisée Daxi (大溪)."
+    },
+    {
+      "year_or_era": "Post-WWII",
+      "era_category": "Modern Era",
+      "event_zh": "河道淤積、公路取代水運，河港貿易結束；老街後來整修，成為觀光街區。",
+      "event_en": "The river silts up and roads replace boats; the river trade ends and the old street is later restored for visitors.",
+      "event_fr": "La rivière s’envase et la route remplace les bateaux ; le commerce fluvial prend fin, et la vieille rue est plus tard restaurée pour les visiteurs."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "臺灣保存最完整的日治時期巴洛克式店屋立面街景之一，小鎮至今仍靠河港時代留下的手藝和小吃維生。",
+    "why_it_matters_en": "One of the best-kept rows of Japanese-era baroque-style shop facades in Taiwan, in a town that still lives from the crafts and food of its river-port days.",
+    "architectural_highlights_zh": "兩層樓的磚造店屋，一樓是亭仔腳騎樓，上方是灰泥立面：柱式、卷草、花卉、動物紋飾，山牆上寫著家號或店號。屋身窄長，從街面一路往河的方向延伸。",
+    "architectural_highlights_en": "Two-storey brick shophouses with arcades (tîng-á-kha, 亭仔腳) at street level and plaster facades above: columns, scrolls, flowers, animals and the family or shop name in the gable. The houses are long and narrow, running back from the street toward the river.",
+    "intangible_culture_zh": "農曆六月廿四的關聖帝君聖誕繞境，由普濟堂和數十個在地社頭共同參與；以及從廟宇雕刻到家具的大溪木藝傳統。",
+    "intangible_culture_en": "The procession for Guan Gong's birthday on the 24th day of the sixth lunar month, run by Puji Hall (普濟堂) and dozens of local troupes, and Daxi's woodworking tradition, from temple carving to furniture.",
+    "why_it_matters_fr": "L’une des rangées de façades commerçantes de style baroque d’époque japonaise les mieux conservées de Taïwan, dans une ville qui vit encore des métiers et des spécialités de son passé de port fluvial.",
+    "architectural_highlights_fr": "Des maisons-boutiques en brique à deux niveaux, avec des arcades (tîng-á-kha, 亭仔腳) au rez-de-chaussée et des façades de plâtre au-dessus : colonnes, volutes, fleurs, animaux et nom de la famille ou du commerce dans le pignon. Les maisons sont longues et étroites et s’étirent de la rue vers la rivière.",
+    "intangible_culture_fr": "La procession de l’anniversaire de Guan Gong, le 24e jour du sixième mois lunaire, menée par le temple Puji (普濟堂) et des dizaines de troupes locales, et la tradition du travail du bois de Daxi, de la sculpture de temple au mobilier."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Many shophouses are still homes or family businesses: don't walk past the shop front uninvited, and ask before photographing people at work.",
+    "etiquette_tips_zh": "許多店屋仍是住家或家族店面：未經邀請不要走進店面後方，拍攝工作中的人之前請先詢問。",
+    "etiquette_tips_fr": "Beaucoup de maisons-boutiques sont encore des logements ou des commerces familiaux : n’allez pas au-delà de la devanture sans y être invité, et demandez avant de photographier quelqu’un au travail.",
+    "must_see_spots_en": [
+      "Baroque-style facades on Heping Road",
+      "Daxi Wood Art Ecomuseum",
+      "Daxi dried tofu",
+      "Daxi Bridge over the Dahan River"
+    ],
+    "must_see_spots_zh": [
+      "和平路巴洛克式立面",
+      "大溪木藝生態博物館",
+      "大溪豆干",
+      "大溪橋與大漢溪"
+    ],
+    "must_see_spots_fr": [
+      "Les façades de style baroque de la rue Heping",
+      "Écomusée de l’art du bois de Daxi",
+      "Le tofu séché de Daxi",
+      "Le pont de Daxi sur la rivière Dahan"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Baroque-style facades on Heping Road",
+          "zh_TW": "和平路巴洛克式立面",
+          "fr": "Les façades de style baroque de la rue Heping"
+        },
+        "why": {
+          "en": "Look up above the arcades: each gable carries the shop or family name and the motifs its owner chose when the street was rebuilt under Japanese rule.",
+          "zh_TW": "抬頭看騎樓上方：每面山牆都有店號或家號，以及日治時期改建時屋主自己挑的紋飾。",
+          "fr": "Levez les yeux au-dessus des arcades : chaque pignon porte le nom du commerce ou de la famille, et les motifs choisis par le propriétaire lors de la reconstruction sous la domination japonaise."
+        }
+      },
+      {
+        "name": {
+          "en": "Daxi Wood Art Ecomuseum",
+          "zh_TW": "大溪木藝生態博物館",
+          "fr": "Écomusée de l’art du bois de Daxi"
+        },
+        "why": {
+          "en": "Restored old buildings around the street that tell how Daxi's woodworkers grew up with the temples and wealthy households of the river-port town.",
+          "zh_TW": "分布在老街周邊的修復老建築，介紹大溪木藝如何隨著河港時代的廟宇與富商人家發展起來。",
+          "fr": "Des bâtiments anciens restaurés autour de la rue, qui racontent comment les artisans du bois de Daxi ont prospéré avec les temples et les riches familles du port fluvial."
+        }
+      },
+      {
+        "name": {
+          "en": "Daxi dried tofu",
+          "zh_TW": "大溪豆干",
+          "fr": "Le tofu séché de Daxi"
+        },
+        "why": {
+          "en": "Daxi's best-known food: firm tofu braised in soy sauce, sold along the street in blocks or as snacks.",
+          "zh_TW": "大溪最有名的食物：以醬油滷製的硬豆干，老街上整塊賣或做成零嘴。",
+          "fr": "La spécialité la plus connue de Daxi : du tofu ferme mijoté dans la sauce soja, vendu dans la rue en blocs ou en en-cas."
+        }
+      },
+      {
+        "name": {
+          "en": "Daxi Bridge over the Dahan River",
+          "zh_TW": "大溪橋與大漢溪",
+          "fr": "Le pont de Daxi sur la rivière Dahan"
+        },
+        "why": {
+          "en": "The bridge below the old town shows the river terrace Daxi stands on, and the river whose boats made the town rich.",
+          "zh_TW": "從老街下方的大溪橋，可以看到大溪所在的河階地形，以及當年讓小鎮致富的大漢溪。",
+          "fr": "Le pont en contrebas de la vieille ville montre la terrasse fluviale sur laquelle Daxi est bâtie, et la rivière dont les bateaux ont fait la richesse de la ville."
+        }
+      }
+    ],
+    "recommended_duration_min": 120,
+    "transportation_en": "There is no railway to Daxi: take a bus from Taoyuan Railway Station or Zhongli to the Daxi bus terminal, then walk about 5 minutes to Heping Road.",
+    "transportation_zh": "大溪沒有鐵路：從桃園火車站或中壢搭公車到大溪站，再步行約5分鐘到和平路。",
+    "transportation_fr": "Il n’y a pas de train pour Daxi : prenez un bus depuis la gare de Taoyuan ou depuis Zhongli jusqu’au terminus de Daxi, puis marchez environ 5 minutes jusqu’à la rue Heping.",
+    "best_time_to_visit": "Weekday mornings are quiet; weekends are crowded. The Guan Gong procession around the 24th day of the sixth lunar month (July or August) fills the town.",
+    "best_time_to_visit_zh": "平日上午較清靜，週末人多。農曆六月廿四前後（約國曆7、8月）的關公繞境期間，全鎮熱鬧滾滾。",
+    "best_time_to_visit_fr": "Les matins de semaine sont calmes ; le week-end, il y a foule. La procession de Guan Gong, autour du 24e jour du sixième mois lunaire (juillet ou août), remplit toute la ville.",
+    "free_entry": true,
+    "always_open": true
+  },
+  "tags": [
+    "river_port",
+    "baroque_facades",
+    "camphor_trade",
+    "lin_ben_yuan",
+    "woodcraft",
+    "guan_gong"
+  ],
+  "metadata": {
+    "source": "Taoyuan City Government tourism and Daxi Wood Art Ecomuseum pages, and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%BA%AA%E8%80%81%E8%A1%97",
+      "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%BA%AA%E5%8D%80",
+      "https://wood.tycg.gov.tw/",
+      "https://travel.tycg.gov.tw/"
+    ],
+    "to_verify": [
+      "Origin of the name Dakekan (which Indigenous people)",
+      "When the Lin Ben Yuan family lived in Daxi (often given as the 1810s to 1840s)",
+      "Years of the Japanese-era street rebuilding on Heping Road",
+      "Bus routes and the terminal name (大溪站 or 大溪總站)",
+      "Daxi Bridge: pedestrian-only? Its build and rebuild years, if added",
+      "Coordinates (a point on Heping Rd.)"
+    ]
+  }
+}
