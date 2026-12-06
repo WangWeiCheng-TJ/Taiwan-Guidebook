@@ -110,7 +110,7 @@ export function overlayChange(open, kept) {
 
 /** Attributes that pick out the same control again after #view is re-rendered. */
 const FOCUS_ATTRS = ['data-action', 'data-change', 'data-input', 'data-id', 'data-date', 'data-city', 'data-mode',
-  'data-group', 'data-n', 'data-say', 'name', 'href'];
+  'data-group', 'data-n', 'data-say', 'data-view', 'data-kind', 'data-unit', 'name', 'href'];
 
 /** @param {string} v  a value for a double-quoted CSS string */
 const cssString = v => v.replace(/["\\]/g, '\\$&').replace(/[\n\r\f]/g, c => `\\${c.charCodeAt(0).toString(16)} `);

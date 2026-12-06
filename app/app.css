@@ -47,6 +47,45 @@
   }
 }
 
+/* The top bar's theme switch (theme.js) forces a scheme either way: [data-theme] outranks :root, in or out of the
+   @media block. The values copy the two schemes above (tests/core/css.test.js keeps them equal) */
+:root[data-theme="light"] {
+  --bg: #f6f2e9;
+  --surface: #fffdf9;
+  --text: #1d1b18;
+  --muted: #6b665e;
+  --line: #dfd7c8;
+  --accent: #0f5f5a;
+  --accent-ink: #ffffff;
+  --accent-soft: #e2efec;
+  --glass-alpha: .035;
+  --shadow: 0 1px 2px rgba(29, 27, 24, .05), 0 4px 14px rgba(29, 27, 24, .04);
+  --shadow-lift: 0 2px 4px rgba(29, 27, 24, .06), 0 8px 22px rgba(29, 27, 24, .07);
+  --warm: #c9752a;
+  --warm-text: #964f10;
+  --line-strong: #857f74;
+  --danger: #b3261e;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #131716;
+  --surface: #1b211f;
+  --text: #ece9e3;
+  --muted: #a19c93;
+  --line: #2d3633;
+  --accent: #5cc0b5;
+  --accent-ink: #0b1514;
+  --accent-soft: #1d322f;
+  --glass-alpha: .04;
+  --shadow: inset 0 1px 0 rgba(255, 255, 255, .04);
+  --shadow-lift: inset 0 1px 0 rgba(255, 255, 255, .06);
+  --warm: #e9a35e;
+  --warm-text: #e9a35e;
+  --line-strong: #78827d;
+  --danger: #f2877f;
+  color-scheme: dark;
+}
+
 * { box-sizing: border-box; }
 
 /* Author display rules (e.g. .bigcard { display: flex }) would otherwise override the hidden attribute */
@@ -258,7 +297,7 @@ textarea { resize: vertical; min-height: 72px; }
 .starline { color: var(--warm-text); letter-spacing: 1px; }
 
 .seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 0 0 14px; }
-.seg button { appearance: none; border: 0; background: var(--surface); color: var(--text); font: inherit; padding: 10px; cursor: pointer; }
+.seg button { appearance: none; border: 0; background: var(--surface); color: var(--text); font: inherit; padding: 10px; cursor: pointer; min-height: 44px; }
 .seg button.on { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
 
 /* Ask AI, "About a photo": the presets are radio buttons, one row each */
@@ -437,7 +476,13 @@ details.must p { margin: 8px 0 0; color: var(--text); }
   /* --bg is the page colour too, and a black shadow is invisible on it: outline the panel, dim the page more */
   .sheet-backdrop { background: rgba(0, 0, 0, .6); }
   .sheet-panel { box-shadow: 0 0 0 1px var(--line-strong), 0 -6px 24px rgba(0, 0, 0, .5); }
+  /* the theme switch forced light: the light sheet again */
+  :root[data-theme="light"] .sheet-backdrop { background: rgba(0, 0, 0, .35); }
+  :root[data-theme="light"] .sheet-panel { box-shadow: 0 -6px 24px rgba(0, 0, 0, .18); }
 }
+/* the theme switch forced dark on a light device: the dark sheet */
+:root[data-theme="dark"] .sheet-backdrop { background: rgba(0, 0, 0, .6); }
+:root[data-theme="dark"] .sheet-panel { box-shadow: 0 0 0 1px var(--line-strong), 0 -6px 24px rgba(0, 0, 0, .5); }
 @keyframes sheet-up { from { transform: translateY(24px); opacity: .6; } to { transform: none; opacity: 1; } }
 .sheet-head { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px 8px; }
 .sheet-title { font-weight: 700; font-size: 17px; }
@@ -466,7 +511,12 @@ button.linklike.small { font-size: 14px; }
   box-shadow: 0 4px 16px rgba(0, 0, 0, .2);
 }
 
-/* Food picks */
+/* Food picks: Explore's food browser (search field, kind chips) over the per-city blocks or the matches */
+.food-browse { margin-top: 22px; }
+.food-browse h2 { margin: 0 0 8px; }
+.food-browse input[type="search"] { margin: 0 0 10px; min-height: 44px; }
+.food-hits { padding-top: 4px; }
+.food-hits .count { margin-left: 4px; }
 details.food { margin-top: 18px; }
 details.food summary { font-size: 17px; }
 /* The number of picks, as a jade pill */

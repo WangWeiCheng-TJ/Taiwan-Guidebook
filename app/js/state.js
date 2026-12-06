@@ -8,6 +8,7 @@ import { PARTY_KEY, clampParty, partyChosen } from './party.js';
 import { STAY_KEY, readStays, emptyStay } from './stay.js';
 import { BACKUP_KEY, readMark } from './backup.js';
 import { ASK_LATER_KEY, readLater } from './asklater.js';
+import { THEME_KEY, readTheme } from './theme.js';
 
 /** @typedef {import('./types.js').Guidebook} Guidebook */
 /** @typedef {import('./types.js').Pos} Pos */
@@ -40,6 +41,12 @@ import { ASK_LATER_KEY, readLater } from './asklater.js';
  * @property {boolean} laterDot     the Ask AI tab shows a dot: the browser came back online, or the app opened
  *                                  online, with items copied offline; cleared when the Ask AI tab is shown (not persisted)
  * @property {string} exploreCity    "all" or a city_en
+ * @property {'all'|'places'|'food'} exploreView  Explore's Places / Food switch (not persisted)
+ * @property {string} foodQuery      Explore: what is typed in the food search (not persisted)
+ * @property {string} foodKind       Explore: the food kind chip, "all", "local" or a FOOD_KINDS entry (not persisted)
+ * @property {{ value: string, unit: import('./numbers.js').NumberUnit }} numbers  the Numbers & prices helper's
+ *                                   field and unit (not persisted)
+ * @property {import('./theme.js').Theme} theme  colour theme, persisted under THEME_KEY
  * @property {LogDraft} draft        the log form, survives tab switches; draft.date "" follows today's date
  * @property {{ mode: 'near'|'plan'|'photo', radius: number, area: string, customArea: string,
  *              day: 'today'|'tomorrow', question: string|null, includeLog: boolean, wantPlan: boolean,
@@ -70,6 +77,11 @@ export const state = {
   laterAll: false,
   laterDot: false,
   exploreCity: 'all',
+  exploreView: 'all',
+  foodQuery: '',
+  foodKind: 'all',
+  numbers: { value: '', unit: 'plain' },
+  theme: readTheme(readJSON(THEME_KEY, null)),
   draft: emptyDraft(''), // not today(): an app left open past midnight would log under yesterday
   ask: { mode: 'near', radius: 3, area: '', customArea: '', day: 'tomorrow', question: null, includeLog: true, wantPlan: false,
     photo: 'menu', photoNote: '' },

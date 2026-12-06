@@ -74,7 +74,7 @@ export class FakeElement {
 class FakeDocument {
   constructor() {
     this.body = new FakeElement(this, { tag: 'body' });
-    this.documentElement = { lang: 'en' };
+    this.documentElement = Object.assign(new FakeElement(this, { tag: 'html' }), { lang: 'en' });
     this.activeElement = this.body;
     this.listeners = {};
     /** @type {Record<string, FakeElement>} */
@@ -116,6 +116,7 @@ export function installDom({ hash = '#/explore', language = 'en-GB', guidebook =
   el('brand', { tag: 'a' });
   el('net-status', { tag: 'span' }).hidden = true;
   el('lang-toggle', { tag: 'button' });
+  el('theme-toggle', { tag: 'button' });
   const view = el('view', { tag: 'main' });
   const sheet = el('sheet');
   sheet.hidden = true;

@@ -5,7 +5,8 @@ import { tr, localized } from '../lang.js';
 import { alignZhuyin, spokenTones } from '../zhuyin.js';
 import { PHRASE_GROUPS, phrasesIn } from '../phrases.js';
 import { PARTY_MIN, PARTY_MAX, withParty } from '../party.js';
-import { phraseMeaning } from './common.js';
+import { phraseMeaning, langTag } from './common.js';
+import { NUMBER_UNITS, readNumber } from '../numbers.js';
 
 const TONE_MARK = { 1: '', 2: 'ˊ', 3: 'ˇ', 4: 'ˋ', 5: '˙' };
 
@@ -29,16 +30,20 @@ function groupBy(items, key) {
 /**
  * Pronunciation block: each character over its Zhuyin, each symbol over its romanization, tone as a number.
  * Falls back to the raw Zhuyin string if it can't be aligned.
- * @param {import('../types.js').Phrase & { zhuyin: string }} ph
+ * @param {{ zh_TW: string, zhuyin: string }} ph
+ * @param {(number|null)[]|null} [tones]  the spoken tones, one per character, when the caller knows better than
+ *   spokenTones() (numbers read digit by digit keep 一 in its first tone)
  * @returns {string}
  */
-export function zhuyinBlock(ph) {
+export function zhuyinBlock(ph, tones = null) {
   let aligned = null;
   try { aligned = alignZhuyin(ph.zh_TW, ph.zhuyin); } catch { aligned = null; }
   if (!aligned) return `<div class="zhbig">${esc(ph.zh_TW)}</div><div class="py">${esc(ph.zhuyin)}</div>`;
   // Zhuyin shows dictionary tones; the number under it is the tone actually spoken (after sandhi).
-  let spoken;
-  try { spoken = spokenTones(aligned); } catch { spoken = aligned.map(a => a.syllable?.tone ?? null); }
+  let spoken = tones && tones.length === aligned.length ? tones : null;
+  if (!spoken) {
+    try { spoken = spokenTones(aligned); } catch { spoken = aligned.map(a => a.syllable?.tone ?? null); }
+  }
   return `<div class="zy" lang="zh-TW">${aligned.map(({ char, syllable }, i) => syllable ? `
     <div class="zc say" data-action="say" data-say="${esc(sayText(aligned, spoken, i))}" role="button" tabindex="0">
       <div class="han">${esc(char)}</div>
@@ -75,6 +80,7 @@ function sayText(aligned, spoken, i) {
  */
 export function renderPhrases(s, group) {
   const L = s.lang;
+  if (group === NUMBERS_ROUTE) return renderNumbers(s);
   const known = PHRASE_GROUPS.find(g => g.id === group);
   if (!known) {
     return `
@@ -86,6 +92,11 @@ export function renderPhrases(s, group) {
           <span class="tile-label">${tr(L, `cat.${g.id}`)}</span>
           <span class="tile-count">${phrasesIn(s.data.phrases, g.id).length}</span>
         </a>`).join('')}
+        <a class="tile featured" href="#/phrases/${NUMBERS_ROUTE}">
+          <span class="tile-icon">🔢</span>
+          <span class="tile-label">${tr(L, 'numbers.title')}</span>
+          <span class="tile-count" lang="zh-TW">350 → 三百五十</span>
+        </a>
       </div>`;
   }
   const list = phrasesIn(s.data.phrases, known.id);
@@ -113,6 +124,85 @@ export function partyControl(L, n) {
     <b class="party-n">${esc(n)}</b>
     <button class="btn small" data-action="party-inc" aria-label="${esc(tr(L, 'party.inc'))}" ${n >= PARTY_MAX ? 'disabled' : ''}>+</button>
   </div>`;
+}
+
+/** #/phrases/numbers: the Numbers & prices helper, linked from a tile under the phrase categories. */
+export const NUMBERS_ROUTE = 'numbers';
+
+/**
+ * Numbers & prices (#/phrases/numbers): a field for a number (data-input="number"), unit chips
+ * (data-action="number-unit" data-unit, one of NUMBER_UNITS, aria-pressed on the chosen one) and #number-out
+ * (numberResult). main.js redraws only #number-out while the traveler types, so the field keeps focus.
+ * @param {import('../state.js').AppState} s
+ * @returns {string}
+ */
+export function renderNumbers(s) {
+  const L = s.lang;
+  const { value, unit } = s.numbers;
+  return `
+    <div class="back"><a href="#/phrases" class="small">${tr(L, 'allCategories')}</a></div>
+    <h1>🔢 ${tr(L, 'numbers.title')}</h1>
+    <p class="muted small">${tr(L, 'numbers.intro')}</p>
+    <label>${tr(L, 'numbers.input')}
+      <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="off" data-input="number"
+        value="${esc(value)}" placeholder="${esc(tr(L, 'numbers.ph'))}">
+    </label>
+    <p class="muted small">${tr(L, 'numbers.unit')}</p>
+    <div class="chips" role="group" aria-label="${esc(tr(L, 'numbers.unit'))}">${NUMBER_UNITS.map(u =>
+      `<button class="chip ${u === unit ? 'on' : ''}" data-action="number-unit" data-unit="${u}" aria-pressed="${u === unit}">${tr(L, `unit.${u}`)}</button>`).join('')}</div>
+    <div id="number-out">${numberResult(s)}</div>
+    <p class="muted small">${tr(L, 'numbers.note')}<br>${tr(L, 'toneLegend')}</p>`;
+}
+
+/**
+ * The reading of the number typed: what it means, ▶ Play (data-action="say", only when speechSynthesis exists) and
+ * Show (data-action="number-big"), then the Chinese with Zhuyin. A line instead when the field is empty or not a
+ * number. Also #number-out's content when main.js redraws it.
+ * @param {import('../state.js').AppState} s
+ * @returns {string}
+ */
+export function numberResult(s) {
+  const L = s.lang;
+  const { value, unit } = s.numbers;
+  if (!value.trim()) return `<p class="muted">${tr(L, 'numbers.empty')}</p>`;
+  const r = readNumber(value, unit);
+  if (!r) return `<p class="muted" role="alert">${tr(L, 'numbers.invalid')}</p>`;
+  const canSpeak = typeof speechSynthesis !== 'undefined';
+  return `<div class="card phrase">
+    <div class="row spread">
+      <span class="meta">${esc(numberMeaning(r, unit, L))}</span>
+      <span class="row">
+        ${canSpeak ? `<button class="btn small" data-action="say" data-say="${esc(r.zh)}">${tr(L, 'play')}</button>` : ''}
+        <button class="btn small" data-action="number-big">${tr(L, 'show')}</button>
+      </span>
+    </div>
+    ${zhuyinBlock({ zh_TW: r.zh, zhuyin: r.zhuyin }, r.spoken)}
+    ${r.written ? `<p class="small muted">${tr(L, 'numbers.written', { w: `<span lang="zh-TW">${esc(r.written)}</span>` })}</p>` : ''}
+  </div>`;
+}
+
+/**
+ * What the number stands for, in the UI language: "NT$350", "3 people", "No. 307, digit by digit".
+ * @param {import('../numbers.js').NumberReading} r
+ * @param {import('../numbers.js').NumberUnit} unit
+ * @param {import('../lang.js').Lang} L
+ * @returns {string}
+ */
+export function numberMeaning(r, unit, L) {
+  return tr(L, `numbers.mean.${unit}`, { n: r.digits });
+}
+
+/**
+ * The big card for a number: the Chinese, the digits (as written on a tag for a price), and what it means.
+ * @param {import('../numbers.js').NumberReading} r
+ * @param {import('../numbers.js').NumberUnit} unit
+ * @param {import('../lang.js').Lang} L
+ * @returns {string}
+ */
+export function numberCard(r, unit, L) {
+  return `<div class="big" lang="zh-TW">${esc(r.zh)}</div>
+    <div class="mid" lang="zh-TW">${esc(r.written || r.digits)}</div>
+    <div class="hint" lang="${langTag(L)}">${esc(numberMeaning(r, unit, L))}</div>`;
 }
 
 /**

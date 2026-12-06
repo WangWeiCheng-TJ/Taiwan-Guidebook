@@ -17,7 +17,9 @@ import { renderExplore } from './views/explore.js';
 import { renderPlace, driverCard, driverSay } from './views/place.js';
 import { renderLog } from './views/log.js';
 import { renderAsk, currentPrompt, photoContext, renderLater, laterInfo } from './views/ask.js';
-import { renderPhrases, renderTips, phraseCard, phraseCardFull, phraseSay } from './views/reference.js';
+import { renderPhrases, renderTips, phraseCard, phraseCardFull, phraseSay, numberResult, numberCard } from './views/reference.js';
+import { readNumber } from './numbers.js';
+import { THEME_KEY, nextTheme, themeAttr } from './theme.js';
 import { renderApps } from './views/apps.js';
 import { renderLearn, timelinePrompt } from './views/learn.js';
 import { PHRASE_GROUPS, phrasesIn } from './phrases.js';
@@ -27,7 +29,8 @@ import { STAY_KEY, emptyStay, normalizeStay, validateStay, putStay, removeStay, 
 import { stayCard } from './views/stay.js';
 import { cityName, placeName } from './views/common.js';
 import { ASK_LATER_KEY, laterItem, addLater, removeLater, markCopied, waitingCount, laterLabel } from './asklater.js';
-import { foodSheet, findPick, dishSheet, foodDriverCard, foodDriverSay, menuShop, menuPromptSheet } from './views/food.js';
+import { foodSheet, findPick, dishSheet, foodDriverCard, foodDriverSay, menuShop, menuPromptSheet, renderFoodResults,
+  foodResultCount } from './views/food.js';
 import { foodFor } from './data.js';
 import { parseRoute, activeTab, entryKey, withKey, scrollFor, entryOverlays, withOverlays, overlayChange, focusSelector } from './nav.js';
 
@@ -467,6 +470,35 @@ function laterOnline() {
   toast(tr(state.lang, n === 1 ? 'later.online1' : 'later.onlineN', { n }), 6000);
 }
 
+/**
+ * Explore's food search: draw #food-results again on its own, not the whole page, so the search field keeps focus
+ * and an IME its composition; the status line tells screen readers how many match.
+ */
+function refreshFood() {
+  const el = document.getElementById('food-results');
+  if (!el) return;
+  el.innerHTML = renderFoodResults(state);
+  announceFood();
+}
+
+let foodTimer;
+/** Say how many food picks match, a moment after the last keystroke (not once per letter). */
+function announceFood() {
+  clearTimeout(foodTimer);
+  foodTimer = setTimeout(() => {
+    const status = document.getElementById('food-status');
+    if (!status) return;
+    const n = foodResultCount(state);
+    status.textContent = n === null ? '' : n === 0 ? tr(state.lang, 'foodBrowse.none') : tr(state.lang, n === 1 ? 'foodBrowse.results1' : 'foodBrowse.resultsN', { n });
+  }, 600);
+}
+
+/** Numbers & prices: draw #number-out again on its own, so the number field keeps focus. */
+function refreshNumber() {
+  const el = document.getElementById('number-out');
+  if (el) el.innerHTML = numberResult(state);
+}
+
 function refreshPreview() {
   const el = document.getElementById('prompt-preview');
   if (el) el.textContent = currentPrompt(state);
@@ -612,6 +644,13 @@ const actions = {
     if (f) big(foodDriverCard(f.city, f.pick), foodDriverSay(f.city, f.pick));
   },
   city: el => { state.exploreCity = el.dataset.city; render(); },
+  'explore-view': el => { state.exploreView = el.dataset.view; render(); },
+  'food-kind': el => { state.foodKind = el.dataset.kind; render(); announceFood(); },
+  'number-unit': el => { state.numbers.unit = el.dataset.unit; render(); },
+  'number-big': () => {
+    const r = readNumber(state.numbers.value, state.numbers.unit);
+    if (r) big(numberCard(r, state.numbers.unit, state.lang), r.zh);
+  },
   driver: el => {
     const p = placeById(places(), el.dataset.id);
     if (p) big(driverCard(p), driverSay(p));
@@ -789,9 +828,31 @@ document.getElementById('lang-toggle').addEventListener('click', () => {
   render();
 });
 
+// Theme switch in the top bar: auto → light → dark → auto, persisted under THEME_KEY.
+document.getElementById('theme-toggle').addEventListener('click', () => {
+  state.theme = nextTheme(state.theme);
+  if (!writeJSON(THEME_KEY, state.theme)) toast(tr(state.lang, 'storageFail'));
+  renderChrome();
+  announce(tr(state.lang, 'theme.now', { mode: tr(state.lang, `theme.${state.theme}`) }));
+});
+
+/** <html data-theme> and the theme switch's glyph, label and tooltip for state.theme. */
+function renderTheme() {
+  const L = state.lang;
+  const attr = themeAttr(state.theme);
+  if (attr) document.documentElement.setAttribute('data-theme', attr);
+  else document.documentElement.removeAttribute('data-theme');
+  const btn = document.getElementById('theme-toggle');
+  btn.textContent = { auto: '◐', light: '☀', dark: '☾' }[state.theme];
+  const label = tr(L, 'theme.label', { mode: tr(L, `theme.${state.theme}`), next: tr(L, `theme.${nextTheme(state.theme)}`) });
+  btn.setAttribute('aria-label', label);
+  btn.title = label;
+}
+
 /** Top bar, tab bar (its labels and landmark name), the page title and <html lang> in the current language (they live outside #view). */
 function renderChrome() {
   const L = state.lang;
+  renderTheme();
   document.documentElement.lang = L === 'zh_TW' ? 'zh-Hant-TW' : L;
   document.title = tr(L, 'brand');
   document.querySelector('.tabbar')?.setAttribute('aria-label', tr(L, 'navLabel'));
@@ -848,6 +909,8 @@ view.addEventListener('input', e => {
   if (el.dataset.input === 'custom-area') { state.ask.customArea = el.value; refreshQuestion(); }
   if (el.dataset.input === 'photo-note') { state.ask.photoNote = el.value; refreshPreview(); }
   if (el.dataset.input === 'ai-answer') state.pasteText = el.value; // kept across re-renders until a plan loads
+  if (el.dataset.input === 'food-search') { state.foodQuery = el.value; refreshFood(); }
+  if (el.dataset.input === 'number') { state.numbers.value = el.value; refreshNumber(); }
   if (el.form?.dataset.form === 'log' && el.name) setDraftField(el);
   if (el.form?.dataset.form === 'stay' && el.name) state.stayDraft[el.name] = el.value;
 });

@@ -15,8 +15,7 @@ export const FOOD_KINDS = ['taiwanese', 'hotpot', 'beef_noodles', 'ramen', 'japa
  */
 export function renderFoodSection(s) {
   const L = s.lang;
-  const cities = (s.data.food || []).filter(c => s.exploreCity === 'all' || c.city_en === s.exploreCity);
-  return cities.map(c => {
+  return foodCities(s).map(c => {
     const name = localized(c, 'city', L);
     // Local specialties first, then by kind; a pick appears once.
     const toTry = c.to_try || [];
@@ -28,14 +27,146 @@ export function renderFoodSection(s) {
       <p class="muted small">${tr(L, 'foodIntro')}</p>
       ${groups.map(([k, list]) => `
         <div class="food-kind${k === 'local' ? ' local' : ''}">${esc(label(k))}</div>
-        ${list.map(p => `<button class="phrase-row" data-action="food-sheet" data-city="${esc(c.city_en)}" data-id="${esc(p.id)}">
-          <span><span class="zh-inline" lang="zh-TW">${esc(p.name)}</span>${p.dish ? ` <span class="muted small">${esc(localized(p, 'dish', L))}</span>` : ''}</span><span class="chev" aria-hidden="true">›</span>
-        </button>`).join('')}
-        ${k === 'local' ? toTry.map(d => `<button class="phrase-row" data-action="dish-sheet" data-city="${esc(c.city_en)}" data-id="${esc(d.id)}">
-          <span><span class="zh-inline" lang="zh-TW">${esc(d.dish.zh_TW)}</span>${L === 'zh_TW' ? '' : ` <span class="muted small">${esc(localized(d, 'dish', L))}</span>`} <span class="badge warm">${tr(L, 'shopTbd')}</span></span><span class="chev" aria-hidden="true">›</span>
-        </button>`).join('') : ''}`).join('')}
+        ${list.map(p => pickRow(c, p, L)).join('')}
+        ${k === 'local' ? toTry.map(d => dishRow(c, d, L)).join('') : ''}`).join('')}
     </details>`;
   }).join('');
+}
+
+/**
+ * The food cities Explore shows: all, or the one its city chip picked.
+ * @param {import('../state.js').AppState} s
+ * @returns {import('../data.js').FoodCity[]}
+ */
+function foodCities(s) {
+  return (s.data.food || []).filter(c => s.exploreCity === 'all' || c.city_en === s.exploreCity);
+}
+
+/**
+ * A pick's row: opens its sheet (data-action="food-sheet").
+ * @param {import('../data.js').FoodCity} c
+ * @param {import('../data.js').FoodPick} p
+ * @param {import('../lang.js').Lang} L
+ * @returns {string}
+ */
+function pickRow(c, p, L) {
+  return `<button class="phrase-row" data-action="food-sheet" data-city="${esc(c.city_en)}" data-id="${esc(p.id)}">
+          <span><span class="zh-inline" lang="zh-TW">${esc(p.name)}</span>${p.dish ? ` <span class="muted small">${esc(localized(p, 'dish', L))}</span>` : ''}</span><span class="chev" aria-hidden="true">›</span>
+        </button>`;
+}
+
+/**
+ * A dish with no shop yet (to_try): opens its sheet (data-action="dish-sheet").
+ * @param {import('../data.js').FoodCity} c
+ * @param {{ id: string, dish: Record<string, string> }} d
+ * @param {import('../lang.js').Lang} L
+ * @returns {string}
+ */
+function dishRow(c, d, L) {
+  return `<button class="phrase-row" data-action="dish-sheet" data-city="${esc(c.city_en)}" data-id="${esc(d.id)}">
+          <span><span class="zh-inline" lang="zh-TW">${esc(d.dish.zh_TW)}</span>${L === 'zh_TW' ? '' : ` <span class="muted small">${esc(localized(d, 'dish', L))}</span>`} <span class="badge warm">${tr(L, 'shopTbd')}</span></span><span class="chev" aria-hidden="true">›</span>
+        </button>`;
+}
+
+/**
+ * The kind filter chips that have something to show in these cities: 'all', 'local' (local picks or dishes to
+ * try), then each of FOOD_KINDS with a pick that is not local.
+ * @param {import('../data.js').FoodCity[]} cities
+ * @returns {string[]}
+ */
+export function foodFilters(cities) {
+  const has = k => cities.some(c => (k === 'local'
+    ? c.picks.some(p => p.local) || (c.to_try || []).length
+    : c.picks.some(p => p.kind === k && !p.local)));
+  return ['all', ...['local', ...FOOD_KINDS].filter(has)];
+}
+
+/** Lower case, full-width folded, accents dropped: "Bœuf" and "boeuf" match, so do "ＡＢ" and "ab". */
+const fold = v => String(v ?? '').normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/œ/g, 'oe').toLowerCase();
+
+/**
+ * Picks and dishes to try that match a search and a kind, city by city (cities with none are left out).
+ * The search looks in the shop's name, the dish and hint in every language, the city and the kind's label in
+ * the UI language; every word typed must be found. kind 'all' keeps every kind; 'local' keeps local picks and
+ * the dishes to try; any other kind keeps its picks that are not local (as the groups of renderFoodSection).
+ * @param {import('../data.js').FoodCity[]} cities
+ * @param {string} query
+ * @param {string} kind  a foodFilters() entry
+ * @param {import('../lang.js').Lang} L
+ * @returns {{ city: import('../data.js').FoodCity, picks: import('../data.js').FoodPick[], dishes: any[] }[]}
+ */
+export function matchFood(cities, query, kind, L) {
+  const words = fold(query).split(/\s+/).filter(Boolean);
+  const text = parts => fold(parts.flatMap(v => (v && typeof v === 'object' ? Object.values(v) : [v])).join(' '));
+  const hit = hay => words.every(w => hay.includes(w));
+  return cities.map(c => {
+    const where = [c.city_en, c.city_zh, c.city_fr];
+    const local = c.local_label ? localized(c, 'local_label', L) : tr(L, 'food.local');
+    const picks = c.picks.filter(p => (kind === 'all' || (kind === 'local' ? p.local : p.kind === kind && !p.local))
+      && hit(text([p.name, p.dish, p.hint, ...where, p.local ? local : tr(L, `food.${p.kind}`)])));
+    const dishes = kind === 'all' || kind === 'local'
+      ? (c.to_try || []).filter(d => hit(text([d.dish, ...where, local]))) : [];
+    return { city: c, picks, dishes };
+  }).filter(m => m.picks.length || m.dishes.length);
+}
+
+/**
+ * Explore's food browser: a search field (data-input="food-search") and kind chips (data-action="food-kind"
+ * data-kind, aria-pressed on the chosen one) over #food-results. main.js redraws only #food-results while the
+ * traveler types, so the field keeps focus (and an IME its composition).
+ * @param {import('../state.js').AppState} s
+ * @returns {string}
+ */
+export function renderFoodBrowse(s) {
+  const L = s.lang;
+  const cities = foodCities(s);
+  if (!cities.length) return '';
+  const filters = foodFilters(cities);
+  const kind = filters.includes(s.foodKind) ? s.foodKind : 'all';
+  const label = k => (k === 'all' ? tr(L, 'foodBrowse.allKinds') : k === 'local' ? tr(L, 'food.local') : tr(L, `food.${k}`));
+  return `<section class="food-browse" aria-labelledby="food-title">
+    <h2 id="food-title">🍜 ${tr(L, 'foodBrowse.title')}</h2>
+    <input type="search" data-input="food-search" value="${esc(s.foodQuery || '')}" placeholder="${esc(tr(L, 'foodBrowse.searchPh'))}"
+      aria-label="${esc(tr(L, 'foodBrowse.search'))}" autocomplete="off" enterkeyhint="search">
+    <div class="chips" role="group" aria-label="${esc(tr(L, 'foodBrowse.kinds'))}">${filters.map(k =>
+      `<button class="chip ${k === kind ? 'on' : ''}" data-action="food-kind" data-kind="${esc(k)}" aria-pressed="${k === kind}">${esc(label(k))}</button>`).join('')}</div>
+    <div id="food-results">${renderFoodResults(s)}</div>
+    <p class="sr-status" id="food-status" role="status" aria-live="polite"></p>
+  </section>`;
+}
+
+/**
+ * What #food-results shows: with no search and kind 'all', the per-city blocks (renderFoodSection); else the
+ * matches as one flat list, city by city, or a line saying nothing matches.
+ * @param {import('../state.js').AppState} s
+ * @returns {string}
+ */
+export function renderFoodResults(s) {
+  const L = s.lang;
+  const cities = foodCities(s);
+  const kind = foodFilters(cities).includes(s.foodKind) ? s.foodKind : 'all';
+  const query = s.foodQuery || '';
+  if (!query.trim() && kind === 'all') return renderFoodSection(s);
+  const found = matchFood(cities, query, kind, L);
+  if (!found.length) return `<p class="muted">${tr(L, 'foodBrowse.none')}</p>`;
+  return `<div class="card food-hits">${found.map(({ city, picks, dishes }) => `
+    <div class="food-kind">${esc(localized(city, 'city', L))} <span class="count">${picks.length + dishes.length}</span></div>
+    ${picks.map(p => pickRow(city, p, L)).join('')}
+    ${dishes.map(d => dishRow(city, d, L)).join('')}`).join('')}
+  </div>`;
+}
+
+/**
+ * How many rows #food-results lists for the screen-reader status: null when it shows the per-city blocks.
+ * @param {import('../state.js').AppState} s
+ * @returns {number|null}
+ */
+export function foodResultCount(s) {
+  const cities = foodCities(s);
+  const kind = foodFilters(cities).includes(s.foodKind) ? s.foodKind : 'all';
+  const query = s.foodQuery || '';
+  if (!query.trim() && kind === 'all') return null;
+  return matchFood(cities, query, kind, s.lang).reduce((n, m) => n + m.picks.length + m.dishes.length, 0);
 }
 
 /**
