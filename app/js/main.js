@@ -12,7 +12,7 @@ import { TRIP_KEY, tripUrlFrom, loadTrip } from './trip.js';
 import { planFromAiText } from './aiplan.js';
 import { toast, announce, copyText, showBig, hideBig, flipBig, sayOnCard, wakeAgain, speak, openSheet, closeSheet } from './ui.js';
 import { esc } from './util.js';
-import { tr, trMsg, LANG_KEY, otherLang, localized } from './lang.js';
+import { tr, trMsg, LANG_KEY, nextLang, localized } from './lang.js';
 import { renderExplore } from './views/explore.js';
 import { renderPlace, driverCard, driverSay } from './views/place.js';
 import { renderLog } from './views/log.js';
@@ -783,7 +783,7 @@ view.addEventListener('error', e => {
 
 // Language switch in the top bar: visible on every screen.
 document.getElementById('lang-toggle').addEventListener('click', () => {
-  state.lang = otherLang(state.lang);
+  state.lang = nextLang(state.lang);
   writeJSON(LANG_KEY, state.lang);
   if (state.ask.question === null) refreshQuestion();
   render();
@@ -792,7 +792,7 @@ document.getElementById('lang-toggle').addEventListener('click', () => {
 /** Top bar, tab bar (its labels and landmark name), the page title and <html lang> in the current language (they live outside #view). */
 function renderChrome() {
   const L = state.lang;
-  document.documentElement.lang = L === 'zh_TW' ? 'zh-Hant-TW' : 'en';
+  document.documentElement.lang = L === 'zh_TW' ? 'zh-Hant-TW' : L;
   document.title = tr(L, 'brand');
   document.querySelector('.tabbar')?.setAttribute('aria-label', tr(L, 'navLabel'));
   document.getElementById('brand').textContent = tr(L, 'brand');

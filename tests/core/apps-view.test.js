@@ -21,10 +21,11 @@ test('APP_CATEGORIES is the contract list, in display order', () => {
   assert.deepEqual(APP_CATEGORIES, ['getting-around', 'taxi', 'trains', 'messaging', 'language', 'weather', 'food']);
 });
 
-test('lang.js has apps.cat.<category> in both en and zh_TW, and no others', () => {
+test('lang.js has apps.cat.<category> in every language, and no others', () => {
   const src = readFileSync(new URL('../../app/js/lang.js', import.meta.url), 'utf8');
-  const [en, zh] = src.split('en: {')[1].split('zh_TW: {');
-  for (const table of [en, zh]) {
+  const [en, rest] = src.split('en: {')[1].split('zh_TW: {');
+  const [zh, fr] = rest.split('fr: {');
+  for (const table of [en, zh, fr]) {
     const keys = [...table.matchAll(/'apps\.cat\.([\w-]+)':/g)].map(m => m[1]);
     assert.deepEqual([...keys].sort(), [...APP_CATEGORIES].sort());
   }

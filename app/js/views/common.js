@@ -11,10 +11,10 @@ import { tr, localized } from '../lang.js';
  * BCP 47 tag for a lang="" attribute, so screen readers use the right voice (and browsers the right CJK
  * glyphs) for text in the language other than the UI's.
  * @param {import('../lang.js').Lang} lang
- * @returns {'zh-TW'|'en'}
+ * @returns {'zh-TW'|'en'|'fr'}
  */
 export function langTag(lang) {
-  return lang === 'zh_TW' ? 'zh-TW' : 'en';
+  return lang === 'zh_TW' ? 'zh-TW' : lang;
 }
 
 /**
@@ -59,9 +59,10 @@ export function locationPanel(s) {
     </div>`;
   }
   const options = cities(places()).map(c => `<option value="${esc(c)}">${esc(cityName(c, L))}</option>`).join('');
-  return `<div class="panel stack small">
+  // One compact row (wraps on a narrow phone), so the places start above the fold
+  return `<div class="panel locate small">
     <button class="btn primary" data-action="locate">⌖ ${tr(L, 'useLocation')}</button>
-    <label>${tr(L, 'nearPick')}
+    <label class="locate-pick">${tr(L, 'nearPick')}
       <select data-change="pick-location"><option value="">${tr(L, 'choosePlace')}</option>${options}</select>
     </label>
   </div>`;

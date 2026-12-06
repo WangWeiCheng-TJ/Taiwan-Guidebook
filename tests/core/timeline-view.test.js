@@ -139,6 +139,8 @@ test('buildTimelinePrompt: no draft line without drafts; the Chinese UI asks for
   const text = buildTimelinePrompt(mergeTimeline([A]), 'zh_TW');
   assert.ok(!text.includes('[draft]'));
   assert.match(text, /Tell me the story that connects these places[^\n]*\n\nPlease reply in Traditional Chinese \(Taiwan\)\.$/);
+  assert.match(buildTimelinePrompt(mergeTimeline([A]), 'fr'), /Tell me the story that connects these places[^\n]*\n\nPlease reply in French\.$/);
+  assert.match(buildTimelinePrompt(mergeTimeline([A]), 'en'), /Tell me the story that connects these places[^\n]*$/);
   assert.match(buildTimelinePrompt(mergeTimeline([place('x', [QING], [ev('Someday', '', 7)])])), /^Era not given\n- Someday · Place x/m);
 });
 

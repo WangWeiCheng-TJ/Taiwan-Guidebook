@@ -205,10 +205,12 @@ test('a cancelled share is no backup; a share that fails otherwise downloads ins
   delete navigator.canShare;
 });
 
-test('the Chinese UI says the same', async () => {
+test('the Chinese and French UIs say the same', async () => {
   dom.document.getElementById('lang-toggle').listeners.click[0]();
   assert.match(dom.view.innerHTML, /上次備份：今天 · 之後沒有新筆記/);
   dom.document.getElementById('lang-toggle').listeners.click[0]();
+  assert.ok(dom.view.innerHTML.includes(`${tr('fr', 'backup.today')} · ${tr('fr', 'backup.since0')}`));
+  dom.document.getElementById('lang-toggle').listeners.click[0](); // back to English
 });
 
 test('the storage was asked to persist only once in all of this', () => {

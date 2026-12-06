@@ -1,7 +1,8 @@
 // Recommended apps (#/apps): phone apps worth installing before the trip, grouped by what they are for.
 
 import { esc } from '../util.js';
-import { tr, localized } from '../lang.js';
+import { tr, localized, otherLang } from '../lang.js';
+import { langTag } from './common.js';
 
 /** Display order of App.category; scripts/build_dataset.py validates data/apps.json against the same list. */
 export const APP_CATEGORIES = ['getting-around', 'taxi', 'trains', 'messaging', 'language', 'weather', 'food'];
@@ -46,13 +47,13 @@ export function renderApps(s) {
  * @returns {string}
  */
 function appCard(a, L) {
-  const other = L === 'en' ? 'zh_TW' : 'en';
+  const other = otherLang(L);
   const name = localized(a, 'name', L);
   const otherName = localized(a, 'name', other);
   const platforms = (a.platforms || []).map(p => (p === 'ios' || p === 'android' ? tr(L, `apps.${p}`) : esc(p))).join(' · ');
   return `<div class="card app">
     <div class="title">${esc(name)}${otherName && otherName !== name
-      ? ` <span class="muted small" lang="${other === 'zh_TW' ? 'zh-TW' : 'en'}">${esc(otherName)}</span>` : ''}</div>
+      ? ` <span class="muted small" lang="${langTag(other)}">${esc(otherName)}</span>` : ''}</div>
     <p>${esc(localized(a, 'why', L))}</p>
     <div class="row spread app-foot">
       <span class="muted small">${platforms}</span>

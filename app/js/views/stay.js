@@ -14,7 +14,7 @@ import { cityName } from './common.js';
 /**
  * "My stay" on My trip (#/log): the saved stays, each with "Take me back" (data-action="stay-card"),
  * "Edit" (data-action="stay-edit") and "Remove" (data-action="stay-remove"), all with data-id; then the form,
- * shown when there is no stay yet or s.stayOpen, else data-action="stay-add". The form is
+ * shown when there is no stay yet (folded in <details class="add">) or s.stayOpen, else data-action="stay-add". The form is
  * <form data-form="stay"> bound to s.stayDraft, with fields name, address, phone, city (a guidebook city_en,
  * or "" for none) and, when a stay is saved, data-action="stay-cancel". Says the stay stays on the device.
  * @param {import('../state.js').AppState} s
@@ -23,12 +23,22 @@ import { cityName } from './common.js';
 export function renderStaySection(s) {
   const L = s.lang;
   const stays = s.stays || []; // a state built before My stay existed (tests) has none
-  const open = s.stayOpen || !stays.length;
+  const draft = s.stayDraft || emptyStay();
+  let form = `<button class="btn" type="button" data-action="stay-add">${tr(L, 'stay.add')}</button>`;
+  if (stays.length && s.stayOpen) form = stayForm(L, draft, true);
+  // No stay yet: the form is folded under "Add a stay", open once the draft has something in it
+  else if (!stays.length) {
+    const typed = s.stayOpen || ['name', 'address', 'phone', 'city'].some(k => draft[k]);
+    form = `<details class="add" ${typed ? 'open' : ''}>
+      <summary>${tr(L, 'stay.add')}</summary>
+      ${stayForm(L, draft, false)}
+    </details>`;
+  }
   return `
     <h2>${tr(L, 'stay.title')}</h2>
     <p class="muted small">${tr(L, 'stay.intro')}</p>
     ${stays.map(st => stayRow(st, L)).join('')}
-    ${open ? stayForm(L, s.stayDraft || emptyStay(), stays.length > 0) : `<button class="btn" type="button" data-action="stay-add">${tr(L, 'stay.add')}</button>`}`;
+    ${form}`;
 }
 
 /**

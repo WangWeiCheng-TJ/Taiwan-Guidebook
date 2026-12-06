@@ -42,7 +42,7 @@ export function renderPlace(s, id) {
     <h1>${esc(placeName(p, L))} ${sayButton(p.name.zh_TW, L)}</h1>
     <div class="zh" lang="${langTag(otherLang(L))}">${esc(placeName(p, otherLang(L)))}</div>
     <div class="muted small">${esc(localized(p.location, 'district', L))}, ${esc(localized(p.location, 'city', L))}${d != null ? ` · ${tr(L, 'away', { d: fmtKm(d) })}` : ''}</div>
-    <div class="row" style="margin:10px 0">
+    <div class="row badges">
       ${p.heritage_status ? `<span class="badge">${esc(p.heritage_status)}</span>` : ''}
       ${p.established_year ? `<span class="badge warm">${tr(L, 'since', { y: esc(p.established_year) })}</span>` : ''}
       ${g.recommended_duration_min ? `<span class="badge warm">${tr(L, 'minutes', { n: esc(g.recommended_duration_min) })}</span>` : ''}
@@ -50,9 +50,9 @@ export function renderPlace(s, id) {
     ${photoFigure(p, L)}
     <p>${esc(localized(p, 'summary', L))}</p>
 
-    <div class="row">
+    <div class="row place-actions">
       <a class="btn primary" href="${esc(links.google)}" target="_blank" rel="noopener">${tr(L, 'navigate')}</a>
-      <button class="btn" data-action="driver" data-id="${esc(p.id)}">${tr(L, 'driver')}</button>
+      <button class="btn soft" data-action="driver" data-id="${esc(p.id)}">${tr(L, 'driver')}</button>
       <a class="btn" href="#/log/${esc(p.id)}">${tr(L, 'wasHere')}</a>
       <button class="btn" data-action="copy-place" data-id="${esc(p.id)}">${tr(L, 'copyAi')}</button>
     </div>

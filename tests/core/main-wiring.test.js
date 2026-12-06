@@ -169,6 +169,7 @@ test('the pasted AI answer survives a re-render (language switch)', async () => 
   dom.document.getElementById('lang-toggle').listeners.click[0]();
   assert.ok(dom.view.innerHTML.includes('>Day 1: &lt;temple&gt; &amp; noodles</textarea>'));
   dom.document.getElementById('lang-toggle').listeners.click[0]();
+  dom.document.getElementById('lang-toggle').listeners.click[0](); // zh_TW → fr → en
   assert.equal(state.lang, 'en');
 });
 
@@ -240,7 +241,11 @@ test('the language toggle\'s label follows the UI language', () => {
   const toggle = dom.document.getElementById('lang-toggle');
   assert.equal(toggle.getAttribute('aria-label'), tr('en', 'switchLabel'));
   toggle.listeners.click[0]();
-  assert.equal(toggle.textContent, 'EN');
+  assert.equal(toggle.textContent, 'FR');
   assert.equal(toggle.getAttribute('aria-label'), tr('zh_TW', 'switchLabel'));
   toggle.listeners.click[0]();
+  assert.equal(toggle.textContent, 'EN');
+  assert.equal(toggle.getAttribute('aria-label'), tr('fr', 'switchLabel'));
+  toggle.listeners.click[0]();
+  assert.equal(state.lang, 'en');
 });

@@ -132,7 +132,7 @@ export function nearPlaces(places, pos, radius) {
  * @param {'near'|'plan'} mode
  * @param {'today'|'tomorrow'} day
  * @param {string} area  areaLabel() result, may be ""
- * @param {'en'|'zh_TW'} [lang]  language of the suggested question
+ * @param {import('./lang.js').Lang} [lang]  language of the suggested question
  * @returns {string}
  */
 export function defaultQuestion(mode, day, area, lang = 'en') {
@@ -140,10 +140,30 @@ export function defaultQuestion(mode, day, area, lang = 'en') {
     if (mode === 'near') return '接下來幾個小時，在這附近可以做什麼？請考慮我的喜好。';
     return `請幫我規劃${day === 'today' ? '今天' : '明天'}${area ? `在 ${area} ` : ''}的行程：幾個順路的地點，加上吃飯的地方。請考慮我的喜好。`;
   }
+  if (lang === 'fr') {
+    const likes = 'Tenez compte de ce que j’aime et de ce que je n’aime pas.';
+    if (mode === 'near') return `Que faire dans les prochaines heures autour d’ici ? ${likes}`;
+    return `Proposez-moi un programme pour ${day === 'today' ? 'aujourd’hui' : 'demain'}${area ? ` à ${area}` : ''} : quelques lieux dans un ordre de marche logique, et un endroit où manger. ${likes}`;
+  }
   if (mode === 'near') {
     return 'What should I do in the next few hours around here? Keep my likes and dislikes in mind.';
   }
   return `Suggest a plan for ${day}${area ? ` in ${area}` : ''}: a few places in a sensible walking order, and somewhere to eat. Keep my likes and dislikes in mind.`;
+}
+
+/** The prompt's last line in a UI language other than English: the language to reply in. */
+const REPLY_IN = {
+  zh_TW: 'Please reply in Traditional Chinese (Taiwan).',
+  fr: 'Please reply in French.',
+};
+
+/**
+ * "Please reply in …" for a non-English UI, "" for English.
+ * @param {string} [lang]
+ * @returns {string}
+ */
+function replyLine(lang) {
+  return REPLY_IN[lang] || '';
 }
 
 /**
@@ -197,7 +217,7 @@ export function logBlock(log, places) {
  * 5b. the owner's food picks for the city in question (ctx.food), if any
  * 6. "guidebook is limited, suggest other places too"
  * 7. "My question: ..." (ctx.question, or defaultQuestion in ctx.lang when null)
- * 8. "Please reply in Traditional Chinese (Taiwan)." when ctx.lang is zh_TW
+ * 8. "Please reply in Traditional Chinese (Taiwan)." when ctx.lang is zh_TW, "Please reply in French." when fr
  * 9. planRequestSuffix() when wantPlan
  * @param {AskContext} ctx
  * @returns {string}
@@ -255,7 +275,7 @@ export function buildAskPrompt(ctx) {
   parts.push('My guidebook only covers selected historical and cultural sites, so also suggest other places (food, cafés, parks, markets, shopping) where they fit.');
   const question = ctx.question ?? defaultQuestion(ctx.mode, ctx.day, areaLabel(ctx.area, ctx.customArea), ctx.lang);
   parts.push(`My question: ${question}`);
-  if (ctx.lang === 'zh_TW') parts.push('Please reply in Traditional Chinese (Taiwan).');
+  if (replyLine(ctx.lang)) parts.push(replyLine(ctx.lang));
   if (ctx.wantPlan) parts.push(planRequestSuffix());
   return parts.join('\n\n');
 }
@@ -298,9 +318,9 @@ export function buildPlacePrompt(place, notes) {
  * "Copy for AI" on the timeline page (#/learn/timeline): the merged timeline era by era, each event with its year as
  * written and its place (English and Chinese name), then a request to tell the story that connects these places.
  * Events from a place still pending owner review end in "[draft]", and the AI is told what that means. English
- * data, like the place prompt; the Chinese UI adds the reply-language line.
+ * data, like the place prompt; the Chinese and French UIs add the reply-language line.
  * @param {import('./timeline.js').TimelineEra[]} groups  mergeTimeline(places)
- * @param {'en'|'zh_TW'} [lang]
+ * @param {import('./lang.js').Lang} [lang]
  * @returns {string}
  */
 export function buildTimelinePrompt(groups, lang = 'en') {
@@ -311,13 +331,13 @@ export function buildTimelinePrompt(groups, lang = 'en') {
       `- ${e.when} · ${e.place.name.en} (${e.place.name.zh_TW}): ${e.event_en}${e.pending ? ' [draft]' : ''}`).join('\n')}`),
     events.some(e => e.pending) && 'Events marked [draft] come from entries the guidebook\'s author has not checked yet: treat them with care.',
     'Tell me the story that connects these places: how Taiwan\'s history runs through them from one era to the next, and what I can still see at each place that shows its part in that story.',
-    lang === 'zh_TW' && 'Please reply in Traditional Chinese (Taiwan).',
+    replyLine(lang),
   ].filter(Boolean).join('\n\n');
 }
 
 /**
  * Question for "select text, ask AI what it means".
- * @param {{ text: string, context?: string, source?: string, lang?: 'en'|'zh_TW' }} q
+ * @param {{ text: string, context?: string, source?: string, lang?: import('./lang.js').Lang }} q
  *   text     the selected words (trimmed; cut to 80 characters)
  *   context  the sentence or paragraph around it (cut to 300 characters); omitted when empty or equal to text
  *   source   where it was read, e.g. a place name or page title
@@ -328,14 +348,26 @@ export function buildExplainPrompt({ text, context = '', source = '', lang = 'en
   const cut = (s, n) => (s.length > n ? s.slice(0, n - 1) + '…' : s);
   const t = cut(text.trim().replace(/\s+/g, ' '), 80);
   const c = cut(context.trim().replace(/\s+/g, ' '), 300);
-  const lines = lang === 'zh_TW'
-    ? [`我在台灣旅行，正在看旅遊手冊。這裡的「${t}」是什麼意思？請用簡單的話解釋；如果是中文，也告訴我怎麼唸。`]
-    : [`I'm a visitor in Taiwan reading my travel guide. What does "${t}" mean here? Explain it simply, and if it's Chinese, tell me how to pronounce it.`];
-  if (c && c !== t) lines.push(lang === 'zh_TW' ? `上下文：「${c}」` : `Context: "${c}"`);
-  if (source) lines.push(lang === 'zh_TW' ? `出處：${source}` : `From: ${source}`);
-  if (lang === 'zh_TW') lines.push('Please reply in Traditional Chinese (Taiwan).');
+  const words = {
+    zh_TW: [`我在台灣旅行，正在看旅遊手冊。這裡的「${t}」是什麼意思？請用簡單的話解釋；如果是中文，也告訴我怎麼唸。`,
+      `上下文：「${c}」`, `出處：${source}`],
+    fr: [`Je visite Taïwan et je lis mon guide de voyage. Que signifie « ${t} » ici ? Expliquez-le simplement et, si c’est du chinois, dites-moi comment le prononcer.`,
+      `Contexte : « ${c} »`, `Source : ${source}`],
+  }[lang] || [`I'm a visitor in Taiwan reading my travel guide. What does "${t}" mean here? Explain it simply, and if it's Chinese, tell me how to pronounce it.`,
+    `Context: "${c}"`, `From: ${source}`];
+  const lines = [words[0]];
+  if (c && c !== t) lines.push(words[1]);
+  if (source) lines.push(words[2]);
+  if (replyLine(lang)) lines.push(replyLine(lang));
   return lines.join('\n\n');
 }
+
+/** The photo prompt's first line, in the UI language: the traveler reads it while pasting. */
+const ATTACH = {
+  en: '(Attach your photo to this message before you send it.)',
+  zh_TW: '（送出前，請先把照片附在這則訊息裡。）',
+  fr: '(Joignez votre photo à ce message avant de l’envoyer.)',
+};
 
 /** "Ask AI about a photo" presets, in display order. */
 export const PHOTO_KINDS = /** @type {const} */ (['menu', 'sign', 'board', 'machine', 'label']);
@@ -417,16 +449,16 @@ const PHOTO_ASKS = {
  *    label: what it is; the full ingredient list; the same flags plus listed allergens; best-before date
  * 7. "Also keep in mind: <note>" when ctx.note is not blank
  * 8. say what can't be read instead of guessing; ask for the photo if none is attached
- * 9. "Please reply in Traditional Chinese (Taiwan)." when lang is zh_TW
+ * 9. "Please reply in Traditional Chinese (Taiwan)." when lang is zh_TW, "Please reply in French." when fr
  * An unknown kind is read as 'menu'.
  * @param {PhotoContext} ctx
  * @param {PhotoKind} kind
- * @param {'en'|'zh_TW'} [lang]
+ * @param {import('./lang.js').Lang} [lang]
  * @returns {string}
  */
 export function buildPhotoPrompt(ctx, kind, lang = 'en') {
   const k = PHOTO_KINDS.includes(/** @type {any} */ (kind)) ? kind : 'menu';
-  const parts = [lang === 'zh_TW' ? '（送出前，請先把照片附在這則訊息裡。）' : '(Attach your photo to this message before you send it.)'];
+  const parts = [ATTACH[lang] || ATTACH.en];
   const where = ctx.shop ? '' : photoWhere(ctx.pos, ctx.places);
   parts.push(`I'm a visitor traveling in Taiwan. Today is ${ctx.today}${ctx.time ? `, ${ctx.time}` : ''}.${partySentence(ctx.party)}${where ? ` ${where}` : ''}`);
   if (ctx.shop) parts.push(shopText(ctx.shop));
@@ -440,7 +472,7 @@ export function buildPhotoPrompt(ctx, kind, lang = 'en') {
   const note = (ctx.note || '').trim();
   if (note) parts.push(`Also keep in mind: ${note}`);
   parts.push("If part of the photo is blurry, cut off or hard to read, say what you can't read instead of guessing. If no photo is attached, ask me for it.");
-  if (lang === 'zh_TW') parts.push('Please reply in Traditional Chinese (Taiwan).');
+  if (replyLine(lang)) parts.push(replyLine(lang));
   return parts.join('\n\n');
 }
 

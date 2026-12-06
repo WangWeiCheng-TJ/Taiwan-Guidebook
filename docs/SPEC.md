@@ -42,7 +42,7 @@ Claude writes the contract (JSDoc stub + tests in `tests/tasks/`), a worker agen
 | `data.js` | pure + fetch | `loadGuidebook`, `isPending` (a place or topic whose `metadata.generated_by` says "pending owner review"), `placeById`, `cities`, `districtsOf`, `cityCenter`, `foodFor`, `foodMapsLink` |
 | `storage.js` | side effect | `readJSON`, `writeJSON` (never throw) |
 | `i18n.js` | pure | Per-language lookup: `t`, `tList`, `languagesOf`, `DEFAULT_LANG` |
-| `lang.js` | pure | UI string tables and content accessors: `LANGS`, `LANG_KEY`, `initialLang`, `tr`, `trMsg`, `localized`, `localizedList`, `otherLang` |
+| `lang.js` | pure | UI string tables and content accessors: `LANGS`, `LANG_KEY`, `initialLang`, `tr`, `trMsg`, `localized`, `localizedList`, `nextLang` (the top bar switch: en → zh_TW → fr), `otherLang` (the second name under a title: Chinese, or English in the Chinese UI) |
 | `zhuyin.js` | pure | Zhuyin per symbol: `ZHUYIN_ROMAN`, `parseSyllable`, `alignZhuyin`, `spokenTones` (tone sandhi) |
 | `phrases.js` | pure | `PHRASE_GROUPS` (Phrases tab tiles), `phrasesIn`, `phrasesForPlace`, `mainGroupForPlace` |
 | `party.js` | pure | Party size: `PARTY_KEY`, `PARTY_MIN`, `PARTY_MAX`, `clampParty`, `partyChosen` (stored = set by the traveler; the prompt names the party only then), `numberWord`, `withParty` |

@@ -2,7 +2,7 @@ import { esc, clip, today } from '../util.js';
 import { gpsDistance, fmtKm, sortByDistance } from '../geo.js';
 import { cities } from '../data.js';
 import { places } from '../state.js';
-import { tr, localized } from '../lang.js';
+import { tr, localized, otherLang } from '../lang.js';
 import { locationPanel, placeName, langTag } from './common.js';
 import { renderTodayCard } from './trip.js';
 import { stayHereRow } from './stay.js';
@@ -36,7 +36,7 @@ export function renderExplore(s) {
   const chips = ['all', ...cities(places())].map(c =>
     `<button class="chip ${c === city ? 'on' : ''}" data-action="city" data-city="${esc(c)}" aria-pressed="${c === city}">${c === 'all' ? tr(L, 'all') : esc(cityLabel(c))}</button>`
   ).join('');
-  const other = L === 'en' ? 'zh_TW' : 'en';
+  const other = otherLang(L);
 
   return `
     <h1>${tr(L, 'explore')}</h1>

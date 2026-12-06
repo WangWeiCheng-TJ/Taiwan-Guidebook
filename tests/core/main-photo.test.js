@@ -70,6 +70,11 @@ test('the language switch keeps photo mode and rewrites the preview in the new l
   assert.match(preview.textContent, /^（送出前/);
   assert.match(preview.textContent, /Please reply in Traditional Chinese \(Taiwan\)\.$/);
   dom.document.getElementById('lang-toggle').listeners.click[0]();
+  assert.equal(state.lang, 'fr');
+  assert.equal(state.ask.mode, 'photo');
+  assert.match(preview.textContent, /^\(Joignez votre photo/);
+  assert.match(preview.textContent, /Please reply in French\.$/);
+  dom.document.getElementById('lang-toggle').listeners.click[0]();
   assert.equal(state.lang, 'en');
 });
 

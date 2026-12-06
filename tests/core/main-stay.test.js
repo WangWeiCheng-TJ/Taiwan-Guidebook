@@ -85,6 +85,9 @@ test('the form keeps what was typed across a re-render (the language switch)', a
   assert.ok(dom.view.innerHTML.includes('value="範例旅店"'));
   assert.ok(dom.view.innerHTML.includes(tr('zh_TW', 'stay.title')));
   toggle.dispatch('click');
+  assert.ok(dom.view.innerHTML.includes('value="範例旅店"'));
+  assert.ok(dom.view.innerHTML.includes(tr('fr', 'stay.title')));
+  toggle.dispatch('click');
   assert.equal(state.lang, 'en');
 });
 

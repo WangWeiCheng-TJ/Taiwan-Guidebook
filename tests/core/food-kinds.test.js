@@ -21,9 +21,11 @@ test('prompt.js FOOD_KIND_EN has a label for each kind, and no others', () => {
   assert.deepEqual(sorted([...body.matchAll(/(\w+):/g)].map(m => m[1])), KINDS);
 });
 
-test('lang.js has food.<kind> in both en and zh_TW, and no others', () => {
-  const [en, zh] = src('app/js/lang.js').split('en: {')[1].split('zh_TW: {');
-  for (const table of [en, zh]) {
+test('lang.js has food.<kind> in en, zh_TW and fr, and no others', () => {
+  const [en, rest] = src('app/js/lang.js').split('en: {')[1].split('zh_TW: {');
+  const [zh, fr] = rest.split('\n  fr: {');
+  assert.ok(fr, 'the fr table');
+  for (const table of [en, zh, fr.split('\n  },')[0]]) {
     const keys = [...table.matchAll(/'food\.(\w+)':/g)].map(m => m[1]).filter(k => k !== 'local');
     assert.deepEqual(sorted(keys), KINDS);
   }

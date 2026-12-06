@@ -8,7 +8,7 @@ import { placeName } from './common.js';
 
 /**
  * "My plan" block at the top of the My trip tab (#/log).
- * No plan, or s.pasteOpen: a box to paste the AI's answer, holding s.pasteText
+ * No plan, or s.pasteOpen: a box to paste the AI's answer (folded in <details class="add"> when there is no plan), holding s.pasteText
  *   (data-input="ai-answer", data-action="paste-plan", plus "cancel-paste" when a plan exists).
  * With a plan: title, day chips (data-action="trip-day" data-date; aria-pressed on the shown day), the chosen day's stops
  *   (guidebook stops link to #/place/<id>; unknown ids get a "not in guidebook" badge),
@@ -67,16 +67,20 @@ function stopRow(item, L) {
  * @returns {string}
  */
 function pasteBox(hasPlan, L, text) {
-  return `
-    <div class="card stack">
-      <div class="title">${tr(L, 'myPlan')}</div>
+  const body = `
       <p class="muted small" style="margin:0">${tr(L, 'pasteIntro')}</p>
       <textarea data-input="ai-answer" rows="4" placeholder="${esc(tr(L, 'pastePh'))}">${esc(text)}</textarea>
       <div class="row">
         <button class="btn primary" data-action="paste-plan">${tr(L, 'loadPlan')}</button>
         ${hasPlan ? `<button class="btn" data-action="cancel-paste">${tr(L, 'cancel')}</button>` : ''}
-      </div>
-    </div>`;
+      </div>`;
+  if (hasPlan) return `<div class="card stack"><div class="title">${tr(L, 'myPlan')}</div>${body}</div>`;
+  // No plan yet: folded, so the page stays calm. A re-render keeps it open once something is pasted.
+  return `
+    <details class="add" ${text ? 'open' : ''}>
+      <summary>${tr(L, 'myPlan')}</summary>
+      <div class="stack">${body}</div>
+    </details>`;
 }
 
 /**
@@ -87,7 +91,7 @@ function pasteBox(hasPlan, L, text) {
  */
 function shortDate(iso, L) {
   const d = new Date(iso + 'T12:00:00Z');
-  return d.toLocaleDateString(L === 'zh_TW' ? 'zh-TW' : 'en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+  return d.toLocaleDateString({ zh_TW: 'zh-TW', fr: 'fr-FR' }[L] || 'en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
 }
 
 /**

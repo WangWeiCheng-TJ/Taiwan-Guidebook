@@ -98,6 +98,7 @@ test('PHOTO_KINDS: the five presets in display order', () => {
 test('first paragraph tells the traveler to attach the photo, in the UI language', () => {
   assert.equal(paras(buildPhotoPrompt(ctx(), 'menu', 'en'))[0], '(Attach your photo to this message before you send it.)');
   assert.equal(paras(buildPhotoPrompt(ctx(), 'menu', 'zh_TW'))[0], '（送出前，請先把照片附在這則訊息裡。）');
+  assert.equal(paras(buildPhotoPrompt(ctx(), 'menu', 'fr'))[0], '(Joignez votre photo à ce message avant de l’envoyer.)');
   assert.equal(paras(buildPhotoPrompt(ctx(), 'menu'))[0], '(Attach your photo to this message before you send it.)', 'en by default');
 });
 
@@ -134,8 +135,9 @@ test('every kind: what the photo shows, a numbered list, no guessing at unreadab
     const p = buildPhotoPrompt(ctx(), k, 'en');
     assert.match(p, new RegExp(`\\n\\nThe attached photo shows ${shows[k]}\\. Please:\\n1\\. `), k);
     assert.match(p, /say what you can't read instead of guessing\. If no photo is attached, ask me for it\.$/, k);
-    assert.doesNotMatch(p, /Traditional Chinese/, k);
+    assert.doesNotMatch(p, /Please reply in/, k);
     assert.match(buildPhotoPrompt(ctx(), k, 'zh_TW'), /\n\nPlease reply in Traditional Chinese \(Taiwan\)\.$/, k);
+    assert.match(buildPhotoPrompt(ctx(), k, 'fr'), /ask me for it\.\n\nPlease reply in French\.$/, k);
   }
 });
 

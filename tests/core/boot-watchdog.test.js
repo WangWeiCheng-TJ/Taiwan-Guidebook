@@ -52,8 +52,8 @@ test('the loading line in #view and the one main.js writes both carry data-loadi
   assert.ok(main.includes("view.setAttribute('data-started', '')"));
 });
 
-test('its three strings are lang.js\'s bootFail, bootRepair and bootOffline, in both languages', () => {
-  for (const L of ['en', 'zh_TW']) {
+test('its three strings are lang.js\'s bootFail, bootRepair and bootOffline, in every language', () => {
+  for (const L of ['en', 'zh_TW', 'fr']) {
     for (const key of ['bootFail', 'bootRepair', 'bootOffline']) {
       assert.notEqual(tr(L, key), key, `${L} ${key}`);
       const quoted = JSON.stringify(tr(L, key)).slice(1, -1);
@@ -62,6 +62,8 @@ test('its three strings are lang.js\'s bootFail, bootRepair and bootOffline, in 
   }
   assert.notEqual(tr('zh_TW', 'bootFail'), tr('en', 'bootFail'));
   assert.notEqual(tr('zh_TW', 'bootOffline'), tr('en', 'bootOffline'));
+  assert.notEqual(tr('fr', 'bootFail'), tr('en', 'bootFail'));
+  assert.notEqual(tr('fr', 'bootOffline'), tr('en', 'bootOffline'));
 });
 
 // ---------- Behaviour, in a sandbox ----------
@@ -152,10 +154,11 @@ function boot({ stored = null, language = 'en-GB', storageThrows = false, sw = t
 }
 
 const flush = () => new Promise(r => setImmediate(r));
-const message = L => `<div lang="${L === 'zh_TW' ? 'zh-Hant-TW' : 'en'}"><p>${tr(L, 'bootFail')}</p>`
+const tag = L => (L === 'zh_TW' ? 'zh-Hant-TW' : L);
+const message = L => `<div lang="${tag(L)}"><p>${tr(L, 'bootFail')}</p>`
   + `<button type="button" class="btn primary" id="boot-repair">${tr(L, 'bootRepair')}</button></div>`;
 /** Offline: the same message, with a line in place of Repair */
-const offlineMessage = L => `<div lang="${L === 'zh_TW' ? 'zh-Hant-TW' : 'en'}"><p>${tr(L, 'bootFail')}</p>`
+const offlineMessage = L => `<div lang="${tag(L)}"><p>${tr(L, 'bootFail')}</p>`
   + `<p class="muted" id="boot-offline">${tr(L, 'bootOffline')}</p></div>`;
 
 test('nothing happens at once: the loading line stays and one check is set for 8 seconds on', () => {
@@ -173,15 +176,18 @@ test('still loading 8 seconds on: the message and Repair replace the loading lin
   assert.equal(b.button().listeners.click.length, 1);
 });
 
-test('language: the saved choice, else Chinese for a zh-* browser, else English; storage that throws is no choice', () => {
+test('language: the saved choice, else Chinese for a zh-* browser, French for a fr-* one, else English; storage that throws is no choice', () => {
   const lang = opts => { const b = boot(opts); b.elapse(); return b.view.innerHTML; };
   assert.equal(lang({ language: 'zh-TW' }), message('zh_TW'));
   assert.equal(lang({ language: 'zh-HK' }), message('zh_TW'));
+  assert.equal(lang({ language: 'fr-CA' }), message('fr'));
   assert.equal(lang({ language: 'de-DE' }), message('en'));
   assert.equal(lang({ stored: '"zh_TW"', language: 'en-US' }), message('zh_TW'));
   assert.equal(lang({ stored: '"en"', language: 'zh-TW' }), message('en'));
+  assert.equal(lang({ stored: '"en"', language: 'fr-FR' }), message('en'));
   assert.equal(lang({ stored: 'not json', language: 'zh-TW' }), message('zh_TW'));
-  assert.equal(lang({ stored: '"fr"', language: 'en' }), message('en'));
+  assert.equal(lang({ stored: '"fr"', language: 'en' }), message('fr'));
+  assert.equal(lang({ stored: '"de"', language: 'en' }), message('en'));
   assert.equal(lang({ storageThrows: true, language: 'zh-TW' }), message('zh_TW'));
 });
 
@@ -280,7 +286,7 @@ test('Repair still reloads without a service worker or Cache Storage, or when th
 // ---------- Offline: Repair would delete the only offline copy ----------
 
 test('offline: the message says Repair needs a connection, with no button; screen readers hear the message', () => {
-  for (const L of ['en', 'zh_TW']) {
+  for (const L of ['en', 'zh_TW', 'fr']) {
     const b = boot({ onLine: false, stored: JSON.stringify(L) });
     b.elapse();
     assert.equal(b.view.innerHTML, offlineMessage(L), L);

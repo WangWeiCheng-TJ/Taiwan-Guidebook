@@ -190,7 +190,7 @@
  * @property {string} today      YYYY-MM-DD, injected so tests are deterministic
  * @property {Trip|null} [trip]  loaded itinerary; its day for the target date is added to the prompt
  * @property {boolean} [wantPlan] ask the AI for a JSON plan to paste back (adds place ids and instructions)
- * @property {'en'|'zh_TW'} [lang] UI language: picks the default question and asks the AI to reply in it
+ * @property {'en'|'zh_TW'|'fr'} [lang] UI language: picks the default question and asks the AI to reply in it
  * @property {FoodCity|null} [food] owner's food picks for the city the question is about
  * @property {number|null} [party] party size 1..10: one sentence ("I'm traveling alone." / "We are <n> people.");
  *           null or absent adds nothing

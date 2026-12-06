@@ -16,6 +16,14 @@ test('Chinese UI asks in Chinese and requests a Chinese reply', () => {
   assert.match(p, /Traditional Chinese \(Taiwan\)\.$/);
 });
 
+test('French UI asks in French and requests a French reply', () => {
+  const p = buildExplainPrompt({ text: '贔屭', context: 'Chaque stèle repose sur un bixi.', source: 'Chihkan Tower', lang: 'fr' });
+  assert.match(p, /^Je visite Taïwan.*Que signifie « 贔屭 » ici \?/);
+  assert.match(p, /\n\nContexte : « Chaque stèle repose sur un bixi\. »\n\nSource : Chihkan Tower\n\n/);
+  assert.match(p, /\n\nPlease reply in French\.$/);
+  assert.doesNotMatch(buildExplainPrompt({ text: 'temple', context: 'temple', lang: 'fr' }), /Contexte|Source/);
+});
+
 test('long selections and contexts are cut; context equal to the text is dropped', () => {
   const p = buildExplainPrompt({ text: 'x'.repeat(200), context: 'y'.repeat(1000) });
   assert.ok(p.includes('x'.repeat(79) + '…'));

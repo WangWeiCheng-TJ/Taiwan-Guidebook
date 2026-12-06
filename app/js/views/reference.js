@@ -79,8 +79,8 @@ export function renderPhrases(s, group) {
     return `
       <h1>${tr(L, 'phrases')}</h1>
       <p class="muted small">${tr(L, 'pickCategory')}</p>
-      <div class="tiles">${PHRASE_GROUPS.map(g => `
-        <a class="tile" href="#/phrases/${g.id}">
+      <div class="tiles">${PHRASE_GROUPS.map((g, i) => `
+        <a class="tile${i === 0 ? ' featured' : ''}" href="#/phrases/${g.id}">
           <span class="tile-icon">${g.icon}</span>
           <span class="tile-label">${tr(L, `cat.${g.id}`)}</span>
           <span class="tile-count">${phrasesIn(s.data.phrases, g.id).length}</span>

@@ -17,7 +17,7 @@
 </head>
 <body>
   <header class="topbar">
-    <a href="#/explore" class="brand" id="brand">Taiwan Guidebook</a>
+    <a href="#/explore" class="brand"><svg class="brand-mark" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="17" height="17" rx="2.5"/><path d="M10 1.5v3.2M10 15.3v3.2M1.5 10h3.2M15.3 10h3.2M10 4.7L15.3 10 10 15.3 4.7 10z"/><ellipse cx="10" cy="8" rx=".9" ry="1.3"/><ellipse cx="10" cy="12" rx=".9" ry="1.3"/><ellipse cx="8" cy="10" rx="1.3" ry=".9"/><ellipse cx="12" cy="10" rx="1.3" ry=".9"/><path d="M1.5 5.5c2 0 4-2 4-4M18.5 5.5c-2 0-4-2-4-4M1.5 14.5c2 0 4 2 4 4M18.5 14.5c-2 0-4 2-4 4" stroke-width=".9"/></svg><span id="brand">Taiwan Guidebook</span></a>
     <div class="actions">
       <span id="net-status" class="net" hidden>Offline</span>
       <button id="lang-toggle" class="btn small" type="button" aria-label="中文: switch to Chinese">中文</button>
@@ -66,10 +66,14 @@
     var view = document.getElementById('view');
     var lang = null;
     try { lang = JSON.parse(localStorage.getItem('tg.lang.v1')); } catch (e) {}
-    if (lang !== 'en' && lang !== 'zh_TW') lang = /^zh/i.test(navigator.language || '') ? 'zh_TW' : 'en';
+    if (lang !== 'en' && lang !== 'zh_TW' && lang !== 'fr') {
+      lang = /^zh/i.test(navigator.language || '') ? 'zh_TW' : /^fr/i.test(navigator.language || '') ? 'fr' : 'en';
+    }
     var text = lang === 'zh_TW'
       ? ['App 沒有順利啟動。', '修復', '修復需要網路連線，連上網路後會出現在這裡。']
-      : ["The app didn't start.", 'Repair', 'Repair needs an internet connection. It appears here once you are online.'];
+      : lang === 'fr'
+        ? ['L’app n’a pas démarré.', 'Réparer', 'La réparation nécessite une connexion Internet. Elle apparaîtra ici une fois en ligne.']
+        : ["The app didn't start.", 'Repair', 'Repair needs an internet connection. It appears here once you are online.'];
 
     function started() { return view.hasAttribute('data-started'); }
     function loading() { return !!view.querySelector('[data-loading]'); }
@@ -77,7 +81,7 @@
 
     // The message, with Repair, or offline the line that stands in for it
     function draw() {
-      view.innerHTML = '<div lang="' + (lang === 'zh_TW' ? 'zh-Hant-TW' : 'en') + '"><p>' + text[0] + '</p>'
+      view.innerHTML = '<div lang="' + (lang === 'zh_TW' ? 'zh-Hant-TW' : lang) + '"><p>' + text[0] + '</p>'
         + (offline() ? '<p class="muted" id="boot-offline">' + text[2] + '</p>'
           : '<button type="button" class="btn primary" id="boot-repair">' + text[1] + '</button>') + '</div>';
       var button = document.getElementById('boot-repair');

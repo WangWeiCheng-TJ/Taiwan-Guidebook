@@ -19,12 +19,22 @@ test('a Chinese browser: the title and the tab bar\'s name are Chinese', () => {
   assert.notEqual(tr('zh_TW', 'navLabel'), tr('en', 'navLabel'));
 });
 
-test('the language switch changes them with the rest', async () => {
-  dom.document.getElementById('lang-toggle').listeners.click[0]();
+test('the language switch changes them with the rest, round all three languages', async () => {
+  const toggle = dom.document.getElementById('lang-toggle');
+  assert.equal(toggle.textContent, 'FR', 'Chinese UI: the switch goes to French');
+  toggle.listeners.click[0]();
+  await settle();
+  assert.equal(dom.document.title, 'Guide de Taïwan');
+  assert.equal(dom.document.documentElement.lang, 'fr');
+  assert.equal(tabbar.getAttribute('aria-label'), tr('fr', 'navLabel'));
+  assert.equal(toggle.textContent, 'EN');
+  toggle.listeners.click[0]();
   await settle();
   assert.equal(dom.document.title, 'Taiwan Guidebook');
+  assert.equal(dom.document.documentElement.lang, 'en');
   assert.equal(tabbar.getAttribute('aria-label'), 'Sections');
-  dom.document.getElementById('lang-toggle').listeners.click[0]();
+  toggle.listeners.click[0]();
   await settle();
   assert.equal(dom.document.title, tr('zh_TW', 'brand'));
+  assert.equal(dom.document.documentElement.lang, 'zh-Hant-TW');
 });

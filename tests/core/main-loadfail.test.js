@@ -22,11 +22,13 @@ test('a zh-* browser gets the Chinese error, top bar and tabs', () => {
 });
 
 test('the toggle switches the error screen and the chrome', () => {
-  toggle.listeners.click[0]();
-  assert.equal(dom.view.innerHTML, `<p>${tr('en', 'loadFail')}</p>`);
-  assert.equal(dom.document.getElementById('brand').textContent, tr('en', 'brand'));
-  assert.equal(toggle.textContent, tr('en', 'switchTo'));
-  assert.equal(toggle.getAttribute('aria-label'), tr('en', 'switchLabel'));
+  for (const L of ['fr', 'en']) {
+    toggle.listeners.click[0]();
+    assert.equal(dom.view.innerHTML, `<p>${tr(L, 'loadFail')}</p>`, L);
+    assert.equal(dom.document.getElementById('brand').textContent, tr(L, 'brand'));
+    assert.equal(toggle.textContent, tr(L, 'switchTo'));
+    assert.equal(toggle.getAttribute('aria-label'), tr(L, 'switchLabel'));
+  }
   toggle.listeners.click[0]();
   assert.equal(dom.view.innerHTML, `<p>${tr('zh_TW', 'loadFail')}</p>`);
 });

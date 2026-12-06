@@ -13,9 +13,9 @@ test('build_dataset.py APP_CATEGORIES equals the UI list, in order', () => {
   assert.deepEqual([...body[1].matchAll(/["']([\w-]+)["']/g)].map(m => m[1]), [...APP_CATEGORIES]);
 });
 
-test('every category has its heading in both languages', async () => {
+test('every category has its heading in every language', async () => {
   const { tr } = await import('../../app/js/lang.js');
   for (const cat of APP_CATEGORIES) {
-    for (const lang of ['en', 'zh_TW']) assert.notEqual(tr(lang, `apps.cat.${cat}`), `apps.cat.${cat}`, `${lang} ${cat}`);
+    for (const lang of ['en', 'zh_TW', 'fr']) assert.notEqual(tr(lang, `apps.cat.${cat}`), `apps.cat.${cat}`, `${lang} ${cat}`);
   }
 });

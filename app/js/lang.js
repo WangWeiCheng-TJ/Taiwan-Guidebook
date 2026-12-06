@@ -2,24 +2,29 @@
 
 import { t, tList } from './i18n.js';
 
-/** @typedef {'en'|'zh_TW'} Lang */
+/** @typedef {'en'|'zh_TW'|'fr'} Lang */
 
-export const LANGS = /** @type {const} */ (['en', 'zh_TW']);
+/** UI languages, in the order the top bar's switch cycles through them. */
+export const LANGS = /** @type {const} */ (['en', 'zh_TW', 'fr']);
 export const LANG_KEY = 'tg.lang.v1';
 
 /**
- * Language to start with: the saved choice, else Chinese for a zh-* browser, else English.
+ * Language to start with: the saved choice, else Chinese for a zh-* browser, French for a fr-* one, else English.
  * @param {unknown} stored     value read from storage
  * @param {string} [navLang]   navigator.language
  * @returns {Lang}
  */
 export function initialLang(stored, navLang = '') {
   if (LANGS.includes(/** @type {any} */ (stored))) return /** @type {Lang} */ (stored);
-  return navLang.toLowerCase().startsWith('zh') ? 'zh_TW' : 'en';
+  const nav = navLang.toLowerCase();
+  if (nav.startsWith('zh')) return 'zh_TW';
+  if (nav.startsWith('fr')) return 'fr';
+  return 'en';
 }
 
 const STRINGS = {
   en: {
+    // switchTo, switchLabel: the language the switch goes to next (nextLang): en → zh_TW → fr → en
     brand: 'Taiwan Guidebook', offline: 'Offline', switchTo: '中文', switchLabel: '中文: switch to Chinese', loading: 'Loading…',
     loadFail: 'Could not load the guide. Connect to the internet once so it can be saved for offline use.',
     // bootFail, bootRepair, bootOffline: index.html's boot watchdog holds copies (it runs when lang.js does not load)
@@ -153,7 +158,7 @@ const STRINGS = {
     'map.online': 'The map needs an internet connection.',
   },
   zh_TW: {
-    brand: '台灣旅遊手冊', offline: '離線', switchTo: 'EN', switchLabel: 'EN：切換成英文', loading: '載入中…',
+    brand: '台灣旅遊手冊', offline: '離線', switchTo: 'FR', switchLabel: 'FR：切換成法文', loading: '載入中…',
     loadFail: '無法載入手冊。請先連上網路一次，之後就能離線使用。',
     bootFail: 'App 沒有順利啟動。',
     bootRepair: '修復',
@@ -284,6 +289,139 @@ const STRINGS = {
     'photo.credit': '照片：{author}', 'map.title': '地圖', 'map.of': '{name}的地圖', 'map.open': '用 OpenStreetMap 開啟',
     'map.online': '地圖需要網路連線。',
   },
+  // French: a space before : ; ? ! and inside « », apostrophes as ’ (no straight quotes to escape here or in index.html)
+  fr: {
+    brand: 'Guide de Taïwan', offline: 'Hors ligne', switchTo: 'EN', switchLabel: 'EN : passer en anglais', loading: 'Chargement…',
+    loadFail: 'Impossible de charger le guide. Connectez-vous une fois à Internet pour qu’il soit enregistré et utilisable hors ligne.',
+    bootFail: 'L’app n’a pas démarré.',
+    bootRepair: 'Réparer',
+    bootOffline: 'La réparation nécessite une connexion Internet. Elle apparaîtra ici une fois en ligne.',
+    'tab.explore': 'Explorer', 'tab.log': 'Mon voyage', 'tab.ask': 'Aide IA', 'tab.phrases': 'Phrases', 'tab.tips': 'Infos',
+    navLabel: 'Sections',
+    distancesFrom: 'Distances depuis <b>{label}</b>', inCity: 'Je suis à <b>{label}</b>', update: 'Actualiser', change: 'Changer', useLocation: 'Utiliser ma position', nearPick: 'ou je suis à…',
+    choosePlace: 'Choisir une ville', yourLocation: 'votre position', locating: 'Recherche de votre position…',
+    noGeo: 'La localisation n’est pas disponible sur cet appareil.', geoFail: 'Impossible d’obtenir votre position. Choisissez plutôt un lieu.',
+    explore: 'Explorer', all: 'Tout', visited: 'Visité', noPlaces: 'Aucun lieu pour l’instant.',
+    allPlaces: '‹ Tous les lieux', away: 'à {d}', since: 'Depuis {y}', minutes: '~{n} min', navigate: 'Itinéraire',
+    driver: 'Montrer au chauffeur', wasHere: 'J’y étais', copyAi: 'Copier pour l’IA', appleMaps: 'Ouvrir dans Plans (Apple)',
+    yourNotes: 'Vos notes', dontMiss: 'À ne pas manquer', tapWhy: 'Touchez-en un pour savoir pourquoi.', etiquette: 'Savoir-vivre', bestTime: 'Meilleur moment', gettingThere: 'Comment y aller',
+    story: 'L’histoire', whyMatters: 'Pourquoi c’est important.', lookFor: 'À observer.', timeline: 'Chronologie', notFound: 'Lieu introuvable.', back: 'Retour',
+    copiedPlace: 'Copié. Collez-le dans votre app d’IA et ajoutez votre question.', copyFail: 'Échec de la copie.',
+    myTrip: 'Mon voyage', notes: 'Notes', notesIntro: 'Enregistrées uniquement sur ce téléphone. Demander à l’IA ajoute ces notes à votre question, pour qu’elle sache ce que vous aimez ou non.',
+    date: 'Date', where: 'Lieu', elsewhere: 'Ailleurs (à saisir ci-dessous)', nameLabel: 'Nom du lieu, du plat ou de l’activité',
+    namePh: 'ex. Restaurant de curry près de Yongkang St.', rating: 'Évaluation (facultatif)', note: 'Note', notePh: 'ex. Trop salé pour moi. J’ai adoré la vieille rue.',
+    save: 'Enregistrer', saved: 'Enregistré.', nothingLogged: 'Rien de noté pour l’instant.', dayN: 'jour {n}', backup: 'Sauvegarde',
+    backupIntro: 'Un seul fichier avec vos notes, votre programme et le nombre de personnes : envoyez-le dans votre propre messagerie ou par e-mail, ou transférez-le sur un autre téléphone. Mon hébergement n’y figure pas.',
+    export: 'Exporter', import: 'Importer',
+    deleteNote: 'Supprimer cette note ?', imported: '{n} nouvelle(s) note(s) importée(s).', badImport: 'Ce fichier n’est pas un export du carnet de voyage.',
+    'backup.never': 'Aucune sauvegarde pour l’instant', 'backup.today': 'Dernière sauvegarde aujourd’hui', 'backup.yesterday': 'Dernière sauvegarde hier',
+    'backup.daysAgo': 'Dernière sauvegarde il y a {n} jours', 'backup.notes1': '1 note', 'backup.notesN': '{n} notes',
+    'backup.since0': 'aucune nouvelle note depuis', 'backup.since1': '1 note depuis', 'backup.sinceN': '{n} notes depuis',
+    'backup.shareTitle': 'Sauvegarde du voyage à Taïwan {d}',
+    'backup.planConfirm': 'Le fichier contient un programme, « {t} ». Remplacer votre programme « {old} » par celui-ci ?',
+    'backup.badPlan': 'Le programme du fichier est illisible.',
+    starN: '{n} étoile(s) sur 5', deleteEntry: 'Supprimer la note : {name}',
+    storageFail: 'Impossible d’enregistrer sur cet appareil (stockage bloqué ou plein).',
+    myPlan: 'Mon programme', pasteIntro: 'Dans <a href="#/ask">Demander à l’IA</a>, cochez <b>Demander un programme à recoller ici</b>, envoyez la question à votre IA, puis collez ici sa réponse complète.',
+    pastePh: 'Collez ici la réponse de l’IA', loadPlan: 'Charger le programme', cancel: 'Annuler', replacePlan: 'Remplacer le programme', removePlan: 'Supprimer le programme',
+    days: '{n} jour(s)', today: 'aujourd’hui', nothingPlanned: 'Rien de prévu ce jour-là.', notInGuide: 'absent du guide',
+    todaysPlan: 'Programme du jour', planLoaded: 'Programme chargé : {t}', removePlanConfirm: 'Supprimer ce programme du téléphone ?',
+    askTitle: 'Demander à l’IA', askIntro: 'Prépare une question avec vos notes de voyage et les lieux du guide. Copiez-la, puis collez-la dans ChatGPT, Claude, Gemini ou l’IA de votre choix.',
+    nearMe: 'Autour de moi', planDay: 'Planifier une journée', within: 'Dans un rayon de', when: 'Quand', tomorrow: 'Demain', todayOpt: 'Aujourd’hui',
+    area: 'Zone', typeArea: 'Saisir une zone…', areaName: 'Nom de la zone', areaPh: 'ex. district de Da’an, Taipei',
+    yourQuestion: 'Votre question', includeNotes: 'Inclure mes notes de voyage ({n})', wantPlan: 'Demander un programme à recoller ici',
+    copyQuestion: 'Copier la question', thenOpen: 'Puis ouvrez :', preview: 'Aperçu',
+    copied: 'Copié. Collez-le maintenant dans votre app d’IA.', copyFailPreview: 'Échec de la copie. Sélectionnez plutôt le texte de l’aperçu.',
+    // Ask AI about a photo
+    photoMode: 'À propos d’une photo',
+    photoIntro: 'Prenez en photo un menu, un panneau ou des horaires. Copiez la question, collez-la dans votre app d’IA, joignez la photo et envoyez.',
+    photoWhat: 'Que montre la photo ?',
+    'photo.menu': 'Menu', 'photo.menu.hint': 'Chaque plat traduit, les points d’attention, quoi commander',
+    'photo.sign': 'Panneau ou avis', 'photo.sign.hint': 'Ce qu’il dit et ce que cela implique pour vous',
+    'photo.board': 'Tableau des départs ou horaires', 'photo.board.hint': 'Quel train ou bus prendre, et d’où',
+    'photo.machine': 'Distributeur de billets ou formulaire', 'photo.machine.hint': 'Sur quoi appuyer ou quoi écrire, étape par étape',
+    'photo.label': 'Étiquette ou ingrédients', 'photo.label.hint': 'Ce que c’est et ce qu’il contient',
+    photoNote: 'Quelque chose que l’IA devrait savoir ? (facultatif)', photoNotePh: 'ex. Je ne mange pas de porc. Je vais à Tamsui.',
+    photoCopied: 'Copié. Collez-le dans votre app d’IA, joignez votre photo et envoyez.',
+    askMenu: 'Demander à l’IA pour le menu',
+    menuSteps: 'Prenez le menu en photo, ouvrez votre app d’IA, collez la question, joignez la photo et envoyez.',
+    // Ask later
+    'later.title': 'À demander plus tard',
+    'later.intro': 'Les questions que vous avez copiées, les plus récentes en premier, gardées uniquement sur ce téléphone. Copiez-en une à nouveau quand vous avez du réseau. Elles peuvent contenir vos notes de voyage : Tout effacer les supprime.',
+    'later.clear': 'Tout effacer', 'later.clearConfirm': 'Supprimer de ce téléphone toutes les questions de « À demander plus tard » ?', 'later.cleared': '« À demander plus tard » est vide.',
+    'later.copy': 'Copier', 'later.copyLabel': 'Copier : {t}', 'later.deleteLabel': 'Supprimer : {t}', 'later.removed': 'Retiré de « À demander plus tard ».',
+    'later.waiting': 'copiée hors ligne', 'later.showAll': 'Tout afficher ({n})', 'later.showFewer': 'Afficher moins',
+    'later.near': 'Autour de moi : {t}', 'later.plan': 'Programme : {t}', 'later.photo': 'Photo : {t}', 'later.menu': 'Menu : {t}',
+    'later.place': 'À propos de {t}', 'later.explain': 'À propos de « {t} »',
+    'later.online1': 'De nouveau en ligne. 1 question copiée hors ligne vous attend dans Demander à l’IA.',
+    'later.onlineN': 'De nouveau en ligne. {n} questions copiées hors ligne vous attendent dans Demander à l’IA.',
+    'later.tabWaiting': '{tab}, {n} en attente',
+    'later.keptOffline': 'Copié. Pas de connexion pour l’instant : la question reste dans Demander à l’IA, sous À demander plus tard.',
+    phrases: 'Phrases utiles', phrasesIntro: 'Touchez <b>Afficher</b> pour la montrer en grand à votre interlocuteur.', play: '▶ Écouter', show: 'Afficher',
+    toneLegend: 'Les chiffres indiquent les tons tels qu’ils sont prononcés : 1 haut · 2 montant · 3 bas · 4 descendant · 5 neutre',
+    pickCategory: 'Que voulez-vous dire ?', allCategories: '‹ Toutes les catégories', usefulHere: 'Utile ici', morePhrases: 'Plus de phrases ›',
+    'cat.top': 'Les plus utilisées', 'cat.sightseeing': 'Visites', 'cat.basics': 'Bases', 'cat.food': 'Repas', 'cat.transport': 'Transports', 'cat.shopping': 'Achats', 'cat.emergency': 'Urgences',
+    tips: 'Bon à savoir', 'cat.safety': 'Sécurité', 'cat.daily-life': 'Vie quotidienne', 'cat.money': 'Argent', 'cat.culture': 'Culture',
+    foodPicksIn: 'Bonnes adresses à {city}', foodPick: 'Bonne adresse', foodIntro: 'Des adresses qu’aime l’auteur du guide. Itinéraire les recherche par leur nom dans Google Maps.',
+    foodNoAddress: 'Pas d’adresse dans le guide : Itinéraire la recherche dans Google Maps.',
+    shopTbd: 'adresse à trouver', shopTbdIntro: 'Un plat local à goûter. L’auteur n’a pas encore choisi d’adresse : cherchez-en une à proximité, ou demandez à l’IA.', findNearby: 'Chercher à proximité',
+    'food.local': 'Spécialités locales', 'food.taiwanese': 'Cuisine taïwanaise', 'food.hotpot': 'Hot pot', 'food.beef_noodles': 'Nouilles au bœuf', 'food.ramen': 'Ramen', 'food.japanese': 'Japonais',
+    'food.international': 'International', 'food.sweets': 'Desserts', 'food.drinks': 'Boissons et cafés', 'food.bar': 'Bar',
+    listen: 'Écouter', noSpeech: 'Cet appareil ne peut pas lire la synthèse vocale.', tapToHear: 'Touchez un caractère pour l’entendre.',
+    askAbout: '✦ Demander à l’IA : « {t} »', explainTitle: 'Demander à l’IA', explainCopied: 'Copié. Collez-le dans votre app d’IA.',
+    guideUpdated: 'Guide mis à jour.', tapClose: 'Touchez Fermer pour fermer la carte', close: 'Fermer', bigCard: 'Texte en grand à montrer',
+    guideGone: 'Guide mis à jour : {names} ne figure plus dans le guide.',
+    guideGoneMany: 'Guide mis à jour : {names} ne figurent plus dans le guide.',
+    guideGoneMore: 'Guide mis à jour : {names} et {n} autre(s) ne figurent plus dans le guide.',
+    listSep: ', ',
+    bigSay: 'Lire à voix haute', bigFlip: 'Pivoter de 180°',
+    // party size
+    'party.label': 'Personnes :',
+    'party.dec': 'Une personne de moins',
+    'party.inc': 'Une personne de plus',
+    'party.now': 'Personnes : {n}',
+    // My stay (My trip, Explore)
+    'stay.title': 'Mon hébergement',
+    'stay.intro': 'Là où vous dormez, prêt à montrer à un chauffeur de taxi. Conservé uniquement sur cet appareil : jamais dans les questions à l’IA ni dans l’export.',
+    'stay.name': 'Nom de l’hôtel en chinois',
+    'stay.namePh': 'Collez-le depuis votre réservation ou la carte de l’hôtel',
+    'stay.address': 'Adresse en chinois',
+    'stay.addressPh': 'Collez l’adresse en chinois, ex. 臺南市中西區…',
+    'stay.phone': 'Téléphone (facultatif)',
+    'stay.phonePh': 'ex. 06-221-0000',
+    'stay.city': 'Ville (facultatif ; sinon déduite de l’adresse)',
+    'stay.cityNone': 'Non précisée',
+    'stay.save': 'Enregistrer l’hébergement',
+    'stay.saved': 'Enregistré sur cet appareil.',
+    'stay.add': 'Ajouter un hébergement',
+    'stay.edit': 'Modifier',
+    'stay.editLabel': 'Modifier l’hébergement : {name}',
+    'stay.remove': 'Supprimer',
+    'stay.removeLabel': 'Supprimer l’hébergement : {name}',
+    'stay.removeConfirm': 'Supprimer cet hébergement du téléphone ?',
+    'stay.replaceConfirm': 'Vous avez déjà un hébergement à {city} : {name}. Le remplacer ?',
+    'stay.back': 'Me ramener',
+    'stay.backTo': 'Me ramener : {name}',
+    'stay.yours': 'Votre hébergement : {name}',
+    // apps and learn
+    'apps.title': 'Applis recommandées', 'apps.intro': 'Des applis qui facilitent un voyage à Taïwan. Installez-les avant de partir : les boutiques d’applis nécessitent une connexion.',
+    'apps.open': 'Page officielle ›', 'apps.none': 'Aucune appli pour l’instant.', 'apps.ios': 'iOS', 'apps.android': 'Android',
+    'apps.cat.getting-around': 'Se déplacer', 'apps.cat.taxi': 'Taxis', 'apps.cat.trains': 'Trains', 'apps.cat.messaging': 'Messagerie',
+    'apps.cat.language': 'Langue', 'apps.cat.weather': 'Météo', 'apps.cat.food': 'Cuisine',
+    'learn.title': 'Découvrir Taïwan', 'learn.intro': 'De courtes lectures de contexte pour mieux comprendre ce que vous voyez.',
+    'learn.all': '‹ Tous les sujets', 'learn.none': 'Aucun sujet pour l’instant.', 'learn.notFound': 'Sujet introuvable.', 'learn.more': 'En savoir plus',
+    'learn.places': 'Lieux', 'learn.sources': 'Sources', 'learn.pending': 'Brouillon : l’auteur du guide ne l’a pas encore vérifié.',
+    'learn.backTips': '‹ Bon à savoir',
+    'timeline.title': 'Taïwan à travers ses lieux', 'timeline.back': '‹ Découvrir Taïwan',
+    'timeline.summary': 'Les événements de chaque lieu du guide sur une seule chronologie : comment ils s’inscrivent dans l’histoire de Taïwan.',
+    'timeline.intro': 'Les chronologies de tous les lieux réunies, période par période. Touchez un lieu pour l’ouvrir.',
+    'timeline.none': 'Aucun événement pour l’instant.', 'timeline.other': 'Autres périodes', 'timeline.all': 'Tous les lieux sur une chronologie ›',
+    'era.prehistoric': 'Préhistoire et peuples autochtones', 'era.dutch-spanish': 'Période hollandaise et espagnole (1624–1662)',
+    'era.tungning': 'Royaume de Tungning (1661–1683)', 'era.qing': 'Dynastie Qing (1683–1895)',
+    'era.japanese': 'Période coloniale japonaise (1895–1945)', 'era.modern': 'Après-guerre et époque moderne (depuis 1945)',
+    'photo.credit': 'Photo : {author}', 'map.title': 'Carte', 'map.of': 'Carte de {name}', 'map.open': 'Ouvrir dans OpenStreetMap',
+    'map.online': 'La carte nécessite une connexion Internet.',
+  },
 };
 
 // Messages produced by pure modules (in English) that the UI shows as toasts.
@@ -330,6 +468,54 @@ function patternZh(msg) {
   return undefined;
 }
 
+const MESSAGES_FR = {
+  'Pick a place or type a name.': 'Choisissez un lieu ou saisissez un nom.',
+  'Add a rating or a note.': 'Ajoutez une évaluation ou une note.',
+  "Paste the hotel's name.": 'Collez le nom de l’hôtel.',
+  "Paste the hotel's address in Chinese.": 'Collez l’adresse de l’hôtel en chinois.',
+  'The address has no Chinese in it. Paste the Chinese one: that is what a driver reads.': 'L’adresse ne contient pas de chinois. Collez l’adresse en chinois : c’est celle que lit le chauffeur.',
+  'Check the phone number, or leave it empty.': 'Vérifiez le numéro de téléphone, ou laissez le champ vide.',
+  'No plan found in the text.': 'Aucun programme trouvé dans le texte.',
+  'The plan is not valid JSON.': 'Le programme n’est pas un JSON valide.',
+  'The trip file is not valid JSON.': 'Le fichier du voyage n’est pas un JSON valide.',
+  'Could not load the trip. Check your connection.': 'Impossible de charger le voyage. Vérifiez votre connexion.',
+  'Could not load the trip.': 'Impossible de charger le voyage.',
+  'The trip must be a JSON object.': 'Le voyage doit être un objet JSON.',
+  'The trip must have a title.': 'Le voyage doit avoir un titre (title).',
+  'The trip must have at least one day.': 'Le voyage doit comporter au moins un jour.',
+};
+
+const DETAIL_FR = {
+  'must be an object.': 'doit être un objet.',
+  'needs a place id or a name.': 'il faut un id de lieu (place) ou un nom (name).',
+  'date must be YYYY-MM-DD, like 2026-11-04.': 'date doit être au format YYYY-MM-DD, par ex. 2026-11-04.',
+  'items must be a list.': 'items doit être une liste.',
+  'title must be text.': 'title doit être du texte.',
+  'place must be text.': 'place doit être du texte.',
+  'name must be text.': 'name doit être du texte.',
+  'time must be HH:MM, like 09:30.': 'time doit être au format HH:MM, par ex. 09:30.',
+  'note must be text.': 'note doit être du texte.',
+};
+
+/**
+ * French for a message with a number in it, or undefined.
+ * @param {string} msg
+ * @returns {string|undefined}
+ */
+function patternFr(msg) {
+  const http = /^Could not load the trip \(HTTP (\d+)\)\.$/.exec(msg);
+  if (http) return `Impossible de charger le voyage (HTTP ${http[1]}).`;
+  const day = /^Day (\d+)(?:, stop (\d+))?: (.+)$/.exec(msg);
+  if (day && DETAIL_FR[day[3]]) return `Jour ${day[1]}${day[2] ? `, étape ${day[2]}` : ''} : ${DETAIL_FR[day[3]]}`;
+  return undefined;
+}
+
+/** Per language: known messages, and the function for messages with numbers in them. English has none. */
+const MESSAGES = {
+  zh_TW: { known: MESSAGES_ZH, pattern: patternZh },
+  fr: { known: MESSAGES_FR, pattern: patternFr },
+};
+
 /**
  * A UI string with {name} placeholders filled. Falls back to English, then to the key itself.
  * Values are inserted as is: escape data before passing it in when the result goes into HTML.
@@ -350,7 +536,8 @@ export function tr(lang, key, vars = {}) {
  * @returns {string}
  */
 export function trMsg(lang, msg) {
-  return lang === 'zh_TW' ? MESSAGES_ZH[msg] ?? patternZh(msg) ?? msg : msg;
+  const m = MESSAGES[lang];
+  return m ? m.known[msg] ?? m.pattern(msg) ?? msg : msg;
 }
 
 /**
@@ -384,10 +571,21 @@ export function localizedList(obj, key, lang) {
 }
 
 /**
- * The other language, for the switch button.
+ * The language the top bar's switch goes to: the next one in LANGS, round (en → zh_TW → fr → en).
+ * Its label is tr(lang, 'switchTo').
  * @param {Lang} lang
  * @returns {Lang}
  */
+export function nextLang(lang) {
+  return LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length];
+}
+
+/**
+ * The language of the second name under a place or app name: Chinese, the one a traveler needs on the street,
+ * in every UI but the Chinese one, which shows English. Not the switch's target: that is nextLang.
+ * @param {Lang} lang
+ * @returns {'en'|'zh_TW'}
+ */
 export function otherLang(lang) {
-  return lang === 'en' ? 'zh_TW' : 'en';
+  return lang === 'zh_TW' ? 'en' : 'zh_TW';
 }

@@ -70,7 +70,7 @@ export function renderLearn(s, id) {
 export function renderTimeline(s) {
   const L = s.lang;
   const groups = mergeTimeline(s.data?.places || []);
-  const en = L === 'en' ? '' : ' lang="en"'; // English text inside the Chinese UI
+  const en = L === 'en' ? '' : ' lang="en"'; // English text inside the Chinese or French UI
   return `
     <div class="back"><a href="#/learn" class="small">${tr(L, 'timeline.back')}</a></div>
     <h1>${tr(L, 'timeline.title')}</h1>

@@ -138,6 +138,8 @@ test('back online on another tab: a toast and a dot on the Ask AI tab, named for
   dom.document.getElementById('lang-toggle').listeners.click[0]();
   assert.equal(askTab().getAttribute('aria-label'), tr('zh_TW', 'later.tabWaiting', { tab: '問 AI', n: 2 }));
   dom.document.getElementById('lang-toggle').listeners.click[0]();
+  assert.equal(askTab().getAttribute('aria-label'), tr('fr', 'later.tabWaiting', { tab: tr('fr', 'tab.ask'), n: 2 }));
+  dom.document.getElementById('lang-toggle').listeners.click[0](); // back to English
 
   await go('#/place/chihkan-tower');
   assert.ok(askTab().classList.contains('has-dot'), 'still there on another page');

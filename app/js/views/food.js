@@ -24,7 +24,7 @@ export function renderFoodSection(s) {
       .filter(([k, list]) => list.length || (k === 'local' && toTry.length));
     const label = k => (k === 'local' ? localLabel(c, L) : tr(L, `food.${k}`));
     return `<details class="food" ${s.exploreCity === c.city_en ? 'open' : ''}>
-      <summary>🍜 ${tr(L, 'foodPicksIn', { city: esc(name) })} <span class="muted small">(${c.picks.length})</span></summary>
+      <summary>🍜 ${tr(L, 'foodPicksIn', { city: esc(name) })} <span class="count">${c.picks.length}</span></summary>
       <p class="muted small">${tr(L, 'foodIntro')}</p>
       ${groups.map(([k, list]) => `
         <div class="food-kind${k === 'local' ? ' local' : ''}">${esc(label(k))}</div>

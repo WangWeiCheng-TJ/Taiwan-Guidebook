@@ -27,14 +27,14 @@ const tagOf = id => html.match(new RegExp(`<[a-z]+ id="${id}"[^>]*>`))[0];
 
 // ---------- ui #11: accessible labels ----------
 
-test('the new labels exist in both languages', () => {
+test('the new labels exist in every language', () => {
   for (const key of ['switchLabel', 'starN', 'deleteEntry', 'bigCard']) {
     assert.notEqual(tr('en', key), key, `en ${key}`);
     assert.notEqual(tr('zh_TW', key), tr('en', key), `zh_TW ${key}`);
+    assert.notEqual(tr('fr', key), tr('en', key), `fr ${key}`);
   }
   // The toggle's accessible name contains what it shows (voice control: "tap 中文").
-  assert.ok(tr('en', 'switchLabel').includes(tr('en', 'switchTo')));
-  assert.ok(tr('zh_TW', 'switchLabel').includes(tr('zh_TW', 'switchTo')));
+  for (const L of ['en', 'zh_TW', 'fr']) assert.ok(tr(L, 'switchLabel').includes(tr(L, 'switchTo')), L);
 });
 
 test('stars: labelled in the UI language, the chosen rating pressed, inside a labelled group', () => {
@@ -70,11 +70,14 @@ test('index.html: dialogs and buttons have names; the toggle\'s name holds its t
 test('langTag: BCP 47 tags for lang=""', () => {
   assert.equal(langTag('zh_TW'), 'zh-TW');
   assert.equal(langTag('en'), 'en');
+  assert.equal(langTag('fr'), 'fr');
 });
 
 test('place page: the name in the other language carries its lang', () => {
   assert.ok(renderPlace(s({ lang: 'en' }), chihkan.id).includes(`<div class="zh" lang="zh-TW">${chihkan.name.zh_TW}</div>`));
   assert.ok(renderPlace(s({ lang: 'zh_TW' }), chihkan.id).includes(`<div class="zh" lang="en">${chihkan.name.en}</div>`));
+  // French UI: the Chinese name under the (English, for want of French data) title
+  assert.ok(renderPlace(s({ lang: 'fr' }), chihkan.id).includes(`<div class="zh" lang="zh-TW">${chihkan.name.zh_TW}</div>`));
 });
 
 test('place page: the English meaning of a useful phrase is marked English', () => {
@@ -89,6 +92,8 @@ test('Explore cards: the other-language name carries its lang', () => {
   assert.ok(en.includes(`<div class="meta"><span lang="zh-TW">${chihkan.name.zh_TW}</span> · `));
   const zh = renderExplore(s({ lang: 'zh_TW', pos: null, exploreCity: 'all' }));
   assert.ok(zh.includes(`<div class="meta"><span lang="en">${chihkan.name.en}</span> · `));
+  const fr = renderExplore(s({ lang: 'fr', pos: null, exploreCity: 'all' }));
+  assert.ok(fr.includes(`<div class="meta"><span lang="zh-TW">${chihkan.name.zh_TW}</span> · `), 'not the English name twice');
 });
 
 test('big cards: the Chinese is zh-TW and the English gloss en, whatever the UI language', () => {
