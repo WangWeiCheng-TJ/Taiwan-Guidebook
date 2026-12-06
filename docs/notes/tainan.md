@@ -156,9 +156,20 @@
 - 岐門酒吧 KEY MEM Wine & Cocktail：700臺南市中西區赤崁街45巷8號；22.9985532, 120.2023253
 - 註：柯家蚵嗲在 Google 地圖上是「暫時關閉」，地址只有路口，座標可能不準。
 
+
 ## Threads @zeke_6973 食記（2026-12-06 匯入，待整理）
 
-原始材料，還沒查證，也還沒進 `data/`。來源是 Threads 帳號 [@zeke_6973](https://www.threads.com/@zeke_6973) 的貼文，評語是我的摘要。來源說明和臺北的店見 [taipei.md](taipei.md)。
+原始材料，還沒查證，也還沒進 `data/`。來源（他的 Threads 貼文和兩份網友整理）說明見 [taipei.md](taipei.md#threads-zeke_6973-食記2026-12-06-匯入待整理)。評語是摘要。他 2026-11-10 到 11-12 在臺南，有一篇列出「會再訪」的店：[貼文](https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG)
 
-- **木子樑茶**：冬瓜青 35 元，便宜好喝，他說只有臺南有。[貼文](https://www.threads.com/@zeke_6973/post/Dfjpq_qoIjr)
-- 臺南第一餐、芒果等貼文沒寫店名：[第一餐](https://www.threads.com/@zeke_6973/post/DfjULl7ICdA)、[芒果](https://www.threads.com/@zeke_6973/post/DfjL3_6INW_)、[下午也營業的店](https://www.threads.com/@zeke_6973/post/Dfj2Z4agc7-)
+- **國華牛肉湯**，國華街二段140號：臺南第一餐，好吃，下午也有營業。[貼文](https://www.threads.com/@zeke_6973/post/DfjULl7ICdA) [貼文](https://www.threads.com/@zeke_6973/post/Dfj2Z4agc7-)
+- **鬍鬚忠牛肉湯**，民族路三段91號：會再訪；也是他推的三家滷肉飯之一（牛肉滷肉飯很特別）。[貼文](https://www.threads.com/@zeke_6973/post/DgXn5vsoESg)
+- **清珍鴨肉焿**，金華路四段93號：會再訪。
+- **豆腐洋行 國華店**，國華街二段83號（地圖也有富農總店）：會再訪。[貼文](https://www.threads.com/@zeke_6973/post/DfkFFjmAfRg)
+- **天蠍座燒烤 創始老店**，育樂街206號：會再訪（外帶因為等公車放涼了）。
+- **黑工號嫩仙草 育樂店**，育樂街185號：會再訪。
+- **榮興水果店**，成功路58號：水果香甜，終於吃到新鮮芒果；他推臺南的水果冰就是這家。[貼文](https://www.threads.com/@zeke_6973/post/DfjL3_6INW_) [貼文](https://www.threads.com/@zeke_6973/post/DgXn5vsoESg)
+- **木子樑室 台南總站**，民族路三段87號（他寫木子樑茶）：冬瓜青 35 元，便宜好喝。[貼文](https://www.threads.com/@zeke_6973/post/Dfjpq_qoIjr)
+- **奉茶 台南總店**，公園路85號：會再訪。
+- **裕成水果行**，民生路一段122號：第一次吃釋迦，很好吃。[貼文](https://www.threads.com/@zeke_6973/post/DfmQKAWEx-j)
+- **無名米糕**，中山路8巷5號。[貼文](https://www.threads.com/@zeke_6973/post/DfnDnkpAW5D)
+- **木野咖啡**，武聖路197巷17號。[貼文](https://www.threads.com/@zeke_6973/post/Dfm9dErAa6B)
