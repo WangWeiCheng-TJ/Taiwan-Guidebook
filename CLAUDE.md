@@ -36,7 +36,7 @@ Run `npm run build` (validates the schema, categories and food kinds; regenerate
 ## Branches
 
 - Work on `feat/pwa-poc`. `main` is the release branch: the README's raw-data URL points at it.
-- Release only after `npm test` passes and `npm run agy -- queue` says the review queue is empty: `git push origin feat/pwa-poc:main` (fast-forward). Never `git branch -f main`.
+- Release only after `npm test` passes and `npm run agy -- queue` says the review queue is empty: `git push origin feat/pwa-poc:main` (fast-forward). Never `git branch -f main`. A push to `main` publishes the app at once (GitHub Pages and Vercel, see `docs/BACKLOG.md`, Infra).
 - After merging a delegated task, run `npm run agy -- finish --task X` (removes its worktree, branch and report).
 
 ## Rules that bite

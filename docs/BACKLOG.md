@@ -4,7 +4,7 @@ The one place that tracks status: what is built, what is next, what waits for th
 
 ## Status
 
-Built (on `main`; not hosted yet):
+Built (on `main`; live at https://taiwan-guidebook.vercel.app and https://wangweicheng-tj.github.io/Taiwan-Guidebook/app/, both redeployed on every push to `main`, see Infra):
 
 - POC: offline PWA, places with distance sort, place detail, show-to-driver, navigation links, trip log with export/import, phrases, tips, Ask AI (near me / plan a day).
 - Itineraries (T1 to T3): `?trip=<https url>` links, paste an AI's plan back, the plan on My trip and Explore and in Ask AI prompts.
@@ -43,14 +43,14 @@ From a research pass over how other travel apps work (ranked by value, fit and r
 - **Help sheet with tap-to-call numbers**: correct the emergency tip (VoLTE warning), add `tel:` buttons. Needs: the numbers and VoLTE wording checked against Taiwan.net.tw and the NCC or operators; whether to list 112, 1990 and 0800-011765 and whether 0800 numbers work from a roaming SIM; optional earthquake and typhoon tips from official sources.
 - **How ordering works primer**: the steps at a small-eats counter (paper order sheet, pay first, small bills). Needs: the steps from his experience, an annotated order-sheet photo, any facts from the commercial source confirmed, and tip category or Learn topic.
 - **Order card at the stall**: a show card with dish, count, measure word and modifiers. Needs: the measure word (one 份 or per dish), a dish line for picks without one, the modifier phrases with checked zhuyin, whether the count defaults to the party size or 1.
-- **Browser-to-app handoff**: a banner and copy/paste to move a plan from Safari into the installed app. Needs: a test on an iPhone and an Android phone with a hosted URL (hosting is deferred) and which chat apps (WhatsApp, LINE) plan links go through.
+- **Browser-to-app handoff**: a banner and copy/paste to move a plan from Safari into the installed app. Needs: a test on an iPhone and an Android phone with a hosted URL (see Status) and which chat apps (WhatsApp, LINE) plan links go through.
 - **"What I don't eat" card**: owner-checked diet lines (no pork, shellfish, vegan 全素...). Needs: each line (zh, zhuyin, en) checked by a native speaker (safety-critical), disclaimer wording, how far to go into allergies, a checked source for hidden-ingredient tips.
 - **Ate here / want to go for food picks**: a log link per pick and a want-to-go list. Needs: approval of the `LogEntry` change (food ref, name snapshot) and whether the list goes into the export.
 - **Opening hours with a checked date**: `hours`, closed days and a source per place, with a closed-day warning in the plan. Needs: hours, closing days and an official source for the 8 places with the check date, and a re-check cadence. (`always_open` for 兌悅門 exists.)
 - **Eating-route day plan**: a "Food day" preset whose stops link to picks. Needs: approval of the `TripItem` change (food ref); works best after meal slots exist.
 - **Numbers and prices helper**: type digits, get large Chinese, zhuyin and 🔊 for prices, counts, bus numbers and times. Needs: Taiwanese usage confirmed (塊 vs 元, 兩 before 百/千/萬, how a 1 is read in bus and room numbers) and the "please write it down" phrase with zhuyin.
 - **Save to an offline map app (KML/GPX)**: export places and the day plan for Organic Maps or OsmAnd. Needs: a try-out of Organic Maps on his phone (Taiwan offline walking and transit routing are unverified), the decision to recommend it in `data/apps.json`, and coordinates for any food pick that should appear.
-- **Before-you-fly checklist and "ready offline" check**: a checklist and a status line on Explore. Needs: iOS and Android install wording, every factual line verified (Google Maps offline areas, Translate packs, the iOS storage rule), `data/apps.json`, where it appears, and a test on real phones once hosting is decided.
+- **Before-you-fly checklist and "ready offline" check**: a checklist and a status line on Explore. Needs: iOS and Android install wording, every factual line verified (Google Maps offline areas, Translate packs, the iOS storage rule), `data/apps.json`, where it appears, and a test on real phones (hosted URLs under Status).
 - **Dish glossary with "contains" flags**: pork, beef, seafood, organ, blood and peanut flags per dish and an owner-picked glossary. Needs: 20 to 30 dishes with descriptions, each flag checked against a source (unknowns left empty), zhuyin if dishes get pronunciation blocks.
 - **Show card taxi lines** (the rest of the show-card upgrade): a row of extra taxi phrases under the driver card. Needs: which lines, with wording and zhuyin (is "please use the meter" needed or rude), and a listening test of each place's name and address on a real phone, adding `tts` respellings where wrong.
 - **Atomic app updates** (the rest of the boot watchdog item): serve shell files cache-first and update them as a set, with a hash of the SHELL files in `sw.js`. Needs: a decision to accept that every code commit updates the hash constant (by a test or written by the build).
@@ -83,11 +83,12 @@ From a research pass over how other travel apps work (ranked by value, fit and r
 
 ## App
 
-- Test on real phones: needs an https URL (GitHub Pages or similar). Deferred, see Infra; ask the owner before publishing anything.
+- Test on real phones: install from a URL under Status on an iPhone and an Android phone and open it offline; the other "on a real phone" checks (zhuyin size, device voices) can go along.
 - The place page can show a photo, but no place has one yet: add `photo` `{ src, author, license, ... }` per place (licensing; the credit is mandatory).
 - Learn and Apps pages are built but empty: `data/topics/<id>.json` and `data/apps.json` are still to be written.
 
 ## Infra
 
-- CI (GitHub Actions) and GitHub Pages: deferred by the owner (2026-10-12).
+- Hosting (since 2026-12-06): GitHub Pages deploys `main` from the branch (GitHub's built-in Pages workflow, no workflow file), and the Vercel project `taiwan-guidebook` is connected to the repo with root `app/` and no build step. Both redeploy on every push to `main`, so a release is public at once. The two origins keep separate on-device data (log, plan, stay).
+- CI (GitHub Actions): deferred by the owner (2026-10-12).
 - `scripts/generate_spot.py` writes straight to `data/attractions/` and runs the build, which bypasses notes-before-data: make it write a draft outside `data/` instead.
