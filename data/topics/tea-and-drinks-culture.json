@@ -1,0 +1,48 @@
+{
+  "id": "tea-and-drinks-culture",
+  "title": {
+    "en": "Taiwanese Tea & Hand-Shaken Drinks",
+    "zh_TW": "台灣茶與手搖飲",
+    "fr": "Thé taïwanais et boissons « secouées à la main »"
+  },
+  "summary": {
+    "en": "From the oolong that sailed out of Dadaocheng to the sugar and ice levels you'll be asked for at every drinks stand.",
+    "zh_TW": "從大稻埕出口的烏龍茶，到每家手搖飲店都會問你的甜度冰塊。",
+    "fr": "De l’oolong parti de Dadaocheng aux niveaux de sucre et de glace qu’on vous demandera à chaque comptoir de boissons."
+  },
+  "body": {
+    "en": [
+      "Tea made Taipei rich before anything else did. In the late 1860s, the British merchant John Dodd began buying oolong from farmers in the hills around Taipei, had it refined in Dadaocheng and shipped it abroad as \"Formosa Oolong\". Tea-firing workshops and trading houses filled the streets near the Tamsui River, and the money they made shows in the shophouse facades of Dihua Street today.",
+      "Taiwan is best known for oolong, which sits between green and black tea: high-mountain oolongs (高山茶) are light and floral, while Dong Ding (凍頂) and Oriental Beauty (東方美人) are more roasted or honeyed. In a traditional teahouse, such as those along Jiufen's old streets, the host brews small pots gongfu-style and refills the same leaves several times.",
+      "Then there is the drinks stand (手搖飲), found on nearly every block. Bubble tea (珍珠奶茶) was born here in the 1980s; who invented it is still argued between a Taichung and a Tainan teahouse. You order by choosing a drink, a size, and then two levels.",
+      "Sugar: 全糖 (full), 少糖 (less), 半糖 (half), 微糖 (a little), 無糖 (none). Ice: 正常冰 (normal), 少冰 (less), 微冰 (a little), 去冰 (no ice), 常溫 (room temperature), 熱 (hot). Locals often go half sugar, less ice. Full sugar is very sweet.",
+      "Bring a reusable cup if you have one: many chains give a small discount, and some cities limit single-use cups."
+    ],
+    "zh_TW": [
+      "讓台北先富起來的是茶。1860年代後期，英國商人約翰・陶德（John Dodd）開始向台北周邊山區的茶農收購烏龍茶，在大稻埕精製後以「Formosa Oolong」之名外銷。焙茶間和茶行布滿淡水河邊的街道，這些財富至今還看得到，就在迪化街的街屋立面上。",
+      "台灣最有名的是烏龍茶，介於綠茶和紅茶之間：高山茶清香帶花香，凍頂和東方美人則較有焙火香或蜜香。在傳統茶館，例如九份老街上的茶樓，主人用小壺泡功夫茶，同一泡茶葉會回沖好幾次。",
+      "再來是幾乎每個街區都有的手搖飲。珍珠奶茶是1980年代在台灣誕生的，至今台中和台南各有一家茶館爭誰是發明者。點餐時先選飲料和大小，再選兩個程度。",
+      "甜度：全糖、少糖、半糖、微糖、無糖。冰塊：正常冰、少冰、微冰、去冰、常溫、熱。很多本地人點半糖少冰，全糖非常甜。",
+      "有環保杯就帶著：很多連鎖店會折幾塊錢，有些城市也限制一次性杯具。"
+    ],
+    "fr": [
+      "C’est le thé qui a d’abord enrichi Taipei. À la fin des années 1860, le marchand britannique John Dodd commence à acheter de l’oolong aux paysans des collines autour de Taipei, le fait affiner à Dadaocheng et l’expédie à l’étranger sous le nom de « Formosa Oolong ». Ateliers de torréfaction et maisons de négoce envahissent les rues près de la rivière Tamsui, et cette richesse se lit encore sur les façades des maisons-boutiques de la rue Dihua.",
+      "Taïwan est surtout connue pour l’oolong, à mi-chemin entre thé vert et thé noir : les oolongs de haute montagne (高山茶) sont légers et floraux, tandis que le Dong Ding (凍頂) et l’Oriental Beauty (東方美人) sont plus torréfiés ou miellés. Dans une maison de thé traditionnelle, comme celles des vieilles rues de Jiufen, l’hôte infuse de petites théières à la manière gongfu et réinfuse plusieurs fois les mêmes feuilles.",
+      "Il y a ensuite le comptoir de boissons (手搖飲), présent dans presque chaque rue. Le thé aux perles (珍珠奶茶) est né ici dans les années 1980 ; une maison de thé de Taichung et une de Tainan se disputent encore son invention. On commande en choisissant une boisson, une taille, puis deux niveaux.",
+      "Sucre : 全糖 (normal), 少糖 (moins), 半糖 (moitié), 微糖 (un peu), 無糖 (sans). Glace : 正常冰 (normale), 少冰 (moins), 微冰 (un peu), 去冰 (sans glace), 常溫 (température ambiante), 熱 (chaud). Beaucoup de Taïwanais prennent moitié sucre, moins de glace. Le sucre « normal » est très sucré.",
+      "Apportez une tasse réutilisable si vous en avez une : beaucoup de chaînes accordent une petite remise, et certaines villes limitent les gobelets jetables."
+    ]
+  },
+  "tags": ["tea_trade", "teahouse_culture"],
+  "places": ["dadaocheng-dihua-street", "jiufen-gold-mountain"],
+  "metadata": {
+    "sources": [
+      "https://en.wikipedia.org/wiki/Taiwanese_tea",
+      "https://en.wikipedia.org/wiki/Oolong",
+      "https://en.wikipedia.org/wiki/Bubble_tea",
+      "https://en.wikipedia.org/wiki/Dadaocheng"
+    ],
+    "generated_by": "Claude draft from general knowledge; sources not yet checked; pending owner review",
+    "last_updated": "2026-12-07"
+  }
+}

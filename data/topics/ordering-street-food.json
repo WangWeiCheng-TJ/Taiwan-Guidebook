@@ -1,0 +1,46 @@
+{
+  "id": "ordering-street-food",
+  "title": {
+    "en": "How Ordering Works at Taiwanese Small-Eats Stalls",
+    "zh_TW": "台灣小吃攤怎麼點餐",
+    "fr": "Comment commander dans les échoppes de petits plats taïwanais"
+  },
+  "summary": {
+    "en": "Paper order sheets, \"for here or to go\", paying before or after, and why you should carry small bills.",
+    "zh_TW": "紙本點菜單、內用還是外帶、先付還是後付，以及為什麼要帶零錢。",
+    "fr": "Fiches de commande papier, « sur place ou à emporter », payer avant ou après, et pourquoi garder de la petite monnaie."
+  },
+  "body": {
+    "en": [
+      "At many noodle, rice and dumpling shops there is no waiter taking orders. Instead, a stack of printed order sheets (點菜單) and a pencil sit on the table or at the counter. Write the number of portions next to each dish, add your table number if there is one, and hand the sheet to the person at the stove or the till. Some dishes come in small and large (小 / 大); a few soups are priced by the bowl and the noodles by the portion.",
+      "The first question you will hear is 內用還是外帶? (nèiyòng háishì wàidài), \"eating here or taking away?\" Answer 內用 (here) or 外帶 (to go). Takeaway may cost a little extra for the box, and some shops charge for plastic bags.",
+      "Whether you pay first or last depends on the shop. Busy stalls and night-market stands usually take money when you order; sit-down shops often let you pay on the way out, at the counter by the door. If unsure, watch the customer ahead of you. Side dishes (小菜) may sit in a glass fridge: take what you want and show the plates when you pay.",
+      "Cash is still king at small stalls, although mobile payment has spread. Carry NT$100 notes and coins: a NT$1,000 note for a NT$60 bowl of noodles can empty a vendor's change drawer. Tipping is not expected.",
+      "Useful words: 一份 (yí fèn, one portion), 不要辣 (bú yào là, not spicy), 不要香菜 (bú yào xiāngcài, no coriander), 加蛋 (jiā dàn, add an egg). Ask for 筷子 (kuàizi) or 湯匙 (tāngchí) if they're not on the table."
+    ],
+    "zh_TW": [
+      "很多麵店、飯館和水餃店沒有服務生來點餐，桌上或櫃台會放一疊點菜單和一支鉛筆。在想點的品項旁寫上份數，有桌號就填上，再交給爐台或收銀的人。有些品項分大小；有些湯論碗計價、麵論份計價。",
+      "第一個會聽到的問題是「內用還是外帶？」回答「內用」或「外帶」就好。外帶有時要多付一點餐盒費，有些店塑膠袋另外收費。",
+      "先付還是後付，每家店不一樣。生意忙的攤子和夜市攤通常點餐時付錢；有座位的店常是吃完到門口櫃台結帳。不確定時，看前面的客人怎麼做。小菜有時放在玻璃冰箱裡，自己拿，結帳時把盤子給老闆看。",
+      "小攤還是以現金為主，雖然行動支付越來越普遍。身上準備百元鈔和零錢：拿一千元付一碗六十元的麵，可能會把老闆的零錢掏空。不用給小費。",
+      "實用說法：「一份」、「不要辣」、「不要香菜」、「加蛋」。桌上沒有餐具的話，可以要「筷子」或「湯匙」。"
+    ],
+    "fr": [
+      "Dans beaucoup de comptoirs à nouilles, à riz ou à raviolis, aucun serveur ne prend la commande. Une pile de fiches imprimées (點菜單) et un crayon attendent sur la table ou au comptoir. Inscrivez le nombre de portions à côté de chaque plat, ajoutez votre numéro de table s’il y en a un, et remettez la fiche à la personne aux fourneaux ou à la caisse. Certains plats existent en petit et grand (小 / 大) ; certaines soupes se paient au bol et les nouilles à la portion.",
+      "La première question sera 內用還是外帶 ? (nèiyòng háishì wàidài), « sur place ou à emporter ? » Répondez 內用 (sur place) ou 外帶 (à emporter). La vente à emporter peut coûter un peu plus pour la boîte, et certains commerces font payer les sacs plastique.",
+      "Payer avant ou après dépend de l’échoppe. Les stands très fréquentés et ceux des marchés de nuit encaissent à la commande ; les restaurants assis font souvent payer à la sortie, au comptoir près de la porte. En cas de doute, observez le client devant vous. Les accompagnements (小菜) sont parfois dans un réfrigérateur vitré : servez-vous et montrez les assiettes en payant.",
+      "Le liquide reste roi dans les petites échoppes, même si le paiement mobile progresse. Ayez des billets de 100 NT$ et des pièces : un billet de 1 000 NT$ pour un bol de nouilles à 60 NT$ peut vider le tiroir-caisse. Le pourboire n’est pas attendu.",
+      "Mots utiles : 一份 (yí fèn, une portion), 不要辣 (bú yào là, pas épicé), 不要香菜 (bú yào xiāngcài, sans coriandre), 加蛋 (jiā dàn, avec un œuf en plus). Demandez des 筷子 (kuàizi, baguettes) ou une 湯匙 (tāngchí, cuillère) s’il n’y en a pas sur la table."
+    ]
+  },
+  "tags": [],
+  "places": [],
+  "metadata": {
+    "sources": [
+      "https://en.wikipedia.org/wiki/Taiwanese_cuisine",
+      "https://en.wikipedia.org/wiki/Night_markets_in_Taiwan"
+    ],
+    "generated_by": "Claude draft from general knowledge; sources not yet checked; pending owner review",
+    "last_updated": "2026-12-07"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "temple-architecture",
+  "title": {
+    "en": "Reading a Taiwanese Temple: Swallowtail Roofs, Cut-and-Paste Ceramics & Dragon Pillars",
+    "zh_TW": "看懂一座台灣廟：燕尾脊、剪黏與龍柱",
+    "fr": "Lire un temple taïwanais : toits en queue d’hirondelle, céramiques découpées et piliers aux dragons"
+  },
+  "summary": {
+    "en": "What to look for from the roof ridge down to the door gods, so a temple reads like a book rather than a blur of colour.",
+    "zh_TW": "從屋脊一路看到門神，讓一座廟不再只是一片色彩，而是一本讀得懂的書。",
+    "fr": "Que regarder, du faîtage jusqu’aux dieux des portes, pour qu’un temple se lise comme un livre et non comme un tourbillon de couleurs."
+  },
+  "body": {
+    "en": [
+      "Start with the roof. The ridge ends sweep upward and split in two like a swallow's tail (燕尾脊). In southern Fujian building tradition, which most early settlers brought to Taiwan, this curve was associated with temples and families of rank; ordinary houses used plainer ridges.",
+      "The figures crowding the ridge are usually jiannian (剪黏), \"cut and paste\": craftsmen snip shards of coloured ceramic, and nowadays glass, and press them into mortar to build dragons, phoenixes, warriors and flowers. Smaller glazed figures set into walls and niches are often Koji pottery (交趾陶), low-fired and brightly coloured. Both tell stories from novels and operas, such as The Romance of the Three Kingdoms.",
+      "At the front, stone dragon pillars (龍柱) coil around the columns of the entrance hall, and the doors carry painted door gods (門神), often pairs of generals. Inside, look up: the finest halls have a caisson ceiling (藻井), a dome of interlocking timber brackets built up in rings without nails. The one over the stage of Lukang Longshan Temple is among the most celebrated in Taiwan.",
+      "A Confucius temple reads differently. Tainan's is restrained, with red walls, little ornament and no images of Confucius himself, only spirit tablets: the plainness is the point, a building for scholars and ritual rather than for petitions."
+    ],
+    "zh_TW": [
+      "先看屋頂。屋脊兩端向上揚起、分成兩岔，像燕子的尾巴，稱為燕尾脊。早期移民大多來自閩南，在閩南建築傳統裡，燕尾脊與廟宇和有身分的人家相連，一般民宅多用較樸素的屋脊。",
+      "擠滿屋脊的人物通常是剪黏：匠師把彩色陶片（現在也用玻璃）剪成小片，嵌進灰泥，拼出龍、鳳、武將和花卉。牆面和壁龕裡較小、上釉的彩色人偶，常是低溫燒成的交趾陶。兩者都在說故事，題材來自小說和戲曲，例如《三國演義》。",
+      "廟前，三川殿的石柱上盤著龍柱，門板上畫著門神，常是一對武將。進到殿內記得抬頭：最講究的殿堂有藻井，用斗栱一圈圈層層疊起，不用釘子。鹿港龍山寺戲台上方的藻井，是台灣最有名的藻井之一。",
+      "孔廟的讀法不同。台南孔廟紅牆素淨、裝飾很少，也沒有孔子塑像，只供奉牌位：樸素正是重點，這是給讀書人和祭典的建築，不是讓人來祈求的。"
+    ],
+    "fr": [
+      "Commencez par le toit. Les extrémités du faîtage se relèvent et se divisent en deux comme une queue d’hirondelle (燕尾脊). Dans la tradition du sud du Fujian, que la plupart des premiers colons ont apportée à Taïwan, cette courbe était associée aux temples et aux familles de rang ; les maisons ordinaires avaient des faîtages plus simples.",
+      "Les figures qui se pressent sur le faîtage sont souvent du jiannian (剪黏), « couper et coller » : les artisans découpent des éclats de céramique colorée, et aujourd’hui de verre, et les enfoncent dans le mortier pour former dragons, phénix, guerriers et fleurs. Les petites figurines vernissées des murs et des niches sont souvent de la céramique de Koji (交趾陶), cuite à basse température et très colorée. Les deux racontent des histoires tirées de romans et d’opéras, comme Les Trois Royaumes.",
+      "À l’entrée, des piliers aux dragons (龍柱) en pierre s’enroulent autour des colonnes, et les portes portent des dieux gardiens peints (門神), souvent une paire de généraux. À l’intérieur, levez les yeux : les plus belles salles ont un plafond à caissons (藻井), une coupole de consoles en bois emboîtées, montée en anneaux sans clous. Celui au-dessus de la scène du temple Longshan de Lukang compte parmi les plus célèbres de Taïwan.",
+      "Un temple de Confucius se lit autrement. Celui de Tainan est sobre, aux murs rouges, presque sans ornement et sans statue de Confucius, seulement des tablettes : cette simplicité est voulue, un édifice pour les lettrés et les rites plutôt que pour les prières."
+    ]
+  },
+  "tags": ["caisson_ceiling", "craftsmanship", "timber_architecture", "classical_architecture"],
+  "places": ["lukang-longshan-temple", "tainan-confucius-temple"],
+  "metadata": {
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jiannian",
+      "https://en.wikipedia.org/wiki/Koji_pottery",
+      "https://zh.wikipedia.org/wiki/%E8%97%BB%E4%BA%95",
+      "https://zh.wikipedia.org/wiki/%E7%87%95%E5%B0%BE%E8%84%8A"
+    ],
+    "generated_by": "Claude draft from general knowledge; sources not yet checked; pending owner review",
+    "last_updated": "2026-12-07"
+  }
+}

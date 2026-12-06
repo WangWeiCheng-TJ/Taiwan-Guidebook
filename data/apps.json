@@ -1,0 +1,122 @@
+[
+  {
+    "id": "google-maps",
+    "category": "getting-around",
+    "name": { "en": "Google Maps", "zh_TW": "Google 地圖", "fr": "Google Maps" },
+    "why": {
+      "en": "Walking, bus and MRT directions with live times in most cities, plus opening hours and reviews for shops. Download an offline map before you go.",
+      "zh_TW": "多數城市都能查步行、公車和捷運路線與即時班次，也看得到店家營業時間和評論。出發前先下載離線地圖。",
+      "fr": "Itinéraires à pied, en bus et en métro avec horaires en temps réel dans la plupart des villes, plus horaires d’ouverture et avis. Téléchargez une carte hors ligne avant de partir."
+    },
+    "url": "https://www.google.com/maps",
+    "platforms": ["ios", "android"]
+  },
+  {
+    "id": "uber",
+    "category": "taxi",
+    "name": { "en": "Uber", "zh_TW": "Uber", "fr": "Uber" },
+    "why": {
+      "en": "Works in the main cities and shows the fare up front, which helps when you can't explain the address in Chinese. Uber Taxi books licensed yellow cabs.",
+      "zh_TW": "主要城市都能用，車資事先顯示，不會說中文地址也不怕。Uber Taxi 可以叫有牌照的小黃。",
+      "fr": "Fonctionne dans les grandes villes et affiche le prix à l’avance, pratique quand on ne sait pas dire l’adresse en chinois. Uber Taxi commande des taxis jaunes agréés."
+    },
+    "url": "https://www.uber.com",
+    "platforms": ["ios", "android"]
+  },
+  {
+    "id": "taiwan-taxi-55688",
+    "category": "taxi",
+    "name": { "en": "Taiwan Taxi (55688)", "zh_TW": "台灣大車隊 55688", "fr": "Taiwan Taxi (55688)" },
+    "why": {
+      "en": "Taiwan's largest taxi fleet. Book a yellow cab to your pin on the map, including in smaller towns where ride-hailing is thin.",
+      "zh_TW": "台灣最大的計程車車隊。在地圖上定位就能叫車，網約車少的小城鎮也叫得到。",
+      "fr": "La plus grande flotte de taxis de Taïwan. Commandez un taxi jaune à l’endroit indiqué sur la carte, y compris dans les petites villes où les VTC sont rares."
+    },
+    "url": "https://www.taiwantaxi.com.tw",
+    "platforms": ["ios", "android"]
+  },
+  {
+    "id": "thsr-t-ex",
+    "category": "trains",
+    "name": { "en": "T Express (High Speed Rail)", "zh_TW": "台灣高鐵 T Express", "fr": "T Express (train à grande vitesse)" },
+    "why": {
+      "en": "The official High Speed Rail app: book and pay for seats, then board with the QR code on your phone. Weekend and holiday trains sell out, so book early.",
+      "zh_TW": "高鐵官方 App：訂位、付款，手機上的 QR Code 直接進站。週末和連假車票很快賣完，要早點訂。",
+      "fr": "L’appli officielle du train à grande vitesse : réservez et payez vos places, puis embarquez avec le QR code sur votre téléphone. Les trains du week-end et des fêtes sont vite complets."
+    },
+    "url": "https://www.thsrc.com.tw",
+    "platforms": ["ios", "android"]
+  },
+  {
+    "id": "tra-e-booking",
+    "category": "trains",
+    "name": { "en": "Taiwan Railway e-Booking", "zh_TW": "台鐵e訂通", "fr": "Taiwan Railway e-Booking" },
+    "why": {
+      "en": "Timetables and reserved seats for the conventional railway, useful for the east coast (Hualien, Taitung) where trains often sell out.",
+      "zh_TW": "台鐵的時刻表和對號座訂票，往東部花蓮、台東的車常常客滿，特別好用。",
+      "fr": "Horaires et réservations du réseau ferroviaire classique, utile pour la côte est (Hualien, Taitung) où les trains sont souvent complets."
+    },
+    "url": "https://www.railway.gov.tw",
+    "platforms": ["ios", "android"]
+  },
+  {
+    "id": "line",
+    "category": "messaging",
+    "name": { "en": "LINE", "zh_TW": "LINE", "fr": "LINE" },
+    "why": {
+      "en": "What almost everyone in Taiwan uses to message. Guesthouses, tour guides and some shops will ask for your LINE ID rather than a phone number.",
+      "zh_TW": "台灣幾乎人人都用的通訊軟體。民宿、導遊和部分店家會跟你要 LINE ID，而不是電話。",
+      "fr": "La messagerie que presque tout le monde utilise à Taïwan. Maisons d’hôtes, guides et certains commerces demanderont votre identifiant LINE plutôt qu’un numéro."
+    },
+    "url": "https://line.me",
+    "platforms": ["ios", "android"]
+  },
+  {
+    "id": "google-translate",
+    "category": "language",
+    "name": { "en": "Google Translate", "zh_TW": "Google 翻譯", "fr": "Google Traduction" },
+    "why": {
+      "en": "Point the camera at a menu or sign to read it. Choose Chinese (Traditional) and download it for offline use.",
+      "zh_TW": "用相機對準菜單或招牌就能翻譯。選「中文（繁體）」並下載離線語言包。",
+      "fr": "Pointez l’appareil photo vers un menu ou un panneau pour le lire. Choisissez le chinois (traditionnel) et téléchargez-le pour l’utiliser hors ligne."
+    },
+    "url": "https://translate.google.com",
+    "platforms": ["ios", "android"]
+  },
+  {
+    "id": "cwa-weather",
+    "category": "weather",
+    "name": { "en": "CWA Weather", "zh_TW": "中央氣象署 生活氣象", "fr": "CWA Météo" },
+    "why": {
+      "en": "Forecasts from the Central Weather Administration, with typhoon tracks, rain radar and earthquake reports. Check it in summer and autumn before mountain or island trips.",
+      "zh_TW": "中央氣象署的官方預報，有颱風路徑、雷達回波和地震報告。夏秋兩季上山或去離島前先看一下。",
+      "fr": "Prévisions de l’Administration météorologique centrale, avec trajectoires des typhons, radar de pluie et bulletins de séismes. À consulter en été et en automne avant d’aller en montagne ou sur les îles."
+    },
+    "url": "https://www.cwa.gov.tw",
+    "platforms": ["ios", "android"]
+  },
+  {
+    "id": "uber-eats",
+    "category": "food",
+    "name": { "en": "Uber Eats", "zh_TW": "Uber Eats", "fr": "Uber Eats" },
+    "why": {
+      "en": "Food delivery to your hotel on a rainy evening, with menus in English. Uses the same account as Uber.",
+      "zh_TW": "下雨的晚上把餐點送到旅館，菜單有英文。和 Uber 共用帳號。",
+      "fr": "Livraison de repas à l’hôtel un soir de pluie, avec des menus en anglais. Même compte qu’Uber."
+    },
+    "url": "https://www.ubereats.com",
+    "platforms": ["ios", "android"]
+  },
+  {
+    "id": "foodpanda",
+    "category": "food",
+    "name": { "en": "foodpanda", "zh_TW": "foodpanda", "fr": "foodpanda" },
+    "why": {
+      "en": "The other big delivery app in Taiwan, sometimes with shops Uber Eats doesn't have, and groceries from pandamart.",
+      "zh_TW": "台灣另一個大型外送平台，有時有 Uber Eats 沒有的店家，也能從 pandamart 買日用品。",
+      "fr": "L’autre grande appli de livraison à Taïwan, parfois avec des restaurants absents d’Uber Eats, et des courses via pandamart."
+    },
+    "url": "https://www.foodpanda.com.tw",
+    "platforms": ["ios", "android"]
+  }
+]

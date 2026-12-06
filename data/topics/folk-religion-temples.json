@@ -1,0 +1,46 @@
+{
+  "id": "folk-religion-temples",
+  "title": {
+    "en": "Taiwanese Folk Religion & Temple Etiquette",
+    "zh_TW": "台灣民間信仰與廟宇禮儀",
+    "fr": "Religion populaire taïwanaise et savoir-vivre au temple"
+  },
+  "summary": {
+    "en": "Which door to use, what to do with incense, and how to ask the gods a question with two red moon blocks.",
+    "zh_TW": "走哪個門、香怎麼拿，還有怎麼用兩片紅色筊杯向神明問事。",
+    "fr": "Quelle porte prendre, que faire de l’encens, et comment poser une question aux dieux avec deux blocs lunaires rouges."
+  },
+  "body": {
+    "en": [
+      "Most temples in Taiwan are not strictly Buddhist or Taoist: one hall may hold Mazu, Guanyin, the City God and a local patron side by side. People drop in on the way to work, light incense, ask for help with an exam, a job or a marriage, and leave. Visitors are welcome; nobody expects you to worship.",
+      "Doors follow the saying 龍進虎出, \"in by the dragon, out by the tiger\". Facing the temple, enter by the right-hand door (the Dragon side) and leave by the left-hand one (the Tiger side). The central door is for the gods and for processions. Step over the raised threshold rather than on it.",
+      "Incense is optional. Where it is offered, worshippers usually start at the main incense burner facing outward to greet Heaven, then work through the halls in the order posted on a board near the entrance. Many temples have cut back on incense for air-quality reasons, and some have stopped burning it altogether; follow the signs.",
+      "Moon blocks (筊杯, jiaobei) are two crescent-shaped wooden pieces, flat on one side and rounded on the other. You state your name, address and a yes-or-no question, then drop them. One flat and one round side up (聖筊) means yes; two flat sides up (笑筊) means the god is laughing, so ask again more clearly; two round sides up (陰筊) means no. To draw a fortune slip, people commonly need three yes throws in a row for the same stick.",
+      "Dress modestly, keep your voice down, don't point at the statues, and ask before photographing people at prayer. Put the moon blocks and fortune sticks back where you found them."
+    ],
+    "zh_TW": [
+      "台灣的廟大多不是純粹的佛寺或道觀：同一座廟裡，媽祖、觀音、城隍和地方守護神常並排供奉。很多人上班途中進來拜一下，為考試、工作或姻緣祈求，拜完就走。遊客隨時都可以進來參觀，沒有人會要求你參拜。",
+      "進出廟門依「龍進虎出」：面對廟宇，從右側的龍門進，從左側的虎門出。中門是神明和遶境隊伍走的。門檻要跨過去，不要踩。",
+      "拿香不是必要的。有提供香的廟，信眾通常先在廟口的天公爐朝外拜天，再依入口處看板上的順序逐殿參拜。為了空氣品質，許多廟已經減香，有些甚至完全不燒香，照現場告示做就好。",
+      "筊杯是兩片新月形的木片，一面平、一面凸。先報上姓名、住址，再問一個是非題，然後擲下。一平一凸是「聖筊」，表示同意；兩片平面朝上是「笑筊」，神明在笑，請把問題問清楚再擲；兩片凸面朝上是「陰筊」，表示不同意。抽籤時，一般要同一支籤連續擲出三個聖筊才算數。",
+      "穿著得體、輕聲說話，不要用手指神像，拍攝正在祈禱的人之前先徵得同意。筊杯和籤用完放回原位。"
+    ],
+    "fr": [
+      "La plupart des temples de Taïwan ne sont ni strictement bouddhistes ni strictement taoïstes : une même salle peut abriter Mazu, Guanyin, le dieu de la Cité et un protecteur local côte à côte. On y passe en allant au travail, on allume de l’encens, on demande de l’aide pour un examen, un emploi ou un mariage, puis on repart. Les visiteurs sont les bienvenus et personne n’attend d’eux qu’ils prient.",
+      "Les portes suivent l’adage 龍進虎出, « entrer par le dragon, sortir par le tigre ». Face au temple, entrez par la porte de droite (côté Dragon) et sortez par celle de gauche (côté Tigre). La porte centrale est réservée aux dieux et aux processions. Enjambez le seuil surélevé au lieu de marcher dessus.",
+      "L’encens est facultatif. Là où il est proposé, les fidèles commencent en général au grand brûle-parfum, tournés vers l’extérieur pour saluer le Ciel, puis parcourent les salles dans l’ordre affiché près de l’entrée. Beaucoup de temples ont réduit l’encens pour la qualité de l’air, et certains n’en brûlent plus du tout : suivez les panneaux.",
+      "Les blocs lunaires (筊杯, jiaobei) sont deux pièces de bois en forme de croissant, plates d’un côté et bombées de l’autre. On donne son nom, son adresse et une question fermée, puis on les laisse tomber. Un côté plat et un côté bombé (聖筊) signifient oui ; deux côtés plats (笑筊) signifient que le dieu rit : reformulez la question ; deux côtés bombés (陰筊) signifient non. Pour tirer un bâtonnet de fortune, il faut d’ordinaire trois « oui » d’affilée pour le même bâtonnet.",
+      "Habillez-vous sobrement, parlez bas, ne pointez pas les statues du doigt et demandez avant de photographier quelqu’un en prière. Remettez les blocs et les bâtonnets à leur place."
+    ]
+  },
+  "tags": ["buddhism", "yuelao_matchmaker"],
+  "places": ["lukang-longshan-temple", "dadaocheng-dihua-street"],
+  "metadata": {
+    "sources": [
+      "https://en.wikipedia.org/wiki/Religion_in_Taiwan",
+      "https://en.wikipedia.org/wiki/Jiaobei"
+    ],
+    "generated_by": "Claude draft from general knowledge; sources not yet checked; pending owner review",
+    "last_updated": "2026-12-07"
+  }
+}

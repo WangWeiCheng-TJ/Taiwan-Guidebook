@@ -1,0 +1,44 @@
+{
+  "id": "wenchang-kuixing",
+  "title": {
+    "en": "Wenchang & Kuixing: Gods of Exams and Scholars",
+    "zh_TW": "文昌與魁星：考試與讀書人的神明",
+    "fr": "Wenchang et Kuixing : les dieux des examens et des lettrés"
+  },
+  "summary": {
+    "en": "Why students leave scallions, celery and exam admission slips on temple altars before a big test.",
+    "zh_TW": "為什麼大考前，學生會在供桌上擺蔥、芹菜和准考證影本。",
+    "fr": "Pourquoi des étudiants déposent des oignons verts, du céleri et leur convocation sur l’autel avant un grand examen."
+  },
+  "body": {
+    "en": [
+      "For more than a thousand years, passing the imperial examinations was the way into office in China, and the Qing brought the system to Taiwan. Two deities came with it. Wenchang Dijun (文昌帝君) is a dignified scholar-official in robes who is said to keep the register of who passes. Kuixing (魁星) is his opposite: a wild figure balanced on one foot, a writing brush in one hand and a dipper in the other, pointing at the name of the top candidate.",
+      "Kuixing usually stands on the head of an ao (鰲), a sea creature. That pose gave Chinese the phrase 獨占鰲頭, \"to stand alone on the ao's head\", meaning to come first. The exams ended in 1905, but school entrance and university exams keep both gods busy.",
+      "Before an exam, students and parents bring a copy of the admission slip (准考證) and offerings chosen for their sounds: scallion (蔥, cōng, like 聰, clever), celery (芹菜, qín, like 勤, diligent), daikon (菜頭, a good start), and zongzi or buns (包粽, which sounds like 包中, \"sure to pass\"). The slips pile up on the altar in the weeks before the national exams.",
+      "In Tainan, Chihkan Tower has a Wenchang Pavilion with Kuixing upstairs, and the Confucius Temple compound has its own Wenchang Pavilion. Wenchang's birthday falls on the third day of the second lunar month, when temples hold special ceremonies."
+    ],
+    "zh_TW": [
+      "一千多年來，在中國要做官就得通過科舉，清代也把這套制度帶到了台灣，兩位神明隨之而來。文昌帝君是穿著官袍、儀態端莊的文官，傳說掌管考生的功名簿。魁星則恰好相反：單腳站立、模樣狂放，一手拿筆、一手持斗，點中狀元的名字。",
+      "魁星通常踩在鰲頭上，「獨占鰲頭」這句成語就是從這個姿勢來的，意思是拿第一。科舉在1905年廢除，但升學考試讓兩位神明至今依然忙碌。",
+      "考前，學生和家長會帶准考證影本，以及取諧音的供品：蔥（聰明）、芹菜（勤學）、菜頭（好彩頭），還有粽子或包子（包粽，諧音「包中」）。國家考試前幾週，供桌上的准考證會疊成一大疊。",
+      "台南赤崁樓有文昌閣，樓上供奉魁星；孔廟園區裡也有自己的文昌閣。農曆二月初三是文昌帝君聖誕，各廟會舉行祭典。"
+    ],
+    "fr": [
+      "Pendant plus de mille ans, réussir les examens impériaux était la voie d’accès aux charges publiques en Chine, et les Qing ont apporté ce système à Taïwan. Deux divinités l’ont accompagné. Wenchang Dijun (文昌帝君) est un lettré-fonctionnaire digne, en robe officielle, qui tiendrait le registre des reçus. Kuixing (魁星) est son contraire : une figure échevelée en équilibre sur un pied, un pinceau dans une main et une louche dans l’autre, désignant le nom du premier candidat.",
+      "Kuixing se tient généralement sur la tête d’un ao (鰲), une créature marine. Cette pose a donné l’expression 獨占鰲頭, « se tenir seul sur la tête de l’ao », c’est-à-dire arriver premier. Les examens impériaux ont été abolis en 1905, mais les concours d’entrée à l’école et à l’université occupent toujours ces deux dieux.",
+      "Avant un examen, élèves et parents apportent une copie de la convocation (准考證) et des offrandes choisies pour leur sonorité : l’oignon vert (蔥, cōng, comme 聰, intelligent), le céleri (芹菜, qín, comme 勤, assidu), le radis blanc (菜頭, un bon départ), et des zongzi ou des petits pains (包粽, qui sonne comme 包中, « réussite assurée »). Les convocations s’empilent sur l’autel dans les semaines qui précèdent les examens nationaux.",
+      "À Tainan, la tour Chihkan possède un pavillon de Wenchang avec Kuixing à l’étage, et l’enceinte du temple de Confucius a son propre pavillon de Wenchang. L’anniversaire de Wenchang tombe le troisième jour du deuxième mois lunaire, avec des cérémonies dans les temples."
+    ]
+  },
+  "tags": ["kuixing_exam_deity", "first_academy"],
+  "places": ["chihkan-tower", "tainan-confucius-temple"],
+  "metadata": {
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wenchang_Wang",
+      "https://en.wikipedia.org/wiki/Kui_Xing",
+      "https://en.wikipedia.org/wiki/Imperial_examination"
+    ],
+    "generated_by": "Claude draft from general knowledge; sources not yet checked; pending owner review",
+    "last_updated": "2026-12-07"
+  }
+}
