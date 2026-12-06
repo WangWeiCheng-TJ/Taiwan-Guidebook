@@ -155,3 +155,10 @@
 - 一旬一會甜點工作室：709臺南市安南區溪頂里泰安街16巷1號；23.027661, 120.2078725
 - 岐門酒吧 KEY MEM Wine & Cocktail：700臺南市中西區赤崁街45巷8號；22.9985532, 120.2023253
 - 註：柯家蚵嗲在 Google 地圖上是「暫時關閉」，地址只有路口，座標可能不準。
+
+## Threads @zeke_6973 食記（2026-12-06 匯入，待整理）
+
+原始材料，還沒查證，也還沒進 `data/`。來源是 Threads 帳號 [@zeke_6973](https://www.threads.com/@zeke_6973) 的貼文，評語是我的摘要。來源說明和臺北的店見 [taipei.md](taipei.md)。
+
+- **木子樑茶**：冬瓜青 35 元，便宜好喝，他說只有臺南有。[貼文](https://www.threads.com/@zeke_6973/post/Dfjpq_qoIjr)
+- 臺南第一餐、芒果等貼文沒寫店名：[第一餐](https://www.threads.com/@zeke_6973/post/DfjULl7ICdA)、[芒果](https://www.threads.com/@zeke_6973/post/DfjL3_6INW_)、[下午也營業的店](https://www.threads.com/@zeke_6973/post/Dfj2Z4agc7-)

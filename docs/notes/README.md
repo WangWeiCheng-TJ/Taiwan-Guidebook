@@ -6,6 +6,9 @@
 - [臺北・新北](taipei.md)
 - [彰化](changhua.md)
 - [花蓮](hualien.md)
+- [基隆](keelung.md)
+- [桃園](taoyuan.md)
+- [高雄](kaohsiung.md)
 
 規則：
 
