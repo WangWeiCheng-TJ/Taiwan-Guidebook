@@ -4,7 +4,7 @@
     "title_zh": "臺灣景點歷史沿革與文化旅遊資料庫",
     "version": "1.0.0",
     "total_count": 32,
-    "generated_at": "2026-12-07",
+    "generated_at": "2026-12-08",
     "license": "CC-BY-4.0",
     "repository": "https://github.com/WangWeiCheng-TJ/Taiwan-Guidebook"
   },
@@ -850,7 +850,7 @@
       },
       "foreign_visitor_guide": {
         "etiquette_tips_en": "When visiting the Wenchang Pavilion on the second floor, speak quietly out of respect for worshippers. Rubbing the nose of the Qianlong turtle steles is traditionally believed to bring luck, but please touch gently without scratching the stone surfaces.",
-        "etiquette_tips_zh": "參觀二樓文昌閣與魁星殿時請放低音量以示尊重。園區草坪與古蹟本體請愛護維護。",
+        "etiquette_tips_zh": "參觀二樓文昌閣與魁星殿時請放低音量以示尊重。相傳摸乾隆御碑贔屭的鼻子會帶來好運，但請輕輕摸，不要刮傷石面。園區草坪與古蹟本體請愛護維護。",
         "etiquette_tips_fr": "Au pavillon Wenchang, au premier étage, parlez à voix basse par respect pour les fidèles. Selon la tradition, frotter le nez des tortues des stèles de Qianlong porte chance, mais touchez-les doucement, sans rayer la pierre.",
         "must_see_spots_en": [
           "Original 17th-century Dutch brick bastion gate and the entrance to a legendary secret tunnel",
@@ -1425,9 +1425,9 @@
               "fr": "Traverser le passage de la porte"
             },
             "why": {
-              "en": "Of Tainan's four surviving city gates, this is the only one you can still walk through as a street.",
-              "zh_TW": "臺南現存四座城門中，只有這一座還能當成街道穿越。",
-              "fr": "Des quatre portes de la ville qui subsistent à Tainan, c’est la seule que l’on peut encore traverser comme une rue."
+              "en": "Of Tainan's four surviving city gates, this is the only one you can still walk through as a street. Stepping through the passage, about three metres wide and three thick, you cross what was the city's western edge in the days of the Five Canals, as locals with their shopping and scooters still do every day.",
+              "zh_TW": "臺南現存四座城門中，只有這一座還能當成街道穿越。走過寬、厚都約三公尺的門洞，就跨過了五條港時代府城的西邊界；巷弄居民至今仍提著菜、騎著機車天天從這裡進出。",
+              "fr": "Des quatre portes de la ville qui subsistent à Tainan, c’est la seule que l’on peut encore traverser comme une rue. En franchissant ce passage d’environ trois mètres de large et trois d’épaisseur, on traverse ce qui était la limite ouest de la ville à l’époque des Cinq Canaux, comme le font encore chaque jour les habitants, à pied avec leurs courses ou en scooter."
             }
           },
           {
@@ -1449,9 +1449,9 @@
               "fr": "Base en pierre de corail"
             },
             "why": {
-              "en": "The coral stone at the base is where the gate's nickname, the coral-stone wall, comes from.",
-              "zh_TW": "台座的硓𥑮石，就是「硓𥑮石城」這個俗稱的由來。",
-              "fr": "C’est de la pierre de corail de sa base que vient le surnom de la porte, le « mur de pierre de corail »."
+              "en": "The coral stone at the base is where the gate's nickname, the coral-stone wall, comes from, and the street through it was called Coral Stone Street (today's Xinyi Street). Look low on the walls to compare the porous coral stone with the red brick above and the granite reinforcing the corners.",
+              "zh_TW": "台座的硓𥑮石，就是「硓𥑮石城」這個俗稱的由來，穿過城門的街道也因此叫「硓𥑮石街」，也就是今天的信義街。蹲低看牆腳，可以比較多孔的硓𥑮石、上方的紅磚和牆角補強的花崗岩。",
+              "fr": "C’est de la pierre de corail de sa base que vient le surnom de la porte, le « mur de pierre de corail », et la rue qui la traverse s’appelait rue de Pierre de Corail (l’actuelle rue Xinyi). Regardez le bas des murs pour comparer la pierre de corail poreuse, la brique rouge au-dessus et le granit qui renforce les angles."
             }
           },
           {
@@ -1809,9 +1809,9 @@
               "fr": "La porte Sud"
             },
             "why": {
-              "en": "The best-known gate, standing alone in a roundabout; it is the symbol of Hengchun on postcards and road signs.",
-              "zh_TW": "最知名的城門，獨立於圓環中央，是恆春的地標。",
-              "fr": "La porte la plus connue, isolée au milieu d’un rond-point ; c’est le symbole de Hengchun."
+              "en": "The best-known gate, standing alone in a roundabout; it is the symbol of Hengchun on postcards and road signs. Look for the gun platform on top: the Qing built these walls after the 1874 Japanese landing, to defend a frontier it had only just begun to govern directly.",
+              "zh_TW": "最知名的城門，獨立於圓環中央，是恆春的地標。留意城門上方的砲台：清廷在1874年日軍登陸後才築起這座城，為的是守住剛納入直接治理的邊陲。",
+              "fr": "La porte la plus connue, isolée au milieu d’un rond-point ; c’est le symbole de Hengchun. Remarquez la plateforme d’artillerie au sommet : les Qing élevèrent ces murs après le débarquement japonais de 1874, pour défendre une frontière qu’ils venaient tout juste de placer sous leur administration directe."
             }
           },
           {
@@ -1821,9 +1821,9 @@
               "fr": "La porte Est et la promenade sur la muraille"
             },
             "why": {
-              "en": "The longest surviving stretch of wall; walking on top gives a sense of how small the walled town was.",
-              "zh_TW": "保存最長的一段城牆，走在城牆上可以感受城池的規模。",
-              "fr": "Le plus long pan de muraille conservé ; en marchant au sommet, on mesure la petite taille de la ville fortifiée."
+              "en": "The longest surviving stretch of wall, and you can walk along the top. Much of the wall was pulled down under Japanese rule, so this section shows what once ringed the whole town, and how small the walled town was.",
+              "zh_TW": "保存最長的一段城牆，可以登上城牆行走。日治時期部分城牆被拆除，這一段讓人看見當年環繞全城的城牆，也感受得到城池有多小。",
+              "fr": "Le plus long pan de muraille conservé, que l’on peut parcourir par le haut. Une partie du mur fut abattue sous l’administration japonaise : ce tronçon montre ce qui entourait autrefois toute la ville, et la petite taille de la cité fortifiée."
             }
           },
           {
@@ -1833,9 +1833,9 @@
               "fr": "La porte Ouest (lieu de tournage de Cape No. 7)"
             },
             "why": {
-              "en": "Next to the old street of shops and snacks; the 2008 film brought Hengchun its first wave of domestic tourism.",
-              "zh_TW": "緊鄰老街商家與小吃；2008年的電影為恆春帶來第一波觀光熱潮。",
-              "fr": "Près de la rue commerçante et de ses en-cas ; le film de 2008 a lancé le tourisme à Hengchun."
+              "en": "Next to the old street of shops and snacks; the 2008 film Cape No. 7 was shot around here and turned the old town into a popular stop. Fans still come to find the scenes, and it is the natural place to end a walk round the gates with something to eat.",
+              "zh_TW": "緊鄰老街商家與小吃；2008年電影《海角七號》在這一帶取景，讓古城成為熱門景點。至今仍有影迷來找場景，繞完城門後也很適合在這裡找東西吃。",
+              "fr": "Près de la rue commerçante et de ses en-cas ; le film Cape No. 7 (2008) a été tourné ici et a fait de la vieille ville une étape prisée. Des fans viennent encore y chercher les scènes, et c’est l’endroit tout trouvé pour finir le tour des portes en mangeant un morceau."
             }
           }
         ],
@@ -2174,9 +2174,9 @@
               "fr": "Les vieux pins des Ryukyu"
             },
             "why": {
-              "en": "The pines that give the place its name; the grove shades the whole hill around the building.",
-              "zh_TW": "松園之名的由來；松林遮蔽了建築周圍的整座小丘。",
-              "fr": "Les pins qui donnent son nom au lieu ; le bosquet ombrage toute la colline autour du bâtiment."
+              "en": "The pines that give the place its name. The army built its office among them in the early 1940s, so the trees are older than the house and have outlived both the Japanese and the post-war garrisons. The grove shades the whole hill: walk the paths under it before going inside.",
+              "zh_TW": "松園之名的由來。1940年代初日軍是在這片松林間蓋起廳舍，老松比建築還早，也見證了日軍與戰後國軍的進駐與離去。松林遮蔽整座小丘，進屋前不妨先在樹下步道走一圈。",
+              "fr": "Les pins qui donnent son nom au lieu. L’armée bâtit ses bureaux au milieu d’eux au début des années 1940 : les arbres sont plus anciens que la maison et ont vu passer les garnisons japonaise puis d’après-guerre. Le bosquet ombrage toute la colline ; faites le tour des sentiers sous les pins avant d’entrer."
             }
           },
           {
@@ -2921,9 +2921,9 @@
               "fr": "L’école Jinshui"
             },
             "why": {
-              "en": "A Western-style school paid for by emigrants, now an exhibition on Kinmen people overseas.",
-              "zh_TW": "僑匯興建的西式學校，現在展示金門人出洋的故事。",
-              "fr": "Une école de style occidental financée par les émigrés, aujourd’hui consacrée aux Kinmenais d’outre-mer."
+              "en": "A Western-style school the clan funded in 1932 with money earned abroad: emigrants spent their fortunes not only on mansions but on their children's schooling at home. It now holds an exhibition on Kinmen people overseas, the best place to understand the letters and remittances that built the village.",
+              "zh_TW": "1932年族人以海外賺來的錢集資興建的西式學校：僑民的財富不只蓋洋樓，也用來讓家鄉子弟讀書。現為僑鄉文化展示館，是了解建起這座村子的家書與僑批最好的地方。",
+              "fr": "Une école de style occidental financée par le clan en 1932 avec l’argent gagné à l’étranger : les émigrés ne bâtissaient pas seulement des demeures, ils payaient aussi l’instruction des enfants restés au pays. Elle abrite aujourd’hui une exposition sur les Kinmenais d’outre-mer, le meilleur endroit pour comprendre les lettres et envois d’argent qui ont bâti le village."
             }
           },
           {
@@ -2933,9 +2933,9 @@
               "fr": "La villa Youtang de la famille Huang"
             },
             "why": {
-              "en": "An older Qing-era garden residence with a pond in front, a contrast to the 20th-century mansions.",
-              "zh_TW": "清代的庭園宅第，門前有水池，和20世紀的洋樓形成對比。",
-              "fr": "Une résidence-jardin plus ancienne, de l’époque Qing, avec un bassin devant, en contraste avec les demeures du XXe siècle."
+              "en": "An older Qing-era garden residence with a pond in front. Visit it after Deyue Tower: it shows how the Huang clan lived before the emigrant money arrived, in Hokkien style rather than with arcades and gun towers.",
+              "zh_TW": "清代的庭園宅第，門前有水池。看完得月樓再來這裡：可以看到僑匯湧入之前黃氏族人的閩南式生活，沒有拱廊，也沒有槍樓。",
+              "fr": "Une résidence-jardin plus ancienne, de l’époque Qing, avec un bassin devant. Visitez-la après la tour Deyue : elle montre comment vivait le clan Huang avant l’arrivée de l’argent des émigrés, à la mode hokkien, sans arcades ni tour de tir."
             }
           }
         ],
@@ -3095,9 +3095,9 @@
               "fr": "L’entrée du tunnel et le mur commémoratif"
             },
             "why": {
-              "en": "The inscriptions and displays explain how and by whom the tunnel was dug.",
-              "zh_TW": "碑文和展示說明坑道由誰、如何開鑿。",
-              "fr": "Les inscriptions et panneaux expliquent comment et par qui le tunnel a été creusé."
+              "en": "Read the inscriptions and displays before you go down: they explain how soldiers cut the tunnel by hand and with explosives from 1961, after the 1958 shelling made open-sea supply too dangerous. Knowing that makes the drill and blast marks on the rock inside far more striking.",
+              "zh_TW": "下坑道前先看碑文和展示：1958年砲戰讓海上運補太危險，國軍自1961年起以人工和炸藥開鑿這條坑道。知道這段背景，再看坑道內岩壁上的鑿痕和爆破痕跡，感受會完全不同。",
+              "fr": "Lisez les inscriptions et panneaux avant de descendre : ils expliquent comment des soldats creusèrent le tunnel à la main et à l’explosif à partir de 1961, après que les bombardements de 1958 eurent rendu le ravitaillement en mer trop dangereux. Les traces de forage et d’explosion sur la roche, à l’intérieur, n’en sont que plus saisissantes."
             }
           },
           {
@@ -3107,9 +3107,9 @@
               "fr": "Les vestiges militaires sur la côte"
             },
             "why": {
-              "en": "Old gun positions and anti-landing spikes along the shore show the defence line around the tunnel.",
-              "zh_TW": "海岸邊的舊砲陣地與反登陸樁，呈現坑道周邊的防線。",
-              "fr": "Anciennes positions d’artillerie et pieux anti-débarquement le long du rivage montrent la ligne de défense autour du tunnel."
+              "en": "Old gun positions and anti-landing spikes along the shore show the defence line around the tunnel. Seen together with the hidden waterway, they show the two sides of the front line: keeping supply boats safe, and stopping anyone else from landing.",
+              "zh_TW": "海岸邊的舊砲陣地與反登陸樁，呈現坑道周邊的防線。和隱蔽的水道一起看，就能看到前線的兩面：一邊保護運補船，一邊阻止敵人登陸。",
+              "fr": "Anciennes positions d’artillerie et pieux anti-débarquement le long du rivage montrent la ligne de défense autour du tunnel. Vus avec la voie d’eau cachée, ils montrent les deux faces du front : protéger les bateaux de ravitaillement, et empêcher quiconque d’autre de débarquer."
             }
           }
         ],
@@ -3816,9 +3816,9 @@
               "fr": "L’embouchure du tunnel côté mer"
             },
             "why": {
-              "en": "Where boats once slipped in; the opening is almost invisible from offshore.",
-              "zh_TW": "小艇當年由此進出，從外海幾乎看不見入口。",
-              "fr": "C’est par là que les bateaux entraient ; l’ouverture est presque invisible depuis le large."
+              "en": "Where boats once slipped in; the opening is almost invisible from offshore. That was the whole point: on a front line facing the mainland, a boat that could not be seen could not be shelled. Look back into the tunnel from here to see how far the soldiers cut into the granite.",
+              "zh_TW": "小艇當年由此進出，從外海幾乎看不見入口。這正是開鑿的目的：在面對大陸的前線，看不見的船就不會被砲擊。從這裡回望坑道，可以看出官兵在花崗岩中挖了多深。",
+              "fr": "C’est par là que les bateaux entraient ; l’ouverture est presque invisible depuis le large. C’était tout l’enjeu : sur une ligne de front face au continent, un bateau invisible ne pouvait pas être pris pour cible. D’ici, regardez vers l’intérieur pour mesurer jusqu’où les soldats ont creusé le granit."
             }
           },
           {
@@ -3992,9 +3992,9 @@
               "fr": "La maison du pirate"
             },
             "why": {
-              "en": "Said to have been built by the pirate Chen Zhongping; it is grander than its neighbours.",
-              "zh_TW": "相傳為海盜陳忠平所建，比鄰近石屋更氣派。",
-              "fr": "On dit qu’elle fut bâtie par le pirate Chen Zhongping ; elle est plus imposante que ses voisines."
+              "en": "Local legend says the pirate Chen Zhongping built it; it is grander than its neighbours. Whatever the truth of the story, it is a reminder of why the houses around it have such small windows: the village was built to keep out sea wind and pirates alike.",
+              "zh_TW": "地方傳說是海盜陳忠平所建，比鄰近石屋更氣派。不論故事真假，它都提醒我們周圍石屋為何窗戶這麼小：聚落當初就是為了抵擋海風和海盜而建。",
+              "fr": "La légende locale l’attribue au pirate Chen Zhongping ; elle est plus imposante que ses voisines. Quelle que soit la vérité de l’histoire, elle rappelle pourquoi les maisons alentour ont de si petites fenêtres : le village fut bâti pour se protéger du vent de mer comme des pirates."
             }
           },
           {
@@ -4335,9 +4335,9 @@
               "fr": "La stèle de Shen Yourong"
             },
             "why": {
-              "en": "One of the oldest inscriptions in Taiwan, and early written proof of Dutch activity in the Strait.",
-              "zh_TW": "台灣現存最古老的碑文之一，也是荷蘭人在海峽活動的早期文字證據。",
-              "fr": "L’une des plus anciennes inscriptions de Taïwan, et une trace écrite précoce de la présence néerlandaise dans le détroit."
+              "en": "One of the oldest inscriptions in Taiwan, and early written proof of Dutch activity in the Strait. It records the Ming general Shen Yourong ordering Wybrand van Warwijck's Dutch to leave Penghu in 1604, twenty years before the Dutch settled in Tainan. It lay buried until repairs to the temple uncovered it in 1919.",
+              "zh_TW": "台灣現存最古老的碑文之一，也是荷蘭人在海峽活動的早期文字證據。碑文記載1604年明將沈有容諭退占據澎湖的韋麻郎，比荷蘭人轉往台南建立據點早了二十年。石碑長埋地下，直到1919年整修廟宇時才被挖出。",
+              "fr": "L’une des plus anciennes inscriptions de Taïwan, et une trace écrite précoce de la présence néerlandaise dans le détroit. Elle relate l’ordre donné en 1604 par le général Ming Shen Yourong aux Néerlandais de Wybrand van Warwijck de quitter Penghu, vingt ans avant qu’ils ne s’installent à Tainan. Enfouie, elle ne fut exhumée qu’en 1919, lors de travaux dans le temple."
             }
           },
           {
@@ -5060,9 +5060,9 @@
               "fr": "Deux escaliers en colimaçon rouges"
             },
             "why": {
-              "en": "They replaced the original staircase in the restoration, the most visible sign of its new-and-old approach.",
-              "zh_TW": "修復時取代原本的樓梯，是新舊共生手法最醒目的地方。",
-              "fr": "Ils ont remplacé l’escalier d’origine lors de la restauration : c’est le signe le plus visible de son parti pris mêlant l’ancien et le neuf."
+              "en": "They replaced the original staircase in the restoration, the most visible sign of its new-and-old approach. Their bright red makes no attempt to look old, so you can always tell what the restorers added from what the Huang family built.",
+              "zh_TW": "修復時取代原本的樓梯，是新舊共生手法最醒目的地方。鮮紅色完全不假裝是舊物，一眼就分得出哪些是修復新增、哪些是黃家當年留下的。",
+              "fr": "Ils ont remplacé l’escalier d’origine lors de la restauration : c’est le signe le plus visible de son parti pris mêlant l’ancien et le neuf. Leur rouge vif ne cherche pas à paraître ancien : on distingue toujours ce qu’ont ajouté les restaurateurs de ce qu’a bâti la famille Huang."
             }
           },
           {
@@ -5084,9 +5084,9 @@
               "fr": "Murs de pierre de corail, de brique rouge et de granito"
             },
             "why": {
-              "en": "The house's main building materials, and where its coral-stone name comes from.",
-              "zh_TW": "老宅的主要建材，也是「硓𥑮石」這個名字的由來。",
-              "fr": "Les principaux matériaux de la maison, d’où vient aussi son nom de « pierre de corail »."
+              "en": "The house's main building materials, and where its coral-stone name comes from. The three sit side by side, so you can compare the rough, porous coral stone with the red brick and the pebbled surface of the washed terrazzo.",
+              "zh_TW": "老宅的主要建材，也是「硓𥑮石」這個名字的由來。三種材料並存，可以比較粗糙多孔的咾咕石、紅磚，和露出細石粒的洗石子。",
+              "fr": "Les principaux matériaux de la maison, d’où vient aussi son nom de « pierre de corail ». Les trois se côtoient : on peut comparer la pierre de corail rugueuse et poreuse, la brique rouge et la surface gravillonnée du granito lavé."
             }
           },
           {
@@ -5096,9 +5096,9 @@
               "fr": "Bassin octogonal à l’arrière"
             },
             "why": {
-              "en": "An original feature of the family house behind the courtyard.",
-              "zh_TW": "黃家宅邸原有的設計，位在四合院後方。",
-              "fr": "Un élément d’origine de la maison familiale, derrière la cour."
+              "en": "An original feature of the family house behind the courtyard. After the shopfronts on the street and the ancestral hall upstairs, it shows the private side of the home: the part the Huang family kept for themselves.",
+              "zh_TW": "黃家宅邸原有的設計，位在四合院後方。看過臨街的店面和二樓的公媽廳，再到這裡，就走到了這個家最私密的一面，是黃家留給自己的角落。",
+              "fr": "Un élément d’origine de la maison familiale, derrière la cour. Après les boutiques sur rue et la salle des ancêtres à l’étage, il montre le côté privé de la demeure : la part que la famille Huang gardait pour elle."
             }
           }
         ],
@@ -5616,9 +5616,9 @@
               "fr": "Le rocher du Vase"
             },
             "why": {
-              "en": "The island's emblem, a few minutes from the ferry pier; at low tide you can walk close to it.",
-              "zh_TW": "小琉球的象徵，離碼頭只要幾分鐘；退潮時可以走近。",
-              "fr": "L’emblème de l’île, à quelques minutes de l’embarcadère ; à marée basse, on peut s’en approcher à pied."
+              "en": "The island's emblem, a few minutes from the ferry pier; at low tide you can walk close to it. Up close you see how the waves have worn the coral limestone thin at the base while plants grow on top, which makes it look like a vase of flowers. It is the easiest place to see that the whole island is raised coral reef.",
+              "zh_TW": "小琉球的象徵，離碼頭只要幾分鐘；退潮時可以走近。近看就會發現，底部的珊瑚礁岩被海浪侵蝕得愈來愈細，頂上卻長滿植物，才有插花花瓶的樣子。這也是最容易看出整座島是隆起珊瑚礁的地方。",
+              "fr": "L’emblème de l’île, à quelques minutes de l’embarcadère ; à marée basse, on peut s’en approcher à pied. De près, on voit comment les vagues ont aminci le calcaire corallien à la base tandis que des plantes poussent au sommet, d’où son allure de vase fleuri. C’est l’endroit le plus simple pour constater que l’île entière est un récif corallien soulevé."
             }
           },
           {

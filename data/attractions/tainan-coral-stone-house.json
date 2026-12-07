@@ -100,7 +100,7 @@
     "must_see": [
       {
         "name": { "en": "Two red spiral staircases", "zh_TW": "兩座紅色迴旋梯", "fr": "Deux escaliers en colimaçon rouges" },
-        "why": { "en": "They replaced the original staircase in the restoration, the most visible sign of its new-and-old approach.", "zh_TW": "修復時取代原本的樓梯，是新舊共生手法最醒目的地方。", "fr": "Ils ont remplacé l’escalier d’origine lors de la restauration : c’est le signe le plus visible de son parti pris mêlant l’ancien et le neuf." }
+        "why": { "en": "They replaced the original staircase in the restoration, the most visible sign of its new-and-old approach. Their bright red makes no attempt to look old, so you can always tell what the restorers added from what the Huang family built.", "zh_TW": "修復時取代原本的樓梯，是新舊共生手法最醒目的地方。鮮紅色完全不假裝是舊物，一眼就分得出哪些是修復新增、哪些是黃家當年留下的。", "fr": "Ils ont remplacé l’escalier d’origine lors de la restauration : c’est le signe le plus visible de son parti pris mêlant l’ancien et le neuf. Leur rouge vif ne cherche pas à paraître ancien : on distingue toujours ce qu’ont ajouté les restaurateurs de ce qu’a bâti la famille Huang." }
       },
       {
         "name": { "en": "New timber roof letting in daylight", "zh_TW": "引入自然光的新木構屋頂", "fr": "Nouvelle toiture en bois qui laisse entrer la lumière" },
@@ -108,11 +108,11 @@
       },
       {
         "name": { "en": "Coral stone, red brick and terrazzo walls", "zh_TW": "咾咕石、紅磚與洗石子牆面", "fr": "Murs de pierre de corail, de brique rouge et de granito" },
-        "why": { "en": "The house's main building materials, and where its coral-stone name comes from.", "zh_TW": "老宅的主要建材，也是「硓𥑮石」這個名字的由來。", "fr": "Les principaux matériaux de la maison, d’où vient aussi son nom de « pierre de corail »." }
+        "why": { "en": "The house's main building materials, and where its coral-stone name comes from. The three sit side by side, so you can compare the rough, porous coral stone with the red brick and the pebbled surface of the washed terrazzo.", "zh_TW": "老宅的主要建材，也是「硓𥑮石」這個名字的由來。三種材料並存，可以比較粗糙多孔的咾咕石、紅磚，和露出細石粒的洗石子。", "fr": "Les principaux matériaux de la maison, d’où vient aussi son nom de « pierre de corail ». Les trois se côtoient : on peut comparer la pierre de corail rugueuse et poreuse, la brique rouge et la surface gravillonnée du granito lavé." }
       },
       {
         "name": { "en": "Octagonal pond at the back", "zh_TW": "屋後的八角形水池", "fr": "Bassin octogonal à l’arrière" },
-        "why": { "en": "An original feature of the family house behind the courtyard.", "zh_TW": "黃家宅邸原有的設計，位在四合院後方。", "fr": "Un élément d’origine de la maison familiale, derrière la cour." }
+        "why": { "en": "An original feature of the family house behind the courtyard. After the shopfronts on the street and the ancestral hall upstairs, it shows the private side of the home: the part the Huang family kept for themselves.", "zh_TW": "黃家宅邸原有的設計，位在四合院後方。看過臨街的店面和二樓的公媽廳，再到這裡，就走到了這個家最私密的一面，是黃家留給自己的角落。", "fr": "Un élément d’origine de la maison familiale, derrière la cour. Après les boutiques sur rue et la salle des ancêtres à l’étage, il montre le côté privé de la demeure : la part que la famille Huang gardait pour elle." }
       }
     ],
     "recommended_duration_min": 45,
