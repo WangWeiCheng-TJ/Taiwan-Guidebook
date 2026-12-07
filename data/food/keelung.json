@@ -18,9 +18,9 @@
         "fr": "Riz au porc braisé"
       },
       "hint": {
-        "en": "In the Miaokou night market area.",
-        "zh_TW": "在廟口一帶。",
-        "fr": "Dans le quartier du marché de nuit de Miaokou."
+        "en": "As the name says (肉焿 means thick pork soup), this is a classic Keelung pairing: a bowl of braised pork rice with a bowl of pork geng, hand-made pork strips in a lightly thickened broth. Order both; it is in the Miaokou night market area.",
+        "zh_TW": "店名就說明了一切：經典的基隆吃法是一碗滷肉飯配一碗肉焿，手打肉條泡在微稠的湯裡。兩樣都點；店在廟口一帶。",
+        "fr": "Comme le dit le nom (肉焿, soupe épaisse au porc), c’est un duo classique de Keelung : un riz au porc braisé et un bol de geng, des lanières de porc faites main dans un bouillon légèrement épaissi. Prenez les deux ; quartier du marché de nuit de Miaokou."
       },
       "address_zh": "基隆市仁愛區仁三路27-1號",
       "appeal": "pure",
@@ -41,9 +41,9 @@
         "fr": "Glace paopao aux cacahuètes"
       },
       "hint": {
-        "en": "Stall 41 at Miaokou. The hot egg-drop sweet rice balls are good too.",
-        "zh_TW": "廟口 41 號攤。熱的蛋花湯圓也不錯。",
-        "fr": "Stand 41 de Miaokou. Les boulettes de riz chaudes à l’œuf sont bonnes aussi."
+        "en": "Chen Ji's original shop for Keelung's paopao ice: watch the vendor whip shaved ice and peanut by hand until it turns into a fluffy, smooth cream. It is stall 41 at Miaokou; in cold weather, the hot egg-drop sweet rice balls are good too.",
+        "zh_TW": "陳記泡泡冰的創始店：看老闆把刨冰和花生用手一直攪打，打到綿密蓬鬆像冰沙。在廟口 41 號攤；天冷時熱的蛋花湯圓也不錯。",
+        "fr": "La boutique d’origine de Chen Ji pour la glace paopao de Keelung : regardez le vendeur battre à la main glace pilée et cacahuète jusqu’à une crème mousseuse et lisse. Stand 41 de Miaokou ; par temps froid, les boulettes de riz chaudes à l’œuf sont bonnes aussi."
       },
       "address_zh": "基隆市仁愛區仁三路（廟口41號攤）",
       "appeal": "heritage",
@@ -68,9 +68,9 @@
         "fr": "Petites saucisses grillées"
       },
       "hint": {
-        "en": "Stall 43-1 at Miaokou; long queue. Eat them with raw garlic. Some readers say a sausage can come undercooked.",
-        "zh_TW": "廟口 43-1 號攤，大排長龍。一定要配蒜。有留言說可能買到沒熟的。",
-        "fr": "Stand 43-1 de Miaokou ; longue file. À manger avec de l’ail cru. Certains disent qu’une saucisse peut être pas assez cuite."
+        "en": "Small, sweet Taiwanese pork sausages grilled and cut so you can eat each in one bite, a Miaokou crowd-pleaser. Stall 43-1; long queue. Eat them with raw garlic, Taiwan-style; some readers say a sausage can come undercooked.",
+        "zh_TW": "小條的台式甜香腸現烤，一口一個，是廟口的人氣攤。43-1 號攤，大排長龍。照台灣吃法一定要配生蒜；有留言說可能買到沒熟的。",
+        "fr": "De petites saucisses taïwanaises sucrées grillées, à avaler en une bouchée, un succès de Miaokou. Stand 43-1 ; longue file. À manger avec de l’ail cru, à la taïwanaise ; certains disent qu’une saucisse peut être pas assez cuite."
       },
       "address_zh": "基隆市仁愛區仁三路（廟口43-1號攤）",
       "appeal": "pure",
@@ -88,6 +88,11 @@
         "en": "Taro paste balls",
         "zh_TW": "芋泥球",
         "fr": "Boules de purée de taro"
+      },
+      "hint": {
+        "en": "A century-old bakery near Keelung station whose only shop is here, famous for taro balls: smooth, milky taro paste studded with bits of real taro. Buy them in the morning before they sell out; the sago dessert is another favourite.",
+        "zh_TW": "基隆車站附近的百年老餅店，全台只有這一家，招牌芋泥球的芋泥綿密帶奶香，吃得到芋頭顆粒。早點去免得賣完；西米露也是人氣品項。",
+        "fr": "Une pâtisserie centenaire près de la gare de Keelung, sans autre boutique, célèbre pour ses boules de taro : une purée lisse et lactée, parsemée de morceaux de vrai taro. Venez tôt avant la rupture ; le sagou est l’autre favori."
       },
       "address_zh": "基隆市仁愛區愛二路42號",
       "appeal": "pure",
@@ -107,9 +112,9 @@
         "fr": "Soupe de haricots mungo glacée, patate douce"
       },
       "hint": {
-        "en": "The sign says 蒟蒻綠豆湯. A big bowl of ice plus a chicken cutlet came to under NT$200.",
-        "zh_TW": "招牌寫蒟蒻綠豆湯。一大碗冰加雞排不到 200 元。",
-        "fr": "L’enseigne indique 蒟蒻綠豆湯. Un grand bol de glace et une escalope de poulet pour moins de 200 NT$."
+        "en": "A neighbourhood favourite for iced mung bean soup with springy konjac jelly, a cooling, old-fashioned Taiwanese summer sweet, plus sweet potato. The sign says 蒟蒻綠豆湯; a big bowl of ice plus a chicken cutlet came to under NT$200.",
+        "zh_TW": "在地人愛去的冰店，蒟蒻綠豆湯加上Q彈蒟蒻，是消暑的古早味台灣甜湯，還有地瓜。招牌寫蒟蒻綠豆湯；一大碗冰加雞排不到 200 元。",
+        "fr": "Un favori du quartier pour la soupe glacée de haricots mungo à la gelée de konjac élastique, un dessert d’été taïwanais rafraîchissant à l’ancienne, avec de la patate douce. L’enseigne indique 蒟蒻綠豆湯 ; un grand bol de glace et une escalope de poulet pour moins de 200 NT$."
       },
       "address_zh": "基隆市仁愛區仁一路133號",
       "appeal": "pure",
@@ -127,6 +132,11 @@
         "en": "Dry noodles",
         "zh_TW": "乾麵",
         "fr": "Nouilles sèches"
+      },
+      "hint": {
+        "en": "A simple noodle shop whose sign lists its three staples: pan-fried meat pies (xian bing), wonton (bian shi) soup and zha jiang noodles. Pair a plate of dry noodles with a juicy meat pie and a bowl of wonton soup for a cheap, filling meal.",
+        "zh_TW": "簡單的麵店，招牌直接寫出三樣主力：餡餅、扁食湯和炸醬麵。點一盤乾麵，配多汁的餡餅和一碗扁食湯，便宜又飽。",
+        "fr": "Une gargote dont l’enseigne annonce les trois classiques : galettes farcies poêlées (xian bing), soupe de raviolis (bian shi) et nouilles zha jiang. Associez des nouilles sèches à une galette juteuse et à une soupe de raviolis pour un repas copieux et bon marché."
       },
       "address_zh": "基隆市仁愛區孝三路107號",
       "appeal": "pure",
@@ -147,9 +157,9 @@
         "fr": "Ding bian cuo (soupe de nouilles de pâte de riz)"
       },
       "hint": {
-        "en": "Stall 27-2 at Miaokou, facing Dianji Temple.",
-        "zh_TW": "廟口 27-2 號攤，就在奠濟宮正對面。",
-        "fr": "Stand 27-2 de Miaokou, face au temple Dianji."
+        "en": "The silky rice-batter sheets come in a seafood-rich broth with bamboo shoots, cabbage, dried shrimp and fish cakes, one of the most traditional bowls at Miaokou. Stall 27-2, facing Dianji Temple; eat it as a light breakfast or a first course.",
+        "zh_TW": "滑嫩的米漿片泡在海味十足的湯裡，有筍絲、高麗菜、蝦米和魚漿製品，是廟口最傳統的一碗。27-2 號攤，就在奠濟宮正對面；可以當清爽早餐或第一攤。",
+        "fr": "Des feuilles soyeuses de pâte de riz dans un bouillon riche en saveurs marines, avec pousses de bambou, chou, crevettes séchées et pâtés de poisson : l’un des bols les plus traditionnels de Miaokou. Stand 27-2, face au temple Dianji ; en petit-déjeuner léger ou en entrée."
       },
       "address_zh": "基隆市仁愛區仁三路（廟口27-2號攤）",
       "appeal": "heritage",
@@ -175,9 +185,9 @@
         "fr": "« Sandwich nutritif » (pain frit, jambon, œuf, mayonnaise)"
       },
       "hint": {
-        "en": "Stall 58 at Miaokou; open from late morning to around midnight.",
-        "zh_TW": "廟口 58 號攤，大約從近中午開到半夜。",
-        "fr": "Stand 58 de Miaokou ; ouvert de la fin de matinée jusque vers minuit."
+        "en": "The appeal is the contrast: a hot, crisp-fried roll with cold ham, braised egg, fresh tomato and cucumber, sealed with sweet mayonnaise. Eat it right away before the bread softens; stall 58 at Miaokou, open from late morning to around midnight.",
+        "zh_TW": "好吃在冷熱對比：剛炸好的酥脆麵包，夾著冰涼的火腿、滷蛋、番茄、小黃瓜和甜美乃滋。拿到馬上吃，免得麵包變軟；廟口 58 號攤，大約從近中午開到半夜。",
+        "fr": "Tout est dans le contraste : un petit pain chaud et croustillant, garni de jambon froid, d’œuf mijoté, de tomate, de concombre et de mayonnaise sucrée. Mangez-le tout de suite avant qu’il ne ramollisse ; stand 58 de Miaokou, ouvert de la fin de matinée jusque vers minuit."
       },
       "address_zh": "基隆市仁愛區仁三路（廟口58號攤）",
       "appeal": "heritage",
@@ -203,9 +213,9 @@
         "fr": "Tianfura (galette de poisson frite)"
       },
       "hint": {
-        "en": "Stall 16 at Miaokou. Comes with pickled cucumber and a sweet sauce.",
-        "zh_TW": "廟口 16 號攤。附醃小黃瓜和甜辣醬。",
-        "fr": "Stand 16 de Miaokou. Servi avec du concombre mariné et une sauce sucrée."
+        "en": "Fish paste is fried fresh at the stall into springy, golden cakes, a Keelung fishing-port classic. Stall 16 at Miaokou; it comes with pickled cucumber and a sweet sauce that cut the oil, so eat it hot.",
+        "zh_TW": "魚漿在攤上現炸成金黃有彈性的天婦羅，是漁港基隆的經典。廟口 16 號攤；附醃小黃瓜和甜辣醬解膩，趁熱吃。",
+        "fr": "La pâte de poisson est frite minute en galettes dorées et élastiques, un classique du port de pêche de Keelung. Stand 16 de Miaokou ; servi avec du concombre mariné et une sauce sucrée qui allègent le gras, à manger chaud."
       },
       "address_zh": "基隆市仁愛區仁三路（廟口16號攤）",
       "appeal": "heritage",

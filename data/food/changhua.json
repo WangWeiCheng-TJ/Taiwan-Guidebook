@@ -18,6 +18,11 @@
         "zh_TW": "肉圓",
         "fr": "Ba-wan (gros ravioli farci de viande)"
       },
+      "hint": {
+        "en": "Changhua ba-wan are steeped in hot oil rather than deep-fried, so the pure sweet-potato-starch skin turns chewy around pork leg meat, bamboo shoots and a whole fresh shiitake. Pour on the sesame-and-peanut sauce and help yourself to the free soup.",
+        "zh_TW": "彰化肉圓用熱油泡熟而非大火油炸，純地瓜粉外皮Q彈，內包後腿肉、筍絲和一整朵鮮香菇。淋上加芝麻、花生漿的醬汁，免費湯可以自己舀。",
+        "fr": "À Changhua, le ba-wan est plongé dans l’huile chaude plutôt que frit : la peau de pure fécule de patate douce devient élastique autour du porc, des pousses de bambou et d’un shiitaké entier. Nappez de sauce sésame-cacahuète et servez-vous la soupe gratuite."
+      },
       "address_zh": "彰化縣彰化市長安街144號",
       "appeal": "pure",
       "source": "claude:unverified",
@@ -34,6 +39,11 @@
         "en": "Noodle soup",
         "zh_TW": "貓鼠麵",
         "fr": "Soupe de nouilles"
+      },
+      "hint": {
+        "en": "The quirky name comes from the founder's son, a small, nimble man nicknamed \"little mouse\" (貓鼠 is Taiwanese for mouse); the shop says it opened in 1921. The clear broth is simmered from fried pork, flatfish and clam stock: order the \"three treasures\" noodles with shrimp or swallow balls, shiitake meatball and meat roll.",
+        "zh_TW": "店名來自第一代老闆的兒子：個子小、動作靈活，熟客叫他「老鼠仔」，台語寫作貓鼠；店家說民國10年開業。湯頭用炸豬肉、扁魚和蛤湯熬成，點「貓鼠三寶麵」，有蝦丸或燕丸、香菇丸和肉捲。",
+        "fr": "Le nom insolite vient du fils du fondateur, petit et vif, surnommé « petite souris » (貓鼠 en taïwanais) ; la maison dit avoir ouvert en 1921. Le bouillon clair mijote porc frit, poisson plat séché et jus de palourdes : commandez les nouilles « trois trésors » (boulette de crevette ou yan wan, boulette au shiitaké, rouleau de viande)."
       },
       "address_zh": "彰化縣彰化市陳稜路223號",
       "appeal": "pure",
@@ -52,6 +62,11 @@
         "en": "Traditional pastries (green bean cake, phoenix-eye cake)",
         "zh_TW": "綠豆糕、鳳眼糕",
         "fr": "Pâtisseries traditionnelles (gâteau de haricot mungo, gâteau « œil de phénix »)"
+      },
+      "hint": {
+        "en": "The phoenix-eye cake is fine glutinous-rice flour and sugar pressed into a slim eye shape that melts on the tongue; the green bean cake is just as soft and powdery. Buy a mixed box as a gift and eat them with tea, since they are very sweet.",
+        "zh_TW": "鳳眼糕用細糯米粉和糖壓成細長眼形，入口即化；綠豆糕一樣鬆軟細綿。買一盒綜合當伴手禮，很甜，配茶吃剛好。",
+        "fr": "Le gâteau « œil de phénix » est de la fine farine de riz gluant et du sucre pressés en forme d’œil, qui fond sur la langue ; le gâteau de haricot mungo est aussi tendre et poudreux. Prenez une boîte assortie en cadeau, à manger avec du thé car c’est très sucré."
       },
       "address_zh": "彰化縣鹿港鎮民族路168號",
       "appeal": "heritage",
@@ -75,6 +90,11 @@
         "zh_TW": "肉包",
         "fr": "Brioches vapeur au porc"
       },
+      "hint": {
+        "en": "One of the two buns Lukang queues for (the other is Lao Long Shi): the filling is a firm, well-balanced block of same-day pork leg with shiitake from Xinshe. Eat one hot on the spot and take a box away; it often sells out by afternoon at weekends.",
+        "zh_TW": "鹿港兩大排隊肉包之一（另一家是老龍師）：內餡用當天溫體後腿肉，緊實成塊、肥瘦剛好，配新社香菇。現場趁熱吃一顆，再外帶一盒；假日下午常賣完。",
+        "fr": "L’une des deux brioches pour lesquelles Lukang fait la queue (l’autre est Lao Long Shi) : une farce ferme et équilibrée de porc du jour et de shiitakés de Xinshe. Mangez-en une chaude sur place et emportez une boîte ; souvent épuisé l’après-midi le week-end."
+      },
       "address_zh": "彰化縣鹿港鎮中正路71號",
       "appeal": "pure",
       "source": "claude:unverified",
@@ -94,9 +114,9 @@
         "fr": "Omelette aux huîtres"
       },
       "hint": {
-        "en": "On the square in front of Lukang's Tianhou Temple; also fresh-oyster rice. Open 08:00–21:00.",
-        "zh_TW": "在鹿港天后宮前廣場；也有鮮蚵蓋飯。08:00–21:00。",
-        "fr": "Sur la place devant le temple Tianhou de Lukang ; aussi du riz aux huîtres fraîches. Ouvert 8 h–21 h."
+        "en": "Changhua's coast (Fangyuan, Wanggong) is Taiwan's big oyster-farming area, so the omelette is packed with small, plump fresh oysters. It is on the square in front of Lukang's Tianhou Temple; also try the fresh-oyster rice. Open 08:00–21:00.",
+        "zh_TW": "彰化沿海的芳苑、王功是台灣養蚵重鎮，蚵仔煎裡的蚵仔小而肥、很新鮮。店在鹿港天后宮前廣場；也有鮮蚵蓋飯。08:00–21:00。",
+        "fr": "La côte de Changhua (Fangyuan, Wanggong) est la grande région ostréicole de Taïwan : l’omelette regorge de petites huîtres fraîches et charnues. Sur la place devant le temple Tianhou de Lukang ; goûtez aussi le riz aux huîtres. Ouvert 8 h–21 h."
       },
       "address_zh": "彰化縣鹿港鎮中山路436號",
       "appeal": "pure",

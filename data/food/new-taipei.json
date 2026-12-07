@@ -13,9 +13,9 @@
         "fr": "Riz au porc braisé"
       },
       "hint": {
-        "en": "There is often a long queue.",
-        "zh_TW": "常大排長龍。",
-        "fr": "Il y a souvent une longue file d’attente."
+        "en": "A Sanchong favourite for lu rou fan: diced pork belly braised in soy sauce until the fat turns glossy and melts into the rice. Add a braised egg or a side of blanched greens; there is often a long queue.",
+        "zh_TW": "三重人愛的滷肉飯：五花肉丁用醬油滷到油亮，肥肉化進白飯裡。可以加滷蛋或一盤燙青菜；常大排長龍。",
+        "fr": "Un favori de Sanchong pour le lu rou fan : des dés de poitrine de porc mijotés à la sauce soja jusqu’à ce que le gras, brillant, fonde dans le riz. Ajoutez un œuf mijoté ou des légumes blanchis ; il y a souvent une longue file."
       },
       "address_zh": "新北市三重區大同北路27號",
       "appeal": "pure",
@@ -35,9 +35,9 @@
         "fr": "Riz au jarret de porc"
       },
       "hint": {
-        "en": "The Sanchong shop on Zhengyi North Road is the original; there are chain branches.",
-        "zh_TW": "三重正義北路這家是本店，另有連鎖分店。",
-        "fr": "La boutique de Sanchong, rue Zhengyi Nord, est l’originale ; il existe des succursales de la chaîne."
+        "en": "The pork knuckle is braised in soy sauce until the skin turns sticky with collagen and the meat pulls off the bone, served over rice with its braising sauce. The Sanchong shop on Zhengyi North Road is the original; there are chain branches.",
+        "zh_TW": "豬腳用醬油滷到外皮充滿膠質、黏嘴，肉一拉就離骨，鋪在飯上淋滷汁。三重正義北路這家是本店，另有連鎖分店。",
+        "fr": "Le jarret mijote à la sauce soja jusqu’à ce que la peau devienne collante de collagène et que la viande se détache de l’os, servi sur du riz nappé de sa sauce. La boutique de Sanchong, rue Zhengyi Nord, est l’originale ; il existe des succursales."
       },
       "address_zh": "新北市三重區正義北路38號",
       "appeal": "pure",
@@ -56,6 +56,11 @@
         "zh_TW": "芝麻冰淇淋芋圓甘蔗冰",
         "fr": "Boulettes de taro, glace à la canne à sucre, glace au sésame"
       },
+      "hint": {
+        "en": "A Lehua night market dessert stop that piles chewy handmade taro balls on sugarcane ice and tops it with sesame ice cream, mixing hot-weather and old-style flavours in one bowl. Order the combination named on the sign and eat it before the ice melts.",
+        "zh_TW": "樂華夜市的甜品攤，Q彈手工芋圓鋪在甘蔗冰上，再放一球芝麻冰淇淋，一碗吃到消暑和古早味。點招牌組合，趁冰還沒化快吃。",
+        "fr": "Une halte sucrée du marché de nuit de Lehua : boulettes de taro maison élastiques sur glace à la canne à sucre, coiffées de glace au sésame, entre fraîcheur et saveurs d’antan. Prenez la combinaison de l’enseigne et mangez avant que la glace fonde."
+      },
       "address_zh": "新北市永和區保平路18巷1號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -72,6 +77,11 @@
         "en": "Fried chicken cutlet",
         "zh_TW": "雞排",
         "fr": "Escalope de poulet frite"
+      },
+      "hint": {
+        "en": "The Taiwanese chicken cutlet is a whole breast pounded flat, marinated, coated in coarse sweet-potato starch and fried until the crust is craggy and crisp, the signature night-market snack. Ask for pepper salt or chili powder; it is at Lehua night market.",
+        "zh_TW": "台式雞排是整片雞胸拍薄、醃過，裹粗地瓜粉炸到外皮酥脆有顆粒，是夜市代表小吃。可以加胡椒鹽或辣椒粉；在樂華夜市。",
+        "fr": "L’escalope de poulet taïwanaise est un blanc entier aplati, mariné, enrobé de grosse fécule de patate douce et frit jusqu’à une croûte croustillante : l’emblème des marchés de nuit. Demandez sel poivré ou piment ; au marché de nuit de Lehua."
       },
       "address_zh": "新北市永和區保平路19號",
       "appeal": "pure",
@@ -90,6 +100,11 @@
         "zh_TW": "黑豬肉煎餃",
         "fr": "Raviolis grillés au porc noir"
       },
+      "hint": {
+        "en": "The potstickers are filled with Taiwanese black-pig pork, prized for a richer, sweeter taste than ordinary pork, and pan-fried until the bottoms are golden and crisp. Combine them with a stroll on Shenkeng Old Street, famous for its tofu dishes.",
+        "zh_TW": "鍋貼用台灣黑豬肉做餡，肉味比一般豬肉更香甜，煎到底部金黃酥脆。可以順道逛以豆腐料理聞名的深坑老街。",
+        "fr": "Les raviolis sont farcis de porc noir taïwanais, réputé plus riche et plus doux que le porc ordinaire, et poêlés jusqu’à un dessous doré et croustillant. Combinez avec une promenade dans la vieille rue de Shenkeng, célèbre pour son tofu."
+      },
       "address_zh": "新北市深坑區埔新街119號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -106,6 +121,11 @@
         "en": "Pineapple-bun burger",
         "zh_TW": "菠蘿包漢堡",
         "fr": "Burger dans un pain « ananas »"
+      },
+      "hint": {
+        "en": "The burger bun is a Taiwanese pineapple bun, which has no pineapple but a crackly sugar-cookie crust, so every bite is sweet and savoury at once. Come early: it is a breakfast-and-brunch spot in Banqiao.",
+        "zh_TW": "漢堡用的是菠蘿麵包，裡面沒有鳳梨，而是表面酥脆的甜酥皮，每一口都又甜又鹹。早點去：這是板橋的早午餐店。",
+        "fr": "Le pain du burger est un « pain ananas » taïwanais, sans ananas mais avec une croûte sucrée craquante, si bien que chaque bouchée est à la fois sucrée et salée. Venez tôt : c’est une adresse de petit-déjeuner et brunch à Banqiao."
       },
       "address_zh": "新北市板橋區仁化街179號",
       "appeal": "pure",
@@ -124,6 +144,11 @@
         "zh_TW": "炸排飯",
         "fr": "Riz à la côtelette de porc frite"
       },
+      "hint": {
+        "en": "A Taiwanese bian dang classic: a pork chop marinated, coated and deep-fried until crisp, laid on rice with braised pork sauce and side dishes. Good for a filling, cheap meal before or after the Tamsui riverside walk.",
+        "zh_TW": "台式便當的經典：排骨醃過裹粉炸酥，鋪在白飯上，淋滷肉汁、配小菜。逛淡水河岸前後來吃，便宜又飽。",
+        "fr": "Un classique du bento taïwanais : une côtelette marinée, panée et frite jusqu’à être croustillante, posée sur du riz avec sauce de porc braisé et accompagnements. Un repas copieux et bon marché avant ou après la promenade au bord de la rivière de Tamsui."
+      },
       "address_zh": "新北市淡水區中正路一段62巷8號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -140,6 +165,11 @@
         "en": "Shaved ice",
         "zh_TW": "刨冰",
         "fr": "Glace pilée"
+      },
+      "hint": {
+        "en": "Japanese-style kakigori in Tamsui: the ice is shaved into light, fluffy layers and soaked with fruit or tea syrups, softer than the coarse Taiwanese shaved ice. Go on a hot afternoon after the old street.",
+        "zh_TW": "淡水的日式刨冰：冰刨成輕盈蓬鬆的薄片，淋上水果或茶的糖漿，比台式粗刨冰細軟。逛完老街的熱天午後來剛好。",
+        "fr": "Un kakigori à la japonaise à Tamsui : la glace est rabotée en couches légères et aériennes, imbibées de sirops de fruits ou de thé, plus douce que la glace pilée taïwanaise. Venez un après-midi chaud après la vieille rue."
       },
       "address_zh": "新北市淡水區中正路233-3號",
       "appeal": "pure",

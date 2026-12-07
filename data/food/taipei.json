@@ -13,9 +13,9 @@
         "fr": "Nouilles au bœuf moitié tendon moitié viande, nouilles sèches"
       },
       "hint": {
-        "en": "For the dry noodles, add chili oil and chopped pickled mustard.",
-        "zh_TW": "乾拌麵可加辣椒油和榨菜碎。",
-        "fr": "Pour les nouilles sèches, ajoutez de l’huile pimentée et de la moutarde marinée hachée."
+        "en": "Half-tendon, half-meat (半筋半肉) is the classic Taipei order: soft, gelatinous tendon with tender beef shank in the same bowl. For the dry noodles, add chili oil and chopped pickled mustard.",
+        "zh_TW": "半筋半肉是台北人的經典點法：軟糯帶膠質的牛筋配軟嫩牛腱，一碗吃兩種口感。乾拌麵可加辣椒油和榨菜碎。",
+        "fr": "Moitié tendon, moitié viande (半筋半肉), c’est la commande classique à Taipei : du tendon fondant et gélatineux avec du jarret tendre dans le même bol. Pour les nouilles sèches, ajoutez de l’huile pimentée et de la moutarde marinée hachée."
       },
       "address_zh": "臺北市文山區景美街5巷2之1號",
       "appeal": "pure",
@@ -34,6 +34,11 @@
         "zh_TW": "脆皮炸雞",
         "fr": "Poulet frit croustillant"
       },
+      "hint": {
+        "en": "The chicken is fried until the skin turns thin and glass-crisp while the meat stays juicy, a favourite on the Jingmei night market street. Eat it hot from the bag and add pepper salt.",
+        "zh_TW": "炸到外皮薄脆如玻璃、肉還保有肉汁，是景美夜市街上的人氣攤。拿到趁熱吃，撒點胡椒鹽。",
+        "fr": "Le poulet est frit jusqu’à une peau fine et craquante comme du verre, la chair restant juteuse : un favori de la rue du marché de nuit de Jingmei. Mangez-le chaud et ajoutez du sel poivré."
+      },
       "address_zh": "臺北市文山區景美街90號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -51,6 +56,11 @@
         "zh_TW": "椒麻口水雞肉飯",
         "fr": "Riz au poulet au poivre du Sichuan"
       },
+      "hint": {
+        "en": "Instead of the usual Chiayi-style shredded chicken with schmaltz, the chicken here comes in a numbing, spicy Sichuan-pepper sauce in the \"mouth-watering chicken\" (口水雞) style. Tell them how much heat you can take.",
+        "zh_TW": "不是常見的嘉義式雞油雞絲飯，而是淋上椒麻、口水雞風味的麻辣醬汁。點餐時說清楚能吃多辣。",
+        "fr": "Au lieu du riz au poulet effiloché et à la graisse de poulet de Chiayi, le poulet est nappé d’une sauce piquante et engourdissante au poivre du Sichuan, façon « poulet qui fait saliver » (口水雞). Dites quel niveau de piment vous supportez."
+      },
       "address_zh": "臺北市文山區景美街100號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -67,6 +77,11 @@
         "en": "Apple milk",
         "zh_TW": "蘋果牛奶",
         "fr": "Lait à la pomme"
+      },
+      "hint": {
+        "en": "Taiwan's juice stands blend fresh fruit with milk to order, and apple milk is a light, sweet classic of the genre. Ask for less sugar or no ice if you prefer, and drink it right away before it separates.",
+        "zh_TW": "台灣的果汁攤現點現打，把新鮮水果和牛奶打在一起，蘋果牛奶是清甜的經典。可以要求少糖或去冰，打好馬上喝，免得分層。",
+        "fr": "Les bars à jus de Taïwan mixent à la commande fruits frais et lait ; le lait à la pomme en est un classique léger et doux. Demandez moins de sucre ou sans glace, et buvez-le tout de suite avant qu’il ne se sépare."
       },
       "address_zh": "臺北市文山區景美街42號",
       "vegetarian": true,
@@ -86,6 +101,11 @@
         "zh_TW": "越南小吃",
         "fr": "Cuisine vietnamienne"
       },
+      "hint": {
+        "en": "Taiwan has a large Vietnamese community, and small family-run eateries like this one serve home-style dishes at night-market prices. Look for pho, rice-noodle dishes and spring rolls, and add fresh herbs and lime to taste.",
+        "zh_TW": "台灣有不少越南新住民，這類家庭經營的小店用夜市價格賣家鄉味。可以找河粉、米線類和春捲，香草和檸檬依口味加。",
+        "fr": "Taïwan compte une importante communauté vietnamienne, et ces petites gargotes familiales servent une cuisine maison aux prix du marché de nuit. Cherchez le phở, les plats de vermicelles et les rouleaux, avec herbes fraîches et citron vert à volonté."
+      },
       "address_zh": "臺北市文山區景美街104號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -104,9 +124,9 @@
         "fr": "Raviolis faits main"
       },
       "hint": {
-        "en": "Order 5, 10 or 15 and mix the fillings.",
-        "zh_TW": "可點 5、10 或 15 顆混搭口味。",
-        "fr": "Commandez-en 5, 10 ou 15 et panachez les farces."
+        "en": "Handmade dumplings have a thicker, chewier skin than factory ones and a juicy filling, the everyday Taiwanese meal inherited from northern Chinese cooks. Order 5, 10 or 15, mix the fillings, and dip them in soy, black vinegar and chili.",
+        "zh_TW": "手工水餃皮比機器做的厚而Q，內餡多汁，是從北方師傅傳下來的台灣日常一餐。可點 5、10 或 15 顆混搭口味，沾醬油、烏醋和辣椒。",
+        "fr": "Les raviolis faits main ont une pâte plus épaisse et élastique que ceux d’usine et une farce juteuse : un repas taïwanais du quotidien hérité des cuisiniers du nord de la Chine. Commandez-en 5, 10 ou 15, panachez les farces et trempez dans soja, vinaigre noir et piment."
       },
       "address_zh": "臺北市文山區景後街176號",
       "appeal": "pure",
@@ -126,9 +146,9 @@
         "fr": "Plats sautés taïwanais"
       },
       "hint": {
-        "en": "It gets hot inside; takeaway is an option.",
-        "zh_TW": "店裡很熱，也可以外帶。",
-        "fr": "Il fait chaud à l’intérieur ; on peut aussi emporter."
+        "en": "Re chao (熱炒) is Taiwan's beer-and-stir-fry dinner: plates cooked fast over fierce heat, ordered in a group to share with rice and cold beer. It gets hot inside; takeaway is an option.",
+        "zh_TW": "熱炒是台灣人配啤酒的晚餐：大火快炒，一群人點好幾盤配飯、配冰啤酒分著吃。店裡很熱，也可以外帶。",
+        "fr": "Le re chao (熱炒), c’est le dîner taïwanais bière et sautés : des plats saisis à feu vif, commandés à plusieurs pour partager avec du riz et de la bière fraîche. Il fait chaud à l’intérieur ; on peut aussi emporter."
       },
       "address_zh": "臺北市文山區景美街（景美夜市）",
       "appeal": "pure",
@@ -146,6 +166,11 @@
         "en": "Egg crepe",
         "zh_TW": "蛋餅",
         "fr": "Crêpe à l’œuf"
+      },
+      "hint": {
+        "en": "Dan bing is the Taiwanese breakfast crepe: a thin wheat batter fried with egg, rolled up and cut into chunks. Add a filling such as cheese, corn or bacon, and a drizzle of soy paste or chili.",
+        "zh_TW": "蛋餅是台灣早餐的代表：薄麵皮和蛋一起煎，捲起來切塊。可以加起司、玉米或培根等餡料，淋醬油膏或辣椒醬。",
+        "fr": "Le dan bing est la crêpe du petit-déjeuner taïwanais : une fine pâte de blé cuite avec un œuf, roulée et coupée en morceaux. Ajoutez une garniture (fromage, maïs ou bacon) et un filet de sauce soja épaisse ou de piment."
       },
       "address_zh": "臺北市文山區景美街83號",
       "appeal": "pure",
@@ -165,9 +190,9 @@
         "fr": "Nouilles épicées de Chongqing"
       },
       "hint": {
-        "en": "Even \"mild\" is very spicy.",
-        "zh_TW": "小辣就很辣。",
-        "fr": "Même « peu épicé » est très épicé."
+        "en": "Chongqing noodles are tossed in chili oil, ground Sichuan pepper and garlic for a bowl that is both numbing and fiery. Even \"mild\" is very spicy, so order a cold drink with it.",
+        "zh_TW": "重慶麵拌紅油、花椒粉和蒜，又麻又辣。小辣就很辣，記得點杯冷飲。",
+        "fr": "Les nouilles de Chongqing sont mélangées à l’huile pimentée, au poivre du Sichuan moulu et à l’ail : à la fois engourdissantes et brûlantes. Même « peu épicé » est très épicé, prenez une boisson fraîche."
       },
       "appeal": "pure",
       "source": "threads:@zeke_6973"
@@ -180,6 +205,11 @@
         "en": "Japanese curry",
         "zh_TW": "日式咖哩",
         "fr": "Curry japonais"
+      },
+      "hint": {
+        "en": "Japanese curry is thick, mild and slightly sweet, built on a slow-cooked roux and served over rice. Add a fried pork cutlet (katsu) on top for the full Japanese canteen experience.",
+        "zh_TW": "日式咖哩濃稠、溫和、微甜，用炒過的油糊慢煮，淋在白飯上。加一塊炸豬排，就是道地的日式食堂吃法。",
+        "fr": "Le curry japonais est épais, doux et légèrement sucré, à base de roux mijoté, servi sur du riz. Ajoutez une côtelette panée (katsu) pour l’expérience complète de cantine japonaise."
       },
       "address_zh": "臺北市文山區景華街24號",
       "appeal": "pure",
@@ -198,6 +228,11 @@
         "zh_TW": "平價牛排",
         "fr": "Steak bon marché"
       },
+      "hint": {
+        "en": "Night-market steak is a Taiwanese institution: a sizzling iron plate with steak, a fried egg and noodles, drowned in black-pepper or mushroom sauce. Ask for the egg and mix it into the noodles while the plate is still spitting.",
+        "zh_TW": "夜市牛排是台灣特有的吃法：滋滋作響的鐵板上有牛排、荷包蛋和麵，淋黑胡椒醬或蘑菇醬。趁鐵板還在響，把蛋拌進麵裡。",
+        "fr": "Le steak de marché de nuit est une institution taïwanaise : une plaque en fonte grésillante avec steak, œuf et nouilles, noyés de sauce au poivre noir ou aux champignons. Mélangez l’œuf aux nouilles tant que la plaque crépite."
+      },
       "address_zh": "臺北市文山區景美街（小攤）",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -215,6 +250,11 @@
         "zh_TW": "生煎包、豆沙包",
         "fr": "Brioches au porc poêlées, brioches aux haricots rouges"
       },
+      "hint": {
+        "en": "Shengjian bao are Shanghai buns pan-fried in a big covered pan until the bottoms are crisp and golden, with juicy pork inside. Bite a small hole first, as the soup is scalding; the red bean buns are the sweet option.",
+        "zh_TW": "生煎包是上海點心，在大平底鍋加蓋煎到底部金黃酥脆，裡面是多汁豬肉餡。先咬個小洞，湯汁很燙；豆沙包是甜的選擇。",
+        "fr": "Les shengjian bao sont des brioches de Shanghai poêlées sous couvercle jusqu’à un dessous doré et croustillant, avec une farce de porc juteuse. Mordez d’abord un petit trou, le jus est brûlant ; les brioches aux haricots rouges sont l’option sucrée."
+      },
       "address_zh": "臺北市文山區景文街55號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -231,6 +271,11 @@
         "en": "Popcorn chicken, fried tofu",
         "zh_TW": "鹹酥雞、千頁豆腐",
         "fr": "Bouchées de poulet frit, tofu frit"
+      },
+      "hint": {
+        "en": "Pick your items from the trays and they are fried together and tossed with pepper salt and crisp basil; the thousand-layer tofu soaks up the seasoning. Ask for garlic and chili powder, and eat it hot.",
+        "zh_TW": "自己從架上夾想吃的，一起下鍋炸，再撒胡椒鹽、拌炸九層塔；千頁豆腐特別吸味。記得加蒜和辣椒粉，趁熱吃。",
+        "fr": "Choisissez vos morceaux sur les plateaux : ils sont frits ensemble puis mélangés au sel poivré et au basilic croustillant ; le tofu « mille feuilles » absorbe l’assaisonnement. Demandez ail et piment, et mangez chaud."
       },
       "address_zh": "臺北市文山區景文街137號",
       "appeal": "heritage",
@@ -254,6 +299,11 @@
         "zh_TW": "奶醬義大利麵",
         "fr": "Pâtes à la crème"
       },
+      "hint": {
+        "en": "A neighbourhood pasta shop in Jingmei where the cream sauces are the pick, in the generous, comforting style of Taiwanese casual pasta houses. These shops often add a soup or drink to a set, so check what the set includes.",
+        "zh_TW": "景美的社區義大利麵店，奶醬口味最受推薦，走台式平價義大利麵館份量足、療癒的路線。這類店常有附湯或飲料的套餐，點餐時看清楚內容。",
+        "fr": "Une adresse de quartier à Jingmei où les sauces à la crème sont le bon choix, dans le style généreux et réconfortant des pâtes à la taïwanaise. Ces maisons ajoutent souvent soupe ou boisson aux formules : vérifiez ce qui est inclus."
+      },
       "address_zh": "臺北市文山區景興路274之2號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -270,6 +320,11 @@
         "en": "Shaved ice",
         "zh_TW": "刨冰",
         "fr": "Glace pilée"
+      },
+      "hint": {
+        "en": "A shaved-ice shop in Muzha, where fine, soft ice is piled high and finished with fruit or house syrups and toppings. It makes a good cool-down after the Taipei Zoo or the Maokong gondola nearby.",
+        "zh_TW": "木柵的刨冰店，細綿的冰堆得高高的，再加水果或自製糖漿和配料。逛完附近的動物園或搭完貓空纜車後，來這裡消暑剛好。",
+        "fr": "Un glacier de Muzha où une glace fine et douce est montée en dôme, puis garnie de fruits ou de sirops et garnitures maison. Idéal pour se rafraîchir après le zoo de Taipei ou la télécabine de Maokong, tout proches."
       },
       "address_zh": "臺北市文山區木新路二段295-1號",
       "appeal": "pure",
@@ -288,6 +343,11 @@
         "zh_TW": "牛肉炒飯",
         "fr": "Riz sauté au bœuf"
       },
+      "hint": {
+        "en": "Wen ti niu (溫體牛) means fresh beef that has never been frozen, the Tainan way of eating beef; here it is wok-fried with rice over high heat for a beefy, smoky fried rice. Add a plate of stir-fried beef or a beef soup to share.",
+        "zh_TW": "溫體牛是當天現宰、沒冷凍過的牛肉，是台南的吃牛方式；這裡大火快炒成牛肉炒飯，牛香帶鍋氣。可以再點一盤炒牛肉或牛肉湯分著吃。",
+        "fr": "Wen ti niu (溫體牛) désigne un bœuf frais jamais congelé, à la manière de Tainan ; ici il est sauté au wok à feu vif avec du riz, pour un riz sauté fumé et goûteux. Ajoutez du bœuf sauté ou une soupe de bœuf à partager."
+      },
       "address_zh": "臺北市羅斯福路三段244巷11號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -304,6 +364,11 @@
         "en": "Clear-broth beef noodles, paomo",
         "zh_TW": "清燉牛肉麵、泡饃",
         "fr": "Nouilles au bœuf en bouillon clair, paomo"
+      },
+      "hint": {
+        "en": "Clear-stewed (清燉) beef noodles skip the soy braise to show off the pure beef-and-bone broth, the northern Chinese way. Paomo is a Xi'an dish of flatbread pieces soaked in the soup; add chili and garlic to taste.",
+        "zh_TW": "清燉牛肉麵不加醬油紅燒，喝的是牛肉和大骨的原味，是北方的做法。泡饃是西安吃法，把餅塊泡在湯裡吃；辣椒和蒜依口味加。",
+        "fr": "Les nouilles au bœuf « mijotées claires » (清燉) se passent de sauce soja pour mettre en valeur le bouillon pur de bœuf et d’os, à la mode du nord de la Chine. Le paomo est un plat de Xi’an : du pain plat en morceaux trempé dans la soupe ; piment et ail selon le goût."
       },
       "address_zh": "臺北市羅斯福路三段244巷13號",
       "appeal": "pure",
@@ -322,6 +387,11 @@
         "zh_TW": "綿綿冰",
         "fr": "Glace neige"
       },
+      "hint": {
+        "en": "Snow ice (綿綿冰) is a frozen block of flavoured milk shaved into thin ribbons that melt like snow on the tongue, creamier than plain shaved ice. Pick a flavour, add toppings, and eat it quickly.",
+        "zh_TW": "綿綿冰是把調味過的牛奶冰磚刨成薄片，入口像雪一樣化開，比一般刨冰綿密。選一種口味加配料，要快點吃。",
+        "fr": "La glace neige (綿綿冰), c’est un bloc de lait aromatisé congelé, raboté en fins rubans qui fondent sur la langue comme de la neige, plus crémeux que la glace pilée. Choisissez un parfum, ajoutez des garnitures et mangez vite."
+      },
       "address_zh": "臺北市羅斯福路三段244巷21號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -339,12 +409,17 @@
         "zh_TW": "牛奶冰",
         "fr": "Glace pilée au lait"
       },
+      "hint": {
+        "en": "Students' rule of thumb: shaved ice in summer, tangyuan in winter. In summer go for milk ice, eight-treasure or mango ice; in winter the house classic is small tangyuan in red bean soup.",
+        "zh_TW": "臺大學生的吃法：夏天吃冰、冬天吃湯圓。夏天點牛奶冰、八寶冰或芒果冰；冬天招牌是小湯圓加紅豆湯。",
+        "fr": "La règle des étudiants : glace pilée l’été, tangyuan l’hiver. En été, glace au lait, glace aux huit trésors ou à la mangue ; en hiver, le classique maison est la soupe de haricots rouges aux petits tangyuan."
+      },
       "address_zh": "臺北市新生南路三段82號",
       "appeal": "heritage",
       "heritage_note": {
-        "en": "An old-school ice and sweet-soup shop facing National Taiwan University that has fed generations of students. Its milk ice and tangyuan keep the flavours of Taiwan's classic ice parlours.",
-        "zh_TW": "臺大對面的老派冰店兼甜湯店，餵飽了好幾代臺大學生；牛奶冰和湯圓保留著臺灣傳統冰果室的味道。",
-        "fr": "Un glacier à l’ancienne, face à l’Université nationale de Taïwan, qui a nourri des générations d’étudiants. Sa glace au lait et ses tangyuan gardent le goût des glaciers taïwanais d’autrefois."
+        "en": "Founded in 1956 facing National Taiwan University, this ice and sweet-soup shop has fed generations of NTU students for nearly 70 years. Its milk ice and hand-made tangyuan keep the flavours of Taiwan's classic ice parlours.",
+        "zh_TW": "1956 年在臺大對面開業，這家冰店兼甜湯店近 70 年來餵飽了一代又一代的臺大學生；牛奶冰和手工湯圓保留著臺灣傳統冰果室的味道。",
+        "fr": "Fondé en 1956 face à l’Université nationale de Taïwan, ce glacier-salon de soupes sucrées nourrit des générations d’étudiants depuis près de 70 ans. Sa glace au lait et ses tangyuan faits main gardent le goût des glaciers taïwanais d’autrefois."
       },
       "source": "threads:@zeke_6973",
       "coordinates": {
@@ -362,9 +437,9 @@
         "fr": "Nouilles sèches au bœuf et au poivre du Sichuan, nouilles sèches à l’œuf de cent ans"
       },
       "hint": {
-        "en": "Add a soft-boiled egg to the dry noodles; the chili oil is hot.",
-        "zh_TW": "乾麵可加溫泉蛋；紅油很辣。",
-        "fr": "Ajoutez un œuf mollet aux nouilles sèches ; l’huile pimentée est forte."
+        "en": "The jiao ma (椒麻) dry noodles get a tingling, numbing kick from Sichuan peppercorn oil, while the century-egg noodles are creamy and savoury. Add a soft-boiled egg to the dry noodles; the chili oil is hot.",
+        "zh_TW": "椒麻乾拌麵靠花椒油帶出又麻又香的刺激感，皮蛋乾麵則滑順鹹香。乾麵可加溫泉蛋；紅油很辣。",
+        "fr": "Les nouilles sèches jiao ma (椒麻) piquent et engourdissent grâce à l’huile de poivre du Sichuan, tandis que celles à l’œuf de cent ans sont onctueuses et salées. Ajoutez un œuf mollet ; l’huile pimentée est forte."
       },
       "address_zh": "臺北市大安區大安路一段52巷24號",
       "appeal": "pure",
@@ -383,6 +458,11 @@
         "zh_TW": "牛肉起司漢堡",
         "fr": "Cheeseburger"
       },
+      "hint": {
+        "en": "A small American-style burger joint in the Da'an lanes, part of Taipei's craft-burger scene. The beef cheeseburger is the order; add fries and eat it while the cheese is still molten.",
+        "zh_TW": "藏在大安巷弄的美式漢堡小店，是台北手作漢堡圈的一員。必點牛肉起司漢堡，加份薯條，趁起司還在流就吃。",
+        "fr": "Un petit comptoir à burgers à l’américaine dans les ruelles de Da’an, de la scène burger artisanale de Taipei. Prenez le cheeseburger au bœuf avec des frites, à manger tant que le fromage coule."
+      },
       "address_zh": "臺北市大安路一段51巷23號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -399,6 +479,11 @@
         "en": "Beef noodles, pork knuckle",
         "zh_TW": "牛肉麵、豬腳",
         "fr": "Nouilles au bœuf, jarret de porc"
+      },
+      "hint": {
+        "en": "A sit-down beef noodle house in the East District known for its rich braised broth and big chunks of beef, with pork knuckle as the other house speciality. Come with a friend and share a bowl of each.",
+        "zh_TW": "東區的坐下來吃的牛肉麵館，以濃郁紅燒湯頭和大塊牛肉聞名，另一招牌是豬腳。兩人同行就各點一樣分著吃。",
+        "fr": "Une maison de nouilles au bœuf du quartier Est, connue pour son bouillon braisé riche et ses gros morceaux de bœuf ; le jarret de porc est l’autre spécialité. Venez à deux et partagez un bol de chaque."
       },
       "address_zh": "臺北市仁愛路四段27巷3號",
       "appeal": "pure",
@@ -418,9 +503,9 @@
         "fr": "Flan en édition limitée"
       },
       "hint": {
-        "en": "The shop is tiny.",
-        "zh_TW": "店面很小。",
-        "fr": "La boutique est minuscule."
+        "en": "A tiny dessert shop known for limited-edition puddings whose flavours change with the season and can sell out. Check its social media for the day's flavours before going; the shop is tiny, so plan to take away.",
+        "zh_TW": "以限定口味布丁聞名的小甜點店，口味隨季節更換，可能賣完。去前先看社群公布的當日口味；店面很小，最好打算外帶。",
+        "fr": "Une minuscule pâtisserie connue pour ses flans en édition limitée, aux parfums qui changent selon la saison et peuvent être épuisés. Vérifiez les parfums du jour sur ses réseaux ; la boutique est minuscule, prévoyez d’emporter."
       },
       "address_zh": "臺北市大安區信義路四段60之100號",
       "appeal": "pure",
@@ -438,6 +523,11 @@
         "en": "Black Forest cake, black sesame roll",
         "zh_TW": "黑森林蛋糕、黑芝麻卷",
         "fr": "Forêt-noire, roulé au sésame noir"
+      },
+      "hint": {
+        "en": "The Black Forest here is layered chocolate sponge, cream and cherries under a thick coat of chocolate shavings, a cake many Taipei families grew up with. Buy a slice or two at the Ren'ai flagship; the black sesame roll is the other favourite.",
+        "zh_TW": "黑森林是巧克力蛋糕體、鮮奶油和櫻桃一層層疊起，外面鋪滿厚厚的巧克力碎片，是老派蛋糕。在仁愛總店買一兩片；黑芝麻卷是另一個人氣品項。",
+        "fr": "La forêt-noire superpose génoise au chocolat, crème et cerises sous une épaisse couche de copeaux de chocolat, un gâteau à l’ancienne. Prenez une ou deux parts à la maison mère de Ren’ai ; le roulé au sésame noir est l’autre favori."
       },
       "address_zh": "臺北市仁愛路三段26-5號",
       "appeal": "heritage",
@@ -462,9 +552,9 @@
         "fr": "Ramen au bouillon de poulet paitan, panna cotta aux noix"
       },
       "hint": {
-        "en": "Take a queue number at the shop; the wait can be several hours.",
-        "zh_TW": "要現場抽號碼牌，可能要等好幾個小時。",
-        "fr": "Prenez un ticket d’attente sur place ; l’attente peut durer plusieurs heures."
+        "en": "Chicken paitan is simmered at a rolling boil until the collagen turns the broth creamy and opaque white, rich without being heavy. Take a queue number at the shop, as the wait can be several hours, and save room for the nut panna cotta.",
+        "zh_TW": "雞白湯是雞骨大火滾煮到膠質乳化，湯色乳白、濃郁卻不膩。要現場抽號碼牌，可能要等好幾個小時；留點胃給堅果奶酪。",
+        "fr": "Le paitan de poulet bout à gros bouillons jusqu’à ce que le collagène rende le bouillon crémeux et blanc opaque, riche sans être lourd. Prenez un ticket sur place, l’attente peut durer plusieurs heures, et gardez de la place pour la panna cotta aux noix."
       },
       "address_zh": "臺北市光復南路519巷9號",
       "appeal": "pure",
@@ -483,6 +573,11 @@
         "zh_TW": "拉麵",
         "fr": "Ramen"
       },
+      "hint": {
+        "en": "A Japanese-style ramen shop on Ren'ai Road in Da'an, one of the many that have made Taipei a serious ramen city. Order the house signature with a seasoned egg, and arrive near opening, as popular Taipei ramen shops queue fast.",
+        "zh_TW": "大安區仁愛路上的日式拉麵店，是讓台北成為拉麵激戰區的眾多名店之一。點招牌拉麵加溏心蛋，接近開店時間去，台北人氣拉麵店很快就排隊。",
+        "fr": "Un ramen à la japonaise rue Ren’ai, à Da’an, l’une des nombreuses adresses qui ont fait de Taipei une vraie ville du ramen. Prenez la spécialité avec un œuf mariné, et venez à l’ouverture : les ramen populaires de Taipei font vite la queue."
+      },
       "address_zh": "臺北市大安區仁愛路四段228-6號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -500,6 +595,11 @@
         "zh_TW": "日式咖哩加歐姆蛋",
         "fr": "Curry japonais avec omelette"
       },
+      "hint": {
+        "en": "Omu-curry pairs thick Japanese curry with a soft omelette laid over the rice, so the runny egg mellows the spice. Cut into the omelette at the table and mix it with the curry; it is in the Shida area lanes.",
+        "zh_TW": "咖哩歐姆蛋是濃稠的日式咖哩配上蓋在飯上的滑嫩蛋包，半熟蛋讓咖哩更溫潤。上桌後切開蛋包和咖哩拌著吃；店在師大一帶的巷子裡。",
+        "fr": "L’omu-curry associe un curry japonais épais à une omelette moelleuse posée sur le riz : l’œuf coulant adoucit les épices. Ouvrez l’omelette à table et mélangez-la au curry ; dans les ruelles du quartier de Shida."
+      },
       "address_zh": "臺北市泰順街40巷2號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -516,6 +616,11 @@
         "en": "Sichuan-pepper fried egg, stir-fried rice cake",
         "zh_TW": "花椒炸蛋、雪菜炒年糕",
         "fr": "Œuf frit au poivre du Sichuan, galettes de riz sautées"
+      },
+      "hint": {
+        "en": "The Sichuan-pepper fried egg is deep-fried until puffy and lacy, then tossed with numbing pepper; the rice cakes are stir-fried with pickled snow vegetable, a Shanghai-style home dish. Go in a group and order several plates to share with rice.",
+        "zh_TW": "花椒炸蛋把蛋炸到蓬鬆帶蕾絲邊，再拌上麻香花椒；年糕和雪菜一起炒，是上海家常味。一群人去，點幾盤配飯分著吃。",
+        "fr": "L’œuf frit au poivre du Sichuan est plongé dans l’huile jusqu’à gonfler en dentelle, puis relevé de poivre engourdissant ; les galettes de riz sont sautées au chou moutarde mariné, plat familial shanghaïen. Venez à plusieurs et partagez quelques plats avec du riz."
       },
       "address_zh": "臺北市和平東路二段133號",
       "appeal": "heritage",
@@ -539,6 +644,11 @@
         "zh_TW": "釜山豬肉湯飯",
         "fr": "Soupe de porc de Busan avec riz"
       },
+      "hint": {
+        "en": "Dwaeji gukbap is Busan's comfort food: sliced pork in a milky pork-bone broth, eaten with rice. Season it yourself with salted shrimp, chives and chili paste, and eat the kimchi on the side.",
+        "zh_TW": "豬肉湯飯是釜山的療癒料理：豬肉片泡在乳白的豬骨湯裡，配白飯吃。自己加蝦醬、韭菜和辣醬調味，配泡菜吃。",
+        "fr": "Le dwaeji gukbap est le plat réconfortant de Busan : du porc émincé dans un bouillon d’os de porc laiteux, avec du riz. Assaisonnez vous-même avec crevettes salées, ciboulette et pâte pimentée, et accompagnez de kimchi."
+      },
       "address_zh": "臺北市樂業街68號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -555,6 +665,11 @@
         "en": "Herbal pork rib soup, tossed vermicelli",
         "zh_TW": "十全排骨湯、香拌麵線",
         "fr": "Soupe de travers de porc aux herbes médicinales, vermicelles mélangés"
+      },
+      "hint": {
+        "en": "The pork ribs are simmered in a dark, slightly bitter-sweet ten-herb broth that tastes of angelica and goji. Pair a bowl with the fragrant tossed vermicelli; it is most welcome on a cold night before the Linjiang Street night market.",
+        "zh_TW": "排骨燉在帶當歸、枸杞香的深色十全藥湯裡，微苦回甘。配一碗香拌麵線；天冷的晚上逛臨江街夜市前來喝最舒服。",
+        "fr": "Les travers mijotent dans un bouillon sombre aux dix herbes, légèrement amer et sucré, aux notes d’angélique et de goji. Accompagnez de vermicelles mélangés parfumés ; parfait un soir froid avant le marché de nuit de Linjiang."
       },
       "address_zh": "臺北市通化街62號",
       "appeal": "heritage",
@@ -578,6 +693,11 @@
         "zh_TW": "燒鵝、脆皮燒肉",
         "fr": "Oie rôtie cantonaise, porc croustillant"
       },
+      "hint": {
+        "en": "Cantonese roast goose has lacquered, crackly skin over juicy, rich meat, and crispy roast pork has a puffed, crunchy crackling. Order a combination plate over rice and ask for the plum sauce on the side.",
+        "zh_TW": "港式燒鵝皮亮脆、肉多汁濃香，脆皮燒肉的豬皮烤到起泡酥脆。點雙拼飯，酸梅醬另外放。",
+        "fr": "L’oie rôtie cantonaise a une peau laquée et craquante sur une chair juteuse ; le porc croustillant a une couenne soufflée et croquante. Prenez une assiette mixte sur riz, avec la sauce aux prunes à part."
+      },
       "address_zh": "臺北市通化街38巷21號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -594,6 +714,11 @@
         "en": "Hot rice balls on shaved ice",
         "zh_TW": "冰火湯圓",
         "fr": "Boulettes de riz chaudes sur glace pilée"
+      },
+      "hint": {
+        "en": "\"Ice and fire\" is the trick: freshly boiled, piping-hot tangyuan with molten sesame or peanut filling are set on cold shaved ice. Eat the rice balls first while they are still hot, then the syrup-soaked ice.",
+        "zh_TW": "「冰火」是重點：剛煮好、燙口的芝麻或花生湯圓放在冰涼的刨冰上。先趁熱吃湯圓，再吃吸飽糖水的冰。",
+        "fr": "Tout est dans le « glace et feu » : des tangyuan bouillants à peine cuits, au cœur coulant de sésame ou de cacahuète, posés sur de la glace pilée froide. Mangez d’abord les boulettes chaudes, puis la glace imbibée de sirop."
       },
       "address_zh": "臺北市通化街39巷50弄31號",
       "appeal": "pure",
@@ -612,6 +737,11 @@
         "zh_TW": "芋圓刀削冰",
         "fr": "Boulettes de taro et glace rabotée à la main"
       },
+      "hint": {
+        "en": "The name borrows from Jiufen, the hill town famous for chewy taro balls; here they come on hand-planed shaved ice (刀削冰), shaved from a block into coarse, crunchy flakes. Mix in the syrup as you go; it is in the Linjiang Street night market.",
+        "zh_TW": "店名借用以Q彈芋圓聞名的山城九份；這裡把芋圓放在刀削冰上，冰塊用刀刨成粗片，口感脆。邊吃邊拌糖水；在臨江街夜市。",
+        "fr": "Le nom emprunte à Jiufen, la ville de colline célèbre pour ses boulettes de taro élastiques ; ici, elles sont servies sur une glace rabotée au couteau (刀削冰), en gros flocons croquants. Mélangez le sirop au fur et à mesure ; au marché de nuit de Linjiang."
+      },
       "address_zh": "臺北市臨江街87號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -628,6 +758,11 @@
         "en": "Salted chilled chicken",
         "zh_TW": "鹹水雞",
         "fr": "Poulet froid à l’eau salée"
+      },
+      "hint": {
+        "en": "Yan shui ji is chicken poached in salted water, chilled, then chopped and tossed with spring onion, pepper and sesame oil together with vegetables you choose. Pick a few items from the display, ask for it spicy or not, and take it away as a cool supper.",
+        "zh_TW": "鹹水雞是雞肉用鹽水煮熟後放涼，切塊和蔥、胡椒、香油，以及自選的蔬菜一起拌。從櫃上挑幾樣，說要不要辣，外帶當清爽宵夜。",
+        "fr": "Le yan shui ji est un poulet poché à l’eau salée, refroidi, puis coupé et mélangé à la ciboule, au poivre et à l’huile de sésame avec des légumes au choix. Choisissez quelques éléments en vitrine, avec ou sans piment, et emportez-le en souper frais."
       },
       "address_zh": "臺北市永吉路30巷107號",
       "appeal": "pure",
@@ -646,6 +781,11 @@
         "zh_TW": "香蔥牛軋餅",
         "fr": "Crackers fourrés au nougat et à la ciboule"
       },
+      "hint": {
+        "en": "Nougat crackers are a Taiwanese favourite: soft milk nougat sandwiched between two salty spring-onion crackers, so each bite is sweet, salty and crisp. They keep well, which makes them an easy gift to take home.",
+        "zh_TW": "牛軋餅是台灣人愛的伴手禮：兩片鹹香蔥餅乾夾軟牛奶牛軋糖，一口又甜又鹹又脆。保存期限較長，很適合帶回家送人。",
+        "fr": "Les crackers au nougat sont un classique taïwanais : un nougat au lait moelleux entre deux crackers salés à la ciboule, sucré, salé et croquant à la fois. Ils se conservent bien, un cadeau facile à rapporter."
+      },
       "address_zh": "臺北市永康街31巷10號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -662,6 +802,11 @@
         "en": "Tofu pudding with peanut brittle",
         "zh_TW": "花生酥豆花",
         "fr": "Douhua (flan de tofu) au croquant de cacahuète"
+      },
+      "hint": {
+        "en": "Douhua is silky soy pudding in a light syrup, one of Taiwan's oldest street desserts; here it is topped with crumbled peanut brittle for crunch. Have it cold in summer or warm in winter.",
+        "zh_TW": "豆花是滑嫩的黃豆凍泡在清甜糖水裡，是台灣最古早的街頭甜點之一；這裡撒上花生酥碎增加口感。夏天吃冰的、冬天吃熱的。",
+        "fr": "Le douhua est un flan de soja soyeux dans un sirop léger, l’un des plus anciens desserts de rue de Taïwan ; ici il est parsemé de croquant de cacahuète émietté. Froid l’été, chaud l’hiver."
       },
       "address_zh": "臺北市永康街63號",
       "appeal": "pure",
@@ -680,6 +825,11 @@
         "zh_TW": "芋頭西米露",
         "fr": "Sagou au taro"
       },
+      "hint": {
+        "en": "Taro sago is a Cantonese-style dessert of soft taro chunks and tiny sago pearls in sweet coconut milk, thick and fragrant. Have it chilled on a hot day; it is a few doors from Jun Shifu, so it works as a dessert after noodles.",
+        "zh_TW": "芋頭西米露是港式甜品，鬆軟芋頭塊和小西米泡在香甜椰奶裡，濃郁香滑。天熱吃冰的；離竣師父牛肉麵只有幾步，吃完麵剛好來當甜點。",
+        "fr": "Le sagou au taro est un dessert de style cantonais : morceaux de taro fondants et petites perles de sagou dans un lait de coco sucré, épais et parfumé. Frais par temps chaud ; à quelques portes de Jun Shifu, parfait après les nouilles."
+      },
       "address_zh": "臺北市大安路一段52巷20號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -696,6 +846,11 @@
         "en": "Ice-cream milk tea, pudding",
         "zh_TW": "冰淇淋奶茶、布丁",
         "fr": "Thé au lait avec glace, flan"
+      },
+      "hint": {
+        "en": "MUJI's café serves simple, Japanese-style set meals and sweets; the iced milk tea topped with a scoop of soft-serve is the one to try, with a custard pudding. It is on B2 of the Uni-President Time mall by Taipei City Hall MRT, handy for a shopping break.",
+        "zh_TW": "無印良品的咖啡餐廳，賣簡單的日式定食和甜點；推薦冰奶茶上加一球霜淇淋，再配一個布丁。在市政府捷運站旁統一時代百貨 B2，逛街累了可以來歇腳。",
+        "fr": "Le café de MUJI sert des menus et douceurs simples à la japonaise ; essayez le thé au lait glacé coiffé de glace à l’italienne, avec un flan. Au B2 du centre commercial Uni-President Time, près du métro Taipei City Hall, pour une pause shopping."
       },
       "address_zh": "臺北市忠孝東路五段8號B2",
       "appeal": "pure",
@@ -714,6 +869,11 @@
         "zh_TW": "漢堡",
         "fr": "Burgers"
       },
+      "hint": {
+        "en": "A casual burger bar near the Xinyi district, with American-style beef burgers and a social, bar-like vibe. Order a classic beef burger with fries and a drink; it suits a relaxed evening after sightseeing in Xinyi.",
+        "zh_TW": "信義區附近的休閒漢堡店，美式牛肉漢堡，氣氛像酒吧般輕鬆。點經典牛肉漢堡配薯條和飲料，適合逛完信義區的悠閒晚上。",
+        "fr": "Un bar à burgers décontracté près du quartier de Xinyi, avec des burgers de bœuf à l’américaine et une ambiance de bar convivial. Prenez un burger classique avec frites et boisson, pour une soirée tranquille après Xinyi."
+      },
       "address_zh": "臺北市基隆路一段147巷54號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -730,6 +890,11 @@
         "en": "Soup dumplings, pork chop fried rice",
         "zh_TW": "小籠包、排骨蛋炒飯",
         "fr": "Xiaolongbao (raviolis à la soupe), riz sauté à l’œuf et côtelette de porc"
+      },
+      "hint": {
+        "en": "Each xiaolongbao is folded with at least 18 pleats around a thin skin and a spoonful of hot soup. Take a queue number on arrival, then nip the skin on a spoon to let the soup out and eat it with ginger shreds in black vinegar.",
+        "zh_TW": "每顆小籠包至少捏 18 摺，皮薄、包著一口熱湯。到店先抽號碼牌；放在湯匙上咬個小口讓湯流出，再配薑絲和黑醋吃。",
+        "fr": "Chaque xiaolongbao est plissé d’au moins 18 plis autour d’une pâte fine et d’une cuillerée de bouillon chaud. Prenez un ticket en arrivant, percez la pâte sur la cuillère pour laisser couler le jus, et mangez avec du gingembre au vinaigre noir."
       },
       "appeal": "heritage",
       "heritage_note": {
@@ -753,6 +918,11 @@
         "zh_TW": "壽喜燒吃到飽",
         "fr": "Sukiyaki à volonté"
       },
+      "hint": {
+        "en": "A Japanese sukiyaki chain: thin beef and vegetables are cooked at the table in a sweet soy broth, then dipped in beaten raw egg, with refills of meat for a set time. Book ahead at weekends and pick a meat grade when you order.",
+        "zh_TW": "日本壽喜燒連鎖店：薄切牛肉和蔬菜在桌上的甜醬油鍋裡煮，沾生蛋液吃，限時內肉片吃到飽。週末先訂位，點餐時選肉品等級。",
+        "fr": "Une chaîne japonaise de sukiyaki : bœuf finement tranché et légumes cuits à table dans un bouillon de soja sucré, trempés dans un œuf cru battu, viande à volonté pendant un temps donné. Réservez le week-end et choisissez la qualité de viande."
+      },
       "address_zh": "臺北市復興南路一段42號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -769,6 +939,11 @@
         "en": "Pour-over coffee",
         "zh_TW": "手沖咖啡",
         "fr": "Café filtre à la main"
+      },
+      "hint": {
+        "en": "VWI is the café of Chad Wang, the Taiwanese barista who won the 2016 World Brewers Cup, so pour-over is the point here. Ask for a single-origin filter and let the staff suggest a bean for your taste.",
+        "zh_TW": "VWI 是 2016 年世界盃咖啡沖煮大賽冠軍王策的咖啡店，來這裡就是喝手沖。點單品手沖，讓店員依你的口味推薦豆子。",
+        "fr": "VWI est le café de Chad Wang, le barista taïwanais champion du World Brewers Cup 2016 : ici, on vient pour le café filtre. Prenez une origine unique et laissez l’équipe vous conseiller un grain."
       },
       "address_zh": "臺北市忠孝東路三段251巷4弄16號",
       "vegetarian": true,
@@ -788,6 +963,11 @@
         "zh_TW": "咖啡",
         "fr": "Café"
       },
+      "hint": {
+        "en": "Simple Kaffa is the café of Berg Wu, who won the 2016 World Barista Championship, the first Asian to do so. Try an espresso-based drink or the signature coffee, and drop in between sights in the East District.",
+        "zh_TW": "興波咖啡是 2016 年世界咖啡大師冠軍吳則霖的店，他是第一位得到這項冠軍的亞洲人。點義式咖啡或招牌特調，逛東區時順路來喝一杯。",
+        "fr": "Simple Kaffa est le café de Berg Wu, champion du monde des baristas 2016, premier Asiatique à remporter ce titre. Goûtez un café à base d’espresso ou la boisson signature, en passant dans le quartier Est."
+      },
       "address_zh": "臺北市忠孝東路三段268號",
       "vegetarian": true,
       "appeal": "pure",
@@ -806,6 +986,11 @@
         "zh_TW": "冷凍優格冰淇淋",
         "fr": "Yaourt glacé"
       },
+      "hint": {
+        "en": "Tangy frozen yogurt with your choice of fresh fruit and crunchy toppings, a lighter option than ice cream on a muggy Taipei day. It is in the East District underground mall by Zhongxiao Dunhua MRT, easy to reach without going outside.",
+        "zh_TW": "酸甜的冷凍優格，可以自選新鮮水果和脆口配料，台北悶熱的天比冰淇淋清爽。在捷運忠孝敦化站的東區地下街，不用出站就到。",
+        "fr": "Un yaourt glacé acidulé avec fruits frais et garnitures croquantes au choix, plus léger qu’une glace par temps lourd à Taipei. Dans la galerie souterraine du quartier Est, au métro Zhongxiao Dunhua, sans sortir dehors."
+      },
       "address_zh": "臺北市東區地下街（捷運忠孝敦化站）",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -823,6 +1008,11 @@
         "zh_TW": "調酒",
         "fr": "Cocktails"
       },
+      "hint": {
+        "en": "Draft Land pours cocktails on tap like draft beer, so drinks come fast and consistent at friendlier prices than a classic cocktail bar. Try a few small pours from the tap list; it is in the Xinyi shopping district.",
+        "zh_TW": "Draft Land 把調酒像生啤酒一樣用酒頭拉出來，出杯快、品質穩，價格也比一般調酒吧親切。從酒單點幾杯試試；在信義商圈。",
+        "fr": "Draft Land sert ses cocktails à la pression, comme de la bière : rapides, constants et moins chers qu’un bar à cocktails classique. Goûtez plusieurs verres de la carte ; dans le quartier commerçant de Xinyi."
+      },
       "address_zh": "臺北市松高路19號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -839,6 +1029,11 @@
         "en": "Tea drinks",
         "zh_TW": "手搖茶",
         "fr": "Thés à emporter"
+      },
+      "hint": {
+        "en": "A tea stand focused on the tea itself rather than toppings, part of Taiwan's hand-shaken drink culture. Order by sugar and ice level: try 30% sugar (微糖) and light ice to taste the tea.",
+        "zh_TW": "以茶本身為主角、不靠配料的手搖茶店，是台灣手搖飲文化的一部分。點餐要選甜度冰塊：建議微糖少冰，才喝得出茶香。",
+        "fr": "Un stand de thé qui mise sur le thé plutôt que sur les garnitures, dans la culture taïwanaise des boissons « secouées ». On choisit sucre et glace : essayez 30 % de sucre (微糖) et peu de glace pour goûter le thé."
       },
       "address_zh": "臺北市復興南路二段323號",
       "vegetarian": true,
@@ -859,9 +1054,9 @@
         "fr": "Ramen, riz au porc chashu"
       },
       "hint": {
-        "en": "木麒麟, right across the lane, is a different shop.",
-        "zh_TW": "正對面的木麒麟是另一家店。",
-        "fr": "木麒麟, juste en face dans la ruelle, est une autre boutique."
+        "en": "As 創作 (creative) in the name suggests, this shop plays with its own takes on Japanese ramen, and the chashu rice is a good add-on. Mind the name: 木麒麟, right across the lane, is a different shop.",
+        "zh_TW": "店名有「創作」二字，走自己風格的創意日式拉麵，叉燒飯也值得加點。注意店名：正對面的木麒麟是另一家店。",
+        "fr": "Comme l’indique 創作 (« création ») dans son nom, la maison propose ses propres variations de ramen japonais ; le riz au chashu est un bon ajout. Attention au nom : 木麒麟, juste en face dans la ruelle, est une autre boutique."
       },
       "address_zh": "臺北市中山北路一段140巷25號",
       "appeal": "pure",
@@ -880,6 +1075,11 @@
         "zh_TW": "蒸餃、紅油抄手",
         "fr": "Raviolis vapeur, wontons à l’huile pimentée"
       },
+      "hint": {
+        "en": "A no-frills dumpling house where thin-skinned steamed dumplings arrive in bamboo steamers, and the chili-oil wontons (紅油抄手) bring Sichuan heat with garlic and a touch of sweetness. Order a basket of each and a bowl of soup.",
+        "zh_TW": "樸實的餃子館，薄皮蒸餃用蒸籠端上桌；紅油抄手帶四川辣味、蒜香和微甜。蒸餃、抄手各點一份，再配碗湯。",
+        "fr": "Une maison de raviolis sans façon : des raviolis vapeur à pâte fine servis en paniers de bambou, et des wontons à l’huile pimentée (紅油抄手) au piquant sichuanais, à l’ail et un peu sucrés. Prenez un panier de chaque et une soupe."
+      },
       "address_zh": "臺北市中山北路一段140巷11號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -896,6 +1096,11 @@
         "en": "Chicken paitan ramen",
         "zh_TW": "雞白湯拉麵",
         "fr": "Ramen au bouillon de poulet paitan"
+      },
+      "hint": {
+        "en": "A ramen shop devoted to chicken paitan, a broth boiled hard until the chicken collagen turns it creamy and white. It is in the Chifeng Street lanes near Zhongshan MRT, a neighbourhood of old workshops turned cafés, so combine it with a stroll.",
+        "zh_TW": "專做雞白湯的拉麵店，雞骨大火滾煮到膠質乳化，湯頭乳白綿密。在中山站附近的赤峰街巷弄，老工具行改成咖啡店的街區，吃完可以順便散步。",
+        "fr": "Un ramen consacré au paitan de poulet, un bouillon bouilli fort jusqu’à ce que le collagène le rende crémeux et blanc. Dans les ruelles de la rue Chifeng, près du métro Zhongshan, un quartier d’anciens ateliers devenus cafés : prolongez par une balade."
       },
       "address_zh": "臺北市赤峰街23巷25號",
       "appeal": "pure",
@@ -914,6 +1119,11 @@
         "zh_TW": "豬腳、滷肉飯",
         "fr": "Jarret de porc, riz au porc braisé"
       },
+      "hint": {
+        "en": "The pork knuckle is braised in soy until the skin is glossy, sticky and soft enough to cut with chopsticks, and the braising juice goes over the lu rou fan. Order a knuckle plate with braised pork rice and a bowl of soup.",
+        "zh_TW": "豬腳用醬油滷到外皮油亮、黏嘴，用筷子就夾得開，滷汁還拿來拌滷肉飯。點一盤豬腳，配滷肉飯和一碗湯。",
+        "fr": "Le jarret mijote à la sauce soja jusqu’à une peau brillante, collante et assez tendre pour se couper aux baguettes, et son jus nappe le lu rou fan. Prenez une assiette de jarret avec un riz au porc braisé et une soupe."
+      },
       "address_zh": "臺北市南京東路二段115巷20號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -930,6 +1140,11 @@
         "en": "Korean BBQ",
         "zh_TW": "韓式烤肉",
         "fr": "Barbecue coréen"
+      },
+      "hint": {
+        "en": "Korean barbecue where thick-cut pork belly and other meats are grilled at the table and eaten wrapped in lettuce with garlic, ssamjang and kimchi. Come in a group, order a pork-belly set, and save room for fried rice or stew at the end.",
+        "zh_TW": "韓式烤肉，厚切五花肉等肉品在桌上現烤，用生菜包蒜片、包飯醬和泡菜吃。一群人來點五花套餐，最後留點胃吃炒飯或鍋物。",
+        "fr": "Un barbecue coréen où la poitrine de porc épaisse et d’autres viandes grillent à table, à envelopper de laitue avec ail, ssamjang et kimchi. Venez à plusieurs, prenez une formule poitrine de porc, et gardez de la place pour un riz sauté ou un ragoût."
       },
       "address_zh": "臺北市南京東路一段29號",
       "appeal": "pure",
@@ -949,9 +1164,9 @@
         "fr": "Oie fumée"
       },
       "hint": {
-        "en": "Expect a queue.",
-        "zh_TW": "常要排隊。",
-        "fr": "Prévoyez de faire la queue."
+        "en": "Smoked goose is a Taiwanese classic: the goose is poached until tender, then lightly smoked for a sweet, smoky skin, sliced and served with ginger shreds and dipping sauce. Order a plate with goose-oil rice or noodles; expect a queue.",
+        "zh_TW": "煙燻鵝是台灣經典：鵝肉先煮到軟嫩再稍微煙燻，外皮帶甜香煙燻味，切盤配薑絲和沾醬。點一盤鵝肉配鵝油飯或麵；常要排隊。",
+        "fr": "L’oie fumée est un classique taïwanais : pochée jusqu’à être tendre, puis légèrement fumée pour une peau douce et fumée, tranchée et servie avec gingembre et sauce. Prenez une assiette avec du riz ou des nouilles à la graisse d’oie ; prévoyez de faire la queue."
       },
       "address_zh": "臺北市吉林路105號",
       "appeal": "pure",
@@ -970,6 +1185,11 @@
         "zh_TW": "窯烤披薩",
         "fr": "Pizza au feu de bois"
       },
+      "hint": {
+        "en": "Pizzas are baked in a wood-fired oven, so the crust comes out blistered and chewy with a smoky edge. Order one or two to share and eat them straight from the oven; it is a short walk from Taipei Main Station.",
+        "zh_TW": "披薩用柴窯烤，餅皮烤出焦斑、有嚼勁、帶煙燻香。點一兩個分著吃，出爐趁熱吃；離台北車站走路不遠。",
+        "fr": "Les pizzas cuisent au feu de bois : la pâte sort boursouflée, moelleuse, avec un bord fumé. Prenez-en une ou deux à partager, à manger à la sortie du four ; à quelques minutes de la gare centrale de Taipei."
+      },
       "address_zh": "臺北市承德路一段87號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -986,6 +1206,11 @@
         "en": "Braised pork knuckle rice, bamboo shoot soup",
         "zh_TW": "腿庫飯、竹筍湯",
         "fr": "Riz au jarret de porc braisé, soupe de pousses de bambou"
+      },
+      "hint": {
+        "en": "Tui ku (腿庫) is the fatty upper leg, braised in soy until it wobbles and melts into the rice; the bamboo shoot soup cuts the richness. It is near the end of the Yansan night market, close to Daqiaotou MRT; reported hours are about 11:00–20:30.",
+        "zh_TW": "腿庫是豬腿上段肥嫩的部位，醬油滷到抖動、入口即化，拌飯吃；竹筍湯解膩。店在延三夜市尾端，靠近捷運大橋頭站；報導營業時間約 11:00–20:30。",
+        "fr": "Le tui ku (腿庫) est le haut de la cuisse, gras, mijoté à la sauce soja jusqu’à trembler et fondre dans le riz ; la soupe de pousses de bambou allège. Au bout du marché de nuit de Yansan, près du métro Daqiaotou ; horaires signalés vers 11 h–20 h 30."
       },
       "address_zh": "臺北市民族西路296號",
       "appeal": "heritage",
@@ -1009,6 +1234,11 @@
         "zh_TW": "精釀啤酒",
         "fr": "Bière artisanale"
       },
+      "hint": {
+        "en": "The Taipei outpost of Mikkeller, the Danish craft brewery, with a rotating tap list of its own beers and guest brews. Ask for small tasting pours to try several; it is near Dadaocheng and Zhongshan.",
+        "zh_TW": "丹麥精釀品牌 Mikkeller 的台北據點，酒頭輪替自家啤酒和客座酒款。可以點小杯多試幾款；在大稻埕和中山一帶。",
+        "fr": "L’adresse taipéienne de Mikkeller, la brasserie artisanale danoise, avec une carte de pression tournante, bières maison et invitées. Demandez de petits verres pour en goûter plusieurs ; près de Dadaocheng et Zhongshan."
+      },
       "address_zh": "臺北市南京西路241號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -1025,6 +1255,11 @@
         "en": "Grilled vegetables, Japanese curry",
         "zh_TW": "烤蔬菜、日式咖哩",
         "fr": "Légumes grillés, curry japonais"
+      },
+      "hint": {
+        "en": "A small Japanese-style eatery where grilled seasonal vegetables are treated as a dish in their own right, alongside a gently spiced curry. Order the curry with a plate of grilled vegetables; it is tucked in a lane off Zhonghua Road near Ximending.",
+        "zh_TW": "小小的日式食堂，把烤時蔬當成一道主角，配上溫和的咖哩。點咖哩加一盤烤蔬菜；店藏在西門町附近中華路的巷子裡。",
+        "fr": "Une petite adresse à la japonaise où les légumes de saison grillés sont un plat à part entière, avec un curry doucement épicé. Prenez le curry et une assiette de légumes grillés ; dans une ruelle de la rue Zhonghua, près de Ximending."
       },
       "address_zh": "臺北市中正區中華路二段75巷19-1號",
       "appeal": "pure",
@@ -1043,6 +1278,11 @@
         "zh_TW": "麵包、布丁",
         "fr": "Pain, flan"
       },
+      "hint": {
+        "en": "A neighbourhood bakery in Wanhua with soft Taiwanese-style breads and a custard pudding, the kind of shop locals stop at for breakfast or a snack. Buy a pudding and a bun or two for the road while exploring old Wanhua.",
+        "zh_TW": "萬華的社區麵包店，賣鬆軟的台式麵包和布丁，是在地人買早餐、點心的那種店。逛老萬華時買個布丁和一兩個麵包路上吃。",
+        "fr": "Une boulangerie de quartier à Wanhua, avec des pains moelleux à la taïwanaise et un flan, le genre d’adresse où l’on passe pour le petit-déjeuner ou le goûter. Prenez un flan et une brioche pour la route en explorant le vieux Wanhua."
+      },
       "address_zh": "臺北市廣州街10-1號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -1060,12 +1300,17 @@
         "zh_TW": "牛肉麵",
         "fr": "Nouilles au bœuf"
       },
+      "hint": {
+        "en": "Choose between braised (紅燒) and clear (清燉) broth, then between thin noodles and the house's chopstick-thick noodles, which take about 15 minutes to cook. The alley seating is cramped and fans happily eat squatting, so go off-peak.",
+        "zh_TW": "先選紅燒或清燉湯頭，再選細麵或招牌粗麵；粗麵跟筷子差不多粗，要煮約 15 分鐘。巷子裡座位擠，熟客蹲著吃也甘願，避開尖峰時段去。",
+        "fr": "Choisissez bouillon braisé (紅燒) ou clair (清燉), puis nouilles fines ou les grosses nouilles maison, épaisses comme des baguettes, qui cuisent environ 15 minutes. La ruelle est exiguë et les fidèles mangent même accroupis : évitez les heures de pointe."
+      },
       "address_zh": "臺北市開封街一段14巷2號",
       "appeal": "heritage",
       "heritage_note": {
-        "en": "A long-running beef noodle shop tucked in an alley near Taipei Main Station. Beef noodle soup took shape in Taiwan after 1949, when cooks from mainland China, Shandong among them, adapted their noodle traditions.",
-        "zh_TW": "藏在臺北車站附近巷子裡的老牌牛肉麵店。牛肉麵是 1949 年後在臺灣成形的，來自中國大陸各地（包括山東）的師傅把家鄉麵食改成臺灣口味。",
-        "fr": "Une maison de nouilles au bœuf de longue date, cachée dans une ruelle près de la gare centrale de Taipei. La soupe de nouilles au bœuf a pris forme à Taïwan après 1949, quand des cuisiniers du continent, du Shandong notamment, ont adapté leurs traditions."
+        "en": "The first owner came to Taiwan with the Nationalist government from Shandong and opened the shop in 1951; two generations have run it since, in an alley near Taipei Main Station. Beef noodle soup took shape in Taiwan after 1949, when cooks from mainland China adapted their noodle traditions.",
+        "zh_TW": "第一代老闆來自山東，隨國民政府來臺，1951 年開店，之後兩代人一直在臺北車站附近的巷子裡經營。牛肉麵是 1949 年後在臺灣成形的，來自中國大陸各地的師傅把家鄉麵食改成臺灣口味。",
+        "fr": "Le premier patron, venu du Shandong avec le gouvernement nationaliste, a ouvert en 1951 ; deux générations l’ont tenue depuis, dans une ruelle près de la gare centrale de Taipei. La soupe de nouilles au bœuf a pris forme à Taïwan après 1949, quand des cuisiniers du continent ont adapté leurs traditions."
       },
       "source": "threads:@zeke_6973",
       "coordinates": {
@@ -1081,6 +1326,11 @@
         "en": "All-you-can-eat sukiyaki",
         "zh_TW": "壽喜燒吃到飽",
         "fr": "Sukiyaki à volonté"
+      },
+      "hint": {
+        "en": "All-you-can-eat sukiyaki: thin-sliced meat and vegetables simmer at the table in a sweet soy broth and are dipped in raw egg, with a time limit per seating. Book ahead, and pace yourself on the meat before the vegetables fill you up.",
+        "zh_TW": "壽喜燒吃到飽：薄切肉片和蔬菜在桌上的甜醬油湯裡煮，沾生蛋吃，每場有用餐時限。先訂位，肉要先吃，別被蔬菜塞飽。",
+        "fr": "Sukiyaki à volonté : viande finement tranchée et légumes mijotent à table dans un bouillon de soja sucré, trempés dans un œuf cru, avec une durée limitée. Réservez, et privilégiez la viande avant que les légumes ne vous rassasient."
       },
       "address_zh": "臺北市開封街一段48號",
       "appeal": "pure",
@@ -1098,6 +1348,11 @@
         "en": "Chargrilled chicken cutlet",
         "zh_TW": "碳烤雞排",
         "fr": "Escalope de poulet grillée au charbon"
+      },
+      "hint": {
+        "en": "Instead of being deep-fried, the cutlet is grilled over charcoal and brushed with a sweet-savoury sauce until sticky and smoky, a lighter take on Taiwan's chicken cutlet. Ask for it spicy or not; it is at the Shilin night market end of Jihe Road.",
+        "zh_TW": "雞排不是油炸，而是用炭火烤，邊烤邊刷甜鹹醬汁，烤到黏亮帶煙燻香，比炸雞排清爽。說要不要辣；在士林夜市基河路這頭。",
+        "fr": "Au lieu d’être frite, l’escalope est grillée au charbon et badigeonnée d’une sauce sucrée-salée jusqu’à devenir laquée et fumée, une version plus légère. Avec ou sans piment ; au marché de nuit de Shilin, côté rue Jihe."
       },
       "address_zh": "臺北市基河路1號",
       "appeal": "pure",
@@ -1117,9 +1372,9 @@
         "fr": "Thé au lait"
       },
       "hint": {
-        "en": "Expect a queue.",
-        "zh_TW": "常要排隊。",
-        "fr": "Prévoyez de faire la queue."
+        "en": "A Shilin night market milk tea stand popular enough to draw a queue: sweet, creamy milk tea to sip while walking the stalls. Choose your sugar and ice level when ordering; expect a queue.",
+        "zh_TW": "士林夜市的人氣奶茶攤，常排隊：香甜濃郁的奶茶，邊逛夜市邊喝。點餐時選甜度和冰塊；常要排隊。",
+        "fr": "Un stand de thé au lait du marché de nuit de Shilin assez populaire pour faire la queue : un thé au lait sucré et crémeux à siroter en flânant. Choisissez sucre et glace à la commande ; prévoyez de faire la queue."
       },
       "address_zh": "臺北市士林區（士林夜市）",
       "appeal": "pure",
@@ -1138,6 +1393,11 @@
         "zh_TW": "炸雞、甜不辣、魷魚",
         "fr": "Poulet frit, tempura, calmar"
       },
+      "hint": {
+        "en": "A Beitou fried-snack stand: fried chicken, tianbula (sweet fish-cake tempura) and squid are fried to order and seasoned with pepper salt. Pick a mix to share and eat it hot, near Beitou's market.",
+        "zh_TW": "北投的炸物攤：炸雞、甜不辣和魷魚現點現炸，撒胡椒鹽。挑幾樣分著吃，趁熱吃；在北投市場附近。",
+        "fr": "Un stand de fritures à Beitou : poulet, tianbula (galette de poisson frite, sucrée) et calmar frits à la commande et relevés de sel poivré. Choisissez un assortiment à partager et mangez chaud, près du marché de Beitou."
+      },
       "address_zh": "臺北市北投區公舘路5號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -1154,6 +1414,11 @@
         "en": "Black tea",
         "zh_TW": "紅茶",
         "fr": "Thé noir"
+      },
+      "hint": {
+        "en": "The main shop of a Beitou tea house, known locally for its black tea, a simple drink that shows how seriously Taiwan takes everyday tea. Get a cup to take away and carry it while you walk to the Beitou hot springs area.",
+        "zh_TW": "北投在地茶莊的總店，以紅茶聞名，一杯簡單的茶就看得出台灣人對日常茶飲的講究。外帶一杯，邊喝邊走去北投溫泉區。",
+        "fr": "La maison mère d’un marchand de thé de Beitou, connu localement pour son thé noir, une boisson simple qui montre le sérieux taïwanais pour le thé du quotidien. Prenez un gobelet à emporter en marchant vers les sources chaudes de Beitou."
       },
       "address_zh": "臺北市北投區清江路25巷54號",
       "vegetarian": true,
@@ -1172,6 +1437,11 @@
         "en": "Scallion pancake with fried egg",
         "zh_TW": "炸蛋蔥油餅",
         "fr": "Galette à la ciboule avec œuf frit"
+      },
+      "hint": {
+        "en": "An egg is deep-fried in hot oil until the edges turn lacy and crisp, then folded into a flaky scallion pancake; ask for the yolk soft so it runs into the layers. Add soy paste or chili sauce and eat it on the spot.",
+        "zh_TW": "蛋丟進熱油炸到邊緣酥脆，再夾進層層酥香的蔥油餅；可以要求半熟，讓蛋黃流進餅裡。加醬油膏或辣椒醬，現場趁熱吃。",
+        "fr": "Un œuf est frit dans l’huile chaude jusqu’à des bords croustillants en dentelle, puis glissé dans une galette feuilletée à la ciboule ; demandez le jaune coulant pour qu’il imbibe les couches. Sauce soja épaisse ou piment, et mangez sur place."
       },
       "address_zh": "臺北市北投區光明路218號",
       "appeal": "pure",

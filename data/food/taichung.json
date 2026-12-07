@@ -18,9 +18,9 @@
         "fr": "Glaces, gâteaux à l’ananas"
       },
       "hint": {
-        "en": "Long queue for the ice cream; the shop is the place in Explore.",
-        "zh_TW": "冰淇淋常排隊；這家店就是景點裡的宮原眼科。",
-        "fr": "Longue file pour les glaces ; la boutique est le lieu présenté dans Explorer."
+        "en": "Run by the Dawn Cake (日出) bakery, it is as famous for its library-like hall of towering wooden display cases as for its ice cream. Pick several scoops and add a topping such as a piece of pineapple cake; expect a long queue. The shop is the place in Explore.",
+        "zh_TW": "日出集團經營，挑高大廳裡像圖書館的高聳木櫃，跟冰淇淋一樣有名。冰淇淋可選多種口味，再加鳳梨酥等配料；常大排長龍。這家店就是景點裡的宮原眼科。",
+        "fr": "Tenu par la pâtisserie Dawn Cake (日出), il est aussi célèbre pour son hall aux hautes vitrines en bois façon bibliothèque que pour ses glaces. Choisissez plusieurs parfums et ajoutez un morceau de gâteau à l’ananas ; longue file. La boutique est le lieu présenté dans Explorer."
       },
       "address_zh": "臺中市中區中山路20號",
       "appeal": "heritage",
@@ -45,9 +45,9 @@
         "fr": "Glaces"
       },
       "hint": {
-        "en": "Same owners as Miyahara, a short walk away, in an old bank building.",
-        "zh_TW": "跟宮原眼科同一家公司，走路幾分鐘，在舊銀行建築裡。",
-        "fr": "Mêmes propriétaires que Miyahara, à quelques minutes à pied, dans une ancienne banque."
+        "en": "Same owners as Miyahara, a short walk away, in the old Taichung Fourth Credit Cooperative bank building, with the bank's counters and vault kept as decor. The ice-cream menu is similar, so come here if Miyahara's queue is too long.",
+        "zh_TW": "跟宮原眼科同一家公司，走路幾分鐘，在台中第四信用合作社的舊行舍裡，保留了銀行櫃台和金庫當裝潢。冰淇淋品項類似，宮原眼科排太久可以改來這裡。",
+        "fr": "Mêmes propriétaires que Miyahara, à quelques minutes à pied, dans l’ancienne banque de la Quatrième coopérative de crédit de Taichung, dont les guichets et le coffre servent de décor. Carte de glaces similaire : venez ici si la file de Miyahara est trop longue."
       },
       "address_zh": "臺中市中區中山路72號",
       "appeal": "pure",
@@ -65,6 +65,11 @@
         "en": "Pearl milk tea",
         "zh_TW": "珍珠奶茶",
         "fr": "Thé au lait aux perles"
+      },
+      "hint": {
+        "en": "Chun Shui Tang says pearl milk tea was born at this first branch in the 1980s, when tapioca balls were dropped into shaken iced milk tea; Tainan's Hanlin disputes the claim. It is a sit-down teahouse, so pair the tea with its noodles or braised tofu snacks.",
+        "zh_TW": "春水堂說珍珠奶茶是 1980 年代在這家創始店誕生的：把粉圓加進手搖冰奶茶；台南翰林茶館也自稱發明者。這是坐下來喝的茶館，可以配麵食或滷味小點。",
+        "fr": "Chun Shui Tang affirme que le thé aux perles est né dans cette première maison dans les années 1980, en ajoutant des perles de tapioca au thé au lait glacé secoué ; le Hanlin de Tainan revendique aussi l’invention. C’est un salon de thé assis : accompagnez de nouilles ou de tofu mijoté."
       },
       "address_zh": "臺中市西區四維街30號",
       "appeal": "pure",
@@ -85,9 +90,9 @@
         "fr": "Gâteau soleil (pâte feuilletée au maltose)"
       },
       "hint": {
-        "en": "Ziyou Road is lined with suncake shops with similar names; check the house number.",
-        "zh_TW": "自由路上一整排太陽餅店，店名很像，認門牌號碼。",
-        "fr": "La rue Ziyou est bordée de boutiques de gâteaux soleil aux noms semblables ; vérifiez le numéro."
+        "en": "A good suncake has dozens of paper-thin flaky layers that shatter as you bite, around a chewy, honey-sweet maltose centre. Eat one fresh over a plate, as the crumbs go everywhere; Ziyou Road is lined with suncake shops with similar names, so check the house number.",
+        "zh_TW": "好的太陽餅外皮有幾十層薄酥皮，一咬就碎，包著Q軟、蜜甜的麥芽糖餡。現買現吃，拿盤子接著，屑會掉滿地；自由路上一整排太陽餅店，店名很像，認門牌號碼。",
+        "fr": "Un bon gâteau soleil a des dizaines de couches feuilletées très fines qui éclatent sous la dent, autour d’un cœur de maltose moelleux et mielleux. Mangez-le frais au-dessus d’une assiette ; la rue Ziyou est bordée de boutiques aux noms semblables, vérifiez le numéro."
       },
       "address_zh": "臺中市中區自由路二段23號",
       "appeal": "heritage",
@@ -113,9 +118,9 @@
         "fr": "Soupe de nouilles épaisse (da mian geng)"
       },
       "hint": {
-        "en": "About 40 years old. Reported to open only two days a week, so check before going.",
-        "zh_TW": "開了約 40 年。有報導說一週只開兩天，去前先確認。",
-        "fr": "Environ 40 ans d’existence. Ouvert seulement deux jours par semaine selon la presse : vérifiez avant."
+        "en": "The soft, slightly springy alkaline noodles soak up a broth fragrant with fried shallots, a bowl Taichung locals grew up on and that is hard to find outside the city. About 40 years old; reported to open only two days a week, so check before going.",
+        "zh_TW": "加鹼的大麵軟中帶Q，吸飽油蔥香的湯，是台中人從小吃到大、出了台中就難找的味道。開了約 40 年；有報導說一週只開兩天，去前先確認。",
+        "fr": "Les nouilles alcalines, tendres et un peu élastiques, s’imprègnent d’un bouillon parfumé à l’échalote frite : un bol de l’enfance des gens de Taichung, rare ailleurs. Environ 40 ans d’existence ; ouvert seulement deux jours par semaine selon la presse, vérifiez avant."
       },
       "address_zh": "臺中市中區篤行路18號",
       "appeal": "heritage",
