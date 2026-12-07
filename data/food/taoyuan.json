@@ -101,24 +101,63 @@
         "lat": 25.00412,
         "lng": 121.30727
       }
-    }
-  ],
-  "to_try": [
+    },
     {
-      "id": "daxi-dried-tofu",
+      "id": "huang-ri-xiang-dried-tofu",
+      "name": "黃日香豆干本店",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Daxi dried tofu",
         "zh_TW": "大溪豆干",
         "fr": "Tofu séché de Daxi"
+      },
+      "hint": {
+        "en": "On Heping Road, the old street of Daxi; good to take away.",
+        "zh_TW": "在大溪老街和平路上，適合外帶。",
+        "fr": "Rue Heping, la vieille rue de Daxi ; bon à emporter."
+      },
+      "address_zh": "桃園市大溪區和平路56號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Dried tofu is Daxi's best-known product: the town's version is braised in a dark soy stock until it turns brown, sweeter and firmer than elsewhere.",
+        "zh_TW": "豆干是大溪最有名的特產：用醬色滷汁滷到深褐色，比別處的豆干甜、扎實。",
+        "fr": "Le tofu séché est le produit le plus connu de Daxi : mijoté dans un bouillon de soja sombre jusqu’à brunir, plus sucré et plus ferme qu’ailleurs."
+      },
+      "source": "web:supertaste.tvbs.com.tw/food/340274",
+      "coordinates": {
+        "lat": 24.88525,
+        "lng": 121.28736
       }
     },
     {
-      "id": "hakka-flat-rice-noodles",
+      "id": "xinjie-banyan-noodle-shop",
+      "name": "新街榕樹下麵店",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Hakka flat rice noodles",
         "zh_TW": "客家粄條",
         "fr": "Nouilles de riz plates hakka"
+      },
+      "hint": {
+        "en": "Under the banyan by Renhai Temple in Zhongli; also braised pork head meat. Opens at 06:00.",
+        "zh_TW": "在中壢仁海宮旁的榕樹下，豬頭肉也好吃。早上 6 點開。",
+        "fr": "Sous le banian près du temple Renhai à Zhongli ; aussi de la tête de porc mijotée. Ouvre à 6 h."
+      },
+      "address_zh": "桃園市中壢區元化路197巷73號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Ban tiao (粄條) are flat noodles cut from steamed sheets of rice batter, a staple of the Hakka towns of Taoyuan, Hsinchu and Miaoli.",
+        "zh_TW": "粄條是把米漿蒸成薄片再切條，是桃竹苗客家庄的日常主食。",
+        "fr": "Les ban tiao (粄條) sont des nouilles plates coupées dans des feuilles de pâte de riz cuites à la vapeur, un aliment de base des bourgs hakka de Taoyuan, Hsinchu et Miaoli."
+      },
+      "source": "web:mirrormedia.mg/story/20261027food004",
+      "coordinates": {
+        "lat": 24.96067,
+        "lng": 121.22843
       }
     }
-  ]
+  ],
+  "to_try": []
 }

@@ -35,32 +35,86 @@
         "lat": 24.80807,
         "lng": 120.96517
       }
-    }
-  ],
-  "to_try": [
+    },
     {
-      "id": "hsinchu-rice-vermicelli",
+      "id": "a-cheng-hao-rice-vermicelli",
+      "name": "阿城號",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
-        "en": "Hsinchu rice vermicelli",
-        "zh_TW": "新竹米粉",
-        "fr": "Vermicelles de riz de Hsinchu"
+        "en": "Fried Hsinchu rice vermicelli",
+        "zh_TW": "炒米粉",
+        "fr": "Vermicelles de riz de Hsinchu sautés"
+      },
+      "hint": {
+        "en": "In the City God Temple square. Also meatball soup and rouyuan.",
+        "zh_TW": "在城隍廟廟埕裡。也有貢丸湯和肉圓。",
+        "fr": "Sur le parvis du temple du Dieu de la Ville. Aussi soupe de boulettes et rouyuan."
+      },
+      "address_zh": "新竹市北區中山路75號（城隍廟口）",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Hsinchu's rice vermicelli is thin because the strong, dry autumn wind (九降風) dries it fast. A-Cheng-hao has served it at the temple for over 80 years.",
+        "zh_TW": "新竹米粉細，是因為秋冬強勁乾燥的九降風能很快把米粉吹乾。阿城號在城隍廟賣了八十多年。",
+        "fr": "Les vermicelles de Hsinchu sont fins car le vent sec et fort d’automne (九降風) les sèche vite. A-Cheng-hao en sert au temple depuis plus de 80 ans."
+      },
+      "source": "web:bring-you.info/?p=1078",
+      "coordinates": {
+        "lat": 24.80082,
+        "lng": 120.95926
       }
     },
     {
-      "id": "hsinchu-meatballs",
+      "id": "hai-rui-gongwan",
+      "name": "海瑞摃丸 西門總店",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Pork meatballs (gongwan)",
         "zh_TW": "貢丸",
         "fr": "Boulettes de porc (gongwan)"
+      },
+      "hint": {
+        "en": "Main shop on Ximen Street, a few minutes' walk from the City God Temple.",
+        "zh_TW": "西門街總店，離城隍廟走路幾分鐘。",
+        "fr": "Boutique principale rue Ximen, à quelques minutes à pied du temple du Dieu de la Ville."
+      },
+      "address_zh": "新竹市北區西門街98號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Gongwan (摃丸) take their name from 摃, \"to pound\": pork was beaten by hand into a paste, which gives the meatballs their springy bite. They are Hsinchu's signature.",
+        "zh_TW": "摃丸的「摃」是捶打的意思：豬肉用手捶成肉漿，所以口感特別彈。是新竹最有代表性的小吃。",
+        "fr": "Les gongwan (摃丸) tirent leur nom de 摃, « battre » : le porc était battu à la main en pâte, d’où leur texture élastique. C’est la spécialité de Hsinchu."
+      },
+      "source": "web:page.line.me/bfy5886d",
+      "coordinates": {
+        "lat": 24.80078,
+        "lng": 120.96234
       }
     },
     {
-      "id": "duck-noodles",
+      "id": "duck-hsu-er-jie",
+      "name": "鴨肉許（許二姊）",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
-        "en": "Duck noodles",
-        "zh_TW": "鴨肉麵",
-        "fr": "Nouilles au canard"
+        "en": "Duck noodles, duck rice",
+        "zh_TW": "鴨肉麵、鴨肉飯",
+        "fr": "Nouilles et riz au canard"
+      },
+      "hint": {
+        "en": "Near the City God Temple; open late. The smoked duck leg and stir-fried duck blood are popular.",
+        "zh_TW": "在城隍廟附近，開到很晚。煙燻鴨腿、炒鴨血很受歡迎。",
+        "fr": "Près du temple du Dieu de la Ville ; ouvert tard. La cuisse de canard fumée et le sang de canard sauté sont populaires."
+      },
+      "address_zh": "新竹市北區北門街35號",
+      "appeal": "pure",
+      "source": "web:supertaste.tvbs.com.tw/food/354526",
+      "coordinates": {
+        "lat": 24.80807,
+        "lng": 120.96517
       }
     }
-  ]
+  ],
+  "to_try": []
 }

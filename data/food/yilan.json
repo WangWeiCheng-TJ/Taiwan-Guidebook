@@ -93,40 +93,91 @@
       "address_zh": "宜蘭縣宜蘭市泰山路33-1號",
       "appeal": "pure",
       "source": "threads:@zeke_6973"
-    }
-  ],
-  "to_try": [
+    },
     {
-      "id": "bu-rou",
+      "id": "wei-zhen-xiang-bu-rou",
+      "name": "味珍香卜肉店",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Bu rou (fried pork strips)",
         "zh_TW": "卜肉",
         "fr": "Bu rou (lanières de porc frites)"
+      },
+      "hint": {
+        "en": "At Tiansongpi in Sanxing; queues at mealtimes. Open 10:00–17:30, closed Tuesdays.",
+        "zh_TW": "在三星天送埤，用餐時間要排隊。10:00–17:30，週二公休。",
+        "fr": "À Tiansongpi, Sanxing ; file aux heures des repas. Ouvert 10 h–17 h 30, fermé le mardi."
+      },
+      "address_zh": "宜蘭縣三星鄉三星路七段305號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Bu rou (卜肉) is a Yilan dish: strips of marinated pork loin dipped in batter and deep-fried, first served at banquets and now a snack of its own.",
+        "zh_TW": "卜肉是宜蘭菜：醃過的豬里肌切條，裹粉漿下鍋炸，原本是辦桌菜，現在成了單獨的小吃。",
+        "fr": "Le bu rou (卜肉) est un plat de Yilan : des lanières de filet de porc marinées, enrobées de pâte et frites, d’abord servies aux banquets et devenues un en-cas à part entière."
+      },
+      "source": "web:travel.yam.com/article/124716",
+      "coordinates": {
+        "lat": 24.66164,
+        "lng": 121.62156
       }
     },
     {
-      "id": "gao-zha",
+      "id": "du-xiao-yue",
+      "name": "渡小月",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
-        "en": "Gao zha (fried savoury custard)",
-        "zh_TW": "糕渣",
-        "fr": "Gao zha (crème salée frite)"
+        "en": "Gao zha (fried savoury custard), xi lu rou (cabbage and egg stew)",
+        "zh_TW": "糕渣、西魯肉",
+        "fr": "Gao zha (crème salée frite), xi lu rou (ragoût de chou et d’œuf)"
+      },
+      "hint": {
+        "en": "A sit-down Yilan banquet restaurant, lunch and dinner only; book for a group. The source is not recent, so check the address.",
+        "zh_TW": "坐下來吃的宜蘭辦桌菜餐廳，只開午晚餐，多人最好訂位。資料不是最新，去前確認地址。",
+        "fr": "Restaurant de banquet de Yilan, midi et soir seulement ; réservez pour un groupe. La source n’est pas récente : vérifiez l’adresse."
+      },
+      "address_zh": "宜蘭縣宜蘭市復興路三段58號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Both are Yilan banquet dishes. Gao zha (糕渣) is a rich chicken and pork stock set with starch, cut into blocks and deep-fried: crisp outside, molten inside. Xi lu rou (西魯肉) is a thick soup of cabbage, pork, mushrooms and fried egg-batter flakes.",
+        "zh_TW": "兩道都是宜蘭辦桌菜。糕渣是用雞、豬高湯加粉凝固，切塊油炸，外酥內燙。西魯肉是白菜、肉絲、香菇加蛋酥燴成的濃湯。",
+        "fr": "Deux plats de banquet de Yilan. Le gao zha (糕渣) est un bouillon riche de poulet et de porc pris à la fécule, coupé en cubes et frit : croustillant dehors, fondant dedans. Le xi lu rou (西魯肉) est une soupe épaisse de chou, porc, champignons et éclats d’œuf frit."
+      },
+      "source": "web:supertaste.tvbs.com.tw/food/320782",
+      "coordinates": {
+        "lat": 24.75089,
+        "lng": 121.74111
       }
     },
     {
-      "id": "xi-lu-rou",
-      "dish": {
-        "en": "Xi lu rou (braised cabbage and egg stew)",
-        "zh_TW": "西魯肉",
-        "fr": "Xi lu rou (ragoût de chou et d’œuf)"
-      }
-    },
-    {
-      "id": "yilan-ox-tongue-biscuit",
+      "id": "lao-yuan-xiang",
+      "name": "老元香",
+      "kind": "sweets",
+      "local": true,
       "dish": {
         "en": "Thin ox-tongue biscuits",
         "zh_TW": "牛舌餅（宜蘭薄片）",
         "fr": "Biscuits fins « langue de bœuf »"
+      },
+      "hint": {
+        "en": "The original shop on Kangle Road; locals' pick for a Yilan souvenir.",
+        "zh_TW": "康樂路上的本店，在地人推薦的伴手禮。",
+        "fr": "La boutique d’origine rue Kangle ; le choix des habitants pour un souvenir de Yilan."
+      },
+      "address_zh": "宜蘭縣宜蘭市康樂路158號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Yilan's ox-tongue biscuits are long, thin and crisp, unlike the soft, thick ones of Lukang.",
+        "zh_TW": "宜蘭的牛舌餅又長又薄又脆，跟鹿港那種厚而軟的不一樣。",
+        "fr": "Les biscuits « langue de bœuf » de Yilan sont longs, fins et croustillants, à la différence de ceux, épais et moelleux, de Lukang."
+      },
+      "source": "web:travel.yam.com/article/131685",
+      "coordinates": {
+        "lat": 24.75601,
+        "lng": 121.75512
       }
     }
-  ]
+  ],
+  "to_try": []
 }

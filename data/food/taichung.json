@@ -69,32 +69,91 @@
       "address_zh": "臺中市西區四維街30號",
       "appeal": "pure",
       "source": "claude:unverified"
-    }
-  ],
-  "to_try": [
+    },
     {
-      "id": "suncake",
+      "id": "tai-yang-tang-lao-dian",
+      "name": "太陽堂老店",
+      "kind": "sweets",
+      "local": true,
       "dish": {
         "en": "Suncake (flaky maltose pastry)",
         "zh_TW": "太陽餅",
         "fr": "Gâteau soleil (pâte feuilletée au maltose)"
+      },
+      "hint": {
+        "en": "Ziyou Road is lined with suncake shops with similar names; check the house number.",
+        "zh_TW": "自由路上一整排太陽餅店，店名很像，認門牌號碼。",
+        "fr": "La rue Ziyou est bordée de boutiques de gâteaux soleil aux noms semblables ; vérifiez le numéro."
+      },
+      "address_zh": "臺中市中區自由路二段23號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "The suncake is Taichung's best-known pastry: flaky layers around a maltose filling. Ziyou Road, near the old station, became the street of suncake bakeries.",
+        "zh_TW": "太陽餅是台中最有名的餅：層層酥皮包麥芽糖餡。舊火車站附近的自由路，後來成了太陽餅店一條街。",
+        "fr": "Le gâteau soleil est la pâtisserie la plus connue de Taichung : une pâte feuilletée autour d’une farce au maltose. La rue Ziyou, près de l’ancienne gare, est devenue la rue des pâtisseries de gâteaux soleil."
+      },
+      "source": "web:taiwanembassy.org/jp_ja/album/17/photo/23802.html",
+      "coordinates": {
+        "lat": 24.14285,
+        "lng": 120.68503
       }
     },
     {
-      "id": "da-mian-geng",
+      "id": "lao-cai-da-mian-geng",
+      "name": "老蔡大麵焿",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Thick noodle soup (da mian geng)",
         "zh_TW": "大麵羹",
         "fr": "Soupe de nouilles épaisse (da mian geng)"
+      },
+      "hint": {
+        "en": "About 40 years old. Reported to open only two days a week, so check before going.",
+        "zh_TW": "開了約 40 年。有報導說一週只開兩天，去前先確認。",
+        "fr": "Environ 40 ans d’existence. Ouvert seulement deux jours par semaine selon la presse : vérifiez avant."
+      },
+      "address_zh": "臺中市中區篤行路18號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Da mian geng (大麵羹) is a Taichung dish: thick alkaline wheat noodles cooked soft in a lightly thickened broth, a cheap filling meal.",
+        "zh_TW": "大麵羹是台中特有的小吃：加鹼的粗麵條煮到軟，泡在微稠的湯裡，便宜又飽足。",
+        "fr": "Le da mian geng (大麵羹) est un plat de Taichung : de grosses nouilles de blé alcalines cuites jusqu’à être tendres dans un bouillon légèrement épaissi, un repas bon marché et nourrissant."
+      },
+      "source": "web:supertaste.tvbs.com.tw/food/344921",
+      "coordinates": {
+        "lat": 24.14775,
+        "lng": 120.67649
       }
     },
     {
-      "id": "ma-yi-soup",
+      "id": "shan-he-lu-rou-fan",
+      "name": "山河魯肉飯",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Jute leaf soup (summer)",
         "zh_TW": "麻薏湯（夏季）",
         "fr": "Soupe de feuilles de jute (été)"
+      },
+      "hint": {
+        "en": "Inside the Second Market; the jute leaf soup is summer only, and the braised pork rice is served all year. Market closed on Mondays.",
+        "zh_TW": "在第二市場裡；麻薏湯只有夏天有，魯肉飯整年都有。市場週一公休。",
+        "fr": "Dans le Deuxième Marché ; la soupe de jute n’est servie qu’en été, le riz au porc braisé toute l’année. Marché fermé le lundi."
+      },
+      "address_zh": "臺中市中區三民路二段87號（第二市場內）",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Ma yi (麻薏) are young jute leaves. Central Taiwan cooks rub them by hand to remove the bitterness and make a thick summer soup, often with sweet potato and small dried fish.",
+        "zh_TW": "麻薏是黃麻的嫩葉。中部人用手搓洗去掉苦味，煮成稠稠的夏天湯品，常加地瓜和魩仔魚。",
+        "fr": "Le ma yi (麻薏), ce sont les jeunes feuilles de jute. Dans le centre de Taïwan, on les frotte à la main pour ôter l’amertume et on en fait une soupe d’été épaisse, souvent avec de la patate douce et de petits poissons séchés."
+      },
+      "source": "web:bella.tw/articles/travel&foodies/26234",
+      "coordinates": {
+        "lat": 24.14271,
+        "lng": 120.67884
       }
     }
-  ]
+  ],
+  "to_try": []
 }

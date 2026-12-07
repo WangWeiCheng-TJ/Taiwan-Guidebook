@@ -2,12 +2,80 @@
   "city_en": "Taitung County",
   "city_zh": "臺東縣",
   "city_fr": "Comté de Taitung",
-  "local_label": { "en": "Taitung specialties", "zh_TW": "台東特色", "fr": "Spécialités de Taitung" },
-  "picks": [],
+  "local_label": {
+    "en": "Taitung specialties",
+    "zh_TW": "台東特色",
+    "fr": "Spécialités de Taitung"
+  },
+  "picks": [
+    {
+      "id": "wu-tao-chishang-lunchbox",
+      "name": "悟饕池上飯包文化故事館",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Chishang rice lunchbox",
+        "zh_TW": "池上飯包",
+        "fr": "Boîte-repas de riz de Chishang"
+      },
+      "hint": {
+        "en": "A lunchbox shop with a small museum about the Chishang lunchbox; eat in or take it on the train.",
+        "zh_TW": "賣便當，也有池上飯包的小展館；可以內用或帶上火車吃。",
+        "fr": "Boutique de boîtes-repas avec un petit musée sur le bento de Chishang ; sur place ou à emporter dans le train."
+      },
+      "address_zh": "臺東縣池上鄉忠孝路259號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Chishang rice is among the most prized in Taiwan. The Chishang lunchbox began as rice boxes sold to train passengers at Chishang station.",
+        "zh_TW": "池上米是台灣最有名的米之一。池上飯包最早是在池上車站賣給火車旅客的便當。",
+        "fr": "Le riz de Chishang est parmi les plus réputés de Taïwan. Le bento de Chishang a commencé comme des boîtes de riz vendues aux voyageurs en gare de Chishang."
+      },
+      "source": "web:funtime.com.tw/blog/?p=76152",
+      "coordinates": {
+        "lat": 23.12292,
+        "lng": 121.21224
+      }
+    },
+    {
+      "id": "beinan-pig-blood-soup",
+      "name": "卑南豬血湯",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Pig blood soup",
+        "zh_TW": "豬血湯",
+        "fr": "Soupe au boudin de porc"
+      },
+      "hint": {
+        "en": "Main shop, about 60 years old: 10:30–17:00 or until sold out, closed Mondays. The branch at 傳廣路117號 has longer hours.",
+        "zh_TW": "約 60 年的總店：10:30–17:00 或賣完為止，週一公休。傳廣路 117 號的分店營業時間較長。",
+        "fr": "Boutique principale, environ 60 ans : 10 h 30–17 h ou jusqu’à épuisement, fermée le lundi. La succursale au 傳廣路117號 a des horaires plus longs."
+      },
+      "address_zh": "臺東縣臺東市更生北路76號",
+      "appeal": "pure",
+      "source": "web:bring-you.info/?p=17621",
+      "coordinates": {
+        "lat": 22.77961,
+        "lng": 121.12413
+      }
+    }
+  ],
   "to_try": [
-    { "id": "chishang-lunchbox", "dish": {"en": "Chishang rice lunchbox", "zh_TW": "池上飯包", "fr": "Boîte-repas de riz de Chishang"} },
-    { "id": "sugar-apple", "dish": {"en": "Sugar apple (custard apple)", "zh_TW": "釋迦", "fr": "Pomme cannelle"} },
-    { "id": "lanyu-flying-fish", "dish": {"en": "Orchid Island flying fish (spring–summer)", "zh_TW": "蘭嶼飛魚（春夏）", "fr": "Poisson volant de l’île des Orchidées (printemps–été)"} },
-    { "id": "taitung-pig-blood-soup", "dish": {"en": "Pig blood soup", "zh_TW": "豬血湯", "fr": "Soupe au boudin de porc"} }
+    {
+      "id": "sugar-apple",
+      "dish": {
+        "en": "Sugar apple (custard apple)",
+        "zh_TW": "釋迦",
+        "fr": "Pomme cannelle"
+      }
+    },
+    {
+      "id": "lanyu-flying-fish",
+      "dish": {
+        "en": "Orchid Island flying fish (spring–summer)",
+        "zh_TW": "蘭嶼飛魚（春夏）",
+        "fr": "Poisson volant de l’île des Orchidées (printemps–été)"
+      }
+    }
   ]
 }

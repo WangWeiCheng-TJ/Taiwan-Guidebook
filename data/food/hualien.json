@@ -41,32 +41,81 @@
       },
       "appeal": "pure",
       "source": "owner:google-maps"
-    }
-  ],
-  "to_try": [
+    },
     {
-      "id": "hualien-wontons",
+      "id": "ye-xiang-wontons",
+      "name": "液香扁食店",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Wontons (bianshi)",
         "zh_TW": "扁食",
         "fr": "Wontons (bianshi)"
+      },
+      "hint": {
+        "en": "Wontons are the only thing on the menu. Open 09:30–13:30, closed Sundays.",
+        "zh_TW": "只賣扁食一樣。09:30–13:30，週日公休。",
+        "fr": "Les wontons sont le seul plat. Ouvert 9 h 30–13 h 30, fermé le dimanche."
+      },
+      "address_zh": "花蓮縣花蓮市信義街42號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Hualien calls wontons bianshi (扁食). Ye Xiang has made them for about 70 years and is now the city's best-known wonton shop, after the other famous one, Dai Ji, closed in 2023.",
+        "zh_TW": "花蓮把餛飩叫扁食。液香做了約 70 年，另一家名店戴記 2023 年歇業後，成了花蓮最有名的扁食店。",
+        "fr": "À Hualien, les wontons s’appellent bianshi (扁食). Ye Xiang en fait depuis environ 70 ans ; depuis la fermeture de l’autre adresse célèbre, Dai Ji, en 2023, c’est la plus connue de la ville."
+      },
+      "source": "web:bunnyann.tw/ye-xiang/",
+      "coordinates": {
+        "lat": 23.97427,
+        "lng": 121.60428
       }
     },
     {
-      "id": "bomb-scallion-pancake",
+      "id": "lao-pai-bomb-scallion-pancake",
+      "name": "老牌炸彈蔥油餅",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "\"Bomb\" scallion pancake (with a fried egg inside)",
         "zh_TW": "炸彈蔥油餅",
         "fr": "Galette à la ciboule « bombe » (œuf frit dedans)"
+      },
+      "hint": {
+        "en": "A yellow truck, afternoons until sold out. A blue stall at No. 110 is run by relatives and sells the same thing. The yolk is runny.",
+        "zh_TW": "黃色發財車，下午營業到賣完。110 號的藍色攤是親戚開的，賣一樣的東西。蛋黃會爆漿。",
+        "fr": "Un camion jaune, l’après-midi jusqu’à épuisement. Un stand bleu au n° 110, tenu par des parents, vend la même chose. Le jaune est coulant."
+      },
+      "address_zh": "花蓮縣花蓮市復興街102號",
+      "appeal": "pure",
+      "source": "web:travel.yam.com/article/48843",
+      "coordinates": {
+        "lat": 23.98352,
+        "lng": 121.60527
       }
     },
     {
-      "id": "hualien-mochi",
+      "id": "a-mei-mochi-station",
+      "name": "阿美麻糬 站中門市",
+      "kind": "sweets",
+      "local": true,
       "dish": {
         "en": "Mochi",
         "zh_TW": "麻糬",
         "fr": "Mochi"
+      },
+      "hint": {
+        "en": "Inside Hualien station, handy before a train; open 08:00–21:00. The brand has several shops in town.",
+        "zh_TW": "在花蓮車站裡，搭車前買很方便；08:00–21:00。市區還有好幾家門市。",
+        "fr": "Dans la gare de Hualien, pratique avant le train ; ouvert 8 h–21 h. La marque a plusieurs boutiques en ville."
+      },
+      "address_zh": "花蓮縣花蓮市國聯一路100號",
+      "appeal": "pure",
+      "source": "web:supertaste.tvbs.com.tw/pack/353645",
+      "coordinates": {
+        "lat": 23.99014,
+        "lng": 121.60157
       }
     }
-  ]
+  ],
+  "to_try": []
 }

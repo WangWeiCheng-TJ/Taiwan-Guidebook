@@ -2,12 +2,119 @@
   "city_en": "Hsinchu County",
   "city_zh": "新竹縣",
   "city_fr": "Comté de Hsinchu",
-  "local_label": { "en": "Hsinchu County specialties", "zh_TW": "新竹縣特色", "fr": "Spécialités du comté de Hsinchu" },
-  "picks": [],
-  "to_try": [
-    { "id": "lei-cha", "dish": {"en": "Hakka pounded tea (lei cha)", "zh_TW": "客家擂茶", "fr": "Thé pilé hakka (lei cha)"} },
-    { "id": "oriental-beauty-tea", "dish": {"en": "Oriental Beauty tea", "zh_TW": "東方美人茶（膨風茶）", "fr": "Thé Beauté orientale"} },
-    { "id": "xinpu-dried-persimmons", "dish": {"en": "Xinpu dried persimmons (autumn)", "zh_TW": "新埔柿餅（秋季）", "fr": "Kakis séchés de Xinpu (automne)"} },
-    { "id": "hakka-ban-tiao", "dish": {"en": "Hakka flat rice noodles", "zh_TW": "客家粄條", "fr": "Nouilles de riz plates hakka"} }
-  ]
+  "local_label": {
+    "en": "Hsinchu County specialties",
+    "zh_TW": "新竹縣特色",
+    "fr": "Spécialités du comté de Hsinchu"
+  },
+  "picks": [
+    {
+      "id": "shuijing-tea-hall",
+      "name": "水井茶堂",
+      "kind": "drinks",
+      "local": true,
+      "dish": {
+        "en": "Hakka pounded tea (lei cha)",
+        "zh_TW": "客家擂茶",
+        "fr": "Thé pilé hakka (lei cha)"
+      },
+      "hint": {
+        "en": "In a side wing of Tianshui Hall, an old house in Beipu; you pound the tea yourself. Open 10:00–17:00.",
+        "zh_TW": "在北埔天水堂的廂房裡，自己動手擂茶。10:00–17:00。",
+        "fr": "Dans une aile de Tianshui Hall, vieille demeure de Beipu ; on pile le thé soi-même. Ouvert 10 h–17 h."
+      },
+      "address_zh": "新竹縣北埔鄉中正路1號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Lei cha (擂茶) is Hakka pounded tea: tea leaves, sesame, peanuts and grains are ground in a ridged bowl with a wooden pestle, then hot water is added to make a thick, nutty drink.",
+        "zh_TW": "擂茶是客家的喝法：把茶葉、芝麻、花生和五穀放進有紋路的擂缽，用木棍磨碎，再沖熱水成濃稠帶堅果香的茶。",
+        "fr": "Le lei cha (擂茶) est le thé pilé hakka : feuilles de thé, sésame, cacahuètes et céréales sont broyés dans un bol strié avec un pilon en bois, puis allongés d’eau chaude en une boisson épaisse."
+      },
+      "source": "web:setn.com/news/560457",
+      "coordinates": {
+        "lat": 24.7007,
+        "lng": 121.05464
+      }
+    },
+    {
+      "id": "bao-ji-tea-shop",
+      "name": "寶記茶舖",
+      "kind": "drinks",
+      "local": true,
+      "dish": {
+        "en": "Oriental Beauty tea",
+        "zh_TW": "東方美人茶（膨風茶）",
+        "fr": "Thé Beauté orientale"
+      },
+      "hint": {
+        "en": "Run by a fifth-generation tea-farming family, by Citian Temple. The source article is from around 2018, so check it is open.",
+        "zh_TW": "五代茶農世家開的茶舖，在慈天宮前。資料約是 2018 年的，去前先確認。",
+        "fr": "Tenue par une famille de planteurs de thé depuis cinq générations, près du temple Citian. L’article source date d’environ 2018 : vérifiez qu’elle est ouverte."
+      },
+      "address_zh": "新竹縣北埔鄉廟前街12號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Oriental Beauty is made from leaves bitten by tea leafhoppers, which gives it a honey taste. In Beipu it is still called 膨風茶 (\"bragging tea\"): the price was so high that people thought the farmer was boasting. Beipu farmers kept the name when the county tried to standardise it.",
+        "zh_TW": "東方美人茶用被小綠葉蟬叮咬過的茶葉做，帶蜂蜜香。北埔人還是叫它膨風茶：當年賣價高到大家以為茶農在吹牛。縣府想統一改名時，北埔茶農堅持保留這個名字。",
+        "fr": "Le Beauté orientale est fait de feuilles piquées par des cicadelles, d’où son goût de miel. À Beipu on l’appelle encore 膨風茶 (« thé vantard ») : son prix était si élevé qu’on croyait le planteur fanfaron. Les planteurs ont gardé ce nom quand le comté a voulu l’unifier."
+      },
+      "source": "web:smiletaiwan.cw.com.tw/article/2165",
+      "coordinates": {
+        "lat": 24.69969,
+        "lng": 121.05767
+      }
+    },
+    {
+      "id": "wei-wei-jia-persimmon",
+      "name": "味衛佳柿餅教育農園",
+      "kind": "sweets",
+      "local": true,
+      "dish": {
+        "en": "Xinpu dried persimmons (autumn)",
+        "zh_TW": "新埔柿餅（秋季）",
+        "fr": "Kakis séchés de Xinpu (automne)"
+      },
+      "hint": {
+        "en": "Free entry, 09:00–17:00. The drying yards are full of persimmons in autumn.",
+        "zh_TW": "免門票，09:00–17:00。秋天曬場鋪滿柿子。",
+        "fr": "Entrée libre, 9 h–17 h. En automne, les aires de séchage sont couvertes de kakis."
+      },
+      "address_zh": "新竹縣新埔鎮旱坑路一段283巷53號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Xinpu's persimmons are dried in the open by the strong, dry northeast wind of autumn (九降風), which is why the town became Taiwan's dried-persimmon centre.",
+        "zh_TW": "新埔的柿餅靠秋天強勁乾燥的九降風在戶外吹乾，所以新埔成了台灣柿餅的重鎮。",
+        "fr": "Les kakis de Xinpu sèchent en plein air grâce au vent du nord-est fort et sec de l’automne (九降風) : c’est pourquoi le bourg est devenu le centre du kaki séché à Taïwan."
+      },
+      "source": "web:health.tvbs.com.tw/nutrition/358130",
+      "coordinates": {
+        "lat": 24.84041,
+        "lng": 121.07656
+      }
+    },
+    {
+      "id": "gu-yue-a-po-ban-tiao",
+      "name": "古月阿婆粄條店",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Hakka flat rice noodles",
+        "zh_TW": "客家粄條",
+        "fr": "Nouilles de riz plates hakka"
+      },
+      "hint": {
+        "en": "Started as a street cart in the 1940s. Open 07:00–17:00.",
+        "zh_TW": "民國 30 年代從小攤車起家。07:00–17:00。",
+        "fr": "A commencé comme charrette dans les années 1940. Ouvert 7 h–17 h."
+      },
+      "address_zh": "新竹縣新埔鎮中正路311巷25號",
+      "appeal": "pure",
+      "source": "web:supertaste.tvbs.com.tw/food/304686",
+      "coordinates": {
+        "lat": 24.82737,
+        "lng": 121.07782
+      }
+    }
+  ],
+  "to_try": []
 }

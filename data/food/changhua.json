@@ -82,6 +82,57 @@
         "lat": 24.05388,
         "lng": 120.44091
       }
+    },
+    {
+      "id": "a-dao-oyster-omelette",
+      "name": "鹿港阿道蚵仔煎",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Oyster omelette",
+        "zh_TW": "蚵仔煎",
+        "fr": "Omelette aux huîtres"
+      },
+      "hint": {
+        "en": "On the square in front of Lukang's Tianhou Temple; also fresh-oyster rice. Open 08:00–21:00.",
+        "zh_TW": "在鹿港天后宮前廣場；也有鮮蚵蓋飯。08:00–21:00。",
+        "fr": "Sur la place devant le temple Tianhou de Lukang ; aussi du riz aux huîtres fraîches. Ouvert 8 h–21 h."
+      },
+      "address_zh": "彰化縣鹿港鎮中山路436號",
+      "appeal": "pure",
+      "source": "web:supertaste.tvbs.com.tw/esg/341846",
+      "coordinates": {
+        "lat": 24.05239,
+        "lng": 120.43617
+      }
+    },
+    {
+      "id": "wang-wang-mian-xian-hu",
+      "name": "王罔麵線糊",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Thick vermicelli paste (mian xian hu)",
+        "zh_TW": "麵線糊",
+        "fr": "Vermicelles en bouillie épaisse (mian xian hu)"
+      },
+      "hint": {
+        "en": "Queues from opening time (06:00); about NT$35 a bowl. Sources disagree on the exact spot, so search the name on a map.",
+        "zh_TW": "早上 6 點一開就排隊，一碗約 35 元。資料上的位置有出入，用店名在地圖上搜尋。",
+        "fr": "File dès l’ouverture (6 h) ; environ 35 NT$ le bol. Les sources divergent sur l’emplacement exact : cherchez le nom sur une carte."
+      },
+      "address_zh": "彰化縣鹿港鎮民族路268號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Mian xian hu (麵線糊) is a Lukang breakfast: thin hand-made wheat vermicelli cooked until it breaks down into a thick paste. Wang Wang has served it since 1930.",
+        "zh_TW": "麵線糊是鹿港人的早餐：手工細麵線煮到化開，變成濃稠的糊。王罔從民國 19 年（1930 年）賣到現在。",
+        "fr": "Le mian xian hu (麵線糊) est un petit-déjeuner de Lukang : de fins vermicelles de blé faits main, cuits jusqu’à se défaire en une bouillie épaisse. Wang Wang le sert depuis 1930."
+      },
+      "source": "web:bunnyann.tw/gonoodles2026/",
+      "coordinates": {
+        "lat": 24.05569,
+        "lng": 120.43628
+      }
     }
   ],
   "to_try": [
@@ -91,22 +142,6 @@
         "en": "Braised pork belly rice (kong rou fan)",
         "zh_TW": "爌肉飯",
         "fr": "Riz à la poitrine de porc braisée (kong rou fan)"
-      }
-    },
-    {
-      "id": "lukang-oyster-omelette",
-      "dish": {
-        "en": "Oyster omelette",
-        "zh_TW": "蚵仔煎",
-        "fr": "Omelette aux huîtres"
-      }
-    },
-    {
-      "id": "mian-xian-hu",
-      "dish": {
-        "en": "Thick vermicelli paste (mian xian hu)",
-        "zh_TW": "麵線糊",
-        "fr": "Vermicelles en bouillie épaisse (mian xian hu)"
       }
     }
   ]

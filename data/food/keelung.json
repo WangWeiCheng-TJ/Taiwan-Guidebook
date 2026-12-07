@@ -135,32 +135,91 @@
         "lat": 25.13004,
         "lng": 121.73928
       }
-    }
-  ],
-  "to_try": [
+    },
     {
-      "id": "ding-bian-cuo",
+      "id": "wu-jia-ding-bian-cuo",
+      "name": "吳家鼎邊趖",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Ding bian cuo (rice-batter noodle soup)",
         "zh_TW": "鼎邊趖",
         "fr": "Ding bian cuo (soupe de nouilles de pâte de riz)"
+      },
+      "hint": {
+        "en": "Stall 27-2 at Miaokou, facing Dianji Temple.",
+        "zh_TW": "廟口 27-2 號攤，就在奠濟宮正對面。",
+        "fr": "Stand 27-2 de Miaokou, face au temple Dianji."
+      },
+      "address_zh": "基隆市仁愛區仁三路（廟口27-2號攤）",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Ding bian cuo (鼎邊趖) is a Fuzhou-style dish: rice batter is poured round the hot rim of a wok (鼎邊), sets into sheets and slides (趖) into the broth below. The Wu family stall has sold it beside Dianji Temple for about a century.",
+        "zh_TW": "鼎邊趖是福州一帶傳來的吃法：米漿沿著熱鍋邊淋一圈，凝成薄片後滑進鍋裡的湯中。吳家在奠濟宮旁賣鼎邊趖已近百年。",
+        "fr": "Le ding bian cuo (鼎邊趖) vient de la région de Fuzhou : la pâte de riz est versée sur le bord brûlant du wok (鼎邊), prend en feuilles puis glisse (趖) dans le bouillon. La famille Wu le vend à côté du temple Dianji depuis près d’un siècle."
+      },
+      "source": "web:smiletaiwan.cw.com.tw/article/567",
+      "coordinates": {
+        "lat": 25.12855,
+        "lng": 121.74285
       }
     },
     {
-      "id": "nutritious-sandwich",
+      "id": "tian-sheng-pu-nutritious-sandwich",
+      "name": "天盛舖營養三明治",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "\"Nutritious sandwich\" (fried bun with ham, egg and mayonnaise)",
         "zh_TW": "營養三明治",
         "fr": "« Sandwich nutritif » (pain frit, jambon, œuf, mayonnaise)"
+      },
+      "hint": {
+        "en": "Stall 58 at Miaokou; open from late morning to around midnight.",
+        "zh_TW": "廟口 58 號攤，大約從近中午開到半夜。",
+        "fr": "Stand 58 de Miaokou ; ouvert de la fin de matinée jusque vers minuit."
+      },
+      "address_zh": "基隆市仁愛區仁三路（廟口58號攤）",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "The nutritious sandwich is a Keelung invention: a deep-fried bread roll split open and filled with ham, braised egg, tomato, cucumber and sweet mayonnaise.",
+        "zh_TW": "營養三明治是基隆發明的小吃：炸過的麵包剖開，夾火腿、滷蛋、番茄、小黃瓜和甜美乃滋。",
+        "fr": "Le « sandwich nutritif » est né à Keelung : un petit pain frit ouvert et garni de jambon, d’œuf mijoté, de tomate, de concombre et de mayonnaise sucrée."
+      },
+      "source": "web:supertaste.tvbs.com.tw/travel/347174",
+      "coordinates": {
+        "lat": 25.12855,
+        "lng": 121.74285
       }
     },
     {
-      "id": "keelung-tempura",
+      "id": "wang-ji-tempura",
+      "name": "王記天婦羅",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Tianfura (fried fish cake)",
         "zh_TW": "天婦羅",
         "fr": "Tianfura (galette de poisson frite)"
+      },
+      "hint": {
+        "en": "Stall 16 at Miaokou. Comes with pickled cucumber and a sweet sauce.",
+        "zh_TW": "廟口 16 號攤。附醃小黃瓜和甜辣醬。",
+        "fr": "Stand 16 de Miaokou. Servi avec du concombre mariné et une sauce sucrée."
+      },
+      "address_zh": "基隆市仁愛區仁三路（廟口16號攤）",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "In Taiwan, tianfura (天婦羅) is not Japanese batter tempura but fried fish paste, the Japanese satsuma-age, which arrived during the Japanese era. Keelung, a fishing port, is known for it.",
+        "zh_TW": "台灣說的天婦羅不是日本的裹粉炸物，而是炸魚漿，也就是日本的薩摩揚，日治時期傳入。漁港基隆的天婦羅特別有名。",
+        "fr": "À Taïwan, le tianfura (天婦羅) n’est pas la tempura japonaise en pâte, mais de la pâte de poisson frite, le satsuma-age japonais, arrivé pendant l’époque japonaise. Keelung, port de pêche, en est réputé."
+      },
+      "source": "web:bella.tw/articles/travel&foodies/48526",
+      "coordinates": {
+        "lat": 25.12855,
+        "lng": 121.74285
       }
     }
-  ]
+  ],
+  "to_try": []
 }

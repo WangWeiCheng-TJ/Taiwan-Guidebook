@@ -2,12 +2,91 @@
   "city_en": "Nantou County",
   "city_zh": "南投縣",
   "city_fr": "Comté de Nantou",
-  "local_label": { "en": "Nantou specialties", "zh_TW": "南投特色", "fr": "Spécialités de Nantou" },
-  "picks": [],
-  "to_try": [
-    { "id": "sun-moon-lake-black-tea", "dish": {"en": "Sun Moon Lake black tea", "zh_TW": "日月潭紅茶", "fr": "Thé noir du lac du Soleil et de la Lune"} },
-    { "id": "tea-eggs-mushroom", "dish": {"en": "Tea eggs with shiitake", "zh_TW": "香菇茶葉蛋", "fr": "Œufs au thé et aux shiitakés"} },
-    { "id": "bamboo-tube-rice", "dish": {"en": "Bamboo tube rice", "zh_TW": "竹筒飯", "fr": "Riz cuit dans un tube de bambou"} },
-    { "id": "president-fish", "dish": {"en": "\"President fish\" (lake carp)", "zh_TW": "總統魚（曲腰魚）", "fr": "« Poisson du président » (carpe du lac)"} }
-  ]
+  "local_label": {
+    "en": "Nantou specialties",
+    "zh_TW": "南投特色",
+    "fr": "Spécialités de Nantou"
+  },
+  "picks": [
+    {
+      "id": "sun-moon-lake-old-tea-factory",
+      "name": "日月老茶廠",
+      "kind": "drinks",
+      "local": true,
+      "dish": {
+        "en": "Sun Moon Lake black tea",
+        "zh_TW": "日月潭紅茶",
+        "fr": "Thé noir du lac du Soleil et de la Lune"
+      },
+      "hint": {
+        "en": "A working tea factory in Yuchi you can visit for free, 08:00–17:00; try the Ruby (紅玉) black tea.",
+        "zh_TW": "魚池的老製茶廠，免費參觀，08:00–17:00；可以喝紅玉紅茶。",
+        "fr": "Une vieille fabrique de thé de Yuchi, visite gratuite, 8 h–17 h ; goûtez le thé noir Ruby (紅玉)."
+      },
+      "address_zh": "南投縣魚池鄉中明村有水巷38號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Black tea was planted around Yuchi during the Japanese era, using Assam tea from India. The area became Taiwan's black tea home, and the Ruby variety (紅玉, Taiwan Tea No. 18) was later bred here.",
+        "zh_TW": "日治時期在魚池一帶引進印度阿薩姆茶種種植紅茶，這裡成了台灣紅茶的故鄉，後來又在這裡育成了紅玉（台茶18號）。",
+        "fr": "Le thé noir a été planté autour de Yuchi à l’époque japonaise, avec du thé d’Assam venu d’Inde. La région est devenue le berceau du thé noir taïwanais, et la variété Ruby (紅玉, Taiwan Tea n° 18) y a ensuite été créée."
+      },
+      "source": "web:travel.yam.com/article/134584",
+      "coordinates": {
+        "lat": 23.87926,
+        "lng": 120.92521
+      }
+    },
+    {
+      "id": "jin-pen-tea-eggs",
+      "name": "金盆阿嬤香菇茶葉蛋（玄光店）",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Tea eggs with shiitake",
+        "zh_TW": "香菇茶葉蛋",
+        "fr": "Œufs au thé et aux shiitakés"
+      },
+      "hint": {
+        "en": "By the Xuanguang Temple pier, where the lake boats stop. The founder died in 2022, so check it is open.",
+        "zh_TW": "在玄光寺碼頭邊，遊湖船下船就看到。創辦的阿嬤 2022 年過世，去前先確認有開。",
+        "fr": "Près de l’embarcadère du temple Xuanguang, où s’arrêtent les bateaux du lac. La fondatrice est décédée en 2022 : vérifiez que c’est ouvert."
+      },
+      "address_zh": "南投縣魚池鄉日月村中正路338號",
+      "appeal": "pure",
+      "source": "web:supertaste.tvbs.com.tw/esg/350652",
+      "coordinates": {
+        "lat": 23.84383,
+        "lng": 120.92673
+      }
+    },
+    {
+      "id": "zhi-la-xiao-guan",
+      "name": "支蠟小館",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "\"President fish\" (lake carp), bamboo tube rice",
+        "zh_TW": "總統魚（曲腰魚）、竹筒飯",
+        "fr": "« Poisson du président » (carpe du lac), riz cuit dans un tube de bambou"
+      },
+      "hint": {
+        "en": "In Ita Thao, next to the 7-Eleven; open 08:00–19:00. Lake shrimp and chili fish too.",
+        "zh_TW": "在伊達邵，7-11 旁邊；08:00–19:00。也有潭蝦和奇力魚。",
+        "fr": "À Ita Thao, à côté du 7-Eleven ; ouvert 8 h–19 h. Aussi des crevettes et des poissons du lac."
+      },
+      "address_zh": "南投縣魚池鄉日月村義勇街87號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Ita Thao is the village of the Thao, Sun Moon Lake's Indigenous people. The lake carp (曲腰魚) is called \"president fish\" because Chiang Kai-shek is said to have liked it on his stays at the lake.",
+        "zh_TW": "伊達邵是日月潭原住民邵族的部落。曲腰魚被叫做總統魚，據說是因為蔣介石到日月潭時很愛吃。",
+        "fr": "Ita Thao est le village des Thao, peuple autochtone du lac du Soleil et de la Lune. La carpe du lac (曲腰魚) est surnommée « poisson du président » car Tchang Kaï-chek l’aurait appréciée lors de ses séjours au lac."
+      },
+      "source": "web:storm.mg/lifestyle/4699716",
+      "coordinates": {
+        "lat": 23.84674,
+        "lng": 120.9332
+      }
+    }
+  ],
+  "to_try": []
 }
