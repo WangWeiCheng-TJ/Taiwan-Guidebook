@@ -3,7 +3,7 @@ import { gpsDistance, fmtKm, sortByDistance } from '../geo.js';
 import { cities } from '../data.js';
 import { places } from '../state.js';
 import { tr, localized, otherLang } from '../lang.js';
-import { locationPanel, placeName, langTag } from './common.js';
+import { locationPanel, placeName, langTag, appealBadge } from './common.js';
 import { renderTodayCard } from './trip.js';
 import { stayHereRow } from './stay.js';
 import { renderFoodBrowse } from './food.js';
@@ -15,7 +15,7 @@ import { renderFoodBrowse } from './food.js';
  * Cards are sorted by distance when s.pos is set and link to #/place/<id>. They show the distance only from
  * GPS (gpsDistance). A picked city is no one's position: its own places come first, then the others by
  * distance from its centre.
- * A "Visited" badge shows when the log has an entry for the place.
+ * A card shows the place's appeal badge (appealBadge), and a "Visited" badge when the log has an entry for the place.
  * Emits: data-action="city" data-city="<city_en|all>" (the filter key stays English; labels follow s.lang;
  * aria-pressed on the chosen one).
  * @param {import('../state.js').AppState} s
@@ -73,7 +73,7 @@ function placeCards(s, list, visited, other) {
       return `<a class="card" href="#/place/${esc(p.id)}">
         <div class="row spread">
           <span class="title">${esc(placeName(p, L))}</span>
-          ${visited.has(p.id) ? `<span class="badge">${tr(L, 'visited')}</span>` : ''}
+          <span>${appealBadge(p, 'place', L)}${visited.has(p.id) ? ` <span class="badge">${tr(L, 'visited')}</span>` : ''}</span>
         </div>
         <div class="meta"><span lang="${langTag(other)}">${esc(placeName(p, other))}</span> · ${esc(localized(p.location, 'district', L))}, ${esc(localized(p.location, 'city', L))}${d != null ? ` · <b>${fmtKm(d)}</b>` : ''}</div>
         <p>${esc(clip(localized(p, 'summary', L), 150))}</p>

@@ -27,6 +27,12 @@
   ],
   "established_year": 1786,
   "heritage_status": "National Historic Monument (國定古蹟)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Quanzhou settlers moved this Guanyin temple to its present site in 1786; later expansions by master craftsmen added the prayer pavilion, the stage and the octagonal caisson ceiling.",
+    "zh_TW": "1786年泉州移民將這座觀音寺遷建於現址，其後集結唐山匠師擴建拜殿、戲台與八卦藻井。",
+    "fr": "Des colons de Quanzhou déplacèrent ce temple de Guanyin sur son site actuel en 1786 ; des agrandissements par des maîtres artisans ajoutèrent ensuite le pavillon de prière, la scène et le plafond à caissons octogonal."
+  },
   "summary": {
     "zh_TW": "臺灣現存規模最宏偉、工藝最精湛的清代閩南木構佛寺，享有『臺灣紫禁城』與『民間藝術殿堂』之盛譽。",
     "en": "Taiwan's most intact, magnificent, and artistically sophisticated Qing-dynasty Southern Fujianese Buddhist temple, widely acclaimed as the 'Forbidden City of Taiwan'.",

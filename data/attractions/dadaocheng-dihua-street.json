@@ -27,6 +27,12 @@
   ],
   "established_year": 1853,
   "heritage_status": "Historic Settlement & Heritage Street Preservation Zone (歷史聚落與文化資產保存區)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Settled in 1853, Dadaocheng was where Formosa Oolong left for the world after the ports opened in the late Qing; its shophouses still sell herbs, dried goods and fabric.",
+    "zh_TW": "大稻埕自1853年起成聚落，清末開港後是臺灣茶葉外銷全世界的起點，街屋至今仍賣中藥、南北貨與布匹。",
+    "fr": "Peuplé à partir de 1853, Dadaocheng est le lieu d’où le Formosa Oolong partait vers le monde après l’ouverture des ports à la fin des Qing ; ses maisons-boutiques vendent encore herbes, produits séchés et tissus."
+  },
   "summary": {
     "zh_TW": "清末開港茶葉外銷全世界的起點，擁有全臺保存最完整的巴洛克與閩南長條街屋，匯聚中藥、南北貨、布匹與當代文創新生命。",
     "en": "The epicenter of Taiwan's 19th-century Formosa Oolong tea boom. Home to the island's best-preserved Baroque-revival and Southern Fujianese shophouse streetscapes, bustling with Chinese herbal medicine, dried delicacies, textiles, and artisanal cafes.",

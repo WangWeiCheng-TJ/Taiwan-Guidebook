@@ -8,12 +8,13 @@ import { isHttps } from './apps.js';
 import { notesFor } from '../triplog.js';
 import { places } from '../state.js';
 import { tr, localized, localizedList, otherLang } from '../lang.js';
-import { placeName, sayButton, langTag, phraseMeaning } from './common.js';
+import { placeName, sayButton, langTag, phraseMeaning, appealBadge, heritageNote } from './common.js';
 import { phrasesForPlace, mainGroupForPlace } from '../phrases.js';
 import { withParty } from '../party.js';
 
 /**
- * Place page (#/place/<id>): header, badges, photo (online only), summary, action buttons, the user's notes,
+ * Place page (#/place/<id>): header, badges (appeal first), photo (online only), summary, the historical roots
+ * (heritage_note) of a heritage place, action buttons, the user's notes,
  * practical sections with a collapsed map (online only), then the story and timeline collapsed (the timeline ends
  * with a link to the timeline of all places, #/learn/timeline), and "Learn more" topics. Content follows s.lang (falls back to English).
  * Emits: data-action="driver" | "copy-place" (data-id = place id).
@@ -43,12 +44,14 @@ export function renderPlace(s, id) {
     <div class="zh" lang="${langTag(otherLang(L))}">${esc(placeName(p, otherLang(L)))}</div>
     <div class="muted small">${esc(localized(p.location, 'district', L))}, ${esc(localized(p.location, 'city', L))}${d != null ? ` · ${tr(L, 'away', { d: fmtKm(d) })}` : ''}</div>
     <div class="row badges">
+      ${appealBadge(p, 'place', L)}
       ${p.heritage_status ? `<span class="badge">${esc(p.heritage_status)}</span>` : ''}
       ${p.established_year ? `<span class="badge warm">${tr(L, 'since', { y: esc(p.established_year) })}</span>` : ''}
       ${g.recommended_duration_min ? `<span class="badge warm">${tr(L, 'minutes', { n: esc(g.recommended_duration_min) })}</span>` : ''}
     </div>
     ${photoFigure(p, L)}
     <p>${esc(localized(p, 'summary', L))}</p>
+    ${heritageNote(p, L)}
 
     <div class="row place-actions">
       <a class="btn primary" href="${esc(links.google)}" target="_blank" rel="noopener">${tr(L, 'navigate')}</a>

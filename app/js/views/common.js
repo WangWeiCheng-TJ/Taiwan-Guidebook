@@ -17,6 +17,34 @@ export function langTag(lang) {
   return lang === 'zh_TW' ? 'zh-TW' : lang;
 }
 
+/** 'appeal' of a place or food pick (APPEALS in scripts/build_dataset.py). */
+export const APPEALS = ['heritage', 'pure'];
+
+/**
+ * Badge for a place's or a pick's appeal: warm "Historic roots" for heritage, plain for pure ("Scenic & fun" on
+ * places, "Just delicious" on food). Nothing when it has no known appeal.
+ * @param {{ appeal?: string }} item
+ * @param {'place'|'food'} kind
+ * @param {import('../lang.js').Lang} L
+ * @returns {string}
+ */
+export function appealBadge(item, kind, L) {
+  if (item.appeal === 'heritage') return `<span class="badge warm">${tr(L, 'appeal.heritage')}</span>`;
+  if (item.appeal === 'pure') return `<span class="badge">${tr(L, kind === 'food' ? 'appeal.foodPure' : 'appeal.placePure')}</span>`;
+  return '';
+}
+
+/**
+ * Callout with the historical roots of a heritage place or pick (heritage_note), or nothing.
+ * @param {{ heritage_note?: Record<string, string> }} item
+ * @param {import('../lang.js').Lang} L
+ * @returns {string}
+ */
+export function heritageNote(item, L) {
+  const note = localized(item, 'heritage_note', L);
+  return note ? `<div class="panel heritage-note"><b>${tr(L, 'appeal.noteTitle')}</b><p>${esc(note)}</p></div>` : '';
+}
+
 /**
  * Place name in the UI language.
  * @param {import('../types.js').Place} p

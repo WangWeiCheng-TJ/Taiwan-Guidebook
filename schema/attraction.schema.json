@@ -16,6 +16,21 @@
     "foreign_visitor_guide",
     "tags"
   ],
+  "if": {
+    "properties": {
+      "appeal": {
+        "const": "heritage"
+      }
+    },
+    "required": [
+      "appeal"
+    ]
+  },
+  "then": {
+    "required": [
+      "heritage_note"
+    ]
+  },
   "properties": {
     "id": {
       "type": "string",
@@ -142,6 +157,37 @@
     "heritage_status": {
       "type": "string",
       "description": "Official heritage designation (e.g. National Historic Monument, Municipal Heritage Site)"
+    },
+    "appeal": {
+      "type": "string",
+      "enum": [
+        "heritage",
+        "pure"
+      ],
+      "description": "heritage: visited for its history (needs heritage_note); pure: scenic & fun"
+    },
+    "heritage_note": {
+      "type": "object",
+      "required": [
+        "en",
+        "zh_TW",
+        "fr"
+      ],
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zh_TW": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fr": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "description": "One or two sentences on the historical roots, shown on the place page"
     },
     "summary": {
       "type": "object",

@@ -25,6 +25,8 @@
  * @property {VisitorGuide} foreign_visitor_guide
  * @property {string[]} tags                  also link the place to knowledge topics (topics.js)
  * @property {PlacePhoto} [photo]            shown online only, always with its credit line
+ * @property {'heritage'|'pure'} [appeal]   heritage: visited for its history, told in heritage_note; pure: scenic & fun
+ * @property {Bilingual} [heritage_note]   required when appeal is 'heritage'
  * @property {PlaceMetadata} [metadata]   not shown in the app
  *
  * @typedef {Object} PlacePhoto   A freely licensed photo from Wikimedia Commons (cross-origin: never precached)
@@ -108,6 +110,10 @@
  * @property {boolean} [local]   listed under the city's local specialties instead of its kind
  * @property {Bilingual} [dish]  what to order there
  * @property {Bilingual} [hint]  short practical note, e.g. closes early when sold out
+ * @property {string} [address_zh]  Chinese street address: shown in the sheet and on the driver card, searched by Navigate
+ * @property {string} [address_en]
+ * @property {'heritage'|'pure'} [appeal]  heritage: has historic roots, told in heritage_note; pure: just delicious
+ * @property {Bilingual} [heritage_note]  required when appeal is 'heritage'
  *
  * @typedef {Object} FoodDish    A local dish worth trying, no shop chosen yet (to_try[])
  * @property {string} id

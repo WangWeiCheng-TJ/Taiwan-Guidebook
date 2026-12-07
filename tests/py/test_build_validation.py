@@ -175,6 +175,61 @@ class FoodTextFields(FoodCase):
             build_dataset.load_food()
 
 
+NOTE = {"en": "Opened in 1950.", "zh_TW": "1950年開業。", "fr": "Ouvert en 1950."}
+
+
+class FoodAppealAndAddress(FoodCase):
+    """appeal / heritage_note (shared with the places) and address_zh / address_en on food picks."""
+
+    def test_valid_picks_load_unchanged(self):
+        city = good_city(picks=[self.pick(appeal="heritage", heritage_note=NOTE, address_zh="臺南市中西區民族路二段1號"),
+                                self.pick(id="shop-y", appeal="pure", address_en="No. 1, Sec. 2, Minzu Rd.")], to_try=[])
+        self.assertEqual(self.load(city), [city])
+
+    def test_bad_picks(self):
+        cases = {
+            "unknown appeal": self.pick(appeal="old"),
+            "heritage without note": self.pick(appeal="heritage"),
+            "note without fr": self.pick(appeal="heritage", heritage_note={"en": "x", "zh_TW": "y"}),
+            "blank note": self.pick(appeal="pure", heritage_note={"en": "x", "zh_TW": " ", "fr": "z"}),
+            "note is a string": self.pick(heritage_note="Opened in 1950."),
+            "blank address_zh": self.pick(address_zh=" "),
+            "address_en not a string": self.pick(address_en=["x"]),
+        }
+        for label, pick in cases.items():
+            with self.subTest(label), self.assertRaises(BuildError):
+                self.load(good_city(picks=[pick], to_try=[]))
+
+
+class AppealProblems(unittest.TestCase):
+    """The same rule for places: build_dataset checks it even when jsonschema is missing (--basic)."""
+
+    def test_rules(self):
+        ok = [{}, {"appeal": "pure"}, {"appeal": "heritage", "heritage_note": NOTE}, {"appeal": "pure", "heritage_note": NOTE}]
+        for obj in ok:
+            with self.subTest(obj=obj):
+                self.assertEqual(build_dataset.appeal_problems(obj), [])
+        bad = [{"appeal": "Heritage"}, {"appeal": "heritage"}, {"appeal": "heritage", "heritage_note": {"en": "x"}},
+               {"heritage_note": None}]
+        for obj in bad:
+            with self.subTest(obj=obj):
+                self.assertTrue(build_dataset.appeal_problems(obj))
+
+    def test_the_schema_agrees(self):
+        schema = build_dataset.load_schema()
+        self.assertEqual(schema["properties"]["appeal"]["enum"], build_dataset.APPEALS)
+        self.assertEqual(schema["properties"]["heritage_note"]["required"], ["en", "zh_TW", "fr"])
+        self.assertEqual(schema["then"], {"required": ["heritage_note"]})
+
+    def test_every_place_has_an_appeal_and_a_street_address(self):
+        for path in build_dataset.attraction_files():
+            place = json.loads(path.read_text(encoding="utf-8"))
+            with self.subTest(place=path.stem):
+                self.assertIn(place.get("appeal"), build_dataset.APPEALS)
+                self.assertEqual(build_dataset.appeal_problems(place), [])
+                self.assertTrue(build_dataset.is_text(place["location"].get("address_zh")))
+
+
 def place_in(city_en: str, city_zh: str, city_fr: str = None) -> dict:
     location = {"city_en": city_en, "city_zh": city_zh}
     if city_fr:

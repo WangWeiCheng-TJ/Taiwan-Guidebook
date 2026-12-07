@@ -87,6 +87,7 @@ From a research pass over how other travel apps work (ranked by value, fit and r
 
 - Names are Chinese only; an English line per pick (what it is / what to order) would help European readers.
 - No coordinates: picks aren't sorted by distance; Navigate searches Google Maps by name. Candidate coordinates for the Tainan picks are in [notes/tainan.md](notes/tainan.md) (owner to confirm).
+- `address_zh`, `appeal` (`heritage` / `pure`) and `heritage_note` are supported on picks (sheet, driver card, Navigate) but not filled in yet: the New Taipei (8) and Tainan (24) addresses and shop histories need checking against a source (Google Maps, the shop's page) before they go into `data/food/`.
 
 ## App
 

@@ -27,6 +27,12 @@
   ],
   "established_year": 1890,
   "heritage_status": "Cultural Heritage Landscape & World Heritage Potential Site (臺灣世界遺產潛力點)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Railway workers found placer gold here in 1890; in the Japanese era the town boomed as a gold-mining capital, and its stairways and teahouses date from those years.",
+    "zh_TW": "1890年清末築鐵路的工人發現金沙，日治時期成為繁華的產金重鎮，今日的石階與茶樓都源自那段淘金歲月。",
+    "fr": "Des ouvriers du chemin de fer y trouvèrent de l’or alluvionnaire en 1890 ; sous l’époque japonaise, la ville prospéra comme capitale minière de l’or, et ses escaliers et maisons de thé datent de ces années."
+  },
   "summary": {
     "zh_TW": "從清末築鐵路意外發現金沙，到日治時期成為東亞第一金都『小香港』，現為依山傍海、茶香繚繞的懷舊文化山城。",
     "en": "From late Qing railway workers discovering placer gold in 1890 to becoming 'Asia's Gold Capital' during the Japanese era, this mist-shrouded mountain settlement now captivates global travelers with its vertical stairways, teahouse culture, and cinematic nostalgia.",

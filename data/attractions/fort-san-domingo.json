@@ -28,6 +28,12 @@
   ],
   "established_year": 1628,
   "heritage_status": "National Historic Monument (國定古蹟)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "First a wooden fort the Spanish built in 1628, rebuilt in stone by the Dutch, then leased by Britain as its consulate; the red walls date from the British years.",
+    "zh_TW": "1628年西班牙人建的木造聖多明哥城，荷蘭人以石材重建，後由英國租作領事館，紅色外牆即是英國時期所刷。",
+    "fr": "D’abord un fort en bois construit par les Espagnols en 1628, rebâti en pierre par les Néerlandais, puis loué par la Grande-Bretagne comme consulat ; les murs rouges datent des années britanniques."
+  },
   "summary": {
     "zh_TW": "坐落於淡水河口的戰略堡壘，見證近四百年大航海時代以來的政權更迭與北台灣對外貿易興衰。",
     "en": "A legendary strategic fortress overlooking the Tamsui River mouth, witnessing nearly 400 years of geopolitical shifts, naval battles, and international diplomacy since the Age of Discovery.",

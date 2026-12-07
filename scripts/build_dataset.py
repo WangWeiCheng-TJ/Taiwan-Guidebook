@@ -38,6 +38,8 @@ TIP_CATEGORIES = ["safety", "transport", "daily-life", "money", "culture"]
 # keeps the copies in sync.
 APP_CATEGORIES = ["getting-around", "taxi", "trains", "messaging", "language", "weather", "food"]
 APP_PLATFORMS = ["ios", "android"]
+# 'appeal' of a place or food pick (the schema enum; APPEALS in app/js/views/common.js)
+APPEALS = ["heritage", "pure"]
 # #/learn/<id> shows a topic, except these ids, which are app pages (TIMELINE_ID in app/js/timeline.js);
 # tests/core/build-sync.test.js keeps the copies in sync.
 RESERVED_TOPIC_IDS = ["timeline"]
@@ -185,6 +187,8 @@ def load_attractions(log=_quiet, allow_basic=False) -> list[dict]:
                 errors = validate_basic(data, categories)
         except Exception as ex:  # a malformed file must be reported, not crash the build
             errors = [f"Could not validate: {ex}"]
+        if isinstance(data, dict):  # also without jsonschema (--basic)
+            errors += appeal_problems(data)
         # The id is the URL (#/place/<id>) and what log and trip entries point to. Tying it to the unique
         # file name keeps ids unique, so a renamed copy cannot shadow the original place.
         if isinstance(data, dict) and data.get("id") != path.stem:
@@ -244,6 +248,25 @@ def optional_text_problems(obj: dict, keys) -> list[str]:
     return [f"'{key}' must be a non-empty string when present" for key in keys if key in obj and not is_text(obj[key])]
 
 
+def appeal_problems(obj: dict) -> list[str]:
+    """What is wrong with the optional 'appeal' and 'heritage_note' of a place or food pick ([] when fine).
+
+    appeal is "heritage" (the badge and note tell its historic roots) or "pure" (scenic & fun, or just
+    delicious). A heritage entry needs heritage_note in all three languages: every UI shows it.
+    """
+    problems = []
+    appeal = obj.get("appeal")
+    if "appeal" in obj and appeal not in APPEALS:
+        problems.append(f"'appeal' {appeal!r} is not one of {APPEALS}")
+    note = obj.get("heritage_note")
+    note_ok = isinstance(note, dict) and all(is_text(note.get(lang)) for lang in ("en", "zh_TW", "fr"))
+    if "heritage_note" in obj and not note_ok:
+        problems.append("'heritage_note' must be an object with non-empty 'en', 'zh_TW' and 'fr' strings")
+    elif appeal == "heritage" and not note_ok:
+        problems.append("'appeal' \"heritage\" needs a 'heritage_note' with 'en', 'zh_TW' and 'fr'")
+    return problems
+
+
 def food_pick_problems(pick, seen: set) -> list[str]:
     """What is wrong with one food pick (empty when it is fine). seen: ids already used in the city."""
     if not isinstance(pick, dict):
@@ -262,7 +285,9 @@ def food_pick_problems(pick, seen: set) -> list[str]:
     for key in ("dish", "hint"):  # the Ask AI prompt and the food sheet read .en and .zh_TW of both (and .fr if any)
         if key in pick and not is_bilingual(pick[key]):
             problems.append(f"'{key}' must be an object with non-empty 'en' and 'zh_TW' strings (and 'fr', if present)")
-    return problems
+    # the sheet, the driver card and Navigate show or search the address as is
+    problems += optional_text_problems(pick, ["address_zh", "address_en"])
+    return problems + appeal_problems(pick)
 
 
 def party_problems(phrase: dict) -> list[str]:

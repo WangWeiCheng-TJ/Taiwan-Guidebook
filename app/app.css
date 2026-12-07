@@ -243,6 +243,10 @@ h2 { font-size: 17px; margin: 24px 0 8px; }
 .locate-pick { display: flex; align-items: center; gap: 8px; flex: 1 1 160px; white-space: nowrap; }
 .locate-pick select { flex: 1; min-width: 7.5em; width: auto; min-height: 44px; }
 
+/* Historical roots of a heritage place or food pick: a warm edge on the card colour, so all text keeps its contrast */
+.panel.heritage-note { background: var(--surface); box-shadow: inset 4px 0 0 var(--warm), inset 0 0 0 1px var(--line); }
+.heritage-note p { margin: 4px 0 0; }
+
 ul.plain { padding-left: 20px; margin: 6px 0; }
 ul.plain li { margin: 4px 0; }
 

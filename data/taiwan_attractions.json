@@ -4,7 +4,7 @@
     "title_zh": "臺灣景點歷史沿革與文化旅遊資料庫",
     "version": "1.0.0",
     "total_count": 8,
-    "generated_at": "2026-12-06",
+    "generated_at": "2026-12-07",
     "license": "CC-BY-4.0",
     "repository": "https://github.com/WangWeiCheng-TJ/Taiwan-Guidebook"
   },
@@ -59,6 +59,12 @@
       ],
       "established_year": 1653,
       "heritage_status": "National Historic Monument (國定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Built by the Dutch East India Company as Fort Provintia in 1653, it became Koxinga's seat of government and was rebuilt as Chinese pavilions under the Qing.",
+        "zh_TW": "1653年荷蘭東印度公司興建的普羅民遮城，後為明鄭最高行政中樞，清代改建為中式樓閣。",
+        "fr": "Construit en 1653 par la Compagnie néerlandaise des Indes orientales sous le nom de fort Provintia, il devint le siège du gouvernement de Koxinga, puis fut rebâti en pavillons chinois sous les Qing."
+      },
       "summary": {
         "zh_TW": "原為荷蘭人所建之普羅民遮城，歷經明鄭最高行政中樞與清代中式樓閣改建，是臺灣歷史更迭最具代表性的地標之一。",
         "en": "Originally built by the Dutch East India Company as Fort Provintia in 1653, this landmark later served as Koxinga's supreme government center and was transformed into classical Chinese pavilions during the Qing Dynasty.",
@@ -251,6 +257,12 @@
       ],
       "established_year": 1853,
       "heritage_status": "Historic Settlement & Heritage Street Preservation Zone (歷史聚落與文化資產保存區)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Settled in 1853, Dadaocheng was where Formosa Oolong left for the world after the ports opened in the late Qing; its shophouses still sell herbs, dried goods and fabric.",
+        "zh_TW": "大稻埕自1853年起成聚落，清末開港後是臺灣茶葉外銷全世界的起點，街屋至今仍賣中藥、南北貨與布匹。",
+        "fr": "Peuplé à partir de 1853, Dadaocheng est le lieu d’où le Formosa Oolong partait vers le monde après l’ouverture des ports à la fin des Qing ; ses maisons-boutiques vendent encore herbes, produits séchés et tissus."
+      },
       "summary": {
         "zh_TW": "清末開港茶葉外銷全世界的起點，擁有全臺保存最完整的巴洛克與閩南長條街屋，匯聚中藥、南北貨、布匹與當代文創新生命。",
         "en": "The epicenter of Taiwan's 19th-century Formosa Oolong tea boom. Home to the island's best-preserved Baroque-revival and Southern Fujianese shophouse streetscapes, bustling with Chinese herbal medicine, dried delicacies, textiles, and artisanal cafes.",
@@ -429,6 +441,12 @@
       ],
       "established_year": 1835,
       "heritage_status": "National Monument (國定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "A gate of Tainan's western outer city wall, begun in 1835 on a coral-stone base; the only one of the city's four surviving gates still used as a passage.",
+        "zh_TW": "1835年增建的府城西方外城城門，基座以硓𥑮石砌成；臺南現存四座城門中唯一仍可通行的一座。",
+        "fr": "Porte de l’enceinte extérieure ouest de Tainan, commencée en 1835 sur une base de pierre de corail ; la seule des quatre portes subsistantes encore utilisée comme passage."
+      },
       "summary": {
         "zh_TW": "清道光十五年（1835年）增建、隔年完工的府城西方外城城門，基座以硓𥑮石砌成，俗稱「硓𥑮石城」。它是臺南現存四座城門中唯一還能通行的，至今仍是巷弄居民日常進出的通道。",
         "en": "A gate of Tainan's western outer city wall, begun in 1835 and finished the next year, with a base of coral stone that gave it the nickname 'coral-stone wall'. Of Tainan's four surviving city gates it is the only one still used as a passage: locals walk through it every day.",
@@ -617,6 +635,12 @@
       ],
       "established_year": 1628,
       "heritage_status": "National Historic Monument (國定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "First a wooden fort the Spanish built in 1628, rebuilt in stone by the Dutch, then leased by Britain as its consulate; the red walls date from the British years.",
+        "zh_TW": "1628年西班牙人建的木造聖多明哥城，荷蘭人以石材重建，後由英國租作領事館，紅色外牆即是英國時期所刷。",
+        "fr": "D’abord un fort en bois construit par les Espagnols en 1628, rebâti en pierre par les Néerlandais, puis loué par la Grande-Bretagne comme consulat ; les murs rouges datent des années britanniques."
+      },
       "summary": {
         "zh_TW": "坐落於淡水河口的戰略堡壘，見證近四百年大航海時代以來的政權更迭與北台灣對外貿易興衰。",
         "en": "A legendary strategic fortress overlooking the Tamsui River mouth, witnessing nearly 400 years of geopolitical shifts, naval battles, and international diplomacy since the Age of Discovery.",
@@ -811,6 +835,12 @@
       ],
       "established_year": 1890,
       "heritage_status": "Cultural Heritage Landscape & World Heritage Potential Site (臺灣世界遺產潛力點)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Railway workers found placer gold here in 1890; in the Japanese era the town boomed as a gold-mining capital, and its stairways and teahouses date from those years.",
+        "zh_TW": "1890年清末築鐵路的工人發現金沙，日治時期成為繁華的產金重鎮，今日的石階與茶樓都源自那段淘金歲月。",
+        "fr": "Des ouvriers du chemin de fer y trouvèrent de l’or alluvionnaire en 1890 ; sous l’époque japonaise, la ville prospéra comme capitale minière de l’or, et ses escaliers et maisons de thé datent de ces années."
+      },
       "summary": {
         "zh_TW": "從清末築鐵路意外發現金沙，到日治時期成為東亞第一金都『小香港』，現為依山傍海、茶香繚繞的懷舊文化山城。",
         "en": "From late Qing railway workers discovering placer gold in 1890 to becoming 'Asia's Gold Capital' during the Japanese era, this mist-shrouded mountain settlement now captivates global travelers with its vertical stairways, teahouse culture, and cinematic nostalgia.",
@@ -999,6 +1029,12 @@
       ],
       "established_year": 1786,
       "heritage_status": "National Historic Monument (國定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Quanzhou settlers moved this Guanyin temple to its present site in 1786; later expansions by master craftsmen added the prayer pavilion, the stage and the octagonal caisson ceiling.",
+        "zh_TW": "1786年泉州移民將這座觀音寺遷建於現址，其後集結唐山匠師擴建拜殿、戲台與八卦藻井。",
+        "fr": "Des colons de Quanzhou déplacèrent ce temple de Guanyin sur son site actuel en 1786 ; des agrandissements par des maîtres artisans ajoutèrent ensuite le pavillon de prière, la scène et le plafond à caissons octogonal."
+      },
       "summary": {
         "zh_TW": "臺灣現存規模最宏偉、工藝最精湛的清代閩南木構佛寺，享有『臺灣紫禁城』與『民間藝術殿堂』之盛譽。",
         "en": "Taiwan's most intact, magnificent, and artistically sophisticated Qing-dynasty Southern Fujianese Buddhist temple, widely acclaimed as the 'Forbidden City of Taiwan'.",
@@ -1181,6 +1217,12 @@
       ],
       "established_year": 1665,
       "heritage_status": "National Historic Monument (國定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Built in 1665 under the Kingdom of Tungning, Taiwan's first Confucius Temple was also its highest official school, hence the name 'First Academy of Taiwan'.",
+        "zh_TW": "1665年明鄭時期建立，是臺灣第一座孔廟，也是最高官辦學府，因此稱為「全臺首學」。",
+        "fr": "Construit en 1665 sous le royaume de Tungning, le premier temple de Confucius de Taïwan en était aussi la plus haute école officielle, d’où son nom de « première académie de Taïwan »."
+      },
       "summary": {
         "zh_TW": "建於明鄭時期西元1665年，為臺灣最早建立的孔廟與最高官辦學府，尊稱『全臺首學』，承載數百年儒家禮樂文教根基。",
         "en": "Erected in 1665 during the Kingdom of Tungning, this is Taiwan's earliest Confucius Temple and premier imperial academy. Revered as the 'First Academy of Taiwan', it is the cradle of classical Confucian education and ritual music.",
@@ -1365,6 +1407,12 @@
         "Post-WWII & Modern Era (1945–present)"
       ],
       "established_year": 1926,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "A Japanese-era house of the Huang family, built of coral stone, red brick and washed terrazzo: a courtyard house between two shophouses, restored with minimal intervention.",
+        "zh_TW": "日治時期黃氏家族的宅邸，以咾咕石、紅磚與洗石子砌成，中央四合院、兩側街屋，以「最小介入」方式修復。",
+        "fr": "Maison de la famille Huang datant de l’époque japonaise, en pierre de corail, brique rouge et granito lavé : une maison à cour entre deux maisons-boutiques, restaurée avec une intervention minimale."
+      },
       "summary": {
         "zh_TW": "日治時期由黃氏家族興建的宅邸，以咾咕石、紅磚與洗石子為主要建材，中央是四合院、兩側是街屋，立面帶西式裝飾。荒廢多年後以「最小介入」方式修復，2025年6月以建築展覽空間重新開放。目前暫時關閉，開放時間公告於官方社群。",
         "en": "A family house built by the Huang family in the Japanese era from coral stone, red brick and washed terrazzo: a courtyard house in the middle, shophouses on each side and a Western-style decorated front. Left empty for years, it was restored with minimal intervention and reopened in June 2025 as an architecture exhibition space. It is temporarily closed for now; opening times are posted on its official social media.",

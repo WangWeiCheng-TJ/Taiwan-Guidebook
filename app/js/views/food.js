@@ -3,7 +3,7 @@
 import { esc } from '../util.js';
 import { tr, localized } from '../lang.js';
 import { foodFor, foodMapsLink } from '../data.js';
-import { aiLinks, sayButton } from './common.js';
+import { aiLinks, sayButton, appealBadge, heritageNote } from './common.js';
 
 export const FOOD_KINDS = ['taiwanese', 'hotpot', 'beef_noodles', 'ramen', 'japanese', 'international', 'sweets', 'drinks', 'bar'];
 
@@ -51,7 +51,7 @@ function foodCities(s) {
  */
 function pickRow(c, p, L) {
   return `<button class="phrase-row" data-action="food-sheet" data-city="${esc(c.city_en)}" data-id="${esc(p.id)}">
-          <span><span class="zh-inline" lang="zh-TW">${esc(p.name)}</span>${p.dish ? ` <span class="muted small">${esc(localized(p, 'dish', L))}</span>` : ''}</span><span class="chev" aria-hidden="true">›</span>
+          <span><span class="zh-inline" lang="zh-TW">${esc(p.name)}</span>${p.dish ? ` <span class="muted small">${esc(localized(p, 'dish', L))}</span>` : ''}${p.appeal ? ` ${appealBadge(p, 'food', L)}` : ''}</span><span class="chev" aria-hidden="true">›</span>
         </button>`;
 }
 
@@ -170,8 +170,9 @@ export function foodResultCount(s) {
 }
 
 /**
- * Sheet body for one pick: name, kind, hint, Navigate (Google Maps search), Show to driver, and
- * "Ask AI about the menu" (data-action="ask-menu" data-city data-id data-kind="pick").
+ * Sheet body for one pick: name, kind, appeal badge, address (address_zh), hint, historical roots (heritage_note),
+ * Navigate (Google Maps search), Show to driver, and "Ask AI about the menu" (data-action="ask-menu" data-city
+ * data-id data-kind="pick"). The "no address" line shows only for a pick without address_zh.
  * @param {import('../data.js').FoodCity} city
  * @param {import('../data.js').FoodPick} p
  * @param {import('../lang.js').Lang} L
@@ -182,14 +183,16 @@ export function foodSheet(city, p, L) {
   return `
     <div class="big-name"><span lang="zh-TW">${esc(p.name)}</span> ${sayButton(p.name, L)}</div>
     ${p.dish ? `<div class="dish">${L === 'zh_TW' ? esc(p.dish.zh_TW) : `${esc(localized(p, 'dish', L))} (<span lang="zh-TW">${esc(p.dish.zh_TW)}</span>)`}</div>` : ''}
-    <div class="muted">${esc(p.local ? localLabel(city, L) : tr(L, `food.${p.kind}`))} · ${esc(localized(city, 'city', L))}</div>
+    <div class="muted">${esc(p.local ? localLabel(city, L) : tr(L, `food.${p.kind}`))} · ${esc(localized(city, 'city', L))}${p.appeal ? ` ${appealBadge(p, 'food', L)}` : ''}</div>
+    ${p.address_zh ? `<p class="small">${tr(L, 'address')} <span lang="zh-TW">${esc(p.address_zh)}</span></p>` : ''}
     ${hint ? `<p>${esc(hint)}</p>` : ''}
+    ${heritageNote(p, L)}
     <div class="row" style="margin-top:12px">
       <a class="btn primary" href="${esc(foodMapsLink(p, city))}" target="_blank" rel="noopener">${tr(L, 'navigate')}</a>
       <button class="btn" data-action="food-driver" data-city="${esc(city.city_en)}" data-id="${esc(p.id)}">${tr(L, 'driver')}</button>
       ${askMenuButton(city, p.id, 'pick', L)}
     </div>
-    <p class="muted small">${tr(L, 'foodNoAddress')}</p>`;
+    ${p.address_zh ? '' : `<p class="muted small">${tr(L, 'foodNoAddress')}</p>`}`;
 }
 
 /**
@@ -243,27 +246,27 @@ export function menuPromptSheet(prompt, copied, L) {
 }
 
 /**
- * Markup for the "Show to driver" big card of a pick: its name and city in Chinese, the request, and an
- * English gloss, each with its lang attribute (the UI around them may be English).
+ * Markup for the "Show to driver" big card of a pick: its name and Chinese address (the city when it has none),
+ * the request, and an English gloss, each with its lang attribute (the UI around them may be English).
  * @param {import('../data.js').FoodCity} city
  * @param {import('../data.js').FoodPick} p
  * @returns {string}
  */
 export function foodDriverCard(city, p) {
   return `<div class="big" lang="zh-TW">${esc(p.name)}</div>
-    <div class="mid" lang="zh-TW">${esc(city.city_zh)}</div>
+    <div class="mid" lang="zh-TW">${esc(p.address_zh || city.city_zh)}</div>
     <div class="mid" lang="zh-TW">請帶我到這裡，謝謝。</div>
     <div class="hint" lang="en">"Please take me here, thank you."</div>`;
 }
 
 /**
- * What the pick's driver card's 🔊 reads aloud: the shop's name, then its city (a pause between).
+ * What the pick's driver card's 🔊 reads aloud: the shop's name, then its address or else its city (a pause between).
  * @param {import('../data.js').FoodCity} city
  * @param {import('../data.js').FoodPick} p
  * @returns {string}
  */
 export function foodDriverSay(city, p) {
-  return [p.name, city.city_zh].filter(Boolean).join('，');
+  return [p.name, p.address_zh || city.city_zh].filter(Boolean).join('，');
 }
 
 /**

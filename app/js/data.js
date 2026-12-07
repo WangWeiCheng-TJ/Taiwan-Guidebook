@@ -82,11 +82,12 @@ export function foodFor(food, city) {
 }
 
 /**
- * Google Maps search by name + city (the picks have no coordinates); opens the Maps app on phones.
+ * Google Maps search by name + Chinese address, or name + city when the pick has no address (the picks have no
+ * coordinates); opens the Maps app on phones.
  * @param {FoodPick} pick
  * @param {FoodCity} city
  * @returns {string}
  */
 export function foodMapsLink(pick, city) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${pick.name} ${city.city_zh}`)}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${pick.name} ${pick.address_zh || city.city_zh}`)}`;
 }
