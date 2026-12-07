@@ -18,6 +18,11 @@
         "zh_TW": "蚵嗲",
         "fr": "Beignets d’huîtres"
       },
+      "hint": {
+        "en": "Oysters and chives go into a ladle of batter and are fried to order into a puffy, crisp fritter, the classic snack of the oyster towns. Eat it hot, straight from the paper bag.",
+        "zh_TW": "鮮蚵、韭菜放進鐵勺淋上粉漿，現點現炸成外酥內嫩的蚵嗲，是養蚵鄉鎮的經典點心。趁熱從紙袋裡拿出來吃最好。",
+        "fr": "Huîtres et ciboulette dans une louche de pâte, frites à la commande en un beignet gonflé et croustillant, l’en-cas classique des villages ostréicoles. À manger brûlant, sorti du sac en papier."
+      },
       "address_zh": "臺南市安南區郡安路四段與安和路口",
       "coordinates": {
         "lat": 23.0288762,
@@ -50,6 +55,11 @@
       "id": "a-fu-shi-da-lu-mian",
       "name": "阿富師大滷麵黑輪",
       "kind": "taiwanese",
+      "hint": {
+        "en": "As the name says, the draw is da lu mian, noodles in a thick, egg-ribboned gravy with pork and vegetables, and heilun (oden) skewers simmered in broth. Order a bowl of noodles and pick a few skewers on the side.",
+        "zh_TW": "店名就說了：招牌是大滷麵，勾芡的濃湯裡有蛋花、肉絲和蔬菜，還有在湯裡滷著的黑輪。點一碗麵，再挑幾串黑輪配著吃。",
+        "fr": "Comme le dit le nom, on vient pour le da lu mian, des nouilles dans une sauce épaisse aux rubans d’œuf, porc et légumes, et pour les brochettes heilun (oden) mijotées en bouillon. Prenez un bol de nouilles et quelques brochettes à côté."
+      },
       "address_zh": "臺南市安南區北安路二段63巷21號",
       "coordinates": {
         "lat": 23.0258662,
@@ -67,6 +77,11 @@
         "zh_TW": "蝦捲",
         "fr": "Rouleaux de crevettes"
       },
+      "hint": {
+        "en": "A Michelin Bib Gourmand pick (2023 and 2025): the filling is shrimp with cabbage, no minced pork, in a thin batter fried to order so the skin stays light and crisp. Takeaway comes wrapped in bamboo leaves; reported open about 2:30–7 pm, closed Fridays and Saturdays.",
+        "zh_TW": "2023、2025 年都入選米其林必比登：內餡是蝦仁加高麗菜，不放絞肉，裹薄粉漿現點現炸，外皮輕薄酥脆。外帶用粽葉包；報導說約 14:30–19:00 營業，週五、週六公休。",
+        "fr": "Sélection Bib Gourmand du Michelin (2023 et 2025) : la farce est faite de crevettes et de chou, sans porc haché, dans une pâte fine frite à la commande pour une peau légère et croustillante. À emporter, emballé dans des feuilles de bambou ; ouvert vers 14 h 30–19 h selon la presse, fermé vendredi et samedi."
+      },
       "address_zh": "臺南市中西區西和路268號",
       "coordinates": {
         "lat": 23.0027467,
@@ -74,9 +89,9 @@
       },
       "appeal": "heritage",
       "heritage_note": {
-        "en": "Shrimp rolls (蝦捲) are a classic Tainan snack: shrimp and pork wrapped in caul fat or bean-curd skin and deep-fried, from a port city that has lived off its coast for centuries.",
-        "zh_TW": "蝦捲是臺南經典小吃：蝦仁和豬肉用網紗油或豆皮包起來油炸，是這座靠海吃海數百年的港城味道。",
-        "fr": "Les rouleaux de crevettes (蝦捲) sont un classique de Tainan : crevettes et porc enveloppés de crépine ou de peau de tofu, puis frits, le goût d’une ville portuaire qui vit de sa côte depuis des siècles."
+        "en": "Shrimp rolls (蝦捲) are a classic of Tainan, a port city that has lived off its coast for centuries. The founder learnt the craft from a Fuzhou cook; the shop started at the old Shijingjiu night market and has moved four times, its regulars following each time.",
+        "zh_TW": "蝦捲是臺南經典小吃，這座港城靠海吃海數百年。創始人向一位福州師傅學藝；店從石精臼的民族夜市起家，搬了四次家，老客人一路跟著。",
+        "fr": "Les rouleaux de crevettes (蝦捲) sont un classique de Tainan, ville portuaire qui vit de sa côte depuis des siècles. Le fondateur a appris le métier auprès d’un cuisinier de Fuzhou ; la boutique est née au vieux marché de nuit de Shijingjiu et a déménagé quatre fois, suivie à chaque fois par ses habitués."
       }
     },
     {
@@ -88,6 +103,11 @@
         "en": "Seafood congee",
         "zh_TW": "海產粥",
         "fr": "Congee (bouillie de riz) aux fruits de mer"
+      },
+      "hint": {
+        "en": "Each bowl is cooked to order in a clear broth, so the fish and shellfish stay tender and the rice keeps some bite. Have it the Tainan way, for breakfast or an early lunch.",
+        "zh_TW": "每碗都是清湯現點現煮，魚肉、貝類保持鮮嫩，米粒還帶點口感。照臺南人的習慣，當早餐或早午餐吃。",
+        "fr": "Chaque bol est cuit à la commande dans un bouillon clair : poisson et coquillages restent tendres, le riz garde un peu de tenue. À la manière de Tainan, au petit-déjeuner ou pour un déjeuner matinal."
       },
       "address_zh": "臺南市中西區府前路一段327號",
       "coordinates": {
@@ -110,6 +130,11 @@
         "en": "Eel dishes",
         "zh_TW": "鱔魚料理",
         "fr": "Plats d’anguille"
+      },
+      "hint": {
+        "en": "Order the eel yi noodles: eel slices and fried noodles tossed in a wok over a fierce flame, in a sweet-and-sour sauce. Choose dry-fried or with the thickened sauce, and eat it fast while the wok breath is still on it.",
+        "zh_TW": "點鱔魚意麵：鱔魚片和炸過的意麵大火快炒，帶酸甜醬汁。可選乾炒或勾芡；上桌趁熱快吃，鑊氣才在。",
+        "fr": "Prenez les nouilles yi à l’anguille : anguille et nouilles frites sautées à feu vif, en sauce aigre-douce. Au choix sautées à sec ou nappées de sauce épaisse ; mangez vite, tant que le souffle du wok est là."
       },
       "address_zh": "臺南市安南區安和路一段412號",
       "coordinates": {
@@ -134,9 +159,9 @@
         "fr": "Fondue chinoise au shacha"
       },
       "hint": {
-        "en": "For meat, the pork is the better choice.",
-        "zh_TW": "肉類建議點豬肉。",
-        "fr": "Côté viande, mieux vaut prendre le porc."
+        "en": "A Tainan shacha hot pot institution, described as about 50 years old: the broth is pork bone simmered with fried dried shrimp, and the house shacha leans on peanut and fried garlic. For meat, the pork is the better choice; jars of the sauce make a good souvenir.",
+        "zh_TW": "臺南沙茶爐老店，報導說約五十年：湯底是豬骨加炸過的扁蝦米熬的，自調沙茶醬帶花生和蒜酥香。肉類建議點豬肉；罐裝沙茶醬可以帶回家當伴手禮。",
+        "fr": "Une institution de la fondue au shacha de Tainan, qu’on dit âgée d’une cinquantaine d’années : bouillon d’os de porc mijoté avec des crevettes séchées frites, et un shacha maison aux notes de cacahuète et d’ail frit. Côté viande, mieux vaut prendre le porc ; la sauce en pot fait un bon souvenir."
       },
       "address_zh": "臺南市中西區中正路138巷11號",
       "appeal": "heritage",
@@ -187,6 +212,11 @@
       "id": "rou-yu-jue-xing-satay",
       "name": "肉 慾 覺 醒（南洋Sate_food）",
       "kind": "international",
+      "hint": {
+        "en": "As the name says, the draw is Southeast Asian satay: small skewers in a turmeric-and-spice marinade, grilled and eaten with peanut sauce.",
+        "zh_TW": "店名就說了：主打南洋沙嗲，小肉串用薑黃和香料醃過再烤，沾花生醬吃。",
+        "fr": "Comme le dit le nom, on vient pour le saté d’Asie du Sud-Est : de petites brochettes marinées au curcuma et aux épices, grillées et trempées dans la sauce cacahuète."
+      },
       "address_zh": "臺南市中西區府前路一段31號",
       "coordinates": {
         "lat": 22.9886667,
@@ -232,9 +262,9 @@
         "fr": "Soupe de bœuf"
       },
       "hint": {
-        "en": "Also open in the afternoon.",
-        "zh_TW": "下午也有營業。",
-        "fr": "Ouvert aussi l’après-midi."
+        "en": "Thin slices of same-day warm beef go raw into the bowl and are cooked by a ladle of boiling broth; dip them in soy paste with ginger and have rice on the side. Also open in the afternoon.",
+        "zh_TW": "當天的溫體牛切薄片生放碗裡，滾湯一沖就熟；牛肉沾薑絲醬油膏，配一碗白飯。下午也有營業。",
+        "fr": "De fines tranches de bœuf frais du jour, crues dans le bol, cuisent sous une louche de bouillon bouillant ; trempez-les dans la sauce soja au gingembre, avec du riz à côté. Ouvert aussi l’après-midi."
       },
       "address_zh": "臺南市中西區國華街二段140號",
       "appeal": "heritage",
@@ -259,6 +289,11 @@
         "zh_TW": "牛肉湯、牛肉滷肉飯",
         "fr": "Soupe de bœuf, riz au bœuf braisé"
       },
+      "hint": {
+        "en": "A late-night beef soup favourite, open from evening to early morning: choose the cut (shang deng, the marbled hua wen, or top grade), and a small bowl of beef mince rice comes with the soup. Regulars rate the garlic beef and the hua wen soup; expect a queue at peak hours.",
+        "zh_TW": "臺南宵夜牛肉湯名店，傍晚開到隔天清晨。牛肉分上等、花紋、頂級，點湯附一碗牛肉燥飯；老饕推蒜頭牛肉和最多人點的花紋牛肉湯，熱門時段要排隊。",
+        "fr": "Une adresse de soupe de bœuf de fin de soirée, ouverte du soir au petit matin : choisissez la coupe (shang deng, hua wen persillé ou qualité supérieure) ; un petit bol de riz au bœuf haché accompagne la soupe. Les habitués conseillent le bœuf à l’ail et la soupe hua wen ; file aux heures de pointe."
+      },
       "address_zh": "臺南市民族路三段91號",
       "appeal": "heritage",
       "heritage_note": {
@@ -282,6 +317,11 @@
         "zh_TW": "鴨肉焿",
         "fr": "Soupe épaisse au canard"
       },
+      "hint": {
+        "en": "Tender duck in a thick, starchy broth with ginger shreds; add a splash of black vinegar at the table if you like. Order it with yi noodles or rice noodles in the soup for a full meal.",
+        "zh_TW": "鴨肉焿的鴨肉軟嫩，濃稠湯頭裡有薑絲；喜歡的話在桌上加點烏醋。加意麵或米粉就是完整的一餐。",
+        "fr": "Du canard tendre dans un bouillon épais à la fécule, avec du gingembre en lanières ; ajoutez un trait de vinaigre noir à table si vous aimez. Avec des nouilles yi ou des vermicelles de riz dans la soupe, c’est un repas complet."
+      },
       "address_zh": "臺南市金華路四段93號",
       "appeal": "heritage",
       "heritage_note": {
@@ -304,6 +344,11 @@
         "zh_TW": "豆花",
         "fr": "Douhua (flan de tofu)"
       },
+      "hint": {
+        "en": "The house speciality is doufu bing: a block of chilled tofu pudding (milk, almond or Thai-tea flavour) on shaved ice, with toppings such as fresh mango or taro paste and red beans. Mango is the summer favourite; the strawberry version has its fans too.",
+        "zh_TW": "招牌是豆腐冰：冰涼的布丁豆腐（牛奶、杏仁或泰奶口味）放在剉冰上，配鮮切芒果或芋泥紅豆。夏天最紅的是芒果豆腐冰，草莓冰也有人推。",
+        "fr": "La spécialité est le doufu bing : un bloc de flan de tofu glacé (lait, amande ou thé thaï) sur de la glace pilée, garni de mangue fraîche ou de purée de taro et haricots rouges. La mangue est la vedette de l’été ; la version à la fraise a aussi ses fans."
+      },
       "address_zh": "臺南市中西區國華街二段83號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -320,6 +365,11 @@
         "en": "Grilled skewers",
         "zh_TW": "燒烤",
         "fr": "Brochettes grillées"
+      },
+      "hint": {
+        "en": "Taiwanese-style grilled skewers on Yule Street, in the student quarter by National Cheng Kung University, brushed with a sweet soy glaze as they grill. Order a mix of meat, vegetables and tofu as a late-evening snack.",
+        "zh_TW": "台式燒烤，在成大旁學生區的育樂街，邊烤邊刷甜醬油。肉串、蔬菜、豆干各點一些，當宵夜吃。",
+        "fr": "Des brochettes grillées à la taïwanaise rue Yule, dans le quartier étudiant de l’université nationale Cheng Kung, badigeonnées de sauce soja sucrée pendant la cuisson. Mélangez viande, légumes et tofu pour un en-cas du soir."
       },
       "address_zh": "臺南市東區育樂街206號",
       "appeal": "pure",
@@ -338,6 +388,11 @@
         "zh_TW": "嫩仙草",
         "fr": "Gelée d’herbe (xiancao)"
       },
+      "hint": {
+        "en": "Known for slow-cooked, silky grass jelly and very chewy taro balls; regulars load the bowl with toppings such as taro, sago and black rice. In the NCKU student quarter; there is also a branch in front of the Chihkan Martial Temple.",
+        "zh_TW": "以古法熬的嫩仙草和超Q芋圓出名，老客人會加滿芋頭、西米露、黑米等配料。在成大商圈；赤崁武廟前也有分店。",
+        "fr": "Réputé pour sa gelée d’herbe soyeuse, longuement cuite, et ses boulettes de taro très élastiques ; les habitués chargent le bol de taro, sagou et riz noir. Dans le quartier étudiant de NCKU ; une succursale aussi devant le temple martial de Chihkan."
+      },
       "address_zh": "臺南市東區育樂街185號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -355,6 +410,11 @@
         "en": "Fruit ice, mango",
         "zh_TW": "水果冰、芒果",
         "fr": "Glace pilée aux fruits, mangue"
+      },
+      "hint": {
+        "en": "Order what is in season: in summer, shaved ice heaped with fresh mango; the rest of the year, a cut-fruit plate. Tomatoes come the Tainan way, with a dip of soy paste, ginger and sugar.",
+        "zh_TW": "點當季的：夏天點鋪滿鮮芒果的芒果冰，其他季節點水果切盤。番茄照臺南吃法，沾薑汁醬油膏加糖粉。",
+        "fr": "Prenez ce qui est de saison : l’été, une glace pilée couverte de mangue fraîche ; le reste de l’année, une assiette de fruits coupés. Les tomates se mangent à la mode de Tainan, trempées dans une sauce soja épaisse au gingembre et au sucre."
       },
       "address_zh": "臺南市成功路58號",
       "appeal": "heritage",
@@ -377,6 +437,11 @@
         "en": "Winter melon green tea",
         "zh_TW": "冬瓜青",
         "fr": "Thé vert au melon d’hiver"
+      },
+      "hint": {
+        "en": "A Tainan drinks chain that revives old-fashioned flavours, even turning fen guo (soft starch jelly) into a drink. Winter melon tea with green tea is light and caramel-sweet; the milk-cap barley tea is the other signature.",
+        "zh_TW": "臺南飲料店，主打復刻古早味，連粉粿都做成飲料。冬瓜青是冬瓜茶加綠茶，清爽帶焦糖香；奶蓋麥茶是另一個招牌。",
+        "fr": "Une chaîne de boissons de Tainan qui fait revivre les goûts d’antan, jusqu’à transformer le fen guo (gelée d’amidon) en boisson. Le thé vert au melon d’hiver est léger, aux notes de caramel ; le thé d’orge à la crème de lait est l’autre signature."
       },
       "address_zh": "臺南市民族路三段87號",
       "vegetarian": true,
@@ -415,6 +480,11 @@
         "zh_TW": "水果冰",
         "fr": "Glace pilée aux fruits"
       },
+      "hint": {
+        "en": "A fruit-ice shop where the toppings are fresh fruit, not syrup: in summer, go for mango. Off-season, order a cut-fruit plate; tomatoes come the Tainan way, with soy paste, ginger and sugar to dip.",
+        "zh_TW": "水果冰用的是新鮮水果，不是糖漿：夏天就點芒果冰。非產季點水果切盤；番茄照臺南吃法，沾薑汁醬油膏加糖粉。",
+        "fr": "Une maison de glaces aux fruits où l’on met des fruits frais, pas du sirop : l’été, prenez la mangue. Hors saison, une assiette de fruits coupés ; les tomates se trempent à la mode de Tainan dans une sauce soja épaisse au gingembre et au sucre."
+      },
       "address_zh": "臺南市民生路一段122號",
       "appeal": "heritage",
       "heritage_note": {
@@ -437,6 +507,11 @@
         "en": "Sticky rice (migao)",
         "zh_TW": "米糕",
         "fr": "Riz gluant (migao)"
+      },
+      "hint": {
+        "en": "A small counter with no name: sticky rice topped with braised pork, fish floss, peanuts and a slice of cucumber pickle. Order a small migao with a bowl of four-herb (si shen) soup, the Tainan way.",
+        "zh_TW": "沒有招牌的小攤：糯米飯淋滷肉，加魚鬆、花生和一片醃小黃瓜。照臺南吃法，一碗米糕配一碗四神湯。",
+        "fr": "Un petit comptoir sans nom : riz gluant garni de porc braisé, flocons de poisson, cacahuètes et une tranche de concombre mariné. Prenez un petit migao avec une soupe aux quatre herbes (si shen), à la mode de Tainan."
       },
       "address_zh": "臺南市中山路8巷5號",
       "appeal": "heritage",
@@ -462,9 +537,9 @@
         "fr": "Congee au poisson-lait"
       },
       "hint": {
-        "en": "A breakfast place: opens around dawn and closes around lunchtime. Reported closed on Tuesdays.",
-        "zh_TW": "早餐店，清晨開到中午左右；有報導說週二公休。",
-        "fr": "Une adresse du petit-déjeuner : ouvre à l’aube, ferme vers midi. Fermé le mardi selon la presse."
+        "en": "Famous for generous bowls of milkfish belly congee; order it with a fried dough stick to dip. A breakfast place: opens around dawn and closes around lunchtime. Reported closed on Tuesdays.",
+        "zh_TW": "以料多的虱目魚肚粥出名，配一根油條沾著吃。早餐店，清晨開到中午左右；有報導說週二公休。",
+        "fr": "Réputé pour ses bols généreux de congee au ventre de poisson-lait ; à accompagner d’un beignet youtiao à tremper. Une adresse du petit-déjeuner : ouvre à l’aube, ferme vers midi. Fermé le mardi selon la presse."
       },
       "address_zh": "臺南市中西區西門路一段728號",
       "appeal": "heritage",
@@ -490,9 +565,9 @@
         "fr": "Soupe de peau de poisson"
       },
       "hint": {
-        "en": "In Anping. Opens at 4 am and closes in the early afternoon.",
-        "zh_TW": "在安平。清晨 4 點開，下午兩三點收。",
-        "fr": "À Anping. Ouvre à 4 h et ferme en début d’après-midi."
+        "en": "A milkfish specialist: the fish skin is poached briefly in clear broth so it stays springy; add milkfish belly and a bowl of braised pork rice. In Anping. Opens at 4 am and closes in the early afternoon.",
+        "zh_TW": "虱目魚專賣：魚皮在清湯裡略燙，保持Q彈；再加一份魚肚和一碗肉燥飯。在安平。清晨 4 點開，下午兩三點收。",
+        "fr": "Un spécialiste du poisson-lait : la peau est pochée brièvement dans un bouillon clair pour rester élastique ; ajoutez du ventre de poisson et un bol de riz au porc braisé. À Anping. Ouvre à 4 h et ferme en début d’après-midi."
       },
       "address_zh": "臺南市安平區安平路612號",
       "appeal": "heritage",

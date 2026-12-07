@@ -40,9 +40,9 @@
         "fr": "Glace pilée aux fruits et lait concentré"
       },
       "hint": {
-        "en": "Banana was the best fruit.",
-        "zh_TW": "水果裡香蕉最好。",
-        "fr": "La banane était le meilleur fruit."
+        "en": "Famous for enormous bowls of shaved ice, from single portions up to giant bowls for a whole group, piled with fruit and condensed milk. Banana was the best fruit.",
+        "zh_TW": "以超大碗剉冰出名，從一人份到整群人吃的巨無霸都有，堆滿水果、淋煉乳。水果裡香蕉最好。",
+        "fr": "Célèbre pour ses bols géants de glace pilée, de la portion individuelle au bol pour toute une bande, couverts de fruits et de lait concentré. La banane était le meilleur fruit."
       },
       "address_zh": "高雄市鼓山區濱海一路76號",
       "appeal": "pure",
@@ -62,9 +62,9 @@
         "fr": "Restauration rapide à la carte ; toast jambon-œuf au petit-déjeuner"
       },
       "hint": {
-        "en": "A fast-food chain of southern Taiwan with branches across the city. Order à la carte rather than set meals.",
-        "zh_TW": "南台灣的速食連鎖，市區很多分店。單點比套餐好。",
-        "fr": "Une chaîne de restauration rapide du sud de Taïwan, avec de nombreuses succursales. Commandez à la carte plutôt qu’en menu."
+        "en": "A fast-food chain of southern Taiwan that sells fried chicken and burgers next to Taiwanese dishes such as thick vermicelli soup (mian xian geng); locals mix the two. Branches across the city; order à la carte rather than set meals.",
+        "zh_TW": "南台灣的速食連鎖，炸雞漢堡和麵線羹等台式餐點一起賣，在地人就是混著點。市區很多分店；單點比套餐好。",
+        "fr": "Une chaîne de restauration rapide du sud de Taïwan qui vend poulet frit et burgers à côté de plats taïwanais comme la soupe épaisse de vermicelles (mian xian geng) ; les habitants mélangent les deux. Nombreuses succursales ; commandez à la carte plutôt qu’en menu."
       },
       "address_zh": "高雄市三民區鼎中路361號",
       "appeal": "pure",
@@ -101,9 +101,9 @@
         "fr": "Nouilles yi façon Yanshui"
       },
       "hint": {
-        "en": "Open in the evening, by Liuhe Night Market.",
-        "zh_TW": "晚上營業，在六合夜市一帶。",
-        "fr": "Ouvert le soir, près du marché de nuit de Liuhe."
+        "en": "Yanshui yi noodles are thin egg noodles served dry, tossed with lard, minced pork and bean sprouts; add a bowl of soup on the side. Open in the evening, by Liuhe Night Market.",
+        "zh_TW": "鹽水意麵是細的雞蛋麵，乾拌豬油、肉燥和豆芽；再配一碗湯。晚上營業，在六合夜市一帶。",
+        "fr": "Les nouilles yi de Yanshui sont de fines nouilles aux œufs servies sèches, mêlées de saindoux, porc haché et pousses de soja ; prenez une soupe à côté. Ouvert le soir, près du marché de nuit de Liuhe."
       },
       "address_zh": "高雄市新興區六合二路85號",
       "appeal": "pure",
@@ -121,6 +121,11 @@
         "en": "Chrysanthemum tea, 10% sugar",
         "zh_TW": "菊花茶一分甜",
         "fr": "Tisane de chrysanthème, 10 % de sucre"
+      },
+      "hint": {
+        "en": "Chrysanthemum tea is a cooling, caffeine-free Taiwanese herbal drink; at 10% sugar it stays floral rather than syrupy.",
+        "zh_TW": "菊花茶是退火、不含咖啡因的台式花草茶；一分甜喝得到花香，不會太膩。",
+        "fr": "La tisane de chrysanthème est une boisson taïwanaise rafraîchissante, sans caféine ; à 10 % de sucre, elle reste florale plutôt que sirupeuse."
       },
       "address_zh": "高雄市三民區鼎中路374號",
       "appeal": "pure",
@@ -141,9 +146,9 @@
         "fr": "Lait à la papaye"
       },
       "hint": {
-        "en": "At the Zhongshan Road entrance of Liuhe Night Market; open evenings until late. Formosa Boulevard MRT, exit 11.",
-        "zh_TW": "在六合夜市靠中山路的入口，晚上開到深夜。捷運美麗島站 11 號出口。",
-        "fr": "À l’entrée côté rue Zhongshan du marché de nuit de Liuhe ; ouvert le soir jusque tard. MRT Formosa Boulevard, sortie 11."
+        "en": "Ripe papaya blended to order with milk into a thick, creamy shake; drink it at once, as papaya milk turns bitter if it stands. At the Zhongshan Road entrance of Liuhe Night Market; open evenings until late. Formosa Boulevard MRT, exit 11.",
+        "zh_TW": "熟木瓜加牛奶現點現打，濃稠滑順；要馬上喝，放久會變苦。在六合夜市靠中山路的入口，晚上開到深夜。捷運美麗島站 11 號出口。",
+        "fr": "De la papaye mûre mixée à la commande avec du lait, épaisse et crémeuse ; buvez-la tout de suite, elle devient amère en attendant. À l’entrée côté rue Zhongshan du marché de nuit de Liuhe ; ouvert le soir jusque tard. MRT Formosa Boulevard, sortie 11."
       },
       "address_zh": "高雄市新興區六合二路1號",
       "appeal": "heritage",

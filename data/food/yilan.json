@@ -18,9 +18,9 @@
         "fr": "Riz au canard émincé"
       },
       "hint": {
-        "en": "In Jiaoxi, the hot-spring town.",
-        "zh_TW": "在礁溪溫泉區。",
-        "fr": "À Jiaoxi, la ville thermale."
+        "en": "Cheap and popular: about NT$50 buys a bowl of rice under five or more slices of tender duck with skin, with a light herbal note; duck platters and angelica duck soup are on the side. Take a number at the counter; about 11:00–14:00 and 16:00–19:00, closed Thursdays (per blogs). In Jiaoxi, the hot-spring town.",
+        "zh_TW": "便宜又熱門：一碗約 50 元，飯上鋪五片以上帶皮鴨肉，鴨肉軟嫩帶淡淡藥膳香；另有鴨肉切盤、當歸鴨湯。內用先到櫃台拿號碼牌；部落格寫約 11:00–14:00、16:00–19:00，週四公休。在礁溪溫泉區。",
+        "fr": "Bon marché et très couru : environ 50 NT$ le bol de riz couvert d’au moins cinq tranches de canard tendre avec la peau, à la légère note d’herbes ; assiettes de canard et soupe de canard à l’angélique en plus. Prenez un numéro au comptoir ; vers 11 h–14 h et 16 h–19 h, fermé le jeudi (selon des blogs). À Jiaoxi, la ville thermale."
       },
       "address_zh": "宜蘭縣礁溪鄉德陽路30號",
       "appeal": "pure",
@@ -39,6 +39,11 @@
         "zh_TW": "糕點",
         "fr": "Gâteaux et pâtisseries"
       },
+      "hint": {
+        "en": "A Yilan bakery where locals stock up on cakes and inexpensive bread; try the Napoleon cake roll and the thick, crisp ox-tongue biscuits. Popular breads sell out, so go early.",
+        "zh_TW": "宜蘭在地人常去的糕餅麵包店，蛋糕和平價麵包都多；可以試拿破崙蛋糕捲和厚脆牛舌餅。熱門麵包常賣完，早點去。",
+        "fr": "Une pâtisserie de Yilan où les habitants font le plein de gâteaux et de pain bon marché ; goûtez le roulé Napoléon et les biscuits épais et croustillants « langue de bœuf ». Les pains populaires partent vite : venez tôt."
+      },
       "address_zh": "宜蘭縣羅東鎮民權路160號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -55,6 +60,11 @@
         "en": "Milk pudding roll cake",
         "zh_TW": "奶凍捲",
         "fr": "Gâteau roulé au flan de lait"
+      },
+      "hint": {
+        "en": "Yilan's best-known milk pudding roll: a light sponge rolled around a thick, chilled milk-jelly filling. Keep it cold and eat it within the day.",
+        "zh_TW": "宜蘭最有名的奶凍捲：輕盈的蛋糕捲著厚厚一層冰涼奶凍。要冷藏，當天吃完最好。",
+        "fr": "Le roulé au flan de lait le plus connu de Yilan : une génoise légère enroulée autour d’une épaisse gelée de lait bien froide. À garder au froid et à manger dans la journée."
       },
       "address_zh": "宜蘭縣羅東鎮公正路188號",
       "appeal": "pure",
@@ -73,6 +83,11 @@
         "zh_TW": "雞排",
         "fr": "Escalope de poulet frite"
       },
+      "hint": {
+        "en": "A Taiwanese chicken cutlet: a whole breast pounded flat, marinated, coated and fried, then dusted with pepper salt or chilli powder. Ask for it cut into pieces if you are sharing.",
+        "zh_TW": "台式雞排：整塊雞胸拍薄、醃過、裹粉油炸，再撒胡椒鹽或辣粉。要分著吃可以請老闆切塊。",
+        "fr": "L’escalope de poulet taïwanaise : un blanc entier aplati, mariné, enrobé et frit, puis saupoudré de sel poivré ou de piment. Demandez-la coupée si vous partagez."
+      },
       "address_zh": "宜蘭縣羅東鎮興東南路248號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
@@ -89,6 +104,11 @@
         "en": "Crispy fried chicken cutlet",
         "zh_TW": "脆皮雞排",
         "fr": "Escalope de poulet frite croustillante"
+      },
+      "hint": {
+        "en": "The crispy version of the Taiwanese chicken cutlet: a thin, crackling crust over juicy pounded breast, dusted with pepper salt. Eat it hot from the bag, before the crust softens.",
+        "zh_TW": "脆皮版的台式雞排：薄而酥脆的外皮包著拍薄多汁的雞胸，撒胡椒鹽。趁熱從紙袋拿出來吃，皮才不會軟。",
+        "fr": "La version croustillante de l’escalope de poulet taïwanaise : une croûte fine qui craque sur un blanc aplati et juteux, saupoudrée de sel poivré. À manger brûlante, avant que la croûte ne ramollisse."
       },
       "address_zh": "宜蘭縣宜蘭市泰山路33-1號",
       "appeal": "pure",
@@ -109,9 +129,9 @@
         "fr": "Bu rou (lanières de porc frites)"
       },
       "hint": {
-        "en": "At Tiansongpi in Sanxing; queues at mealtimes. Open 10:00–17:30, closed Tuesdays.",
-        "zh_TW": "在三星天送埤，用餐時間要排隊。10:00–17:30，週二公休。",
-        "fr": "À Tiansongpi, Sanxing ; file aux heures des repas. Ouvert 10 h–17 h 30, fermé le mardi."
+        "en": "Order a plate of bu rou straight from the fryer: crisp outside, juicy inside, with pepper salt to dip. At Tiansongpi in Sanxing; queues at mealtimes. Open 10:00–17:30, closed Tuesdays.",
+        "zh_TW": "點一盤剛起鍋的卜肉：外酥內多汁，沾胡椒鹽吃。在三星天送埤，用餐時間要排隊。10:00–17:30，週二公休。",
+        "fr": "Prenez une assiette de bu rou tout juste sorti de la friture : croustillant dehors, juteux dedans, avec du sel poivré. À Tiansongpi, Sanxing ; file aux heures des repas. Ouvert 10 h–17 h 30, fermé le mardi."
       },
       "address_zh": "宜蘭縣三星鄉三星路七段305號",
       "appeal": "heritage",

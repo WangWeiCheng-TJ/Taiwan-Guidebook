@@ -18,9 +18,9 @@
         "fr": "Assiette de poulet émincé"
       },
       "hint": {
-        "en": "About NT$250 a platter; firm meat, good dipping sauce.",
-        "zh_TW": "一盤約 250 元，雞肉緊實，蘸醬好吃。",
-        "fr": "Environ 250 NT$ l’assiette ; viande ferme, bonne sauce."
+        "en": "Order the sliced chicken platter: firm, chewy chicken served plain so the meat speaks for itself, with the house dipping sauce. About NT$250 a platter.",
+        "zh_TW": "點雞肉切盤：雞肉緊實有嚼勁，白切上桌吃原味，蘸店家的醬。一盤約 250 元。",
+        "fr": "Prenez l’assiette de poulet émincé : une viande ferme, qui a de la mâche, servie nature pour son goût, avec la sauce de la maison. Environ 250 NT$ l’assiette."
       },
       "address_zh": "花蓮縣花蓮市中華路18號",
       "appeal": "pure",
@@ -38,6 +38,11 @@
         "en": "Beef dishes",
         "zh_TW": "全牛料理",
         "fr": "Plats de bœuf"
+      },
+      "hint": {
+        "en": "Everything is Hualien water buffalo: start with the translucent cold beef-skin salad, then a pot of beef offal soup. Other cold plates include tripe, tendon and tongue.",
+        "zh_TW": "全部用花蓮水牛：先點透光的涼拌牛皮，再來一鍋牛雜湯。涼拌還有牛肚、牛筋、牛舌。",
+        "fr": "Tout vient du buffle d’eau de Hualien : commencez par la salade froide de peau de bœuf translucide, puis une marmite de soupe d’abats. Autres plats froids : panse, tendon et langue."
       },
       "address_zh": "花蓮縣吉安鄉南海六街7號",
       "appeal": "pure",
@@ -58,9 +63,9 @@
         "fr": "Wontons (bianshi)"
       },
       "hint": {
-        "en": "Wontons are the only thing on the menu. Open 09:30–13:30, closed Sundays.",
-        "zh_TW": "只賣扁食一樣。09:30–13:30，週日公休。",
-        "fr": "Les wontons sont le seul plat. Ouvert 9 h 30–13 h 30, fermé le dimanche."
+        "en": "Thin-skinned pork wontons in a clear broth with celery and fried shallots; order a large bowl, as it is the only dish. Open 09:30–13:30, closed Sundays.",
+        "zh_TW": "皮薄的鮮肉扁食，清湯裡有芹菜和油蔥；點大碗，因為只賣這一樣。09:30–13:30，週日公休。",
+        "fr": "Des wontons au porc à la peau fine dans un bouillon clair au céleri et à l’échalote frite ; prenez un grand bol, c’est le seul plat. Ouvert 9 h 30–13 h 30, fermé le dimanche."
       },
       "address_zh": "花蓮縣花蓮市信義街42號",
       "appeal": "heritage",
@@ -109,9 +114,9 @@
         "fr": "Mochi"
       },
       "hint": {
-        "en": "Inside Hualien station, handy before a train; open 08:00–21:00. The brand has several shops in town.",
-        "zh_TW": "在花蓮車站裡，搭車前買很方便；08:00–21:00。市區還有好幾家門市。",
-        "fr": "Dans la gare de Hualien, pratique avant le train ; ouvert 8 h–21 h. La marque a plusieurs boutiques en ville."
+        "en": "Soft, chewy mochi in many fillings, from red bean to peanut and sesame, Hualien's classic gift. Inside Hualien station, handy before a train; open 08:00–21:00. The brand has several shops in town.",
+        "zh_TW": "軟Q的麻糬，紅豆、花生、芝麻等口味很多，是花蓮經典伴手禮。在花蓮車站裡，搭車前買很方便；08:00–21:00。市區還有好幾家門市。",
+        "fr": "Des mochi moelleux et élastiques aux nombreuses garnitures, haricot rouge, cacahuète, sésame, le cadeau classique de Hualien. Dans la gare de Hualien, pratique avant le train ; ouvert 8 h–21 h. La marque a plusieurs boutiques en ville."
       },
       "address_zh": "花蓮縣花蓮市國聯一路100號",
       "appeal": "pure",
