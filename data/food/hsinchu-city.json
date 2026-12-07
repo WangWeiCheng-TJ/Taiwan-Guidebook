@@ -2,13 +2,65 @@
   "city_en": "Hsinchu City",
   "city_zh": "新竹市",
   "city_fr": "Hsinchu",
-  "local_label": { "en": "Hsinchu specialties", "zh_TW": "新竹特色", "fr": "Spécialités de Hsinchu" },
+  "local_label": {
+    "en": "Hsinchu specialties",
+    "zh_TW": "新竹特色",
+    "fr": "Spécialités de Hsinchu"
+  },
   "picks": [
-    {"id": "xin-fu-zhen-zhuqian-cake", "name": "新復珍商行", "kind": "sweets", "local": true, "dish": {"en": "Zhuqian cake (flaky pastry with a pork and onion filling)", "zh_TW": "竹塹餅", "fr": "Gâteau de Zhuqian (pâte feuilletée, farce porc et oignon)"}, "hint": {"en": "Near the City God Temple.", "zh_TW": "在城隍廟附近。", "fr": "Près du temple du Dieu de la Ville."}, "address_zh": "新竹市北區北門街6號", "appeal": "heritage", "heritage_note": {"en": "Zhuqian (竹塹) is the old name of Hsinchu. Xin Fu Zhen is a bakery from the late Qing dynasty and is known for the Zhuqian cake named after the city.", "zh_TW": "竹塹是新竹的舊名。新復珍是清末開業的老餅舖，以用城市舊名命名的竹塹餅聞名。", "fr": "Zhuqian (竹塹) est l’ancien nom de Hsinchu. Xin Fu Zhen est une pâtisserie de la fin des Qing, connue pour le gâteau qui porte ce nom."}, "source": "claude:unverified"}
+    {
+      "id": "xin-fu-zhen-zhuqian-cake",
+      "name": "新復珍商行",
+      "kind": "sweets",
+      "local": true,
+      "dish": {
+        "en": "Zhuqian cake (flaky pastry with a pork and onion filling)",
+        "zh_TW": "竹塹餅",
+        "fr": "Gâteau de Zhuqian (pâte feuilletée, farce porc et oignon)"
+      },
+      "hint": {
+        "en": "Near the City God Temple.",
+        "zh_TW": "在城隍廟附近。",
+        "fr": "Près du temple du Dieu de la Ville."
+      },
+      "address_zh": "新竹市北區北門街6號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Zhuqian (竹塹) is the old name of Hsinchu. Xin Fu Zhen is a bakery from the late Qing dynasty and is known for the Zhuqian cake named after the city.",
+        "zh_TW": "竹塹是新竹的舊名。新復珍是清末開業的老餅舖，以用城市舊名命名的竹塹餅聞名。",
+        "fr": "Zhuqian (竹塹) est l’ancien nom de Hsinchu. Xin Fu Zhen est une pâtisserie de la fin des Qing, connue pour le gâteau qui porte ce nom."
+      },
+      "source": "claude:unverified",
+      "coordinates": {
+        "lat": 24.80807,
+        "lng": 120.96517
+      }
+    }
   ],
   "to_try": [
-    { "id": "hsinchu-rice-vermicelli", "dish": {"en": "Hsinchu rice vermicelli", "zh_TW": "新竹米粉", "fr": "Vermicelles de riz de Hsinchu"} },
-    { "id": "hsinchu-meatballs", "dish": {"en": "Pork meatballs (gongwan)", "zh_TW": "貢丸", "fr": "Boulettes de porc (gongwan)"} },
-    { "id": "duck-noodles", "dish": {"en": "Duck noodles", "zh_TW": "鴨肉麵", "fr": "Nouilles au canard"} }
+    {
+      "id": "hsinchu-rice-vermicelli",
+      "dish": {
+        "en": "Hsinchu rice vermicelli",
+        "zh_TW": "新竹米粉",
+        "fr": "Vermicelles de riz de Hsinchu"
+      }
+    },
+    {
+      "id": "hsinchu-meatballs",
+      "dish": {
+        "en": "Pork meatballs (gongwan)",
+        "zh_TW": "貢丸",
+        "fr": "Boulettes de porc (gongwan)"
+      }
+    },
+    {
+      "id": "duck-noodles",
+      "dish": {
+        "en": "Duck noodles",
+        "zh_TW": "鴨肉麵",
+        "fr": "Nouilles au canard"
+      }
+    }
   ]
 }

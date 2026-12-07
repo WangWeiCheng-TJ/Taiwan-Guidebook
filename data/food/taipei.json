@@ -3,69 +3,1144 @@
   "city_zh": "臺北市",
   "city_fr": "Taipei",
   "picks": [
-    {"id": "shi-yi-xiang-beef-noodles", "name": "十一香牛肉麵 景美店", "kind": "beef_noodles", "dish": {"en": "Half-tendon beef noodles, dry noodles", "zh_TW": "半筋半肉牛肉麵、乾拌麵", "fr": "Nouilles au bœuf moitié tendon moitié viande, nouilles sèches"}, "hint": {"en": "For the dry noodles, add chili oil and chopped pickled mustard.", "zh_TW": "乾拌麵可加辣椒油和榨菜碎。", "fr": "Pour les nouilles sèches, ajoutez de l’huile pimentée et de la moutarde marinée hachée."}, "address_zh": "臺北市文山區景美街5巷2之1號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "zheng-teng-he-fried-chicken", "name": "正騰和脆皮炸雞 景美店", "kind": "taiwanese", "dish": {"en": "Crispy fried chicken", "zh_TW": "脆皮炸雞", "fr": "Poulet frit croustillant"}, "address_zh": "臺北市文山區景美街90號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "gu-xiang-chicken-rice", "name": "穀香雞肉飯", "kind": "taiwanese", "dish": {"en": "Sichuan-pepper chicken rice", "zh_TW": "椒麻口水雞肉飯", "fr": "Riz au poulet au poivre du Sichuan"}, "address_zh": "臺北市文山區景美街100號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "jingmei-hao-zhi-wei", "name": "果汁先生 景美好汁味", "kind": "drinks", "dish": {"en": "Apple milk", "zh_TW": "蘋果牛奶", "fr": "Lait à la pomme"}, "address_zh": "臺北市文山區景美街42號", "vegetarian": true, "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "xiao-liu-vietnamese", "name": "小六越南小吃", "kind": "international", "dish": {"en": "Vietnamese food", "zh_TW": "越南小吃", "fr": "Cuisine vietnamienne"}, "address_zh": "臺北市文山區景美街104號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "yang-jia-dumplings", "name": "楊家手工水餃", "kind": "taiwanese", "dish": {"en": "Handmade dumplings", "zh_TW": "手工水餃", "fr": "Raviolis faits main"}, "hint": {"en": "Order 5, 10 or 15 and mix the fillings.", "zh_TW": "可點 5、10 或 15 顆混搭口味。", "fr": "Commandez-en 5, 10 ou 15 et panachez les farces."}, "address_zh": "臺北市文山區景後街176號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "a-hua-stir-fry-jingmei", "name": "阿華熱炒 景美", "kind": "taiwanese", "dish": {"en": "Taiwanese stir-fries", "zh_TW": "熱炒", "fr": "Plats sautés taïwanais"}, "hint": {"en": "It gets hot inside; takeaway is an option.", "zh_TW": "店裡很熱，也可以外帶。", "fr": "Il fait chaud à l’intérieur ; on peut aussi emporter."}, "address_zh": "臺北市文山區景美街（景美夜市）", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "xiao-wang-zai-egg-crepe", "name": "小旺仔蛋餅", "kind": "taiwanese", "dish": {"en": "Egg crepe", "zh_TW": "蛋餅", "fr": "Crêpe à l’œuf"}, "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "jin-luo-zhou-noodles", "name": "金羅洲麵食館", "kind": "international", "dish": {"en": "Chongqing spicy noodles", "zh_TW": "重慶麻辣麵食", "fr": "Nouilles épicées de Chongqing"}, "hint": {"en": "Even \"mild\" is very spicy.", "zh_TW": "小辣就很辣。", "fr": "Même « peu épicé » est très épicé."}, "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "tokyo-kitchen-jingmei", "name": "東京廚房 景華街", "kind": "japanese", "dish": {"en": "Japanese curry", "zh_TW": "日式咖哩", "fr": "Curry japonais"}, "address_zh": "臺北市文山區景華街24號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "jingmei-tong-yi-jia-steak", "name": "景美同一家牛排", "kind": "international", "dish": {"en": "Budget steak", "zh_TW": "平價牛排", "fr": "Steak bon marché"}, "address_zh": "臺北市文山區景美街（小攤）", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "jingmei-shanghai-shengjian", "name": "景美上海生煎包", "kind": "taiwanese", "dish": {"en": "Pan-fried pork buns, red bean buns", "zh_TW": "生煎包、豆沙包", "fr": "Brioches au porc poêlées, brioches aux haricots rouges"}, "address_zh": "臺北市文山區景文街55號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "first-salty-crispy-chicken", "name": "台灣第一家鹹酥雞 景文街", "kind": "taiwanese", "dish": {"en": "Popcorn chicken, fried tofu", "zh_TW": "鹹酥雞、千頁豆腐", "fr": "Bouchées de poulet frit, tofu frit"}, "address_zh": "臺北市文山區景文街137號", "appeal": "heritage", "heritage_note": {"en": "Its name claims the title of Taiwan's first salty crispy chicken (鹹酥雞) stand. Bite-sized fried chicken tossed with salt, pepper and fried basil became Taiwan's archetypal late-night street snack.", "zh_TW": "店名自稱「台灣第一家」鹹酥雞。一口大小的炸雞撒上椒鹽、拌炸九層塔，後來成了臺灣最典型的宵夜街頭小吃。", "fr": "Son nom revendique le titre de premier stand de poulet frit salé (鹹酥雞) de Taïwan. Ces bouchées de poulet frit au sel, au poivre et au basilic frit sont devenues l’en-cas de rue nocturne par excellence à Taïwan."}, "source": "threads:@zeke_6973"},
-    {"id": "mint-pasta-jingmei", "name": "MINT PASTA 綠薄荷麵食坊 景興路", "kind": "international", "dish": {"en": "Cream pasta", "zh_TW": "奶醬義大利麵", "fr": "Pâtes à la crème"}, "address_zh": "臺北市文山區景興路274之2號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "muzha-ice-house", "name": "木柵製冰所", "kind": "sweets", "dish": {"en": "Shaved ice", "zh_TW": "刨冰", "fr": "Glace pilée"}, "address_zh": "臺北市文山區木新路二段295-1號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "yan-san-wen-ti-niu-huang", "name": "延三溫體牛 黃記 公館", "kind": "taiwanese", "dish": {"en": "Beef fried rice", "zh_TW": "牛肉炒飯", "fr": "Riz sauté au bœuf"}, "address_zh": "臺北市羅斯福路三段244巷11號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "xiao-chuan-xi-tang", "name": "小川西堂 北方清燉牛肉麵", "kind": "beef_noodles", "dish": {"en": "Clear-broth beef noodles, paomo", "zh_TW": "清燉牛肉麵、泡饃", "fr": "Nouilles au bœuf en bouillon clair, paomo"}, "address_zh": "臺北市羅斯福路三段244巷13號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "mr-xue-fu-gongguan", "name": "Mr. 雪腐 公館店", "kind": "sweets", "dish": {"en": "Snow ice", "zh_TW": "綿綿冰", "fr": "Glace neige"}, "address_zh": "臺北市羅斯福路三段244巷21號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "tai-yi-milk-king", "name": "臺一牛奶大王", "kind": "sweets", "dish": {"en": "Milk shaved ice", "zh_TW": "牛奶冰", "fr": "Glace pilée au lait"}, "address_zh": "臺北市新生南路三段82號", "appeal": "heritage", "heritage_note": {"en": "An old-school ice and sweet-soup shop facing National Taiwan University that has fed generations of students. Its milk ice and tangyuan keep the flavours of Taiwan's classic ice parlours.", "zh_TW": "臺大對面的老派冰店兼甜湯店，餵飽了好幾代臺大學生；牛奶冰和湯圓保留著臺灣傳統冰果室的味道。", "fr": "Un glacier à l’ancienne, face à l’Université nationale de Taïwan, qui a nourri des générations d’étudiants. Sa glace au lait et ses tangyuan gardent le goût des glaciers taïwanais d’autrefois."}, "source": "threads:@zeke_6973"},
-    {"id": "jun-shifu-beef-noodles", "name": "竣師父牛肉麵", "kind": "beef_noodles", "dish": {"en": "Sichuan-pepper dry beef noodles, century-egg dry noodles", "zh_TW": "椒麻牛肉乾拌麵、皮蛋乾麵", "fr": "Nouilles sèches au bœuf et au poivre du Sichuan, nouilles sèches à l’œuf de cent ans"}, "hint": {"en": "Add a soft-boiled egg to the dry noodles; the chili oil is hot.", "zh_TW": "乾麵可加溫泉蛋；紅油很辣。", "fr": "Ajoutez un œuf mollet aux nouilles sèches ; l’huile pimentée est forte."}, "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "patty-addy-burger", "name": "Patty Addy Burger", "kind": "international", "dish": {"en": "Cheeseburger", "zh_TW": "牛肉起司漢堡", "fr": "Cheeseburger"}, "address_zh": "臺北市大安路一段51巷23號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "tian-xia-san-jue", "name": "天下三絕麵食館", "kind": "beef_noodles", "dish": {"en": "Beef noodles, pork knuckle", "zh_TW": "牛肉麵、豬腳", "fr": "Nouilles au bœuf, jarret de porc"}, "address_zh": "臺北市仁愛路四段27巷3號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "wen-du-dessert", "name": "溫度 信義路四段", "kind": "sweets", "dish": {"en": "Seasonal pudding", "zh_TW": "限定布丁", "fr": "Flan en édition limitée"}, "hint": {"en": "The shop is tiny.", "zh_TW": "店面很小。", "fr": "La boutique est minuscule."}, "address_zh": "臺北市信義路四段60-100號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "hong-ye-cake", "name": "紅葉蛋糕 仁愛總店", "kind": "sweets", "dish": {"en": "Black Forest cake, black sesame roll", "zh_TW": "黑森林蛋糕、黑芝麻卷", "fr": "Forêt-noire, roulé au sésame noir"}, "address_zh": "臺北市仁愛路三段26-5號", "appeal": "heritage", "heritage_note": {"en": "A long-established Taipei bakery known for old-style cakes. Its Black Forest is a classic of Taiwanese bakeries, a taste many locals remember from childhood birthdays.", "zh_TW": "臺北的老字號蛋糕店，以傳統口味蛋糕聞名；黑森林是臺灣麵包店的經典，是許多臺北人童年生日的味道。", "fr": "Une pâtisserie de longue date à Taipei, connue pour ses gâteaux à l’ancienne. Sa forêt-noire est un classique des boulangeries taïwanaises, le goût des anniversaires d’enfance pour beaucoup."}, "source": "threads:@zeke_6973"},
-    {"id": "yi-he-bai-tang", "name": "伊禾白湯", "kind": "ramen", "dish": {"en": "Chicken paitan ramen, nut panna cotta", "zh_TW": "雞白湯拉麵、堅果奶酪", "fr": "Ramen au bouillon de poulet paitan, panna cotta aux noix"}, "hint": {"en": "Take a queue number at the shop; the wait can be several hours.", "zh_TW": "要現場抽號碼牌，可能要等好幾個小時。", "fr": "Prenez un ticket d’attente sur place ; l’attente peut durer plusieurs heures."}, "address_zh": "臺北市光復南路519巷9號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "kankitsu-shinn", "name": "柑橘 Shinn", "kind": "ramen", "dish": {"en": "Ramen", "zh_TW": "拉麵", "fr": "Ramen"}, "address_zh": "臺北市仁愛路四段228-6號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "curry-lab-tokyo", "name": "Curry Lab. Tokyo", "kind": "japanese", "dish": {"en": "Japanese curry with omelette", "zh_TW": "日式咖哩加歐姆蛋", "fr": "Curry japonais avec omelette"}, "address_zh": "臺北市泰順街40巷2號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "lu-guang-da-jie", "name": "陸光大姐", "kind": "taiwanese", "dish": {"en": "Sichuan-pepper fried egg, stir-fried rice cake", "zh_TW": "花椒炸蛋、雪菜炒年糕", "fr": "Œuf frit au poivre du Sichuan, galettes de riz sautées"}, "address_zh": "臺北市和平東路二段133號", "appeal": "heritage", "heritage_note": {"en": "Its cooking comes from Taiwan's military villages (眷村), where families who came from mainland China after 1949 mixed recipes from many provinces into a new home cooking. Hearty, spicy stir-fries are its hallmark.", "zh_TW": "這是眷村菜：1949 年後從中國大陸來臺的軍眷聚居在眷村，把各省家鄉菜混出新的家常味，重口味的熱炒是招牌。", "fr": "Sa cuisine vient des villages militaires (眷村) de Taïwan, où les familles venues de Chine continentale après 1949 ont mêlé les recettes de nombreuses provinces en une nouvelle cuisine familiale, généreuse et épicée."}, "source": "threads:@zeke_6973"},
-    {"id": "leega-korean", "name": "李家餐廳 Leega", "kind": "international", "dish": {"en": "Busan pork soup with rice", "zh_TW": "釜山豬肉湯飯", "fr": "Soupe de porc de Busan avec riz"}, "address_zh": "臺北市樂業街68號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "bai-jia-herbal-ribs", "name": "白家通化十全排骨", "kind": "taiwanese", "dish": {"en": "Herbal pork rib soup, tossed vermicelli", "zh_TW": "十全排骨湯、香拌麵線", "fr": "Soupe de travers de porc aux herbes médicinales, vermicelles mélangés"}, "address_zh": "臺北市通化街62號", "appeal": "heritage", "heritage_note": {"en": "Shiquan (ten-herb) soup is a traditional Chinese tonic simmered with ten medicinal herbs, eaten in Taiwan to warm the body, above all in winter. The shop is on Tonghua Street, by the Linjiang Street (Tonghua) night market.", "zh_TW": "十全湯是用十味中藥材燉的傳統補湯，臺灣人冬天特別愛喝來暖身；店在通化街，就在臨江街（通化）夜市旁。", "fr": "La soupe shiquan (« dix herbes ») est un tonique chinois traditionnel mijoté avec dix plantes médicinales, pris à Taïwan pour se réchauffer, surtout l’hiver. La boutique est rue Tonghua, près du marché de nuit de Linjiang (Tonghua)."}, "source": "threads:@zeke_6973"},
-    {"id": "ou-hua-roast-goose", "name": "香港澳華燒鵝", "kind": "international", "dish": {"en": "Cantonese roast goose, crispy pork", "zh_TW": "燒鵝、脆皮燒肉", "fr": "Oie rôtie cantonaise, porc croustillant"}, "address_zh": "臺北市通化街38巷21號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "yu-pin-yuan-tangyuan", "name": "御品元冰火湯圓", "kind": "sweets", "dish": {"en": "Hot rice balls on shaved ice", "zh_TW": "冰火湯圓", "fr": "Boulettes de riz chaudes sur glace pilée"}, "address_zh": "臺北市通化街39巷50弄31號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "tonghua-jiufen-taro-balls", "name": "通化夜市九份芋圓", "kind": "sweets", "dish": {"en": "Taro balls with hand-shaved ice", "zh_TW": "芋圓刀削冰", "fr": "Boulettes de taro et glace rabotée à la main"}, "address_zh": "臺北市臨江街87號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "ji-pin-salted-chicken", "name": "極品鹹水雞 永吉路", "kind": "taiwanese", "dish": {"en": "Salted chilled chicken", "zh_TW": "鹹水雞", "fr": "Poulet froid à l’eau salée"}, "address_zh": "臺北市永吉路30巷107號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "tian-man-nougat", "name": "甜滿 永康街", "kind": "sweets", "dish": {"en": "Scallion nougat crackers", "zh_TW": "香蔥牛軋餅", "fr": "Crackers fourrés au nougat et à la ciboule"}, "address_zh": "臺北市永康街31巷10號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "mata-tofu-pudding", "name": "山海豆花 MATA Tofu 永康街", "kind": "sweets", "dish": {"en": "Tofu pudding with peanut brittle", "zh_TW": "花生酥豆花", "fr": "Douhua (flan de tofu) au croquant de cacahuète"}, "address_zh": "臺北市永康街63號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "yu-xiang-yuan-taro", "name": "芋香園 大安路", "kind": "sweets", "dish": {"en": "Taro sago", "zh_TW": "芋頭西米露", "fr": "Sagou au taro"}, "address_zh": "臺北市大安路一段52巷20號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "muji-cafe-ttime", "name": "Café&Meal MUJI 統一時代店", "kind": "drinks", "dish": {"en": "Ice-cream milk tea, pudding", "zh_TW": "冰淇淋奶茶、布丁", "fr": "Thé au lait avec glace, flan"}, "address_zh": "臺北市忠孝東路五段8號B2", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "burnt-burger", "name": "BURNT BURGER SOCIAL CLUB", "kind": "international", "dish": {"en": "Burgers", "zh_TW": "漢堡", "fr": "Burgers"}, "address_zh": "臺北市基隆路一段147巷54號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "din-tai-fung-a13", "name": "鼎泰豐 A13店", "kind": "taiwanese", "dish": {"en": "Soup dumplings, pork chop fried rice", "zh_TW": "小籠包、排骨蛋炒飯", "fr": "Xiaolongbao (raviolis à la soupe), riz sauté à l’œuf et côtelette de porc"}, "appeal": "heritage", "heritage_note": {"en": "Din Tai Fung began in 1958 as a cooking-oil shop on Xinyi Road in Taipei and turned to xiaolongbao in the early 1970s. Its finely pleated soup dumplings made it a worldwide chain, and it is still a Taipei institution.", "zh_TW": "鼎泰豐 1958 年在臺北信義路開業時是油行，1970 年代初改賣小籠包；摺痕細密的小籠包讓它開遍全世界，至今仍是臺北的代表。", "fr": "Din Tai Fung est né en 1958 comme commerce d’huile de cuisson, rue Xinyi à Taipei, avant de passer aux xiaolongbao au début des années 1970. Ses raviolis finement plissés en ont fait une chaîne mondiale et une institution de Taipei."}, "source": "threads:@zeke_6973"},
-    {"id": "momo-paradise-fuxing", "name": "Mo-Mo-Paradise 台北復興牧場", "kind": "hotpot", "dish": {"en": "All-you-can-eat sukiyaki", "zh_TW": "壽喜燒吃到飽", "fr": "Sukiyaki à volonté"}, "address_zh": "臺北市復興南路一段42號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "vwi-chadwang", "name": "VWI by CHADWANG", "kind": "drinks", "dish": {"en": "Pour-over coffee", "zh_TW": "手沖咖啡", "fr": "Café filtre à la main"}, "address_zh": "臺北市忠孝東路三段251巷4弄16號", "vegetarian": true, "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "simple-kaffa-diamond-towers", "name": "SIMPLE KAFFA 興波咖啡 Diamond Towers", "kind": "drinks", "dish": {"en": "Coffee", "zh_TW": "咖啡", "fr": "Café"}, "address_zh": "臺北市忠孝東路三段268號", "vegetarian": true, "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "glo-froyo", "name": "GLÖ FROYO 忠孝敦化店", "kind": "sweets", "dish": {"en": "Frozen yogurt", "zh_TW": "冷凍優格冰淇淋", "fr": "Yaourt glacé"}, "address_zh": "臺北市東區地下街（捷運忠孝敦化站）", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "draft-land-xinyi", "name": "Draft Land Xinyi", "kind": "bar", "dish": {"en": "Cocktails", "zh_TW": "調酒", "fr": "Cocktails"}, "address_zh": "臺北市松高路19號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "chun-shan-tea", "name": "春山茶水舖", "kind": "drinks", "dish": {"en": "Tea drinks", "zh_TW": "手搖茶", "fr": "Thés à emporter"}, "address_zh": "臺北市復興南路二段323號", "vegetarian": true, "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "kirin-ramen", "name": "麒麟創作拉麵坊", "kind": "ramen", "dish": {"en": "Ramen, chashu rice", "zh_TW": "拉麵、叉燒飯", "fr": "Ramen, riz au porc chashu"}, "hint": {"en": "木麒麟, right across the lane, is a different shop.", "zh_TW": "正對面的木麒麟是另一家店。", "fr": "木麒麟, juste en face dans la ruelle, est une autre boutique."}, "address_zh": "臺北市中山北路一段140巷25號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "fu-da-steamed-dumplings", "name": "福大蒸餃館", "kind": "taiwanese", "dish": {"en": "Steamed dumplings, wontons in chili oil", "zh_TW": "蒸餃、紅油抄手", "fr": "Raviolis vapeur, wontons à l’huile pimentée"}, "address_zh": "臺北市中山北路一段140巷11號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "chi-yin-ramen", "name": "池音 雞白湯ラーメン", "kind": "ramen", "dish": {"en": "Chicken paitan ramen", "zh_TW": "雞白湯拉麵", "fr": "Ramen au bouillon de poulet paitan"}, "address_zh": "臺北市赤峰街23巷25號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "fu-ba-wang-pork-knuckle", "name": "富霸王豬腳", "kind": "taiwanese", "dish": {"en": "Pork knuckle, braised pork rice", "zh_TW": "豬腳、滷肉飯", "fr": "Jarret de porc, riz au porc braisé"}, "address_zh": "臺北市南京東路二段115巷20號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "jin-zhu-shi-tang", "name": "金豬食堂", "kind": "international", "dish": {"en": "Korean BBQ", "zh_TW": "韓式烤肉", "fr": "Barbecue coréen"}, "address_zh": "臺北市南京東路一段29號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "a-cheng-goose-jilin", "name": "台北中山阿城鵝肉 吉林總店", "kind": "taiwanese", "dish": {"en": "Smoked goose", "zh_TW": "煙燻鵝肉", "fr": "Oie fumée"}, "hint": {"en": "Expect a queue.", "zh_TW": "常要排隊。", "fr": "Prévoyez de faire la queue."}, "address_zh": "臺北市吉林路105號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "waku-waku-kitchen", "name": "waku waku kitchen", "kind": "international", "dish": {"en": "Wood-fired pizza", "zh_TW": "窯烤披薩", "fr": "Pizza au feu de bois"}, "address_zh": "臺北市承德路一段87號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "lao-pai-zhang-pork-knuckle", "name": "老牌張豬腳飯", "kind": "taiwanese", "dish": {"en": "Braised pork knuckle rice, bamboo shoot soup", "zh_TW": "腿庫飯、竹筍湯", "fr": "Riz au jarret de porc braisé, soupe de pousses de bambou"}, "address_zh": "臺北市民族西路296號", "appeal": "heritage", "heritage_note": {"en": "老牌 means \"old brand\". Braised pork knuckle rice (腿庫飯) is a staple of Taiwanese eateries; the shop is in Datong district, near Dalongdong, one of Taipei's oldest neighbourhoods.", "zh_TW": "「老牌」就是老字號。腿庫飯是臺灣小吃店的經典；店在大同區，靠近臺北最古老的街區之一大龍峒。", "fr": "老牌 signifie « vieille enseigne ». Le riz au jarret de porc braisé (腿庫飯) est un classique des gargotes taïwanaises ; la boutique est à Datong, près de Dalongdong, l’un des plus anciens quartiers de Taipei."}, "source": "threads:@zeke_6973"},
-    {"id": "mikkeller-taipei", "name": "Mikkeller Taipei 米凱樂啤酒吧", "kind": "bar", "dish": {"en": "Craft beer", "zh_TW": "精釀啤酒", "fr": "Bière artisanale"}, "address_zh": "臺北市南京西路241號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "tunan-society", "name": "圖南社 Tunan Society", "kind": "japanese", "dish": {"en": "Grilled vegetables, Japanese curry", "zh_TW": "烤蔬菜、日式咖哩", "fr": "Légumes grillés, curry japonais"}, "address_zh": "臺北市中華路二段75巷19-1號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "feng-yue-bakery", "name": "楓悅烘焙坊", "kind": "sweets", "dish": {"en": "Bread, pudding", "zh_TW": "麵包、布丁", "fr": "Pain, flan"}, "address_zh": "臺北市廣州街10-1號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "liu-shan-dong-beef-noodles", "name": "劉山東小吃店", "kind": "beef_noodles", "dish": {"en": "Beef noodles", "zh_TW": "牛肉麵", "fr": "Nouilles au bœuf"}, "address_zh": "臺北市開封街一段14巷2號", "appeal": "heritage", "heritage_note": {"en": "A long-running beef noodle shop tucked in an alley near Taipei Main Station. Beef noodle soup took shape in Taiwan after 1949, when cooks from mainland China, Shandong among them, adapted their noodle traditions.", "zh_TW": "藏在臺北車站附近巷子裡的老牌牛肉麵店。牛肉麵是 1949 年後在臺灣成形的，來自中國大陸各地（包括山東）的師傅把家鄉麵食改成臺灣口味。", "fr": "Une maison de nouilles au bœuf de longue date, cachée dans une ruelle près de la gare centrale de Taipei. La soupe de nouilles au bœuf a pris forme à Taïwan après 1949, quand des cuisiniers du continent, du Shandong notamment, ont adapté leurs traditions."}, "source": "threads:@zeke_6973"},
-    {"id": "ichibanchi-sukiyaki-kaifeng", "name": "一番地壽喜燒 開封店", "kind": "hotpot", "dish": {"en": "All-you-can-eat sukiyaki", "zh_TW": "壽喜燒吃到飽", "fr": "Sukiyaki à volonté"}, "address_zh": "臺北市開封街一段48號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "hometown-chicken-shilin", "name": "家鄉碳烤香雞排 士林店", "kind": "taiwanese", "dish": {"en": "Chargrilled chicken cutlet", "zh_TW": "碳烤雞排", "fr": "Escalope de poulet grillée au charbon"}, "address_zh": "臺北市基河路1號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "yummy-yummy-milk-tea", "name": "亞米亞米 士林", "kind": "drinks", "dish": {"en": "Milk tea", "zh_TW": "奶茶", "fr": "Thé au lait"}, "hint": {"en": "Expect a queue.", "zh_TW": "常要排隊。", "fr": "Prévoyez de faire la queue."}, "address_zh": "臺北市士林區（士林夜市）", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "chen-ji-fried-chicken-beitou", "name": "陳季炸雞 北投店", "kind": "taiwanese", "dish": {"en": "Fried chicken, tempura, squid", "zh_TW": "炸雞、甜不辣、魷魚", "fr": "Poulet frit, tempura, calmar"}, "address_zh": "臺北市北投區公舘路5號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "gao-ji-tea-beitou", "name": "北投高記茶莊總店", "kind": "drinks", "dish": {"en": "Black tea", "zh_TW": "紅茶", "fr": "Thé noir"}, "address_zh": "臺北市北投區清江路25巷54號", "vegetarian": true, "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "beitou-fried-egg-scallion-pancake", "name": "北投炸蛋蔥油餅", "kind": "taiwanese", "dish": {"en": "Scallion pancake with fried egg", "zh_TW": "炸蛋蔥油餅", "fr": "Galette à la ciboule avec œuf frit"}, "address_zh": "臺北市北投區光明路218號", "appeal": "pure", "source": "threads:@zeke_6973"}
+    {
+      "id": "shi-yi-xiang-beef-noodles",
+      "name": "十一香牛肉麵 景美店",
+      "kind": "beef_noodles",
+      "dish": {
+        "en": "Half-tendon beef noodles, dry noodles",
+        "zh_TW": "半筋半肉牛肉麵、乾拌麵",
+        "fr": "Nouilles au bœuf moitié tendon moitié viande, nouilles sèches"
+      },
+      "hint": {
+        "en": "For the dry noodles, add chili oil and chopped pickled mustard.",
+        "zh_TW": "乾拌麵可加辣椒油和榨菜碎。",
+        "fr": "Pour les nouilles sèches, ajoutez de l’huile pimentée et de la moutarde marinée hachée."
+      },
+      "address_zh": "臺北市文山區景美街5巷2之1號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "zheng-teng-he-fried-chicken",
+      "name": "正騰和脆皮炸雞 景美店",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Crispy fried chicken",
+        "zh_TW": "脆皮炸雞",
+        "fr": "Poulet frit croustillant"
+      },
+      "address_zh": "臺北市文山區景美街90號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.99032,
+        "lng": 121.54152
+      }
+    },
+    {
+      "id": "gu-xiang-chicken-rice",
+      "name": "穀香雞肉飯",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Sichuan-pepper chicken rice",
+        "zh_TW": "椒麻口水雞肉飯",
+        "fr": "Riz au poulet au poivre du Sichuan"
+      },
+      "address_zh": "臺北市文山區景美街100號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.99032,
+        "lng": 121.54152
+      }
+    },
+    {
+      "id": "jingmei-hao-zhi-wei",
+      "name": "果汁先生 景美好汁味",
+      "kind": "drinks",
+      "dish": {
+        "en": "Apple milk",
+        "zh_TW": "蘋果牛奶",
+        "fr": "Lait à la pomme"
+      },
+      "address_zh": "臺北市文山區景美街42號",
+      "vegetarian": true,
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.99032,
+        "lng": 121.54152
+      }
+    },
+    {
+      "id": "xiao-liu-vietnamese",
+      "name": "小六越南小吃",
+      "kind": "international",
+      "dish": {
+        "en": "Vietnamese food",
+        "zh_TW": "越南小吃",
+        "fr": "Cuisine vietnamienne"
+      },
+      "address_zh": "臺北市文山區景美街104號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.99032,
+        "lng": 121.54152
+      }
+    },
+    {
+      "id": "yang-jia-dumplings",
+      "name": "楊家手工水餃",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Handmade dumplings",
+        "zh_TW": "手工水餃",
+        "fr": "Raviolis faits main"
+      },
+      "hint": {
+        "en": "Order 5, 10 or 15 and mix the fillings.",
+        "zh_TW": "可點 5、10 或 15 顆混搭口味。",
+        "fr": "Commandez-en 5, 10 ou 15 et panachez les farces."
+      },
+      "address_zh": "臺北市文山區景後街176號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.99126,
+        "lng": 121.54246
+      }
+    },
+    {
+      "id": "a-hua-stir-fry-jingmei",
+      "name": "阿華熱炒 景美",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Taiwanese stir-fries",
+        "zh_TW": "熱炒",
+        "fr": "Plats sautés taïwanais"
+      },
+      "hint": {
+        "en": "It gets hot inside; takeaway is an option.",
+        "zh_TW": "店裡很熱，也可以外帶。",
+        "fr": "Il fait chaud à l’intérieur ; on peut aussi emporter."
+      },
+      "address_zh": "臺北市文山區景美街（景美夜市）",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.99032,
+        "lng": 121.54152
+      }
+    },
+    {
+      "id": "xiao-wang-zai-egg-crepe",
+      "name": "小旺仔蛋餅",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Egg crepe",
+        "zh_TW": "蛋餅",
+        "fr": "Crêpe à l’œuf"
+      },
+      "appeal": "pure",
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "jin-luo-zhou-noodles",
+      "name": "金羅洲麵食館",
+      "kind": "international",
+      "dish": {
+        "en": "Chongqing spicy noodles",
+        "zh_TW": "重慶麻辣麵食",
+        "fr": "Nouilles épicées de Chongqing"
+      },
+      "hint": {
+        "en": "Even \"mild\" is very spicy.",
+        "zh_TW": "小辣就很辣。",
+        "fr": "Même « peu épicé » est très épicé."
+      },
+      "appeal": "pure",
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "tokyo-kitchen-jingmei",
+      "name": "東京廚房 景華街",
+      "kind": "japanese",
+      "dish": {
+        "en": "Japanese curry",
+        "zh_TW": "日式咖哩",
+        "fr": "Curry japonais"
+      },
+      "address_zh": "臺北市文山區景華街24號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.9988,
+        "lng": 121.54751
+      }
+    },
+    {
+      "id": "jingmei-tong-yi-jia-steak",
+      "name": "景美同一家牛排",
+      "kind": "international",
+      "dish": {
+        "en": "Budget steak",
+        "zh_TW": "平價牛排",
+        "fr": "Steak bon marché"
+      },
+      "address_zh": "臺北市文山區景美街（小攤）",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.99032,
+        "lng": 121.54152
+      }
+    },
+    {
+      "id": "jingmei-shanghai-shengjian",
+      "name": "景美上海生煎包",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Pan-fried pork buns, red bean buns",
+        "zh_TW": "生煎包、豆沙包",
+        "fr": "Brioches au porc poêlées, brioches aux haricots rouges"
+      },
+      "address_zh": "臺北市文山區景文街55號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.98941,
+        "lng": 121.54088
+      }
+    },
+    {
+      "id": "first-salty-crispy-chicken",
+      "name": "台灣第一家鹹酥雞 景文街",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Popcorn chicken, fried tofu",
+        "zh_TW": "鹹酥雞、千頁豆腐",
+        "fr": "Bouchées de poulet frit, tofu frit"
+      },
+      "address_zh": "臺北市文山區景文街137號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Its name claims the title of Taiwan's first salty crispy chicken (鹹酥雞) stand. Bite-sized fried chicken tossed with salt, pepper and fried basil became Taiwan's archetypal late-night street snack.",
+        "zh_TW": "店名自稱「台灣第一家」鹹酥雞。一口大小的炸雞撒上椒鹽、拌炸九層塔，後來成了臺灣最典型的宵夜街頭小吃。",
+        "fr": "Son nom revendique le titre de premier stand de poulet frit salé (鹹酥雞) de Taïwan. Ces bouchées de poulet frit au sel, au poivre et au basilic frit sont devenues l’en-cas de rue nocturne par excellence à Taïwan."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.98941,
+        "lng": 121.54088
+      }
+    },
+    {
+      "id": "mint-pasta-jingmei",
+      "name": "MINT PASTA 綠薄荷麵食坊 景興路",
+      "kind": "international",
+      "dish": {
+        "en": "Cream pasta",
+        "zh_TW": "奶醬義大利麵",
+        "fr": "Pâtes à la crème"
+      },
+      "address_zh": "臺北市文山區景興路274之2號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "muzha-ice-house",
+      "name": "木柵製冰所",
+      "kind": "sweets",
+      "dish": {
+        "en": "Shaved ice",
+        "zh_TW": "刨冰",
+        "fr": "Glace pilée"
+      },
+      "address_zh": "臺北市文山區木新路二段295-1號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.98268,
+        "lng": 121.56547
+      }
+    },
+    {
+      "id": "yan-san-wen-ti-niu-huang",
+      "name": "延三溫體牛 黃記 公館",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Beef fried rice",
+        "zh_TW": "牛肉炒飯",
+        "fr": "Riz sauté au bœuf"
+      },
+      "address_zh": "臺北市羅斯福路三段244巷11號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.01689,
+        "lng": 121.53093
+      }
+    },
+    {
+      "id": "xiao-chuan-xi-tang",
+      "name": "小川西堂 北方清燉牛肉麵",
+      "kind": "beef_noodles",
+      "dish": {
+        "en": "Clear-broth beef noodles, paomo",
+        "zh_TW": "清燉牛肉麵、泡饃",
+        "fr": "Nouilles au bœuf en bouillon clair, paomo"
+      },
+      "address_zh": "臺北市羅斯福路三段244巷13號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.01689,
+        "lng": 121.53093
+      }
+    },
+    {
+      "id": "mr-xue-fu-gongguan",
+      "name": "Mr. 雪腐 公館店",
+      "kind": "sweets",
+      "dish": {
+        "en": "Snow ice",
+        "zh_TW": "綿綿冰",
+        "fr": "Glace neige"
+      },
+      "address_zh": "臺北市羅斯福路三段244巷21號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.01689,
+        "lng": 121.53093
+      }
+    },
+    {
+      "id": "tai-yi-milk-king",
+      "name": "臺一牛奶大王",
+      "kind": "sweets",
+      "dish": {
+        "en": "Milk shaved ice",
+        "zh_TW": "牛奶冰",
+        "fr": "Glace pilée au lait"
+      },
+      "address_zh": "臺北市新生南路三段82號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "An old-school ice and sweet-soup shop facing National Taiwan University that has fed generations of students. Its milk ice and tangyuan keep the flavours of Taiwan's classic ice parlours.",
+        "zh_TW": "臺大對面的老派冰店兼甜湯店，餵飽了好幾代臺大學生；牛奶冰和湯圓保留著臺灣傳統冰果室的味道。",
+        "fr": "Un glacier à l’ancienne, face à l’Université nationale de Taïwan, qui a nourri des générations d’étudiants. Sa glace au lait et ses tangyuan gardent le goût des glaciers taïwanais d’autrefois."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.01894,
+        "lng": 121.53361
+      }
+    },
+    {
+      "id": "jun-shifu-beef-noodles",
+      "name": "竣師父牛肉麵",
+      "kind": "beef_noodles",
+      "dish": {
+        "en": "Sichuan-pepper dry beef noodles, century-egg dry noodles",
+        "zh_TW": "椒麻牛肉乾拌麵、皮蛋乾麵",
+        "fr": "Nouilles sèches au bœuf et au poivre du Sichuan, nouilles sèches à l’œuf de cent ans"
+      },
+      "hint": {
+        "en": "Add a soft-boiled egg to the dry noodles; the chili oil is hot.",
+        "zh_TW": "乾麵可加溫泉蛋；紅油很辣。",
+        "fr": "Ajoutez un œuf mollet aux nouilles sèches ; l’huile pimentée est forte."
+      },
+      "appeal": "pure",
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "patty-addy-burger",
+      "name": "Patty Addy Burger",
+      "kind": "international",
+      "dish": {
+        "en": "Cheeseburger",
+        "zh_TW": "牛肉起司漢堡",
+        "fr": "Cheeseburger"
+      },
+      "address_zh": "臺北市大安路一段51巷23號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04308,
+        "lng": 121.54714
+      }
+    },
+    {
+      "id": "tian-xia-san-jue",
+      "name": "天下三絕麵食館",
+      "kind": "beef_noodles",
+      "dish": {
+        "en": "Beef noodles, pork knuckle",
+        "zh_TW": "牛肉麵、豬腳",
+        "fr": "Nouilles au bœuf, jarret de porc"
+      },
+      "address_zh": "臺北市仁愛路四段27巷3號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.03983,
+        "lng": 121.54521
+      }
+    },
+    {
+      "id": "wen-du-dessert",
+      "name": "溫度 信義路四段",
+      "kind": "sweets",
+      "dish": {
+        "en": "Seasonal pudding",
+        "zh_TW": "限定布丁",
+        "fr": "Flan en édition limitée"
+      },
+      "hint": {
+        "en": "The shop is tiny.",
+        "zh_TW": "店面很小。",
+        "fr": "La boutique est minuscule."
+      },
+      "address_zh": "臺北市信義路四段60-100號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "hong-ye-cake",
+      "name": "紅葉蛋糕 仁愛總店",
+      "kind": "sweets",
+      "dish": {
+        "en": "Black Forest cake, black sesame roll",
+        "zh_TW": "黑森林蛋糕、黑芝麻卷",
+        "fr": "Forêt-noire, roulé au sésame noir"
+      },
+      "address_zh": "臺北市仁愛路三段26-5號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "A long-established Taipei bakery known for old-style cakes. Its Black Forest is a classic of Taiwanese bakeries, a taste many locals remember from childhood birthdays.",
+        "zh_TW": "臺北的老字號蛋糕店，以傳統口味蛋糕聞名；黑森林是臺灣麵包店的經典，是許多臺北人童年生日的味道。",
+        "fr": "Une pâtisserie de longue date à Taipei, connue pour ses gâteaux à l’ancienne. Sa forêt-noire est un classique des boulangeries taïwanaises, le goût des anniversaires d’enfance pour beaucoup."
+      },
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "yi-he-bai-tang",
+      "name": "伊禾白湯",
+      "kind": "ramen",
+      "dish": {
+        "en": "Chicken paitan ramen, nut panna cotta",
+        "zh_TW": "雞白湯拉麵、堅果奶酪",
+        "fr": "Ramen au bouillon de poulet paitan, panna cotta aux noix"
+      },
+      "hint": {
+        "en": "Take a queue number at the shop; the wait can be several hours.",
+        "zh_TW": "要現場抽號碼牌，可能要等好幾個小時。",
+        "fr": "Prenez un ticket d’attente sur place ; l’attente peut durer plusieurs heures."
+      },
+      "address_zh": "臺北市光復南路519巷9號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.03188,
+        "lng": 121.55788
+      }
+    },
+    {
+      "id": "kankitsu-shinn",
+      "name": "柑橘 Shinn",
+      "kind": "ramen",
+      "dish": {
+        "en": "Ramen",
+        "zh_TW": "拉麵",
+        "fr": "Ramen"
+      },
+      "address_zh": "臺北市仁愛路四段228-6號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "curry-lab-tokyo",
+      "name": "Curry Lab. Tokyo",
+      "kind": "japanese",
+      "dish": {
+        "en": "Japanese curry with omelette",
+        "zh_TW": "日式咖哩加歐姆蛋",
+        "fr": "Curry japonais avec omelette"
+      },
+      "address_zh": "臺北市泰順街40巷2號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.02435,
+        "lng": 121.53041
+      }
+    },
+    {
+      "id": "lu-guang-da-jie",
+      "name": "陸光大姐",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Sichuan-pepper fried egg, stir-fried rice cake",
+        "zh_TW": "花椒炸蛋、雪菜炒年糕",
+        "fr": "Œuf frit au poivre du Sichuan, galettes de riz sautées"
+      },
+      "address_zh": "臺北市和平東路二段133號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Its cooking comes from Taiwan's military villages (眷村), where families who came from mainland China after 1949 mixed recipes from many provinces into a new home cooking. Hearty, spicy stir-fries are its hallmark.",
+        "zh_TW": "這是眷村菜：1949 年後從中國大陸來臺的軍眷聚居在眷村，把各省家鄉菜混出新的家常味，重口味的熱炒是招牌。",
+        "fr": "Sa cuisine vient des villages militaires (眷村) de Taïwan, où les familles venues de Chine continentale après 1949 ont mêlé les recettes de nombreuses provinces en une nouvelle cuisine familiale, généreuse et épicée."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.02548,
+        "lng": 121.53837
+      }
+    },
+    {
+      "id": "leega-korean",
+      "name": "李家餐廳 Leega",
+      "kind": "international",
+      "dish": {
+        "en": "Busan pork soup with rice",
+        "zh_TW": "釜山豬肉湯飯",
+        "fr": "Soupe de porc de Busan avec riz"
+      },
+      "address_zh": "臺北市樂業街68號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.01988,
+        "lng": 121.5533
+      }
+    },
+    {
+      "id": "bai-jia-herbal-ribs",
+      "name": "白家通化十全排骨",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Herbal pork rib soup, tossed vermicelli",
+        "zh_TW": "十全排骨湯、香拌麵線",
+        "fr": "Soupe de travers de porc aux herbes médicinales, vermicelles mélangés"
+      },
+      "address_zh": "臺北市通化街62號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Shiquan (ten-herb) soup is a traditional Chinese tonic simmered with ten medicinal herbs, eaten in Taiwan to warm the body, above all in winter. The shop is on Tonghua Street, by the Linjiang Street (Tonghua) night market.",
+        "zh_TW": "十全湯是用十味中藥材燉的傳統補湯，臺灣人冬天特別愛喝來暖身；店在通化街，就在臨江街（通化）夜市旁。",
+        "fr": "La soupe shiquan (« dix herbes ») est un tonique chinois traditionnel mijoté avec dix plantes médicinales, pris à Taïwan pour se réchauffer, surtout l’hiver. La boutique est rue Tonghua, près du marché de nuit de Linjiang (Tonghua)."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.02873,
+        "lng": 121.55381
+      }
+    },
+    {
+      "id": "ou-hua-roast-goose",
+      "name": "香港澳華燒鵝",
+      "kind": "international",
+      "dish": {
+        "en": "Cantonese roast goose, crispy pork",
+        "zh_TW": "燒鵝、脆皮燒肉",
+        "fr": "Oie rôtie cantonaise, porc croustillant"
+      },
+      "address_zh": "臺北市通化街38巷21號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.03092,
+        "lng": 121.55375
+      }
+    },
+    {
+      "id": "yu-pin-yuan-tangyuan",
+      "name": "御品元冰火湯圓",
+      "kind": "sweets",
+      "dish": {
+        "en": "Hot rice balls on shaved ice",
+        "zh_TW": "冰火湯圓",
+        "fr": "Boulettes de riz chaudes sur glace pilée"
+      },
+      "address_zh": "臺北市通化街39巷50弄31號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.02909,
+        "lng": 121.555
+      }
+    },
+    {
+      "id": "tonghua-jiufen-taro-balls",
+      "name": "通化夜市九份芋圓",
+      "kind": "sweets",
+      "dish": {
+        "en": "Taro balls with hand-shaved ice",
+        "zh_TW": "芋圓刀削冰",
+        "fr": "Boulettes de taro et glace rabotée à la main"
+      },
+      "address_zh": "臺北市臨江街87號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.02992,
+        "lng": 121.5553
+      }
+    },
+    {
+      "id": "ji-pin-salted-chicken",
+      "name": "極品鹹水雞 永吉路",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Salted chilled chicken",
+        "zh_TW": "鹹水雞",
+        "fr": "Poulet froid à l’eau salée"
+      },
+      "address_zh": "臺北市永吉路30巷107號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04506,
+        "lng": 121.56882
+      }
+    },
+    {
+      "id": "tian-man-nougat",
+      "name": "甜滿 永康街",
+      "kind": "sweets",
+      "dish": {
+        "en": "Scallion nougat crackers",
+        "zh_TW": "香蔥牛軋餅",
+        "fr": "Crackers fourrés au nougat et à la ciboule"
+      },
+      "address_zh": "臺北市永康街31巷10號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.03155,
+        "lng": 121.53057
+      }
+    },
+    {
+      "id": "mata-tofu-pudding",
+      "name": "山海豆花 MATA Tofu 永康街",
+      "kind": "sweets",
+      "dish": {
+        "en": "Tofu pudding with peanut brittle",
+        "zh_TW": "花生酥豆花",
+        "fr": "Douhua (flan de tofu) au croquant de cacahuète"
+      },
+      "address_zh": "臺北市永康街63號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.03246,
+        "lng": 121.52973
+      }
+    },
+    {
+      "id": "yu-xiang-yuan-taro",
+      "name": "芋香園 大安路",
+      "kind": "sweets",
+      "dish": {
+        "en": "Taro sago",
+        "zh_TW": "芋頭西米露",
+        "fr": "Sagou au taro"
+      },
+      "address_zh": "臺北市大安路一段52巷20號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04311,
+        "lng": 121.54534
+      }
+    },
+    {
+      "id": "muji-cafe-ttime",
+      "name": "Café&Meal MUJI 統一時代店",
+      "kind": "drinks",
+      "dish": {
+        "en": "Ice-cream milk tea, pudding",
+        "zh_TW": "冰淇淋奶茶、布丁",
+        "fr": "Thé au lait avec glace, flan"
+      },
+      "address_zh": "臺北市忠孝東路五段8號B2",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04087,
+        "lng": 121.57406
+      }
+    },
+    {
+      "id": "burnt-burger",
+      "name": "BURNT BURGER SOCIAL CLUB",
+      "kind": "international",
+      "dish": {
+        "en": "Burgers",
+        "zh_TW": "漢堡",
+        "fr": "Burgers"
+      },
+      "address_zh": "臺北市基隆路一段147巷54號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04253,
+        "lng": 121.56574
+      }
+    },
+    {
+      "id": "din-tai-fung-a13",
+      "name": "鼎泰豐 A13店",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Soup dumplings, pork chop fried rice",
+        "zh_TW": "小籠包、排骨蛋炒飯",
+        "fr": "Xiaolongbao (raviolis à la soupe), riz sauté à l’œuf et côtelette de porc"
+      },
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Din Tai Fung began in 1958 as a cooking-oil shop on Xinyi Road in Taipei and turned to xiaolongbao in the early 1970s. Its finely pleated soup dumplings made it a worldwide chain, and it is still a Taipei institution.",
+        "zh_TW": "鼎泰豐 1958 年在臺北信義路開業時是油行，1970 年代初改賣小籠包；摺痕細密的小籠包讓它開遍全世界，至今仍是臺北的代表。",
+        "fr": "Din Tai Fung est né en 1958 comme commerce d’huile de cuisson, rue Xinyi à Taipei, avant de passer aux xiaolongbao au début des années 1970. Ses raviolis finement plissés en ont fait une chaîne mondiale et une institution de Taipei."
+      },
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "momo-paradise-fuxing",
+      "name": "Mo-Mo-Paradise 台北復興牧場",
+      "kind": "hotpot",
+      "dish": {
+        "en": "All-you-can-eat sukiyaki",
+        "zh_TW": "壽喜燒吃到飽",
+        "fr": "Sukiyaki à volonté"
+      },
+      "address_zh": "臺北市復興南路一段42號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04626,
+        "lng": 121.54383
+      }
+    },
+    {
+      "id": "vwi-chadwang",
+      "name": "VWI by CHADWANG",
+      "kind": "drinks",
+      "dish": {
+        "en": "Pour-over coffee",
+        "zh_TW": "手沖咖啡",
+        "fr": "Café filtre à la main"
+      },
+      "address_zh": "臺北市忠孝東路三段251巷4弄16號",
+      "vegetarian": true,
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04235,
+        "lng": 121.54117
+      }
+    },
+    {
+      "id": "simple-kaffa-diamond-towers",
+      "name": "SIMPLE KAFFA 興波咖啡 Diamond Towers",
+      "kind": "drinks",
+      "dish": {
+        "en": "Coffee",
+        "zh_TW": "咖啡",
+        "fr": "Café"
+      },
+      "address_zh": "臺北市忠孝東路三段268號",
+      "vegetarian": true,
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04193,
+        "lng": 121.53606
+      }
+    },
+    {
+      "id": "glo-froyo",
+      "name": "GLÖ FROYO 忠孝敦化店",
+      "kind": "sweets",
+      "dish": {
+        "en": "Frozen yogurt",
+        "zh_TW": "冷凍優格冰淇淋",
+        "fr": "Yaourt glacé"
+      },
+      "address_zh": "臺北市東區地下街（捷運忠孝敦化站）",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04153,
+        "lng": 121.54851
+      }
+    },
+    {
+      "id": "draft-land-xinyi",
+      "name": "Draft Land Xinyi",
+      "kind": "bar",
+      "dish": {
+        "en": "Cocktails",
+        "zh_TW": "調酒",
+        "fr": "Cocktails"
+      },
+      "address_zh": "臺北市松高路19號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.03905,
+        "lng": 121.57019
+      }
+    },
+    {
+      "id": "chun-shan-tea",
+      "name": "春山茶水舖",
+      "kind": "drinks",
+      "dish": {
+        "en": "Tea drinks",
+        "zh_TW": "手搖茶",
+        "fr": "Thés à emporter"
+      },
+      "address_zh": "臺北市復興南路二段323號",
+      "vegetarian": true,
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.02316,
+        "lng": 121.54345
+      }
+    },
+    {
+      "id": "kirin-ramen",
+      "name": "麒麟創作拉麵坊",
+      "kind": "ramen",
+      "dish": {
+        "en": "Ramen, chashu rice",
+        "zh_TW": "拉麵、叉燒飯",
+        "fr": "Ramen, riz au porc chashu"
+      },
+      "hint": {
+        "en": "木麒麟, right across the lane, is a different shop.",
+        "zh_TW": "正對面的木麒麟是另一家店。",
+        "fr": "木麒麟, juste en face dans la ruelle, est une autre boutique."
+      },
+      "address_zh": "臺北市中山北路一段140巷25號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.05145,
+        "lng": 121.52091
+      }
+    },
+    {
+      "id": "fu-da-steamed-dumplings",
+      "name": "福大蒸餃館",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Steamed dumplings, wontons in chili oil",
+        "zh_TW": "蒸餃、紅油抄手",
+        "fr": "Raviolis vapeur, wontons à l’huile pimentée"
+      },
+      "address_zh": "臺北市中山北路一段140巷11號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.05145,
+        "lng": 121.52091
+      }
+    },
+    {
+      "id": "chi-yin-ramen",
+      "name": "池音 雞白湯ラーメン",
+      "kind": "ramen",
+      "dish": {
+        "en": "Chicken paitan ramen",
+        "zh_TW": "雞白湯拉麵",
+        "fr": "Ramen au bouillon de poulet paitan"
+      },
+      "address_zh": "臺北市赤峰街23巷25號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.05389,
+        "lng": 121.5198
+      }
+    },
+    {
+      "id": "fu-ba-wang-pork-knuckle",
+      "name": "富霸王豬腳",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Pork knuckle, braised pork rice",
+        "zh_TW": "豬腳、滷肉飯",
+        "fr": "Jarret de porc, riz au porc braisé"
+      },
+      "address_zh": "臺北市南京東路二段115巷20號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.05323,
+        "lng": 121.53362
+      }
+    },
+    {
+      "id": "jin-zhu-shi-tang",
+      "name": "金豬食堂",
+      "kind": "international",
+      "dish": {
+        "en": "Korean BBQ",
+        "zh_TW": "韓式烤肉",
+        "fr": "Barbecue coréen"
+      },
+      "address_zh": "臺北市南京東路一段29號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.05213,
+        "lng": 121.5234
+      }
+    },
+    {
+      "id": "a-cheng-goose-jilin",
+      "name": "台北中山阿城鵝肉 吉林總店",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Smoked goose",
+        "zh_TW": "煙燻鵝肉",
+        "fr": "Oie fumée"
+      },
+      "hint": {
+        "en": "Expect a queue.",
+        "zh_TW": "常要排隊。",
+        "fr": "Prévoyez de faire la queue."
+      },
+      "address_zh": "臺北市吉林路105號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.06543,
+        "lng": 121.53038
+      }
+    },
+    {
+      "id": "waku-waku-kitchen",
+      "name": "waku waku kitchen",
+      "kind": "international",
+      "dish": {
+        "en": "Wood-fired pizza",
+        "zh_TW": "窯烤披薩",
+        "fr": "Pizza au feu de bois"
+      },
+      "address_zh": "臺北市承德路一段87號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04727,
+        "lng": 121.51611
+      }
+    },
+    {
+      "id": "lao-pai-zhang-pork-knuckle",
+      "name": "老牌張豬腳飯",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Braised pork knuckle rice, bamboo shoot soup",
+        "zh_TW": "腿庫飯、竹筍湯",
+        "fr": "Riz au jarret de porc braisé, soupe de pousses de bambou"
+      },
+      "address_zh": "臺北市民族西路296號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "老牌 means \"old brand\". Braised pork knuckle rice (腿庫飯) is a staple of Taiwanese eateries; the shop is in Datong district, near Dalongdong, one of Taipei's oldest neighbourhoods.",
+        "zh_TW": "「老牌」就是老字號。腿庫飯是臺灣小吃店的經典；店在大同區，靠近臺北最古老的街區之一大龍峒。",
+        "fr": "老牌 signifie « vieille enseigne ». Le riz au jarret de porc braisé (腿庫飯) est un classique des gargotes taïwanaises ; la boutique est à Datong, près de Dalongdong, l’un des plus anciens quartiers de Taipei."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.06866,
+        "lng": 121.51008
+      }
+    },
+    {
+      "id": "mikkeller-taipei",
+      "name": "Mikkeller Taipei 米凱樂啤酒吧",
+      "kind": "bar",
+      "dish": {
+        "en": "Craft beer",
+        "zh_TW": "精釀啤酒",
+        "fr": "Bière artisanale"
+      },
+      "address_zh": "臺北市南京西路241號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.05239,
+        "lng": 121.52145
+      }
+    },
+    {
+      "id": "tunan-society",
+      "name": "圖南社 Tunan Society",
+      "kind": "japanese",
+      "dish": {
+        "en": "Grilled vegetables, Japanese curry",
+        "zh_TW": "烤蔬菜、日式咖哩",
+        "fr": "Légumes grillés, curry japonais"
+      },
+      "address_zh": "臺北市中華路二段75巷19-1號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "feng-yue-bakery",
+      "name": "楓悅烘焙坊",
+      "kind": "sweets",
+      "dish": {
+        "en": "Bread, pudding",
+        "zh_TW": "麵包、布丁",
+        "fr": "Pain, flan"
+      },
+      "address_zh": "臺北市廣州街10-1號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.03548,
+        "lng": 121.50812
+      }
+    },
+    {
+      "id": "liu-shan-dong-beef-noodles",
+      "name": "劉山東小吃店",
+      "kind": "beef_noodles",
+      "dish": {
+        "en": "Beef noodles",
+        "zh_TW": "牛肉麵",
+        "fr": "Nouilles au bœuf"
+      },
+      "address_zh": "臺北市開封街一段14巷2號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "A long-running beef noodle shop tucked in an alley near Taipei Main Station. Beef noodle soup took shape in Taiwan after 1949, when cooks from mainland China, Shandong among them, adapted their noodle traditions.",
+        "zh_TW": "藏在臺北車站附近巷子裡的老牌牛肉麵店。牛肉麵是 1949 年後在臺灣成形的，來自中國大陸各地（包括山東）的師傅把家鄉麵食改成臺灣口味。",
+        "fr": "Une maison de nouilles au bœuf de longue date, cachée dans une ruelle près de la gare centrale de Taipei. La soupe de nouilles au bœuf a pris forme à Taïwan après 1949, quand des cuisiniers du continent, du Shandong notamment, ont adapté leurs traditions."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04558,
+        "lng": 121.51382
+      }
+    },
+    {
+      "id": "ichibanchi-sukiyaki-kaifeng",
+      "name": "一番地壽喜燒 開封店",
+      "kind": "hotpot",
+      "dish": {
+        "en": "All-you-can-eat sukiyaki",
+        "zh_TW": "壽喜燒吃到飽",
+        "fr": "Sukiyaki à volonté"
+      },
+      "address_zh": "臺北市開封街一段48號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04596,
+        "lng": 121.51041
+      }
+    },
+    {
+      "id": "hometown-chicken-shilin",
+      "name": "家鄉碳烤香雞排 士林店",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Chargrilled chicken cutlet",
+        "zh_TW": "碳烤雞排",
+        "fr": "Escalope de poulet grillée au charbon"
+      },
+      "address_zh": "臺北市基河路1號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.08512,
+        "lng": 121.52489
+      }
+    },
+    {
+      "id": "yummy-yummy-milk-tea",
+      "name": "亞米亞米 士林",
+      "kind": "drinks",
+      "dish": {
+        "en": "Milk tea",
+        "zh_TW": "奶茶",
+        "fr": "Thé au lait"
+      },
+      "hint": {
+        "en": "Expect a queue.",
+        "zh_TW": "常要排隊。",
+        "fr": "Prévoyez de faire la queue."
+      },
+      "address_zh": "臺北市士林區（士林夜市）",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.09184,
+        "lng": 121.52421
+      }
+    },
+    {
+      "id": "chen-ji-fried-chicken-beitou",
+      "name": "陳季炸雞 北投店",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Fried chicken, tempura, squid",
+        "zh_TW": "炸雞、甜不辣、魷魚",
+        "fr": "Poulet frit, tempura, calmar"
+      },
+      "address_zh": "臺北市北投區公舘路5號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.12289,
+        "lng": 121.50427
+      }
+    },
+    {
+      "id": "gao-ji-tea-beitou",
+      "name": "北投高記茶莊總店",
+      "kind": "drinks",
+      "dish": {
+        "en": "Black tea",
+        "zh_TW": "紅茶",
+        "fr": "Thé noir"
+      },
+      "address_zh": "臺北市北投區清江路25巷54號",
+      "vegetarian": true,
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.13159,
+        "lng": 121.50265
+      }
+    },
+    {
+      "id": "beitou-fried-egg-scallion-pancake",
+      "name": "北投炸蛋蔥油餅",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Scallion pancake with fried egg",
+        "zh_TW": "炸蛋蔥油餅",
+        "fr": "Galette à la ciboule avec œuf frit"
+      },
+      "address_zh": "臺北市北投區光明路218號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.13557,
+        "lng": 121.503
+      }
+    }
   ]
 }

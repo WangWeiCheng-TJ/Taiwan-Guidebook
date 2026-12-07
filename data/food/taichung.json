@@ -2,15 +2,99 @@
   "city_en": "Taichung City",
   "city_zh": "臺中市",
   "city_fr": "Taichung",
-  "local_label": { "en": "Taichung specialties", "zh_TW": "台中特色", "fr": "Spécialités de Taichung" },
+  "local_label": {
+    "en": "Taichung specialties",
+    "zh_TW": "台中特色",
+    "fr": "Spécialités de Taichung"
+  },
   "picks": [
-    {"id": "miyahara", "name": "宮原眼科", "kind": "sweets", "dish": {"en": "Ice cream, pineapple cakes", "zh_TW": "冰淇淋、鳳梨酥", "fr": "Glaces, gâteaux à l’ananas"}, "hint": {"en": "Long queue for the ice cream; the shop is the place in Explore.", "zh_TW": "冰淇淋常排隊；這家店就是景點裡的宮原眼科。", "fr": "Longue file pour les glaces ; la boutique est le lieu présenté dans Explorer."}, "address_zh": "臺中市中區中山路20號", "appeal": "heritage", "heritage_note": {"en": "The shop occupies a former eye clinic opened by the Japanese doctor Miyahara Takeo in the 1920s, restored as a pastry and ice cream shop.", "zh_TW": "店面是 1920 年代日本醫師宮原武熊開的眼科醫院舊址，整修後成了糕餅和冰淇淋店。", "fr": "La boutique occupe l’ancienne clinique ophtalmologique ouverte par le médecin japonais Miyahara Takeo dans les années 1920, restaurée en pâtisserie-glacier."}, "source": "claude:unverified"},
-    {"id": "fourth-credit-union", "name": "第四信用合作社", "kind": "sweets", "dish": {"en": "Ice cream", "zh_TW": "冰淇淋", "fr": "Glaces"}, "hint": {"en": "Same owners as Miyahara, a short walk away, in an old bank building.", "zh_TW": "跟宮原眼科同一家公司，走路幾分鐘，在舊銀行建築裡。", "fr": "Mêmes propriétaires que Miyahara, à quelques minutes à pied, dans une ancienne banque."}, "address_zh": "臺中市中區中山路72號", "appeal": "pure", "source": "claude:unverified"},
-    {"id": "chun-shui-tang-siwei", "name": "春水堂 四維創始店", "kind": "drinks", "dish": {"en": "Pearl milk tea", "zh_TW": "珍珠奶茶", "fr": "Thé au lait aux perles"}, "address_zh": "臺中市西區四維街30號", "appeal": "pure", "source": "claude:unverified"}
+    {
+      "id": "miyahara",
+      "name": "宮原眼科",
+      "kind": "sweets",
+      "dish": {
+        "en": "Ice cream, pineapple cakes",
+        "zh_TW": "冰淇淋、鳳梨酥",
+        "fr": "Glaces, gâteaux à l’ananas"
+      },
+      "hint": {
+        "en": "Long queue for the ice cream; the shop is the place in Explore.",
+        "zh_TW": "冰淇淋常排隊；這家店就是景點裡的宮原眼科。",
+        "fr": "Longue file pour les glaces ; la boutique est le lieu présenté dans Explorer."
+      },
+      "address_zh": "臺中市中區中山路20號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "The shop occupies a former eye clinic opened by the Japanese doctor Miyahara Takeo in the 1920s, restored as a pastry and ice cream shop.",
+        "zh_TW": "店面是 1920 年代日本醫師宮原武熊開的眼科醫院舊址，整修後成了糕餅和冰淇淋店。",
+        "fr": "La boutique occupe l’ancienne clinique ophtalmologique ouverte par le médecin japonais Miyahara Takeo dans les années 1920, restaurée en pâtisserie-glacier."
+      },
+      "source": "claude:unverified",
+      "coordinates": {
+        "lat": 24.14227,
+        "lng": 120.6781
+      }
+    },
+    {
+      "id": "fourth-credit-union",
+      "name": "第四信用合作社",
+      "kind": "sweets",
+      "dish": {
+        "en": "Ice cream",
+        "zh_TW": "冰淇淋",
+        "fr": "Glaces"
+      },
+      "hint": {
+        "en": "Same owners as Miyahara, a short walk away, in an old bank building.",
+        "zh_TW": "跟宮原眼科同一家公司，走路幾分鐘，在舊銀行建築裡。",
+        "fr": "Mêmes propriétaires que Miyahara, à quelques minutes à pied, dans une ancienne banque."
+      },
+      "address_zh": "臺中市中區中山路72號",
+      "appeal": "pure",
+      "source": "claude:unverified",
+      "coordinates": {
+        "lat": 24.14227,
+        "lng": 120.6781
+      }
+    },
+    {
+      "id": "chun-shui-tang-siwei",
+      "name": "春水堂 四維創始店",
+      "kind": "drinks",
+      "dish": {
+        "en": "Pearl milk tea",
+        "zh_TW": "珍珠奶茶",
+        "fr": "Thé au lait aux perles"
+      },
+      "address_zh": "臺中市西區四維街30號",
+      "appeal": "pure",
+      "source": "claude:unverified"
+    }
   ],
   "to_try": [
-    { "id": "suncake", "dish": {"en": "Suncake (flaky maltose pastry)", "zh_TW": "太陽餅", "fr": "Gâteau soleil (pâte feuilletée au maltose)"} },
-    { "id": "da-mian-geng", "dish": {"en": "Thick noodle soup (da mian geng)", "zh_TW": "大麵羹", "fr": "Soupe de nouilles épaisse (da mian geng)"} },
-    { "id": "ma-yi-soup", "dish": {"en": "Jute leaf soup (summer)", "zh_TW": "麻薏湯（夏季）", "fr": "Soupe de feuilles de jute (été)"} }
+    {
+      "id": "suncake",
+      "dish": {
+        "en": "Suncake (flaky maltose pastry)",
+        "zh_TW": "太陽餅",
+        "fr": "Gâteau soleil (pâte feuilletée au maltose)"
+      }
+    },
+    {
+      "id": "da-mian-geng",
+      "dish": {
+        "en": "Thick noodle soup (da mian geng)",
+        "zh_TW": "大麵羹",
+        "fr": "Soupe de nouilles épaisse (da mian geng)"
+      }
+    },
+    {
+      "id": "ma-yi-soup",
+      "dish": {
+        "en": "Jute leaf soup (summer)",
+        "zh_TW": "麻薏湯（夏季）",
+        "fr": "Soupe de feuilles de jute (été)"
+      }
+    }
   ]
 }

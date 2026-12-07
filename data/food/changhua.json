@@ -2,16 +2,112 @@
   "city_en": "Changhua County",
   "city_zh": "彰化縣",
   "city_fr": "Comté de Changhua",
-  "local_label": { "en": "Changhua specialties", "zh_TW": "彰化特色", "fr": "Spécialités de Changhua" },
+  "local_label": {
+    "en": "Changhua specialties",
+    "zh_TW": "彰化特色",
+    "fr": "Spécialités de Changhua"
+  },
   "picks": [
-    {"id": "a-zhang-ba-wan", "name": "阿璋肉圓", "kind": "taiwanese", "local": true, "dish": {"en": "Ba-wan (meat-filled dumpling)", "zh_TW": "肉圓", "fr": "Ba-wan (gros ravioli farci de viande)"}, "address_zh": "彰化縣彰化市長安街144號", "appeal": "pure", "source": "claude:unverified"},
-    {"id": "mao-shu-mian", "name": "貓鼠麵", "kind": "taiwanese", "dish": {"en": "Noodle soup", "zh_TW": "貓鼠麵", "fr": "Soupe de nouilles"}, "address_zh": "彰化縣彰化市陳稜路223號", "appeal": "pure", "source": "claude:unverified"},
-    {"id": "yu-zhen-zhai-lukang", "name": "玉珍齋 鹿港", "kind": "sweets", "local": true, "dish": {"en": "Traditional pastries (green bean cake, phoenix-eye cake)", "zh_TW": "綠豆糕、鳳眼糕", "fr": "Pâtisseries traditionnelles (gâteau de haricot mungo, gâteau « œil de phénix »)"}, "address_zh": "彰化縣鹿港鎮民族路168號", "appeal": "heritage", "heritage_note": {"en": "Yu Zhen Zhai is a Lukang pastry shop dating from the Qing dynasty, when Lukang was one of Taiwan's busiest ports; its pastries were made for temple offerings and weddings.", "zh_TW": "玉珍齋是清代就開業的鹿港老餅舖，當時鹿港是台灣最繁忙的港口之一；店裡的糕餅原本是拜拜和婚嫁用的。", "fr": "Yu Zhen Zhai est une pâtisserie de Lukang fondée sous les Qing, quand Lukang était l’un des ports les plus actifs de Taïwan ; ses gâteaux servaient aux offrandes des temples et aux mariages."}, "source": "claude:unverified"},
-    {"id": "a-zhen-rou-bao-lukang", "name": "阿振肉包", "kind": "taiwanese", "dish": {"en": "Steamed pork buns", "zh_TW": "肉包", "fr": "Brioches vapeur au porc"}, "address_zh": "彰化縣鹿港鎮中正路71號", "appeal": "pure", "source": "claude:unverified"}
+    {
+      "id": "a-zhang-ba-wan",
+      "name": "阿璋肉圓",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Ba-wan (meat-filled dumpling)",
+        "zh_TW": "肉圓",
+        "fr": "Ba-wan (gros ravioli farci de viande)"
+      },
+      "address_zh": "彰化縣彰化市長安街144號",
+      "appeal": "pure",
+      "source": "claude:unverified",
+      "coordinates": {
+        "lat": 24.08145,
+        "lng": 120.54103
+      }
+    },
+    {
+      "id": "mao-shu-mian",
+      "name": "貓鼠麵",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Noodle soup",
+        "zh_TW": "貓鼠麵",
+        "fr": "Soupe de nouilles"
+      },
+      "address_zh": "彰化縣彰化市陳稜路223號",
+      "appeal": "pure",
+      "source": "claude:unverified",
+      "coordinates": {
+        "lat": 24.0794,
+        "lng": 120.54144
+      }
+    },
+    {
+      "id": "yu-zhen-zhai-lukang",
+      "name": "玉珍齋 鹿港",
+      "kind": "sweets",
+      "local": true,
+      "dish": {
+        "en": "Traditional pastries (green bean cake, phoenix-eye cake)",
+        "zh_TW": "綠豆糕、鳳眼糕",
+        "fr": "Pâtisseries traditionnelles (gâteau de haricot mungo, gâteau « œil de phénix »)"
+      },
+      "address_zh": "彰化縣鹿港鎮民族路168號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Yu Zhen Zhai is a Lukang pastry shop dating from the Qing dynasty, when Lukang was one of Taiwan's busiest ports; its pastries were made for temple offerings and weddings.",
+        "zh_TW": "玉珍齋是清代就開業的鹿港老餅舖，當時鹿港是台灣最繁忙的港口之一；店裡的糕餅原本是拜拜和婚嫁用的。",
+        "fr": "Yu Zhen Zhai est une pâtisserie de Lukang fondée sous les Qing, quand Lukang était l’un des ports les plus actifs de Taïwan ; ses gâteaux servaient aux offrandes des temples et aux mariages."
+      },
+      "source": "claude:unverified",
+      "coordinates": {
+        "lat": 24.05569,
+        "lng": 120.43628
+      }
+    },
+    {
+      "id": "a-zhen-rou-bao-lukang",
+      "name": "阿振肉包",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Steamed pork buns",
+        "zh_TW": "肉包",
+        "fr": "Brioches vapeur au porc"
+      },
+      "address_zh": "彰化縣鹿港鎮中正路71號",
+      "appeal": "pure",
+      "source": "claude:unverified",
+      "coordinates": {
+        "lat": 24.05388,
+        "lng": 120.44091
+      }
+    }
   ],
   "to_try": [
-    { "id": "kong-rou-fan", "dish": {"en": "Braised pork belly rice (kong rou fan)", "zh_TW": "爌肉飯", "fr": "Riz à la poitrine de porc braisée (kong rou fan)"} },
-    { "id": "lukang-oyster-omelette", "dish": {"en": "Oyster omelette", "zh_TW": "蚵仔煎", "fr": "Omelette aux huîtres"} },
-    { "id": "mian-xian-hu", "dish": {"en": "Thick vermicelli paste (mian xian hu)", "zh_TW": "麵線糊", "fr": "Vermicelles en bouillie épaisse (mian xian hu)"} }
+    {
+      "id": "kong-rou-fan",
+      "dish": {
+        "en": "Braised pork belly rice (kong rou fan)",
+        "zh_TW": "爌肉飯",
+        "fr": "Riz à la poitrine de porc braisée (kong rou fan)"
+      }
+    },
+    {
+      "id": "lukang-oyster-omelette",
+      "dish": {
+        "en": "Oyster omelette",
+        "zh_TW": "蚵仔煎",
+        "fr": "Omelette aux huîtres"
+      }
+    },
+    {
+      "id": "mian-xian-hu",
+      "dish": {
+        "en": "Thick vermicelli paste (mian xian hu)",
+        "zh_TW": "麵線糊",
+        "fr": "Vermicelles en bouillie épaisse (mian xian hu)"
+      }
+    }
   ]
 }

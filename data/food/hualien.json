@@ -2,14 +2,71 @@
   "city_en": "Hualien County",
   "city_zh": "花蓮縣",
   "city_fr": "Comté de Hualien",
-  "local_label": { "en": "Hualien specialties", "zh_TW": "花蓮特色", "fr": "Spécialités de Hualien" },
+  "local_label": {
+    "en": "Hualien specialties",
+    "zh_TW": "花蓮特色",
+    "fr": "Spécialités de Hualien"
+  },
   "picks": [
-    {"id": "zhao-di-restaurant", "name": "招弟大飯店", "kind": "taiwanese", "dish": {"en": "Sliced chicken platter", "zh_TW": "雞肉切盤", "fr": "Assiette de poulet émincé"}, "hint": {"en": "About NT$250 a platter; firm meat, good dipping sauce.", "zh_TW": "一盤約 250 元，雞肉緊實，蘸醬好吃。", "fr": "Environ 250 NT$ l’assiette ; viande ferme, bonne sauce."}, "address_zh": "花蓮縣花蓮市中華路18號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "niu-ba-da-beef", "name": "牛巴達全牛料理", "kind": "taiwanese", "dish": {"en": "Beef dishes", "zh_TW": "全牛料理", "fr": "Plats de bœuf"}, "appeal": "pure", "source": "owner:google-maps"}
+    {
+      "id": "zhao-di-restaurant",
+      "name": "招弟大飯店",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Sliced chicken platter",
+        "zh_TW": "雞肉切盤",
+        "fr": "Assiette de poulet émincé"
+      },
+      "hint": {
+        "en": "About NT$250 a platter; firm meat, good dipping sauce.",
+        "zh_TW": "一盤約 250 元，雞肉緊實，蘸醬好吃。",
+        "fr": "Environ 250 NT$ l’assiette ; viande ferme, bonne sauce."
+      },
+      "address_zh": "花蓮縣花蓮市中華路18號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 23.97553,
+        "lng": 121.60328
+      }
+    },
+    {
+      "id": "niu-ba-da-beef",
+      "name": "牛巴達全牛料理",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Beef dishes",
+        "zh_TW": "全牛料理",
+        "fr": "Plats de bœuf"
+      },
+      "appeal": "pure",
+      "source": "owner:google-maps"
+    }
   ],
   "to_try": [
-    { "id": "hualien-wontons", "dish": {"en": "Wontons (bianshi)", "zh_TW": "扁食", "fr": "Wontons (bianshi)"} },
-    { "id": "bomb-scallion-pancake", "dish": {"en": "\"Bomb\" scallion pancake (with a fried egg inside)", "zh_TW": "炸彈蔥油餅", "fr": "Galette à la ciboule « bombe » (œuf frit dedans)"} },
-    { "id": "hualien-mochi", "dish": {"en": "Mochi", "zh_TW": "麻糬", "fr": "Mochi"} }
+    {
+      "id": "hualien-wontons",
+      "dish": {
+        "en": "Wontons (bianshi)",
+        "zh_TW": "扁食",
+        "fr": "Wontons (bianshi)"
+      }
+    },
+    {
+      "id": "bomb-scallion-pancake",
+      "dish": {
+        "en": "\"Bomb\" scallion pancake (with a fried egg inside)",
+        "zh_TW": "炸彈蔥油餅",
+        "fr": "Galette à la ciboule « bombe » (œuf frit dedans)"
+      }
+    },
+    {
+      "id": "hualien-mochi",
+      "dish": {
+        "en": "Mochi",
+        "zh_TW": "麻糬",
+        "fr": "Mochi"
+      }
+    }
   ]
 }

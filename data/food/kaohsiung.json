@@ -2,17 +2,137 @@
   "city_en": "Kaohsiung City",
   "city_zh": "高雄市",
   "city_fr": "Kaohsiung",
-  "local_label": { "en": "Kaohsiung specialties", "zh_TW": "高雄特色", "fr": "Spécialités de Kaohsiung" },
+  "local_label": {
+    "en": "Kaohsiung specialties",
+    "zh_TW": "高雄特色",
+    "fr": "Spécialités de Kaohsiung"
+  },
   "picks": [
-    {"id": "mi-li-dou-guo-shao-mian", "name": "米栗豆鍋燒麵", "kind": "taiwanese", "dish": {"en": "Curry milk hot-pot yi noodles", "zh_TW": "咖哩牛奶鍋燒意麵", "fr": "Nouilles yi en marmite, curry et lait"}, "hint": {"en": "Rich broth, lightly fried noodles. Expect a wait at mealtimes; near the Gushan ferry to Cijin.", "zh_TW": "湯底濃，意麵微炸過。用餐時間要等；在往旗津的鼓山渡輪站附近。", "fr": "Bouillon riche, nouilles légèrement frites. Attente aux heures des repas ; près du bac de Gushan pour Cijin."}, "address_zh": "高雄市鼓山區壽山街42之1號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "hai-zhi-bing", "name": "渡船頭海之冰", "kind": "sweets", "dish": {"en": "Fruit shaved ice with condensed milk", "zh_TW": "水果煉乳冰", "fr": "Glace pilée aux fruits et lait concentré"}, "hint": {"en": "Banana was the best fruit.", "zh_TW": "水果裡香蕉最好。", "fr": "La banane était le meilleur fruit."}, "address_zh": "高雄市鼓山區濱海一路76號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "dan-dan-burger", "name": "丹丹漢堡", "kind": "international", "dish": {"en": "Fast food à la carte; breakfast ham-and-egg toast", "zh_TW": "單點（首推米糕）、早餐火腿蛋吐司", "fr": "Restauration rapide à la carte ; toast jambon-œuf au petit-déjeuner"}, "hint": {"en": "A fast-food chain of southern Taiwan with branches across the city. Order à la carte rather than set meals.", "zh_TW": "南台灣的速食連鎖，市區很多分店。單點比套餐好。", "fr": "Une chaîne de restauration rapide du sud de Taïwan, avec de nombreuses succursales. Commandez à la carte plutôt qu’en menu."}, "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "texas-knight-fried-chicken-liuhe", "name": "德州小騎士炸雞 六合店", "kind": "international", "dish": {"en": "Fried chicken and fries", "zh_TW": "炸雞、薯條", "fr": "Poulet frit et frites"}, "address_zh": "高雄市新興區六合一路174號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "lao-dian-mian-liuhe", "name": "老店麵", "kind": "taiwanese", "dish": {"en": "Yanshui-style yi noodles", "zh_TW": "鹽水意麵", "fr": "Nouilles yi façon Yanshui"}, "hint": {"en": "Open in the evening, by Liuhe Night Market.", "zh_TW": "晚上營業，在六合夜市一帶。", "fr": "Ouvert le soir, près du marché de nuit de Liuhe."}, "address_zh": "高雄市新興區六合二路85號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "wu-nong-tea", "name": "烏弄原生茶飲", "kind": "drinks", "dish": {"en": "Chrysanthemum tea, 10% sugar", "zh_TW": "菊花茶一分甜", "fr": "Tisane de chrysanthème, 10 % de sucre"}, "appeal": "pure", "source": "threads:@zeke_6973"}
+    {
+      "id": "mi-li-dou-guo-shao-mian",
+      "name": "米栗豆鍋燒麵",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Curry milk hot-pot yi noodles",
+        "zh_TW": "咖哩牛奶鍋燒意麵",
+        "fr": "Nouilles yi en marmite, curry et lait"
+      },
+      "hint": {
+        "en": "Rich broth, lightly fried noodles. Expect a wait at mealtimes; near the Gushan ferry to Cijin.",
+        "zh_TW": "湯底濃，意麵微炸過。用餐時間要等；在往旗津的鼓山渡輪站附近。",
+        "fr": "Bouillon riche, nouilles légèrement frites. Attente aux heures des repas ; près du bac de Gushan pour Cijin."
+      },
+      "address_zh": "高雄市鼓山區壽山街42之1號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "hai-zhi-bing",
+      "name": "渡船頭海之冰",
+      "kind": "sweets",
+      "dish": {
+        "en": "Fruit shaved ice with condensed milk",
+        "zh_TW": "水果煉乳冰",
+        "fr": "Glace pilée aux fruits et lait concentré"
+      },
+      "hint": {
+        "en": "Banana was the best fruit.",
+        "zh_TW": "水果裡香蕉最好。",
+        "fr": "La banane était le meilleur fruit."
+      },
+      "address_zh": "高雄市鼓山區濱海一路76號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.61959,
+        "lng": 120.27032
+      }
+    },
+    {
+      "id": "dan-dan-burger",
+      "name": "丹丹漢堡",
+      "kind": "international",
+      "dish": {
+        "en": "Fast food à la carte; breakfast ham-and-egg toast",
+        "zh_TW": "單點（首推米糕）、早餐火腿蛋吐司",
+        "fr": "Restauration rapide à la carte ; toast jambon-œuf au petit-déjeuner"
+      },
+      "hint": {
+        "en": "A fast-food chain of southern Taiwan with branches across the city. Order à la carte rather than set meals.",
+        "zh_TW": "南台灣的速食連鎖，市區很多分店。單點比套餐好。",
+        "fr": "Une chaîne de restauration rapide du sud de Taïwan, avec de nombreuses succursales. Commandez à la carte plutôt qu’en menu."
+      },
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.66659,
+        "lng": 120.31943
+      }
+    },
+    {
+      "id": "texas-knight-fried-chicken-liuhe",
+      "name": "德州小騎士炸雞 六合店",
+      "kind": "international",
+      "dish": {
+        "en": "Fried chicken and fries",
+        "zh_TW": "炸雞、薯條",
+        "fr": "Poulet frit et frites"
+      },
+      "address_zh": "高雄市新興區六合一路174號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973"
+    },
+    {
+      "id": "lao-dian-mian-liuhe",
+      "name": "老店麵",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Yanshui-style yi noodles",
+        "zh_TW": "鹽水意麵",
+        "fr": "Nouilles yi façon Yanshui"
+      },
+      "hint": {
+        "en": "Open in the evening, by Liuhe Night Market.",
+        "zh_TW": "晚上營業，在六合夜市一帶。",
+        "fr": "Ouvert le soir, près du marché de nuit de Liuhe."
+      },
+      "address_zh": "高雄市新興區六合二路85號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.72246,
+        "lng": 120.27772
+      }
+    },
+    {
+      "id": "wu-nong-tea",
+      "name": "烏弄原生茶飲",
+      "kind": "drinks",
+      "dish": {
+        "en": "Chrysanthemum tea, 10% sugar",
+        "zh_TW": "菊花茶一分甜",
+        "fr": "Tisane de chrysanthème, 10 % de sucre"
+      },
+      "appeal": "pure",
+      "source": "threads:@zeke_6973"
+    }
   ],
   "to_try": [
-    { "id": "papaya-milk", "dish": {"en": "Papaya milk", "zh_TW": "木瓜牛奶", "fr": "Lait à la papaye"} },
-    { "id": "cijin-seafood", "dish": {"en": "Cijin seafood", "zh_TW": "旗津海產", "fr": "Fruits de mer de Cijin"} }
+    {
+      "id": "papaya-milk",
+      "dish": {
+        "en": "Papaya milk",
+        "zh_TW": "木瓜牛奶",
+        "fr": "Lait à la papaye"
+      }
+    },
+    {
+      "id": "cijin-seafood",
+      "dish": {
+        "en": "Cijin seafood",
+        "zh_TW": "旗津海產",
+        "fr": "Fruits de mer de Cijin"
+      }
+    }
   ]
 }

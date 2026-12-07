@@ -2,38 +2,491 @@
   "city_en": "Tainan City",
   "city_zh": "臺南市",
   "city_fr": "Tainan",
-  "local_label": { "en": "Tainan specialties", "zh_TW": "台南特色", "fr": "Spécialités de Tainan" },
+  "local_label": {
+    "en": "Tainan specialties",
+    "zh_TW": "台南特色",
+    "fr": "Spécialités de Tainan"
+  },
   "picks": [
-    { "id": "ke-jia-oyster-fritter", "name": "柯家蚵嗲", "kind": "taiwanese", "local": true, "dish": {"en": "Oyster fritters", "zh_TW": "蚵嗲", "fr": "Beignets d’huîtres"}, "address_zh": "臺南市安南區郡安路四段與安和路口", "coordinates": {"lat": 23.0288762, "lng": 120.214011}, "appeal": "heritage", "heritage_note": {"en": "Oyster fritters (蚵嗲): oysters and chives in batter, deep-fried. They are a snack of Taiwan's southwest coast, where oyster farming has a long history; Annan is built on the old Taijiang lagoon.", "zh_TW": "蚵嗲是把鮮蚵、韭菜裹粉漿下鍋油炸，是西南沿海養蚵地區的傳統小吃；安南區就是當年台江內海淤積出來的土地。", "fr": "Les beignets d’huîtres (蚵嗲) : huîtres et ciboulette en pâte, frits. C’est un en-cas de la côte sud-ouest, terre d’ostréiculture ancienne ; Annan est bâti sur l’ancienne lagune de Taijiang."} },
-    { "id": "ru-jie", "name": "入街", "kind": "taiwanese", "hint": {"en": "Closes early when sold out.", "zh_TW": "售完提早打烊。", "fr": "Ferme plus tôt quand tout est vendu."}, "address_zh": "臺南市中西區大德街62號", "coordinates": {"lat": 22.9890351, "lng": 120.1956329}, "appeal": "pure" },
-    { "id": "a-fu-shi-da-lu-mian", "name": "阿富師大滷麵黑輪", "kind": "taiwanese", "address_zh": "臺南市安南區北安路二段63巷21號", "coordinates": {"lat": 23.0258662, "lng": 120.2039362}, "appeal": "pure" },
-    { "id": "huang-jia-shrimp-roll", "name": "府城黃家蝦捲", "kind": "taiwanese", "local": true, "dish": {"en": "Shrimp rolls", "zh_TW": "蝦捲", "fr": "Rouleaux de crevettes"}, "address_zh": "臺南市中西區西和路268號", "coordinates": {"lat": 23.0027467, "lng": 120.1925975}, "appeal": "heritage", "heritage_note": {"en": "Shrimp rolls (蝦捲) are a classic Tainan snack: shrimp and pork wrapped in caul fat or bean-curd skin and deep-fried, from a port city that has lived off its coast for centuries.", "zh_TW": "蝦捲是臺南經典小吃：蝦仁和豬肉用網紗油或豆皮包起來油炸，是這座靠海吃海數百年的港城味道。", "fr": "Les rouleaux de crevettes (蝦捲) sont un classique de Tainan : crevettes et porc enveloppés de crépine ou de peau de tofu, puis frits, le goût d’une ville portuaire qui vit de sa côte depuis des siècles."} },
-    { "id": "mu-mu-seafood-congee", "name": "木木海產粥", "kind": "taiwanese", "local": true, "dish": {"en": "Seafood congee", "zh_TW": "海產粥", "fr": "Congee (bouillie de riz) aux fruits de mer"}, "address_zh": "臺南市中西區府前路一段327號", "coordinates": {"lat": 22.9899481, "lng": 120.199829}, "appeal": "heritage", "heritage_note": {"en": "Tainan seafood congee is rice in a clear broth with fish, shellfish and oysters, cooked to order. Milkfish, farmed in ponds around Tainan for centuries, often stars, and locals eat it for breakfast.", "zh_TW": "臺南海產粥是清湯煮米，加魚肉、蛤蜊、鮮蚵現點現煮；臺南養虱目魚已有數百年，虱目魚常是主角，也是在地人的早餐。", "fr": "Le congee aux fruits de mer de Tainan : du riz en bouillon clair avec poisson, coquillages et huîtres, cuit à la commande. Le poisson-lait, élevé en bassins autour de Tainan depuis des siècles, en est souvent la vedette ; on le mange au petit-déjeuner."} },
-    { "id": "shan-mo-shi", "name": "鱔魔師", "kind": "taiwanese", "local": true, "dish": {"en": "Eel dishes", "zh_TW": "鱔魚料理", "fr": "Plats d’anguille"}, "address_zh": "臺南市安南區安和路一段412號", "coordinates": {"lat": 23.0344116, "lng": 120.2131572}, "appeal": "heritage", "heritage_note": {"en": "Stir-fried eel (鱔魚) over a fierce flame, in a sweet-and-sour sauce and often with crisp yi noodles, is one of Tainan's signature dishes; the smoky \"wok breath\" from the high heat is the point.", "zh_TW": "大火快炒鱔魚，勾酸甜芡，常配炸過的意麵，是臺南招牌料理；重點在大火炒出的鑊氣。", "fr": "L’anguille sautée (鱔魚) à feu vif, en sauce aigre-douce et souvent avec des nouilles yi croustillantes, est un plat emblématique de Tainan ; tout l’intérêt est dans le « souffle du wok » de la cuisson à haute température."} },
-    { "id": "xiao-hao-zhou-satay-hotpot", "name": "小豪洲沙茶火鍋", "kind": "hotpot", "local": true, "dish": {"en": "Satay hot pot", "zh_TW": "沙茶火鍋", "fr": "Fondue chinoise au shacha"}, "hint": {"en": "For meat, the pork is the better choice.", "zh_TW": "肉類建議點豬肉。", "fr": "Côté viande, mieux vaut prendre le porc."}, "appeal": "heritage", "heritage_note": {"en": "Shacha (沙茶) sauce came to Taiwan with Chaoshan migrants after 1949, and shacha hot pot became a favourite in southern Taiwan, Tainan above all: each slice of meat is dipped in the house shacha.", "zh_TW": "沙茶醬是 1949 年後隨潮汕移民來到臺灣，沙茶火鍋在南臺灣、尤其臺南特別受歡迎：每片肉都沾店家自調的沙茶醬吃。", "fr": "La sauce shacha (沙茶) est arrivée à Taïwan avec les migrants de Chaoshan après 1949, et la fondue au shacha est devenue un favori du sud, de Tainan surtout : chaque tranche de viande se trempe dans le shacha maison."} },
-    { "id": "lao-wang-xia-mian", "name": "老王下麵 牛肉麵專賣店", "kind": "beef_noodles", "address_zh": "臺南市北區成功路490號", "coordinates": {"lat": 23.0012731, "lng": 120.1971488}, "appeal": "pure" },
-    { "id": "wu-kebab", "name": "武串燒", "kind": "international", "address_zh": "臺南市安南區安和路一段106號", "coordinates": {"lat": 23.0280476, "lng": 120.2147809}, "appeal": "pure" },
-    { "id": "e-ba-lai-qiu-chicken-rice", "name": "餓八來秋（雞飯）", "kind": "international", "address_zh": "臺南市中西區友愛街310巷12號", "coordinates": {"lat": 22.9929682, "lng": 120.194191}, "appeal": "pure" },
-    { "id": "rou-yu-jue-xing-satay", "name": "肉 慾 覺 醒（南洋Sate_food）", "kind": "international", "address_zh": "臺南市中西區府前路一段31號", "coordinates": {"lat": 22.9886667, "lng": 120.2108785}, "appeal": "pure" },
-    { "id": "yi-xun-yi-hui-dessert", "name": "一旬一會甜點工作室", "kind": "sweets", "hint": {"en": "Check opening days on their Facebook page (pinned post).", "zh_TW": "營業日請看粉專置頂文。", "fr": "Vérifiez les jours d’ouverture sur leur page Facebook (publication épinglée)."}, "address_zh": "臺南市安南區泰安街16巷1號", "coordinates": {"lat": 23.027661, "lng": 120.2078725}, "appeal": "pure" },
-    { "id": "key-mem-bar", "name": "岐門酒吧 KEY MEM Wine & Cocktail", "kind": "bar", "address_zh": "臺南市中西區赤崁街45巷8號", "coordinates": {"lat": 22.9985532, "lng": 120.2023253}, "appeal": "pure" },
-    {"id": "guohua-beef-soup", "name": "國華牛肉湯", "kind": "taiwanese", "local": true, "dish": {"en": "Beef soup", "zh_TW": "牛肉湯", "fr": "Soupe de bœuf"}, "hint": {"en": "Also open in the afternoon.", "zh_TW": "下午也有營業。", "fr": "Ouvert aussi l’après-midi."}, "address_zh": "臺南市中西區國華街二段140號", "appeal": "heritage", "heritage_note": {"en": "Tainan beef soup is a local breakfast: thin slices of raw beef, delivered fresh in the early morning, are cooked in the bowl by a ladle of boiling broth.", "zh_TW": "牛肉湯是臺南人的早餐：清晨送到的新鮮溫體牛肉切成薄片，生肉放進碗裡，用滾燙的高湯一沖就熟。", "fr": "La soupe de bœuf est le petit-déjeuner de Tainan : de fines tranches de bœuf cru, livré frais tôt le matin, cuisent dans le bol sous une louche de bouillon bouillant."}, "source": "threads:@zeke_6973"},
-    {"id": "huxu-zhong-beef-soup", "name": "鬍鬚忠牛肉湯", "kind": "taiwanese", "local": true, "dish": {"en": "Beef soup, beef braised rice", "zh_TW": "牛肉湯、牛肉滷肉飯", "fr": "Soupe de bœuf, riz au bœuf braisé"}, "address_zh": "臺南市民族路三段91號", "appeal": "heritage", "heritage_note": {"en": "Tainan beef soup is a local breakfast: thin slices of raw beef, delivered fresh in the early morning, are cooked in the bowl by a ladle of boiling broth. Beef braised rice is a local twist on Taiwan's lu rou fan.", "zh_TW": "牛肉湯是臺南人的早餐：清晨送到的新鮮溫體牛肉切成薄片，生肉放進碗裡，用滾燙的高湯一沖就熟。牛肉滷肉飯則是滷肉飯的在地變化版。", "fr": "La soupe de bœuf est le petit-déjeuner de Tainan : de fines tranches de bœuf cru, livré frais tôt le matin, cuisent dans le bol sous une louche de bouillon bouillant. Le riz au bœuf braisé est une variante locale du lu rou fan taïwanais."}, "source": "threads:@zeke_6973"},
-    {"id": "qing-zhen-duck-geng", "name": "清珍鴨肉焿", "kind": "taiwanese", "local": true, "dish": {"en": "Duck thick soup", "zh_TW": "鴨肉焿", "fr": "Soupe épaisse au canard"}, "address_zh": "臺南市金華路四段93號", "appeal": "heritage", "heritage_note": {"en": "Geng (焿) is a thick, starch-thickened soup and a cornerstone of Tainan's old snack culture; duck geng is a local classic, often eaten with noodles.", "zh_TW": "焿是勾芡的濃湯，是臺南傳統小吃的基本功；鴨肉焿是在地經典，常配麵吃。", "fr": "Le geng (焿) est une soupe épaissie à la fécule, pilier de la tradition des en-cas de Tainan ; le geng au canard est un classique local, souvent servi avec des nouilles."}, "source": "threads:@zeke_6973"},
-    {"id": "tofu-yanghang-guohua", "name": "豆腐洋行 國華店", "kind": "sweets", "dish": {"en": "Tofu pudding", "zh_TW": "豆花", "fr": "Douhua (flan de tofu)"}, "address_zh": "臺南市中西區國華街二段83號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "scorpio-bbq-original", "name": "天蠍座燒烤 創始老店", "kind": "taiwanese", "dish": {"en": "Grilled skewers", "zh_TW": "燒烤", "fr": "Brochettes grillées"}, "address_zh": "臺南市東區育樂街206號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "hei-gong-hao-grass-jelly-yule", "name": "黑工號嫩仙草 育樂店", "kind": "sweets", "dish": {"en": "Grass jelly", "zh_TW": "嫩仙草", "fr": "Gelée d’herbe (xiancao)"}, "address_zh": "臺南市東區育樂街185號", "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "rong-xing-fruit", "name": "榮興水果店", "kind": "sweets", "local": true, "dish": {"en": "Fruit ice, mango", "zh_TW": "水果冰、芒果", "fr": "Glace pilée aux fruits, mangue"}, "address_zh": "臺南市成功路58號", "appeal": "heritage", "heritage_note": {"en": "Tainan's fruit shops serve cut fruit and fruit ice from the farms around the city. Yujing, in Tainan, is Taiwan's best-known mango country, and mango season peaks in summer.", "zh_TW": "臺南的水果店賣切盤水果和水果冰，水果來自周邊產地；臺南玉井是臺灣最有名的芒果產區，盛產季在夏天。", "fr": "Les fruiteries de Tainan servent fruits coupés et glaces aux fruits des vergers alentour. Yujing, à Tainan, est la région de la mangue la plus connue de Taïwan ; la saison culmine en été."}, "source": "threads:@zeke_6973"},
-    {"id": "mu-zi-liang-shi", "name": "木子樑室 台南總站", "kind": "drinks", "dish": {"en": "Winter melon green tea", "zh_TW": "冬瓜青", "fr": "Thé vert au melon d’hiver"}, "address_zh": "臺南市民族路三段87號", "vegetarian": true, "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "feng-cha-tainan", "name": "奉茶 台南總店", "kind": "drinks", "dish": {"en": "Tea drinks", "zh_TW": "茶飲", "fr": "Boissons au thé"}, "address_zh": "臺南市公園路85號", "vegetarian": true, "appeal": "pure", "source": "threads:@zeke_6973"},
-    {"id": "yu-cheng-fruit", "name": "裕成水果行", "kind": "sweets", "local": true, "dish": {"en": "Fruit ice", "zh_TW": "水果冰", "fr": "Glace pilée aux fruits"}, "address_zh": "臺南市民生路一段122號", "appeal": "heritage", "heritage_note": {"en": "Tainan's fruit shops serve cut fruit and fruit ice from the farms around the city. Yujing, in Tainan, is Taiwan's best-known mango country, and mango season peaks in summer.", "zh_TW": "臺南的水果店賣切盤水果和水果冰，水果來自周邊產地；臺南玉井是臺灣最有名的芒果產區，盛產季在夏天。", "fr": "Les fruiteries de Tainan servent fruits coupés et glaces aux fruits des vergers alentour. Yujing, à Tainan, est la région de la mangue la plus connue de Taïwan ; la saison culmine en été."}, "source": "threads:@zeke_6973"},
-    {"id": "wu-ming-migao", "name": "無名米糕 中山路", "kind": "taiwanese", "local": true, "dish": {"en": "Sticky rice (migao)", "zh_TW": "米糕", "fr": "Riz gluant (migao)"}, "address_zh": "臺南市中山路8巷5號", "appeal": "heritage", "heritage_note": {"en": "Tainan migao is steamed glutinous rice topped with braised pork, fish floss and peanuts. Small migao shops are part of the old city's snack culture; 無名 means \"no name\".", "zh_TW": "臺南米糕是蒸好的糯米飯，淋上滷肉、撒魚鬆和花生；小小的米糕店是府城小吃文化的一部分。「無名」就是沒有招牌名字。", "fr": "Le migao de Tainan est du riz gluant vapeur garni de porc braisé, de flocons de poisson et de cacahuètes. Ces petites échoppes font partie de la culture des en-cas de la vieille ville ; 無名 signifie « sans nom »."}, "source": "threads:@zeke_6973"}
+    {
+      "id": "ke-jia-oyster-fritter",
+      "name": "柯家蚵嗲",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Oyster fritters",
+        "zh_TW": "蚵嗲",
+        "fr": "Beignets d’huîtres"
+      },
+      "address_zh": "臺南市安南區郡安路四段與安和路口",
+      "coordinates": {
+        "lat": 23.0288762,
+        "lng": 120.214011
+      },
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Oyster fritters (蚵嗲): oysters and chives in batter, deep-fried. They are a snack of Taiwan's southwest coast, where oyster farming has a long history; Annan is built on the old Taijiang lagoon.",
+        "zh_TW": "蚵嗲是把鮮蚵、韭菜裹粉漿下鍋油炸，是西南沿海養蚵地區的傳統小吃；安南區就是當年台江內海淤積出來的土地。",
+        "fr": "Les beignets d’huîtres (蚵嗲) : huîtres et ciboulette en pâte, frits. C’est un en-cas de la côte sud-ouest, terre d’ostréiculture ancienne ; Annan est bâti sur l’ancienne lagune de Taijiang."
+      }
+    },
+    {
+      "id": "ru-jie",
+      "name": "入街",
+      "kind": "taiwanese",
+      "hint": {
+        "en": "Closes early when sold out.",
+        "zh_TW": "售完提早打烊。",
+        "fr": "Ferme plus tôt quand tout est vendu."
+      },
+      "address_zh": "臺南市中西區大德街62號",
+      "coordinates": {
+        "lat": 22.9890351,
+        "lng": 120.1956329
+      },
+      "appeal": "pure"
+    },
+    {
+      "id": "a-fu-shi-da-lu-mian",
+      "name": "阿富師大滷麵黑輪",
+      "kind": "taiwanese",
+      "address_zh": "臺南市安南區北安路二段63巷21號",
+      "coordinates": {
+        "lat": 23.0258662,
+        "lng": 120.2039362
+      },
+      "appeal": "pure"
+    },
+    {
+      "id": "huang-jia-shrimp-roll",
+      "name": "府城黃家蝦捲",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Shrimp rolls",
+        "zh_TW": "蝦捲",
+        "fr": "Rouleaux de crevettes"
+      },
+      "address_zh": "臺南市中西區西和路268號",
+      "coordinates": {
+        "lat": 23.0027467,
+        "lng": 120.1925975
+      },
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Shrimp rolls (蝦捲) are a classic Tainan snack: shrimp and pork wrapped in caul fat or bean-curd skin and deep-fried, from a port city that has lived off its coast for centuries.",
+        "zh_TW": "蝦捲是臺南經典小吃：蝦仁和豬肉用網紗油或豆皮包起來油炸，是這座靠海吃海數百年的港城味道。",
+        "fr": "Les rouleaux de crevettes (蝦捲) sont un classique de Tainan : crevettes et porc enveloppés de crépine ou de peau de tofu, puis frits, le goût d’une ville portuaire qui vit de sa côte depuis des siècles."
+      }
+    },
+    {
+      "id": "mu-mu-seafood-congee",
+      "name": "木木海產粥",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Seafood congee",
+        "zh_TW": "海產粥",
+        "fr": "Congee (bouillie de riz) aux fruits de mer"
+      },
+      "address_zh": "臺南市中西區府前路一段327號",
+      "coordinates": {
+        "lat": 22.9899481,
+        "lng": 120.199829
+      },
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Tainan seafood congee is rice in a clear broth with fish, shellfish and oysters, cooked to order. Milkfish, farmed in ponds around Tainan for centuries, often stars, and locals eat it for breakfast.",
+        "zh_TW": "臺南海產粥是清湯煮米，加魚肉、蛤蜊、鮮蚵現點現煮；臺南養虱目魚已有數百年，虱目魚常是主角，也是在地人的早餐。",
+        "fr": "Le congee aux fruits de mer de Tainan : du riz en bouillon clair avec poisson, coquillages et huîtres, cuit à la commande. Le poisson-lait, élevé en bassins autour de Tainan depuis des siècles, en est souvent la vedette ; on le mange au petit-déjeuner."
+      }
+    },
+    {
+      "id": "shan-mo-shi",
+      "name": "鱔魔師",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Eel dishes",
+        "zh_TW": "鱔魚料理",
+        "fr": "Plats d’anguille"
+      },
+      "address_zh": "臺南市安南區安和路一段412號",
+      "coordinates": {
+        "lat": 23.0344116,
+        "lng": 120.2131572
+      },
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Stir-fried eel (鱔魚) over a fierce flame, in a sweet-and-sour sauce and often with crisp yi noodles, is one of Tainan's signature dishes; the smoky \"wok breath\" from the high heat is the point.",
+        "zh_TW": "大火快炒鱔魚，勾酸甜芡，常配炸過的意麵，是臺南招牌料理；重點在大火炒出的鑊氣。",
+        "fr": "L’anguille sautée (鱔魚) à feu vif, en sauce aigre-douce et souvent avec des nouilles yi croustillantes, est un plat emblématique de Tainan ; tout l’intérêt est dans le « souffle du wok » de la cuisson à haute température."
+      }
+    },
+    {
+      "id": "xiao-hao-zhou-satay-hotpot",
+      "name": "小豪洲沙茶火鍋",
+      "kind": "hotpot",
+      "local": true,
+      "dish": {
+        "en": "Satay hot pot",
+        "zh_TW": "沙茶火鍋",
+        "fr": "Fondue chinoise au shacha"
+      },
+      "hint": {
+        "en": "For meat, the pork is the better choice.",
+        "zh_TW": "肉類建議點豬肉。",
+        "fr": "Côté viande, mieux vaut prendre le porc."
+      },
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Shacha (沙茶) sauce came to Taiwan with Chaoshan migrants after 1949, and shacha hot pot became a favourite in southern Taiwan, Tainan above all: each slice of meat is dipped in the house shacha.",
+        "zh_TW": "沙茶醬是 1949 年後隨潮汕移民來到臺灣，沙茶火鍋在南臺灣、尤其臺南特別受歡迎：每片肉都沾店家自調的沙茶醬吃。",
+        "fr": "La sauce shacha (沙茶) est arrivée à Taïwan avec les migrants de Chaoshan après 1949, et la fondue au shacha est devenue un favori du sud, de Tainan surtout : chaque tranche de viande se trempe dans le shacha maison."
+      }
+    },
+    {
+      "id": "lao-wang-xia-mian",
+      "name": "老王下麵 牛肉麵專賣店",
+      "kind": "beef_noodles",
+      "address_zh": "臺南市北區成功路490號",
+      "coordinates": {
+        "lat": 23.0012731,
+        "lng": 120.1971488
+      },
+      "appeal": "pure"
+    },
+    {
+      "id": "wu-kebab",
+      "name": "武串燒",
+      "kind": "international",
+      "address_zh": "臺南市安南區安和路一段106號",
+      "coordinates": {
+        "lat": 23.0280476,
+        "lng": 120.2147809
+      },
+      "appeal": "pure"
+    },
+    {
+      "id": "e-ba-lai-qiu-chicken-rice",
+      "name": "餓八來秋（雞飯）",
+      "kind": "international",
+      "address_zh": "臺南市中西區友愛街310巷12號",
+      "coordinates": {
+        "lat": 22.9929682,
+        "lng": 120.194191
+      },
+      "appeal": "pure"
+    },
+    {
+      "id": "rou-yu-jue-xing-satay",
+      "name": "肉 慾 覺 醒（南洋Sate_food）",
+      "kind": "international",
+      "address_zh": "臺南市中西區府前路一段31號",
+      "coordinates": {
+        "lat": 22.9886667,
+        "lng": 120.2108785
+      },
+      "appeal": "pure"
+    },
+    {
+      "id": "yi-xun-yi-hui-dessert",
+      "name": "一旬一會甜點工作室",
+      "kind": "sweets",
+      "hint": {
+        "en": "Check opening days on their Facebook page (pinned post).",
+        "zh_TW": "營業日請看粉專置頂文。",
+        "fr": "Vérifiez les jours d’ouverture sur leur page Facebook (publication épinglée)."
+      },
+      "address_zh": "臺南市安南區泰安街16巷1號",
+      "coordinates": {
+        "lat": 23.027661,
+        "lng": 120.2078725
+      },
+      "appeal": "pure"
+    },
+    {
+      "id": "key-mem-bar",
+      "name": "岐門酒吧 KEY MEM Wine & Cocktail",
+      "kind": "bar",
+      "address_zh": "臺南市中西區赤崁街45巷8號",
+      "coordinates": {
+        "lat": 22.9985532,
+        "lng": 120.2023253
+      },
+      "appeal": "pure"
+    },
+    {
+      "id": "guohua-beef-soup",
+      "name": "國華牛肉湯",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Beef soup",
+        "zh_TW": "牛肉湯",
+        "fr": "Soupe de bœuf"
+      },
+      "hint": {
+        "en": "Also open in the afternoon.",
+        "zh_TW": "下午也有營業。",
+        "fr": "Ouvert aussi l’après-midi."
+      },
+      "address_zh": "臺南市中西區國華街二段140號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Tainan beef soup is a local breakfast: thin slices of raw beef, delivered fresh in the early morning, are cooked in the bowl by a ladle of boiling broth.",
+        "zh_TW": "牛肉湯是臺南人的早餐：清晨送到的新鮮溫體牛肉切成薄片，生肉放進碗裡，用滾燙的高湯一沖就熟。",
+        "fr": "La soupe de bœuf est le petit-déjeuner de Tainan : de fines tranches de bœuf cru, livré frais tôt le matin, cuisent dans le bol sous une louche de bouillon bouillant."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.9894,
+        "lng": 120.19657
+      }
+    },
+    {
+      "id": "huxu-zhong-beef-soup",
+      "name": "鬍鬚忠牛肉湯",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Beef soup, beef braised rice",
+        "zh_TW": "牛肉湯、牛肉滷肉飯",
+        "fr": "Soupe de bœuf, riz au bœuf braisé"
+      },
+      "address_zh": "臺南市民族路三段91號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Tainan beef soup is a local breakfast: thin slices of raw beef, delivered fresh in the early morning, are cooked in the bowl by a ladle of boiling broth. Beef braised rice is a local twist on Taiwan's lu rou fan.",
+        "zh_TW": "牛肉湯是臺南人的早餐：清晨送到的新鮮溫體牛肉切成薄片，生肉放進碗裡，用滾燙的高湯一沖就熟。牛肉滷肉飯則是滷肉飯的在地變化版。",
+        "fr": "La soupe de bœuf est le petit-déjeuner de Tainan : de fines tranches de bœuf cru, livré frais tôt le matin, cuisent dans le bol sous une louche de bouillon bouillant. Le riz au bœuf braisé est une variante locale du lu rou fan taïwanais."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.99821,
+        "lng": 120.19779
+      }
+    },
+    {
+      "id": "qing-zhen-duck-geng",
+      "name": "清珍鴨肉焿",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Duck thick soup",
+        "zh_TW": "鴨肉焿",
+        "fr": "Soupe épaisse au canard"
+      },
+      "address_zh": "臺南市金華路四段93號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Geng (焿) is a thick, starch-thickened soup and a cornerstone of Tainan's old snack culture; duck geng is a local classic, often eaten with noodles.",
+        "zh_TW": "焿是勾芡的濃湯，是臺南傳統小吃的基本功；鴨肉焿是在地經典，常配麵吃。",
+        "fr": "Le geng (焿) est une soupe épaissie à la fécule, pilier de la tradition des en-cas de Tainan ; le geng au canard est un classique local, souvent servi avec des nouilles."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 23.00028,
+        "lng": 120.19561
+      }
+    },
+    {
+      "id": "tofu-yanghang-guohua",
+      "name": "豆腐洋行 國華店",
+      "kind": "sweets",
+      "dish": {
+        "en": "Tofu pudding",
+        "zh_TW": "豆花",
+        "fr": "Douhua (flan de tofu)"
+      },
+      "address_zh": "臺南市中西區國華街二段83號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.9894,
+        "lng": 120.19657
+      }
+    },
+    {
+      "id": "scorpio-bbq-original",
+      "name": "天蠍座燒烤 創始老店",
+      "kind": "taiwanese",
+      "dish": {
+        "en": "Grilled skewers",
+        "zh_TW": "燒烤",
+        "fr": "Brochettes grillées"
+      },
+      "address_zh": "臺南市東區育樂街206號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.992,
+        "lng": 120.21453
+      }
+    },
+    {
+      "id": "hei-gong-hao-grass-jelly-yule",
+      "name": "黑工號嫩仙草 育樂店",
+      "kind": "sweets",
+      "dish": {
+        "en": "Grass jelly",
+        "zh_TW": "嫩仙草",
+        "fr": "Gelée d’herbe (xiancao)"
+      },
+      "address_zh": "臺南市東區育樂街185號",
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.992,
+        "lng": 120.21453
+      }
+    },
+    {
+      "id": "rong-xing-fruit",
+      "name": "榮興水果店",
+      "kind": "sweets",
+      "local": true,
+      "dish": {
+        "en": "Fruit ice, mango",
+        "zh_TW": "水果冰、芒果",
+        "fr": "Glace pilée aux fruits, mangue"
+      },
+      "address_zh": "臺南市成功路58號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Tainan's fruit shops serve cut fruit and fruit ice from the farms around the city. Yujing, in Tainan, is Taiwan's best-known mango country, and mango season peaks in summer.",
+        "zh_TW": "臺南的水果店賣切盤水果和水果冰，水果來自周邊產地；臺南玉井是臺灣最有名的芒果產區，盛產季在夏天。",
+        "fr": "Les fruiteries de Tainan servent fruits coupés et glaces aux fruits des vergers alentour. Yujing, à Tainan, est la région de la mangue la plus connue de Taïwan ; la saison culmine en été."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 23.13033,
+        "lng": 120.30721
+      }
+    },
+    {
+      "id": "mu-zi-liang-shi",
+      "name": "木子樑室 台南總站",
+      "kind": "drinks",
+      "dish": {
+        "en": "Winter melon green tea",
+        "zh_TW": "冬瓜青",
+        "fr": "Thé vert au melon d’hiver"
+      },
+      "address_zh": "臺南市民族路三段87號",
+      "vegetarian": true,
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.99821,
+        "lng": 120.19779
+      }
+    },
+    {
+      "id": "feng-cha-tainan",
+      "name": "奉茶 台南總店",
+      "kind": "drinks",
+      "dish": {
+        "en": "Tea drinks",
+        "zh_TW": "茶飲",
+        "fr": "Boissons au thé"
+      },
+      "address_zh": "臺南市公園路85號",
+      "vegetarian": true,
+      "appeal": "pure",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 23.00763,
+        "lng": 120.20987
+      }
+    },
+    {
+      "id": "yu-cheng-fruit",
+      "name": "裕成水果行",
+      "kind": "sweets",
+      "local": true,
+      "dish": {
+        "en": "Fruit ice",
+        "zh_TW": "水果冰",
+        "fr": "Glace pilée aux fruits"
+      },
+      "address_zh": "臺南市民生路一段122號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Tainan's fruit shops serve cut fruit and fruit ice from the farms around the city. Yujing, in Tainan, is Taiwan's best-known mango country, and mango season peaks in summer.",
+        "zh_TW": "臺南的水果店賣切盤水果和水果冰，水果來自周邊產地；臺南玉井是臺灣最有名的芒果產區，盛產季在夏天。",
+        "fr": "Les fruiteries de Tainan servent fruits coupés et glaces aux fruits des vergers alentour. Yujing, à Tainan, est la région de la mangue la plus connue de Taïwan ; la saison culmine en été."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.99388,
+        "lng": 120.20118
+      }
+    },
+    {
+      "id": "wu-ming-migao",
+      "name": "無名米糕 中山路",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Sticky rice (migao)",
+        "zh_TW": "米糕",
+        "fr": "Riz gluant (migao)"
+      },
+      "address_zh": "臺南市中山路8巷5號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Tainan migao is steamed glutinous rice topped with braised pork, fish floss and peanuts. Small migao shops are part of the old city's snack culture; 無名 means \"no name\".",
+        "zh_TW": "臺南米糕是蒸好的糯米飯，淋上滷肉、撒魚鬆和花生；小小的米糕店是府城小吃文化的一部分。「無名」就是沒有招牌名字。",
+        "fr": "Le migao de Tainan est du riz gluant vapeur garni de porc braisé, de flocons de poisson et de cacahuètes. Ces petites échoppes font partie de la culture des en-cas de la vieille ville ; 無名 signifie « sans nom »."
+      },
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.99266,
+        "lng": 120.20595
+      }
+    }
   ],
   "to_try": [
-    { "id": "milkfish", "dish": {"en": "Milkfish", "zh_TW": "虱目魚", "fr": "Poisson-lait (chanos)"} },
-    { "id": "fish-skin-soup", "dish": {"en": "Fish skin soup", "zh_TW": "魚皮湯", "fr": "Soupe de peau de poisson"} },
-    { "id": "migao", "dish": {"en": "Sticky rice (migao)", "zh_TW": "米糕", "fr": "Riz gluant (migao)"} },
-    { "id": "beef-soup", "dish": {"en": "Beef soup", "zh_TW": "牛肉湯", "fr": "Soupe de bœuf"} },
-    { "id": "guoshao-yimian", "dish": {"en": "Pot-cooked yi noodles", "zh_TW": "鍋燒意麵", "fr": "Nouilles yi mijotées en marmite"} }
+    {
+      "id": "milkfish",
+      "dish": {
+        "en": "Milkfish",
+        "zh_TW": "虱目魚",
+        "fr": "Poisson-lait (chanos)"
+      }
+    },
+    {
+      "id": "fish-skin-soup",
+      "dish": {
+        "en": "Fish skin soup",
+        "zh_TW": "魚皮湯",
+        "fr": "Soupe de peau de poisson"
+      }
+    },
+    {
+      "id": "migao",
+      "dish": {
+        "en": "Sticky rice (migao)",
+        "zh_TW": "米糕",
+        "fr": "Riz gluant (migao)"
+      }
+    },
+    {
+      "id": "beef-soup",
+      "dish": {
+        "en": "Beef soup",
+        "zh_TW": "牛肉湯",
+        "fr": "Soupe de bœuf"
+      }
+    },
+    {
+      "id": "guoshao-yimian",
+      "dish": {
+        "en": "Pot-cooked yi noodles",
+        "zh_TW": "鍋燒意麵",
+        "fr": "Nouilles yi mijotées en marmite"
+      }
+    }
   ]
 }
