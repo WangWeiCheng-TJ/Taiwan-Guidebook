@@ -1,0 +1,13 @@
+{
+  "city_en": "Chiayi County",
+  "city_zh": "嘉義縣",
+  "city_fr": "Comté de Chiayi",
+  "local_label": { "en": "Chiayi County specialties", "zh_TW": "嘉義縣特色", "fr": "Spécialités du comté de Chiayi" },
+  "picks": [],
+  "to_try": [
+    { "id": "alishan-high-mountain-tea", "dish": {"en": "Alishan high-mountain oolong", "zh_TW": "阿里山高山茶", "fr": "Oolong de haute montagne d’Alishan"} },
+    { "id": "alishan-bento", "dish": {"en": "Forest railway bento", "zh_TW": "阿里山鐵路便當", "fr": "Bento du chemin de fer forestier"} },
+    { "id": "aiyu-jelly", "dish": {"en": "Aiyu jelly", "zh_TW": "愛玉", "fr": "Gelée d’aiyu"} },
+    { "id": "budai-oysters", "dish": {"en": "Budai oysters", "zh_TW": "布袋鮮蚵", "fr": "Huîtres de Budai"} }
+  ]
+}

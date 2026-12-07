@@ -37,20 +37,13 @@ Once a place is reviewed: fix what the check found, delete `metadata.to_verify` 
 
 ## Food picks for the new cities
 
-The build refuses a `data/food/<city>.json` whose `city_en` no attraction uses (`check_food_cities` in `scripts/build_dataset.py`). Every city above now has a place, so each can get a food file built from its notes in `docs/notes/`. Spell the city exactly as the place does:
+**Wave E (2026-12-07): every city with a place now has a `data/food/<city>.json`** (19 files). `city_en`, `city_zh` and `city_fr` are spelled as the places' (`check_food_cities` in `scripts/build_dataset.py` enforces it).
 
-| File | `city_en` | `city_zh` | `city_fr` |
-|---|---|---|---|
-| `data/food/keelung.json` | Keelung City | 基隆市 | Keelung |
-| `data/food/taoyuan.json` | Taoyuan City | 桃園市 | Taoyuan |
-| `data/food/kaohsiung.json` | Kaohsiung City | 高雄市 | Kaohsiung |
-| `data/food/yilan.json` | Yilan County | 宜蘭縣 | Comté de Yilan |
-| `data/food/hualien.json` | Hualien County | 花蓮縣 | Comté de Hualien |
-| `data/food/hsinchu-city.json` | Hsinchu City | 新竹市 | Hsinchu |
-| `data/food/hsinchu-county.json` | Hsinchu County | 新竹縣 | Comté de Hsinchu |
-| `data/food/miaoli.json` | Miaoli County | 苗栗縣 | Comté de Miaoli |
-| `data/food/taichung.json` | Taichung City | 臺中市 | Taichung |
-| `data/food/nantou.json` | Nantou County | 南投縣 | Comté de Nantou |
-| `data/food/yunlin.json` | Yunlin County | 雲林縣 | Comté de Yunlin |
-| `data/food/chiayi-city.json` | Chiayi City | 嘉義市 | Chiayi |
-| `data/food/chiayi-county.json` | Chiayi County | 嘉義縣 | Comté de Chiayi |
+- Keelung, Taoyuan, Kaohsiung, Yilan and Hualien: picks from the owner's notes in `docs/notes/` (`"source": "threads:@zeke_6973"`; 牛巴達 `"owner:google-maps"`). Names and addresses are as in the notes, which come from netizen maps and are not checked yet. Open: 米栗豆 or 米粿豆 (Kaohsiung); 丹丹漢堡 and 烏弄原生茶飲 have no branch; 牛巴達 has coordinates but no address. The 忠貞 米干 heritage note (Yunnan–Burma troops, 忠貞新村) is Claude's.
+- Changhua, Hsinchu City, Taichung and Chiayi City: a few well-known shops written by Claude from general knowledge, marked `"source": "claude:unverified"`. **Check each name, address and heritage note on Google Maps or the shop's page before a release, or delete the pick:**
+  - [ ] 阿璋肉圓, 貓鼠麵, 玉珍齋 (heritage: Qing-era Lukang bakery), 阿振肉包
+  - [ ] 新復珍商行 (heritage: late-Qing bakery, 竹塹餅)
+  - [ ] 宮原眼科 (heritage: 1920s eye clinic of Miyahara Takeo), 第四信用合作社, 春水堂 四維創始店
+  - [ ] 噴水雞肉飯, 林聰明沙鍋魚頭
+- Hsinchu County, Miaoli, Nantou, Yunlin, Chiayi County, Pingtung, Taitung, Penghu, Kinmen and Lienchiang: no shop yet, only `to_try` dishes (regional specialties). Add picks when the owner has some.
+- The Paopao ice (Keelung) and 宮原眼科 heritage notes, and the seasons in `to_try` (Dahu strawberries, Donggang tuna, flying fish), are Claude's too: check them with the list above.

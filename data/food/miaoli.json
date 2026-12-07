@@ -1,0 +1,12 @@
+{
+  "city_en": "Miaoli County",
+  "city_zh": "苗栗縣",
+  "city_fr": "Comté de Miaoli",
+  "local_label": { "en": "Miaoli specialties", "zh_TW": "苗栗特色", "fr": "Spécialités de Miaoli" },
+  "picks": [],
+  "to_try": [
+    { "id": "hakka-stir-fry", "dish": {"en": "Hakka stir-fry (pork, squid, tofu, celery)", "zh_TW": "客家小炒", "fr": "Sauté hakka (porc, calmar, tofu, céleri)"} },
+    { "id": "miaoli-ban-tiao", "dish": {"en": "Hakka flat rice noodles", "zh_TW": "客家粄條", "fr": "Nouilles de riz plates hakka"} },
+    { "id": "dahu-strawberries", "dish": {"en": "Dahu strawberries (winter to spring)", "zh_TW": "大湖草莓（冬到春）", "fr": "Fraises de Dahu (de l’hiver au printemps)"} }
+  ]
+}

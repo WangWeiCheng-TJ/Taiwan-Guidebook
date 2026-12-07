@@ -1,0 +1,13 @@
+{
+  "city_en": "Hsinchu County",
+  "city_zh": "新竹縣",
+  "city_fr": "Comté de Hsinchu",
+  "local_label": { "en": "Hsinchu County specialties", "zh_TW": "新竹縣特色", "fr": "Spécialités du comté de Hsinchu" },
+  "picks": [],
+  "to_try": [
+    { "id": "lei-cha", "dish": {"en": "Hakka pounded tea (lei cha)", "zh_TW": "客家擂茶", "fr": "Thé pilé hakka (lei cha)"} },
+    { "id": "oriental-beauty-tea", "dish": {"en": "Oriental Beauty tea", "zh_TW": "東方美人茶（膨風茶）", "fr": "Thé Beauté orientale"} },
+    { "id": "xinpu-dried-persimmons", "dish": {"en": "Xinpu dried persimmons (autumn)", "zh_TW": "新埔柿餅（秋季）", "fr": "Kakis séchés de Xinpu (automne)"} },
+    { "id": "hakka-ban-tiao", "dish": {"en": "Hakka flat rice noodles", "zh_TW": "客家粄條", "fr": "Nouilles de riz plates hakka"} }
+  ]
+}

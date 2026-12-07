@@ -1,0 +1,13 @@
+{
+  "city_en": "Yunlin County",
+  "city_zh": "雲林縣",
+  "city_fr": "Comté de Yunlin",
+  "local_label": { "en": "Yunlin specialties", "zh_TW": "雲林特色", "fr": "Spécialités de Yunlin" },
+  "picks": [],
+  "to_try": [
+    { "id": "beigang-duck-rice", "dish": {"en": "Duck rice", "zh_TW": "鴨肉飯", "fr": "Riz au canard"} },
+    { "id": "jian-pan-guo", "dish": {"en": "Pan-fried rice cake (jian pan guo)", "zh_TW": "煎盤粿", "fr": "Gâteau de riz poêlé (jian pan guo)"} },
+    { "id": "gukeng-coffee", "dish": {"en": "Gukeng coffee", "zh_TW": "古坑咖啡", "fr": "Café de Gukeng"} },
+    { "id": "beigang-peanut-candy", "dish": {"en": "Peanut candy", "zh_TW": "花生糖", "fr": "Nougat aux cacahuètes"} }
+  ]
+}

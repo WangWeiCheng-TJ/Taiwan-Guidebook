@@ -1,0 +1,13 @@
+{
+  "city_en": "Kinmen County",
+  "city_zh": "金門縣",
+  "city_fr": "Comté de Kinmen",
+  "local_label": { "en": "Kinmen specialties", "zh_TW": "金門特色", "fr": "Spécialités de Kinmen" },
+  "picks": [],
+  "to_try": [
+    { "id": "kinmen-congee", "dish": {"en": "Cantonese-style congee (breakfast)", "zh_TW": "廣東粥（早餐）", "fr": "Congee à la cantonaise (petit-déjeuner)"} },
+    { "id": "gong-tang", "dish": {"en": "Peanut brittle (gong tang)", "zh_TW": "貢糖", "fr": "Nougat aux cacahuètes (gong tang)"} },
+    { "id": "kinmen-oyster-omelette", "dish": {"en": "Oyster omelette with Kinmen oysters", "zh_TW": "石蚵蚵仔煎", "fr": "Omelette aux huîtres de Kinmen"} },
+    { "id": "kaoliang-liquor", "dish": {"en": "Kaoliang (sorghum liquor)", "zh_TW": "金門高粱酒", "fr": "Kaoliang (alcool de sorgho)"} }
+  ]
+}

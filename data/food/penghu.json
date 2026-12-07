@@ -1,0 +1,13 @@
+{
+  "city_en": "Penghu County",
+  "city_zh": "澎湖縣",
+  "city_fr": "Comté de Penghu",
+  "local_label": { "en": "Penghu specialties", "zh_TW": "澎湖特色", "fr": "Spécialités de Penghu" },
+  "picks": [],
+  "to_try": [
+    { "id": "brown-sugar-cake", "dish": {"en": "Brown sugar cake", "zh_TW": "黑糖糕", "fr": "Gâteau au sucre brun"} },
+    { "id": "cactus-ice", "dish": {"en": "Cactus fruit ice", "zh_TW": "仙人掌冰", "fr": "Glace au fruit de cactus"} },
+    { "id": "penghu-squid", "dish": {"en": "Small squid", "zh_TW": "小管", "fr": "Petits calmars"} },
+    { "id": "penghu-pumpkin-rice-noodles", "dish": {"en": "Pumpkin rice noodles", "zh_TW": "金瓜炒米粉", "fr": "Vermicelles de riz sautés à la citrouille"} }
+  ]
+}

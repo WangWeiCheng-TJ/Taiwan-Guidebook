@@ -1,0 +1,14 @@
+{
+  "city_en": "Chiayi City",
+  "city_zh": "嘉義市",
+  "city_fr": "Chiayi",
+  "local_label": { "en": "Chiayi specialties", "zh_TW": "嘉義特色", "fr": "Spécialités de Chiayi" },
+  "picks": [
+    {"id": "pen-shui-turkey-rice", "name": "噴水雞肉飯", "kind": "taiwanese", "local": true, "dish": {"en": "Turkey rice", "zh_TW": "火雞肉飯", "fr": "Riz à la dinde"}, "hint": {"en": "By the fountain roundabout in the city centre.", "zh_TW": "在市中心噴水池圓環旁。", "fr": "Près du rond-point de la fontaine, au centre-ville."}, "address_zh": "嘉義市東區中山路325號", "appeal": "pure", "source": "claude:unverified"},
+    {"id": "lin-cong-ming-fish-head", "name": "林聰明沙鍋魚頭", "kind": "taiwanese", "local": true, "dish": {"en": "Fish head casserole", "zh_TW": "沙鍋魚頭", "fr": "Tête de poisson en cocotte"}, "hint": {"en": "There is often a queue.", "zh_TW": "常要排隊。", "fr": "Il y a souvent la queue."}, "address_zh": "嘉義市東區中正路361號", "appeal": "pure", "source": "claude:unverified"}
+  ],
+  "to_try": [
+    { "id": "square-crisp", "dish": {"en": "Square crisps (fang kuai su)", "zh_TW": "方塊酥", "fr": "Biscuits carrés feuilletés (fang kuai su)"} },
+    { "id": "chiayi-cold-noodles", "dish": {"en": "Cold noodles with mayonnaise", "zh_TW": "涼麵（加美乃滋）", "fr": "Nouilles froides à la mayonnaise"} }
+  ]
+}

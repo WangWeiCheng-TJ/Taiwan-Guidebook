@@ -1,0 +1,19 @@
+{
+  "city_en": "Yilan County",
+  "city_zh": "宜蘭縣",
+  "city_fr": "Comté de Yilan",
+  "local_label": { "en": "Yilan specialties", "zh_TW": "宜蘭特色", "fr": "Spécialités de Yilan" },
+  "picks": [
+    {"id": "chen-wang-ji-duck-rice", "name": "陳旺記鴨片飯", "kind": "taiwanese", "dish": {"en": "Sliced duck rice", "zh_TW": "鴨片飯", "fr": "Riz au canard émincé"}, "hint": {"en": "In Jiaoxi, the hot-spring town.", "zh_TW": "在礁溪溫泉區。", "fr": "À Jiaoxi, la ville thermale."}, "address_zh": "宜蘭縣礁溪鄉德陽路30號", "appeal": "pure", "source": "threads:@zeke_6973"},
+    {"id": "yi-shun-xuan-luodong", "name": "奕順軒 羅東民權店", "kind": "sweets", "dish": {"en": "Cakes and pastries", "zh_TW": "糕點", "fr": "Gâteaux et pâtisseries"}, "address_zh": "宜蘭縣羅東鎮民權路160號", "appeal": "pure", "source": "threads:@zeke_6973"},
+    {"id": "nobel-milk-pudding-luodong", "name": "諾貝爾奶凍 羅東店", "kind": "sweets", "dish": {"en": "Milk pudding roll cake", "zh_TW": "奶凍捲", "fr": "Gâteau roulé au flan de lait"}, "address_zh": "宜蘭縣羅東鎮公正路188號", "appeal": "pure", "source": "threads:@zeke_6973"},
+    {"id": "royal-noble-chicken-luodong", "name": "皇家貴族派雞排 羅東興東店", "kind": "taiwanese", "dish": {"en": "Fried chicken cutlet", "zh_TW": "雞排", "fr": "Escalope de poulet frite"}, "address_zh": "宜蘭縣羅東鎮興東南路248號", "appeal": "pure", "source": "threads:@zeke_6973"},
+    {"id": "noble-crispy-chicken-taishan", "name": "貴族派脆皮雞排 泰山店", "kind": "taiwanese", "dish": {"en": "Crispy fried chicken cutlet", "zh_TW": "脆皮雞排", "fr": "Escalope de poulet frite croustillante"}, "address_zh": "宜蘭縣宜蘭市泰山路33-1號", "appeal": "pure", "source": "threads:@zeke_6973"}
+  ],
+  "to_try": [
+    { "id": "bu-rou", "dish": {"en": "Bu rou (fried pork strips)", "zh_TW": "卜肉", "fr": "Bu rou (lanières de porc frites)"} },
+    { "id": "gao-zha", "dish": {"en": "Gao zha (fried savoury custard)", "zh_TW": "糕渣", "fr": "Gao zha (crème salée frite)"} },
+    { "id": "xi-lu-rou", "dish": {"en": "Xi lu rou (braised cabbage and egg stew)", "zh_TW": "西魯肉", "fr": "Xi lu rou (ragoût de chou et d’œuf)"} },
+    { "id": "yilan-ox-tongue-biscuit", "dish": {"en": "Thin ox-tongue biscuits", "zh_TW": "牛舌餅（宜蘭薄片）", "fr": "Biscuits fins « langue de bœuf »"} }
+  ]
+}

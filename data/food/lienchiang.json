@@ -1,0 +1,13 @@
+{
+  "city_en": "Lienchiang County",
+  "city_zh": "連江縣",
+  "city_fr": "Comté de Lienchiang",
+  "local_label": { "en": "Matsu specialties", "zh_TW": "馬祖特色", "fr": "Spécialités de Matsu" },
+  "picks": [],
+  "to_try": [
+    { "id": "jiguang-bing", "dish": {"en": "Jiguang bread (sesame bagel, often filled)", "zh_TW": "繼光餅", "fr": "Pain Jiguang (petit pain au sésame, souvent garni)"} },
+    { "id": "matsu-fish-noodles", "dish": {"en": "Fish noodles", "zh_TW": "魚麵", "fr": "Nouilles de poisson"} },
+    { "id": "old-wine-vermicelli", "dish": {"en": "Old-wine vermicelli soup", "zh_TW": "老酒麵線", "fr": "Vermicelles au vieux vin de riz"} },
+    { "id": "matsu-mussels", "dish": {"en": "Mussels", "zh_TW": "淡菜", "fr": "Moules"} }
+  ]
+}

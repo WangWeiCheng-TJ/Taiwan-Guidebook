@@ -1,0 +1,13 @@
+{
+  "city_en": "Pingtung County",
+  "city_zh": "屏東縣",
+  "city_fr": "Comté de Pingtung",
+  "local_label": { "en": "Pingtung specialties", "zh_TW": "屏東特色", "fr": "Spécialités de Pingtung" },
+  "picks": [],
+  "to_try": [
+    { "id": "wanluan-pork-knuckle", "dish": {"en": "Wanluan pork knuckle", "zh_TW": "萬巒豬腳", "fr": "Jarret de porc de Wanluan"} },
+    { "id": "donggang-bluefin-tuna", "dish": {"en": "Donggang bluefin tuna (May–June)", "zh_TW": "東港黑鮪魚（5–6 月）", "fr": "Thon rouge de Donggang (mai–juin)"} },
+    { "id": "hengchun-mung-bean-garlic", "dish": {"en": "Shelled mung bean dessert soup (lü dou suan)", "zh_TW": "綠豆蒜", "fr": "Soupe sucrée de haricots mungo décortiqués (lü dou suan)"} },
+    { "id": "xiaoliuqiu-mahua", "dish": {"en": "Xiaoliuqiu fried dough twists", "zh_TW": "小琉球麻花捲", "fr": "Torsades de pâte frite de Xiaoliuqiu"} }
+  ]
+}

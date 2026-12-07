@@ -1,0 +1,13 @@
+{
+  "city_en": "Nantou County",
+  "city_zh": "南投縣",
+  "city_fr": "Comté de Nantou",
+  "local_label": { "en": "Nantou specialties", "zh_TW": "南投特色", "fr": "Spécialités de Nantou" },
+  "picks": [],
+  "to_try": [
+    { "id": "sun-moon-lake-black-tea", "dish": {"en": "Sun Moon Lake black tea", "zh_TW": "日月潭紅茶", "fr": "Thé noir du lac du Soleil et de la Lune"} },
+    { "id": "tea-eggs-mushroom", "dish": {"en": "Tea eggs with shiitake", "zh_TW": "香菇茶葉蛋", "fr": "Œufs au thé et aux shiitakés"} },
+    { "id": "bamboo-tube-rice", "dish": {"en": "Bamboo tube rice", "zh_TW": "竹筒飯", "fr": "Riz cuit dans un tube de bambou"} },
+    { "id": "president-fish", "dish": {"en": "\"President fish\" (lake carp)", "zh_TW": "總統魚（曲腰魚）", "fr": "« Poisson du président » (carpe du lac)"} }
+  ]
+}

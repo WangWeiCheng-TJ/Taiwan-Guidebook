@@ -1,0 +1,19 @@
+{
+  "city_en": "Keelung City",
+  "city_zh": "基隆市",
+  "city_fr": "Keelung",
+  "local_label": { "en": "Keelung specialties", "zh_TW": "基隆特色", "fr": "Spécialités de Keelung" },
+  "picks": [
+    {"id": "tian-yi-xiang-rou-geng-shun", "name": "天一香肉焿順", "kind": "taiwanese", "dish": {"en": "Braised pork rice", "zh_TW": "滷肉飯", "fr": "Riz au porc braisé"}, "hint": {"en": "In the Miaokou night market area.", "zh_TW": "在廟口一帶。", "fr": "Dans le quartier du marché de nuit de Miaokou."}, "address_zh": "基隆市仁愛區仁三路27-1號", "appeal": "pure", "source": "threads:@zeke_6973"},
+    {"id": "chen-ji-paopao-ice", "name": "陳記泡泡冰創始店", "kind": "sweets", "local": true, "dish": {"en": "Peanut paopao ice", "zh_TW": "花生泡泡冰", "fr": "Glace paopao aux cacahuètes"}, "hint": {"en": "Stall 41 at Miaokou. The hot egg-drop sweet rice balls are good too.", "zh_TW": "廟口 41 號攤。熱的蛋花湯圓也不錯。", "fr": "Stand 41 de Miaokou. Les boulettes de riz chaudes à l’œuf sont bonnes aussi."}, "address_zh": "基隆市仁愛區仁三路（廟口41號攤）", "appeal": "heritage", "heritage_note": {"en": "Paopao ice (泡泡冰) is a Keelung specialty: shaved ice beaten by hand with syrup and a topping such as peanut until it is fluffy and smooth, closer to a sorbet than to a bowl of shaved ice.", "zh_TW": "泡泡冰是基隆特色冰品：刨冰加糖水和花生等配料，用手一直攪打到綿密蓬鬆，口感比較像雪酪，不像一般刨冰。", "fr": "La glace paopao (泡泡冰) est une spécialité de Keelung : de la glace pilée battue à la main avec du sirop et une garniture comme la cacahuète, jusqu’à devenir mousseuse et lisse, plus proche d’un sorbet que d’une glace pilée."}, "source": "threads:@zeke_6973"},
+    {"id": "shi-sheng-bite-size-sausage", "name": "世盛一口吃香腸", "kind": "taiwanese", "dish": {"en": "Bite-size grilled sausages", "zh_TW": "一口吃香腸", "fr": "Petites saucisses grillées"}, "hint": {"en": "Stall 43-1 at Miaokou; long queue. Eat them with raw garlic. Some readers say a sausage can come undercooked.", "zh_TW": "廟口 43-1 號攤，大排長龍。一定要配蒜。有留言說可能買到沒熟的。", "fr": "Stand 43-1 de Miaokou ; longue file. À manger avec de l’ail cru. Certains disent qu’une saucisse peut être pas assez cuite."}, "address_zh": "基隆市仁愛區仁三路（廟口43-1號攤）", "appeal": "pure", "source": "threads:@zeke_6973"},
+    {"id": "lian-zhen-bakery", "name": "連珍糕餅店", "kind": "sweets", "dish": {"en": "Taro paste balls", "zh_TW": "芋泥球", "fr": "Boules de purée de taro"}, "address_zh": "基隆市仁愛區愛二路42號", "appeal": "pure", "source": "threads:@zeke_6973"},
+    {"id": "huo-li-zhan-konjac", "name": "活力站蒟蒻屋", "kind": "sweets", "dish": {"en": "Mung bean soup with ice and sweet potato", "zh_TW": "蒟蒻綠豆湯、地瓜", "fr": "Soupe de haricots mungo glacée, patate douce"}, "hint": {"en": "The sign says 蒟蒻綠豆湯. A big bowl of ice plus a chicken cutlet came to under NT$200.", "zh_TW": "招牌寫蒟蒻綠豆湯。一大碗冰加雞排不到 200 元。", "fr": "L’enseigne indique 蒟蒻綠豆湯. Un grand bol de glace et une escalope de poulet pour moins de 200 NT$."}, "address_zh": "基隆市仁愛區仁一路133號", "appeal": "pure", "source": "threads:@zeke_6973"},
+    {"id": "a-pang-xian-bing", "name": "阿胖餡餅・扁食湯・炸醬麵", "kind": "taiwanese", "dish": {"en": "Dry noodles", "zh_TW": "乾麵", "fr": "Nouilles sèches"}, "address_zh": "基隆市仁愛區孝三路107號", "appeal": "pure", "source": "threads:@zeke_6973"}
+  ],
+  "to_try": [
+    { "id": "ding-bian-cuo", "dish": {"en": "Ding bian cuo (rice-batter noodle soup)", "zh_TW": "鼎邊趖", "fr": "Ding bian cuo (soupe de nouilles de pâte de riz)"} },
+    { "id": "nutritious-sandwich", "dish": {"en": "\"Nutritious sandwich\" (fried bun with ham, egg and mayonnaise)", "zh_TW": "營養三明治", "fr": "« Sandwich nutritif » (pain frit, jambon, œuf, mayonnaise)"} },
+    { "id": "keelung-tempura", "dish": {"en": "Tianfura (fried fish cake)", "zh_TW": "天婦羅", "fr": "Tianfura (galette de poisson frite)"} }
+  ]
+}

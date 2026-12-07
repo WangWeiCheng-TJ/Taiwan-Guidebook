@@ -6,7 +6,8 @@ The one place that tracks status: what is built, what is next, what waits for th
 
 Built (on `main`; live at https://taiwan-guidebook.vercel.app and https://wangweicheng-tj.github.io/Taiwan-Guidebook/app/, both redeployed on every push to `main`, see Infra):
 
-- Wave C places (unreviewed, marked "pending owner review"): the five drafts for Keelung, Taoyuan, Kaohsiung, Yilan and Hualien moved into `data/attractions/`, plus one place each for Hsinchu City, Hsinchu County, Miaoli, Nantou, Yunlin, Chiayi City and Chiayi County and two for Taichung. Checklist in [drafts/README.md](drafts/README.md). Still missing: Pingtung, Taitung and the outlying islands (Penghu, Kinmen, Matsu, Green Island, Orchid Island).
+- Food for every city (Wave E, on `feat/pwa-poc`, not released): a `data/food/<city>.json` for all 19 cities and counties that have places. Keelung, Taoyuan, Kaohsiung, Yilan and Hualien have picks from the owner's notes; Changhua, Hsinchu City, Taichung and Chiayi City have a few Claude picks marked `"source": "claude:unverified"`; the other ten have `to_try` dishes only. Every pick has `appeal` (`heritage` / `pure`), and an `address_zh` where one is known. Checklist in [drafts/README.md](drafts/README.md#food-picks-for-the-new-cities).
+- Places nationwide (unreviewed, marked "pending owner review"): Wave C (the five Keelung, Taoyuan, Kaohsiung, Yilan and Hualien drafts, plus North and Central Taiwan) and Wave D (Pingtung, Taitung, Penghu, Kinmen, Matsu, Orchid Island) cover all 22 cities and counties in `data/attractions/`. Checklist in [drafts/README.md](drafts/README.md).
 - Knowledge topics and recommended apps: six topics in `data/topics/` (folk religion and temples, Wenchang / Kuixing, temple architecture, layered history in architecture, ordering street food, tea and drinks) and 10 apps in `data/apps.json`, in English, 繁中 and French. The topics are marked as Claude drafts whose sources are not yet checked.
 - Numbers and prices helper (`#/phrases/numbers`): type up to six digits, see the number in large Chinese with zhuyin, hear it, show it big; read as a plain number, NT$ (塊), people, items or digit by digit, with 兩 before 百/千/萬 and measure words.
 - Food picks: search (shop, dish, city, kind, in every language) and kind filter chips; a theme switch (auto, light, dark) in the top bar.
@@ -66,6 +67,7 @@ From a research pass over how other travel apps work (ranked by value, fit and r
   - 兌悅門: the heritage question is resolved. The Ministry of Culture announced on 2023-01-11 that six gate and wall sites were merged into the national monument, renamed 臺灣府城城門及城垣殘蹟 (per a Tainan City Cultural Affairs Bureau report, added to the place's sources). The note in [notes/tainan.md](notes/tainan.md) already says so.
   - 硓𥑮石芳宅: still open are the build year (1926 or the 1930s), the house number (15 or 17) and the coordinates, which are approximated from 兌悅門. See [notes/tainan.md](notes/tainan.md).
 - **Review the 14 Wave C places** listed in [drafts/README.md](drafts/README.md) (基隆廟口・奠濟宮, 大溪老街, 駁二・哈瑪星, 蘭陽博物館, 松園別館, 新竹都城隍廟, 北埔老街・金廣福, 龍騰斷橋・勝興車站, 霧峰林家, 宮原眼科, 日月潭・伊達邵, 北港朝天宮, 檜意森活村, 阿里山): in `data/attractions/` but written by Claude from general knowledge, sources not yet opened; each lists its doubtful claims in `metadata.to_verify`. Delete the stale copies in `docs/drafts/attractions/`.
+- **Check the Wave E food picks before releasing them** ([drafts/README.md](drafts/README.md#food-picks-for-the-new-cities)): the 10 `claude:unverified` picks (name, address, heritage note) and the addresses taken from netizen maps in the notes; delete what can't be confirmed.
 - **Numbers helper usage**: confirm the Taiwanese usage it encodes (塊 vs 元, 兩 before 百/千/萬, how a 1 is read in bus and room numbers) and add a "please write it down" phrase with zhuyin.
 - **Most-used phrase list** (8 phrases, `"top": true` in `data/phrases.json`).
 - City items to decide: see [notes/tainan.md](notes/tainan.md), [notes/taipei.md](notes/taipei.md), [notes/changhua.md](notes/changhua.md).
@@ -87,7 +89,8 @@ From a research pass over how other travel apps work (ranked by value, fit and r
 
 - Names are Chinese only; an English line per pick (what it is / what to order) would help European readers.
 - No coordinates: picks aren't sorted by distance; Navigate searches Google Maps by name. Candidate coordinates for the Tainan picks are in [notes/tainan.md](notes/tainan.md) (owner to confirm).
-- `address_zh`, `appeal` (`heritage` / `pure`) and `heritage_note` are supported on picks (sheet, driver card, Navigate) but not filled in yet: the New Taipei (8) and Tainan (24) addresses and shop histories need checking against a source (Google Maps, the shop's page) before they go into `data/food/`.
+- `address_zh`, `appeal` (`heritage` / `pure`) and `heritage_note` are filled in for Taipei, New Taipei, Tainan and the Wave E cities where known; addresses are not yet checked against a source (Google Maps, the shop's page).
+- Ten cities (Hsinchu County, Miaoli, Nantou, Yunlin, Chiayi County, Pingtung, Taitung, Penghu, Kinmen, Lienchiang) have `to_try` dishes but no shop: picks wait for the owner.
 
 ## App
 

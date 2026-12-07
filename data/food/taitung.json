@@ -1,0 +1,13 @@
+{
+  "city_en": "Taitung County",
+  "city_zh": "臺東縣",
+  "city_fr": "Comté de Taitung",
+  "local_label": { "en": "Taitung specialties", "zh_TW": "台東特色", "fr": "Spécialités de Taitung" },
+  "picks": [],
+  "to_try": [
+    { "id": "chishang-lunchbox", "dish": {"en": "Chishang rice lunchbox", "zh_TW": "池上飯包", "fr": "Boîte-repas de riz de Chishang"} },
+    { "id": "sugar-apple", "dish": {"en": "Sugar apple (custard apple)", "zh_TW": "釋迦", "fr": "Pomme cannelle"} },
+    { "id": "lanyu-flying-fish", "dish": {"en": "Orchid Island flying fish (spring–summer)", "zh_TW": "蘭嶼飛魚（春夏）", "fr": "Poisson volant de l’île des Orchidées (printemps–été)"} },
+    { "id": "taitung-pig-blood-soup", "dish": {"en": "Pig blood soup", "zh_TW": "豬血湯", "fr": "Soupe au boudin de porc"} }
+  ]
+}

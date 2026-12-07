@@ -1,0 +1,16 @@
+{
+  "city_en": "Taoyuan City",
+  "city_zh": "桃園市",
+  "city_fr": "Taoyuan",
+  "local_label": { "en": "Taoyuan specialties", "zh_TW": "桃園特色", "fr": "Spécialités de Taoyuan" },
+  "picks": [
+    {"id": "zhong-zhen-mi-gan", "name": "忠貞眷村口米干 麻辣滷味", "kind": "taiwanese", "local": true, "dish": {"en": "Mi gan (Yunnan rice noodles), spicy braised snacks", "zh_TW": "米干、麻辣滷味", "fr": "Mi gan (nouilles de riz du Yunnan), en-cas mijotés épicés"}, "hint": {"en": "Add peanuts to the spicy braised snacks; chicken feet and duck legs to take away.", "zh_TW": "麻辣滷味加花生好吃；可外帶雞爪、鴨腿。", "fr": "Ajoutez des cacahuètes aux en-cas épicés ; pattes de poulet et cuisses de canard à emporter."}, "address_zh": "桃園市中壢區龍平路211號", "appeal": "heritage", "heritage_note": {"en": "Mi gan (米干) came to Zhongli with the Nationalist troops and families who left the Yunnan–Burma border in the 1950s and 1960s and settled in the Zhongzhen military village (忠貞新村) near Longgang, which is why Yunnan and Burmese food is found here.", "zh_TW": "米干是 1950、60 年代從滇緬邊境撤來台灣的國軍和眷屬帶到中壢的，他們落腳在龍岡附近的忠貞新村，所以這一帶有雲南、緬甸口味的小吃。", "fr": "Le mi gan (米干) est arrivé à Zhongli avec les soldats nationalistes et leurs familles venus de la frontière Yunnan–Birmanie dans les années 1950 et 1960, installés au village militaire de Zhongzhen (忠貞新村) près de Longgang : d’où la cuisine du Yunnan et de Birmanie dans le quartier."}, "source": "threads:@zeke_6973"},
+    {"id": "duai-duai-sweet-potato-balls", "name": "ㄉㄨㄞㄉㄨㄞ地瓜球", "kind": "taiwanese", "dish": {"en": "Sweet potato balls", "zh_TW": "地瓜球", "fr": "Boulettes de patate douce"}, "hint": {"en": "Thicker and chewier than most; add the flavour powder yourself. Taoyuan Tourist Night Market.", "zh_TW": "比一般厚、有咬勁，可自己加粉。在桃園觀光夜市。", "fr": "Plus épaisses et plus fermes que d’habitude ; on ajoute soi-même la poudre. Marché de nuit touristique de Taoyuan."}, "address_zh": "桃園市桃園區北埔路31號", "appeal": "pure", "source": "threads:@zeke_6973"},
+    {"id": "wu-ji-fried-pork-ribs", "name": "吳記排骨酥", "kind": "taiwanese", "dish": {"en": "Fried pork rib bites", "zh_TW": "排骨酥", "fr": "Bouchées de côtes de porc frites"}, "hint": {"en": "The smallest portion is NT$50. Taoyuan Tourist Night Market.", "zh_TW": "最小份 50 元。在桃園觀光夜市。", "fr": "La plus petite portion coûte 50 NT$. Marché de nuit touristique de Taoyuan."}, "address_zh": "桃園市桃園區正康一街147號", "appeal": "pure", "source": "threads:@zeke_6973"},
+    {"id": "zhengkang-ox-tongue-cake", "name": "正康牛舌餅", "kind": "sweets", "dish": {"en": "Ox-tongue pastry (sweet flatbread)", "zh_TW": "牛舌餅", "fr": "Galette « langue de bœuf » (sucrée)"}, "hint": {"en": "NT$25 each. Taoyuan Tourist Night Market.", "zh_TW": "一個 25 元。在桃園觀光夜市。", "fr": "25 NT$ pièce. Marché de nuit touristique de Taoyuan."}, "address_zh": "桃園市桃園區正康二街119號", "appeal": "pure", "source": "threads:@zeke_6973"}
+  ],
+  "to_try": [
+    { "id": "daxi-dried-tofu", "dish": {"en": "Daxi dried tofu", "zh_TW": "大溪豆干", "fr": "Tofu séché de Daxi"} },
+    { "id": "hakka-flat-rice-noodles", "dish": {"en": "Hakka flat rice noodles", "zh_TW": "客家粄條", "fr": "Nouilles de riz plates hakka"} }
+  ]
+}
