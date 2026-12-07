@@ -10,7 +10,8 @@ import { mapPoints, TAIWAN_VIEW, MARKER } from '../../app/js/mapview.js';
 import { ERA_KEYS } from '../../app/js/timeline.js';
 import { km } from '../../app/js/geo.js';
 import { FOOD_KINDS } from '../../app/js/views/food.js';
-import { renderExplore, renderFilterPanel, renderExploreNotes, renderExploreResults, explorePlaces, exploreFood } from '../../app/js/views/explore.js';
+import { renderExplore, renderFilterPanel, renderExploreNotes, renderExploreResults, renderMapCount, explorePlaces,
+  exploreFood } from '../../app/js/views/explore.js';
 import { tr, LANGS } from '../../app/js/lang.js';
 import { guidebook, places, chihkan, tainanStation } from '../fixtures.js';
 
@@ -367,6 +368,24 @@ test('Explore: Map view has the map box and its legend; the box starts with a lo
   assert.match(html, /class="swatch food"/);
   assert.match(html, /data-layout="map" aria-pressed="true"/);
   assert.ok(renderExplore(s({ exploreLayout: 'map', filters: F({ area: 'pin' }) })).includes(tr('en', 'map.pinHint')));
+});
+
+test('Explore: the map legend counts the place and food markers mapPoints plots, and follows the filters', () => {
+  for (const st of [s({ exploreLayout: 'map' }), s({ exploreLayout: 'map', filters: F({ area: 'pin', pin: { ...chihkan.location.coordinates }, radiusKm: 1 }) })]) {
+    const pts = mapPoints(explorePlaces(st), exploreFood(st), { center: null, radiusKm: 1, pinMode: false, area: 'all', city: 'all', district: '', name: p => p.id });
+    const line = tr('en', 'map.count', { places: pts.places.length, food: pts.food.length });
+    assert.equal(renderMapCount(st), line);
+    assert.ok(renderExplore(st).includes(`<span id="map-count">${line}</span>`));
+  }
+  const all = s({ exploreLayout: 'map' });
+  assert.equal(explorePlaces(all).length, guidebook.places.length);
+  for (const L of LANGS) assert.doesNotMatch(renderMapCount({ ...all, lang: L }), /\{/, L);
+});
+
+test('main.js redraws the map count when the pin moves, and toasts when a new service worker takes over', () => {
+  const main = readFileSync(new URL('../../app/js/main.js', import.meta.url), 'utf8');
+  assert.match(main, /function movePin[\s\S]*?\['map-count', renderMapCount\]/);
+  assert.match(main, /controllerchange[\s\S]*?app\.updated/);
 });
 
 test('mapview.js does not load Leaflet at import, nor at boot: only main.js mountMap calls drawMap', () => {

@@ -13,8 +13,8 @@ import { planFromAiText } from './aiplan.js';
 import { toast, announce, copyText, showBig, hideBig, flipBig, sayOnCard, wakeAgain, speak, openSheet, closeSheet } from './ui.js';
 import { esc } from './util.js';
 import { tr, trMsg, LANG_KEY, nextLang, localized } from './lang.js';
-import { renderExplore, renderFilterPanel, renderExploreNotes, renderExploreResults, explorePlaces, exploreFood,
-  filtersOf } from './views/explore.js';
+import { renderExplore, renderFilterPanel, renderExploreNotes, renderExploreResults, renderMapCount, explorePlaces,
+  exploreFood, filtersOf } from './views/explore.js';
 import { emptyFilters, toggleChip, areaCenter, parsePin, AREA_MODES, RADII } from './filter.js';
 import { mapPoints, drawMap, paintMap, dropMap, refitMap } from './mapview.js';
 import { renderPlace, driverCard, driverSay } from './views/place.js';
@@ -126,7 +126,7 @@ function mountMap() {
 function movePin(at) {
   if (state.filters.area !== 'pin') return;
   state.filters = { ...state.filters, pin: at };
-  for (const [id, html] of [['filter-panel', renderFilterPanel], ['explore-notes', renderExploreNotes], ['explore-results', renderExploreResults]]) {
+  for (const [id, html] of [['filter-panel', renderFilterPanel], ['explore-notes', renderExploreNotes], ['explore-results', renderExploreResults], ['map-count', renderMapCount]]) {
     const el = document.getElementById(id);
     if (el) el.innerHTML = html(state);
   }
@@ -1117,6 +1117,13 @@ async function init() {
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
+  // A new sw.js took over this page (it skips waiting and claims clients): its fresh cache holds the new files,
+  // but this page still runs the old ones until a reload. Say so, rather than reload under the traveler's hands.
+  // No controller at start means a first install, not an update: nothing to say.
+  const hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (hadController) toast(tr(state.lang, 'app.updated'), 8000);
+  });
   // sw.js posts this after a background refresh brought a different guidebook.json. Log entries take their
   // names from the guide being replaced; the toast names the logged or planned places the new one dropped.
   navigator.serviceWorker.addEventListener('message', async e => {

@@ -127,7 +127,8 @@ const STRINGS = {
     'map.label': 'Map of the places shown', 'map.loading': 'Loading the map…',
     'map.offline': 'The map needs an internet connection. The list below works offline.',
     'map.fail': 'The map could not load. The list below still works.', 'map.pinHint': 'Tap the map to move the pin.',
-    'map.legendPlaces': 'Places', 'map.legendFood': 'Food picks', 'filter.noPlaces': 'No places match these filters.',
+    'map.legendPlaces': 'Places', 'map.legendFood': 'Food picks', 'map.count': '{places} places · {food} food on the map',
+    'app.updated': 'A new version of the app is ready: reload to use it.', 'filter.noPlaces': 'No places match these filters.',
     // the top bar's theme switch
     'theme.auto': 'Auto', 'theme.light': 'Light', 'theme.dark': 'Dark',
     'theme.label': 'Theme: {mode}. Switch to {next}', 'theme.now': 'Theme: {mode}',
@@ -299,7 +300,8 @@ const STRINGS = {
     'map.label': '目前景點的地圖', 'map.loading': '地圖載入中…',
     'map.offline': '地圖需要網路連線。下方列表離線也能用。',
     'map.fail': '地圖無法載入。下方列表仍可使用。', 'map.pinHint': '點地圖可移動地點。',
-    'map.legendPlaces': '景點', 'map.legendFood': '美食推薦', 'filter.noPlaces': '沒有符合篩選條件的景點。',
+    'map.legendPlaces': '景點', 'map.legendFood': '美食推薦', 'map.count': '地圖上有 {places} 個景點、{food} 家美食',
+    'app.updated': 'App 有新版本：重新整理即可使用。', 'filter.noPlaces': '沒有符合篩選條件的景點。',
     // the top bar's theme switch
     'theme.auto': '自動', 'theme.light': '淺色', 'theme.dark': '深色',
     'theme.label': '外觀：{mode}。切換成{next}', 'theme.now': '外觀：{mode}',
@@ -472,7 +474,8 @@ const STRINGS = {
     'map.label': 'Carte des lieux affichés', 'map.loading': 'Chargement de la carte…',
     'map.offline': 'La carte a besoin d’une connexion Internet. La liste ci-dessous fonctionne hors ligne.',
     'map.fail': 'La carte n’a pas pu se charger. La liste ci-dessous fonctionne toujours.', 'map.pinHint': 'Touchez la carte pour déplacer le point.',
-    'map.legendPlaces': 'Lieux', 'map.legendFood': 'Bonnes adresses', 'filter.noPlaces': 'Aucun lieu ne correspond à ces filtres.',
+    'map.legendPlaces': 'Lieux', 'map.legendFood': 'Bonnes adresses', 'map.count': '{places} lieux · {food} adresses sur la carte',
+    'app.updated': 'Une nouvelle version de l’app est prête : rechargez pour l’utiliser.', 'filter.noPlaces': 'Aucun lieu ne correspond à ces filtres.',
     // the top bar's theme switch
     'theme.auto': 'Auto', 'theme.light': 'Clair', 'theme.dark': 'Sombre',
     'theme.label': 'Thème : {mode}. Passer en {next}', 'theme.now': 'Thème : {mode}',

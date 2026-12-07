@@ -8,7 +8,7 @@ import { renderTodayCard } from './trip.js';
 import { stayHereRow } from './stay.js';
 import { renderFoodBrowse } from './food.js';
 import { emptyFilters, filterPlaces, filterFood, areaCenter, activeCount, PLACE_GROUPS, FOOD_GROUPS, ERA_FILTERS,
-  APPEAL_FILTERS, AREA_MODES, RADII } from '../filter.js';
+  APPEAL_FILTERS, AREA_MODES, RADII, mappableFood } from '../filter.js';
 
 /**
  * Explore tab (#/explore): today's plan card, "Take me back" to the stay here (stayHereRow), location panel,
@@ -171,7 +171,18 @@ function renderMapBox(s) {
   const f = filtersOf(s);
   return `<div class="map-box" id="explore-map" role="region" aria-label="${esc(tr(L, 'map.label'))}"><p class="muted small">${tr(L, 'map.loading')}</p></div>
     <p class="map-legend small"><span class="swatch place" aria-hidden="true"></span> ${tr(L, 'map.legendPlaces')}
-      <span class="swatch food" aria-hidden="true"></span> ${tr(L, 'map.legendFood')}${f.area === 'pin' ? ` · ${tr(L, 'map.pinHint')}` : ''}</p>`;
+      <span class="swatch food" aria-hidden="true"></span> ${tr(L, 'map.legendFood')}${f.area === 'pin' ? ` · ${tr(L, 'map.pinHint')}` : ''}
+      <br><span id="map-count">${renderMapCount(s)}</span></p>`;
+}
+
+/**
+ * How many markers the map plots: the filtered places, and the filtered food picks that have coordinates
+ * (main.js currentMapPoints draws the same lists).
+ * @param {import('../state.js').AppState} s
+ * @returns {string}
+ */
+export function renderMapCount(s) {
+  return tr(s.lang, 'map.count', { places: explorePlaces(s).length, food: mappableFood(exploreFood(s)).length });
 }
 
 /**
