@@ -112,6 +112,8 @@
  * @property {Bilingual} [hint]  short practical note, e.g. closes early when sold out
  * @property {string} [address_zh]  Chinese street address: shown in the sheet and on the driver card, searched by Navigate
  * @property {string} [address_en]
+ * @property {LatLng} [coordinates]  from a source (Google Maps); the build checks it lies in Taiwan. Map marker and radius
+ * @property {boolean} [vegetarian]  true only when certain; the vegetarian filter keeps nothing else
  * @property {'heritage'|'pure'} [appeal]  heritage: has historic roots, told in heritage_note; pure: just delicious
  * @property {Bilingual} [heritage_note]  required when appeal is 'heritage'
  *

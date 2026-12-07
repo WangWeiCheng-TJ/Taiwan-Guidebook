@@ -88,7 +88,8 @@ From a research pass over how other travel apps work (ranked by value, fit and r
 ## Food picks
 
 - Names are Chinese only; an English line per pick (what it is / what to order) would help European readers.
-- No coordinates: picks aren't sorted by distance; Navigate searches Google Maps by name. Candidate coordinates for the Tainan picks are in [notes/tainan.md](notes/tainan.md) (owner to confirm).
+- Coordinates (`coordinates: {lat, lng}`, checked by the build to lie in Taiwan) are only on the 12 Tainan picks whose Google Maps coordinates are in [notes/tainan.md](notes/tainan.md) (柯家蚵嗲's is only the street corner). The other Tainan picks and all Taipei and New Taipei picks still need coordinates from a source (Google Maps or a geocoder run from the owner's terminal: Claude's sandbox had no web access in Wave G1); picks without them are left off the map and out of a radius.
+- `vegetarian: true` is set only on tea, coffee and juice shops (Taipei: 果汁先生, VWI, SIMPLE KAFFA, 春山, 高記; Tainan: 木子樑室, 奉茶). Vegetarian restaurants and dessert shops need the owner's check.
 - `address_zh`, `appeal` (`heritage` / `pure`) and `heritage_note` are filled in for Taipei, New Taipei, Tainan and the Wave E cities where known; addresses are not yet checked against a source (Google Maps, the shop's page).
 - Ten cities (Hsinchu County, Miaoli, Nantou, Yunlin, Chiayi County, Pingtung, Taitung, Penghu, Kinmen, Lienchiang) have `to_try` dishes but no shop: picks wait for the owner.
 

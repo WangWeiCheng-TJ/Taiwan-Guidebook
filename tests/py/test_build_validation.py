@@ -92,10 +92,23 @@ class LoadFood(FoodCase):
             "non-bool local": [self.pick(local="yes")],
             "dish without zh_TW": [self.pick(dish={"en": "x"})],
             "dish is a string": [self.pick(dish="Oyster fritters")],
+            "coordinates without lng": [self.pick(coordinates={"lat": 23.0})],
+            "string latitude": [self.pick(coordinates={"lat": "23.0", "lng": 120.2})],
+            "boolean latitude": [self.pick(coordinates={"lat": True, "lng": 120.2})],
+            "lat and lng swapped": [self.pick(coordinates={"lat": 120.2, "lng": 23.0})],
+            "outside Taiwan": [self.pick(coordinates={"lat": 35.68, "lng": 139.76})],
+            "coordinates as a list": [self.pick(coordinates=[23.0, 120.2])],
+            "non-bool vegetarian": [self.pick(vegetarian="yes")],
         }
         for label, picks in cases.items():
             with self.subTest(label), self.assertRaises(BuildError):
                 self.load(good_city(picks=picks, to_try=[]))
+
+    def test_coordinates_and_vegetarian_load_unchanged(self):
+        picks = [self.pick(coordinates={"lat": 22.99, "lng": 120.2}, vegetarian=True),
+                 self.pick(id="kinmen", coordinates={"lat": 24.43, "lng": 118.32}, vegetarian=False)]
+        city = good_city(picks=picks, to_try=[])
+        self.assertEqual(self.load(city), [city])
 
     def test_bad_to_try(self):
         cases = {

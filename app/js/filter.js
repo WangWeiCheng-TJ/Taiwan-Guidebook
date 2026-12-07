@@ -190,7 +190,7 @@ const radiusOn = (f, center) => center !== null && (f.area === 'gps' || f.area =
  * Does a pick pass the filters? Food is matched only on what the data says:
  * - vegetarian: only a pick with vegetarian: true;
  * - eras: a pick with its own eras must share one; a pick without eras is not dated, so it stays (the view says so);
- * - radius: only a pick with coordinates within it (picks have none so far: the view says the radius covers places
+ * - radius: only a pick with coordinates within it (few picks have them yet: the view says the radius covers places
  *   with coordinates);
  * - district: picks have no district, so a district keeps the whole city's picks.
  * @param {FoodPick & { coordinates?: LatLng, vegetarian?: boolean, eras?: string[] }} p

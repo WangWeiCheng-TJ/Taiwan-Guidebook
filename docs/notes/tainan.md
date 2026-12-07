@@ -138,7 +138,7 @@
 - **焰遇燒肉餐廳**：餐廳；新
   - [Google 地圖](https://www.google.com/maps/search/?api=1&query=%E7%84%B0%E9%81%87%E7%87%92%E8%82%89%E9%A4%90%E5%BB%B3%2023.3005342,120.3052155)，座標 23.3005342, 120.3052155
 
-### 美食座標候選（待作者確認）
+### 美食座標候選（2026-12-07 已寫進 `data/food/tainan.json`）
 
 對應 BACKLOG 的「food picks have no coordinates」。資料裡已有的臺南美食，在 Google 地圖上的地址和座標：
 

@@ -215,7 +215,7 @@ test('radius: only picks with coordinates inside it; no coordinates, no dishes t
   const got = filterFood(city, pinF, 'all', null);
   assert.equal(got[0].picks.length, 1);
   assert.deepEqual(got[0].to_try, []);
-  // the real picks have no coordinates: a radius leaves none
+  // a real pick without coordinates is never inside a radius
   assert.deepEqual(filterFood(food, F({ area: 'gps', radiusKm: 50 }), 'all', tainanStation)
     .flatMap(c => c.picks).filter(p => !validLatLng(p.coordinates)), []);
   // in city mode a pick needs no coordinates

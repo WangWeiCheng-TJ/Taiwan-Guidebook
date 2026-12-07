@@ -40,6 +40,9 @@ APP_CATEGORIES = ["getting-around", "taxi", "trains", "messaging", "language", "
 APP_PLATFORMS = ["ios", "android"]
 # 'appeal' of a place or food pick (the schema enum; APPEALS in app/js/views/common.js)
 APPEALS = ["heritage", "pure"]
+# Bounding box a food pick's coordinates must fall in: Taiwan with Penghu, Kinmen, Matsu, Lanyu and Green Island
+TAIWAN_LAT = (21.8, 26.5)
+TAIWAN_LNG = (118.1, 122.1)
 # #/learn/<id> shows a topic, except these ids, which are app pages (TIMELINE_ID in app/js/timeline.js);
 # tests/core/build-sync.test.js keeps the copies in sync.
 RESERVED_TOPIC_IDS = ["timeline"]
@@ -287,7 +290,22 @@ def food_pick_problems(pick, seen: set) -> list[str]:
             problems.append(f"'{key}' must be an object with non-empty 'en' and 'zh_TW' strings (and 'fr', if present)")
     # the sheet, the driver card and Navigate show or search the address as is
     problems += optional_text_problems(pick, ["address_zh", "address_en"])
+    if "coordinates" in pick and not in_taiwan(pick["coordinates"]):
+        problems.append("'coordinates' must be {lat, lng} numbers inside Taiwan "
+                        f"(lat {TAIWAN_LAT[0]}–{TAIWAN_LAT[1]}, lng {TAIWAN_LNG[0]}–{TAIWAN_LNG[1]})")
+    if not isinstance(pick.get("vegetarian", False), bool):  # the filter keeps only vegetarian: true
+        problems.append("'vegetarian' must be true or false")
     return problems + appeal_problems(pick)
+
+
+def in_taiwan(coords) -> bool:
+    """{lat, lng} numbers (not booleans) inside Taiwan's bounding box, outlying islands included."""
+    if not isinstance(coords, dict):
+        return False
+    lat, lng = coords.get("lat"), coords.get("lng")
+    if not all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in (lat, lng)):
+        return False
+    return TAIWAN_LAT[0] <= lat <= TAIWAN_LAT[1] and TAIWAN_LNG[0] <= lng <= TAIWAN_LNG[1]
 
 
 def party_problems(phrase: dict) -> list[str]:
