@@ -76,7 +76,11 @@
       },
       "address_zh": "苗栗縣大湖鄉富興村八寮灣2-4號",
       "appeal": "pure",
-      "source": "web:smiletaiwan.cw.com.tw/article/8037"
+      "source": "web:smiletaiwan.cw.com.tw/article/8037",
+      "coordinates": {
+        "lat": 24.42878,
+        "lng": 120.86881
+      }
     }
   ],
   "to_try": []

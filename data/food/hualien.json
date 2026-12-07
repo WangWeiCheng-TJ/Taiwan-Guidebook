@@ -39,8 +39,13 @@
         "zh_TW": "全牛料理",
         "fr": "Plats de bœuf"
       },
+      "address_zh": "花蓮縣吉安鄉南海六街7號",
       "appeal": "pure",
-      "source": "owner:google-maps"
+      "source": "owner:google-maps",
+      "coordinates": {
+        "lat": 23.94611,
+        "lng": 121.59679
+      }
     },
     {
       "id": "ye-xiang-wontons",

@@ -58,24 +58,63 @@
         "lat": 22.77961,
         "lng": 121.12413
       }
-    }
-  ],
-  "to_try": [
+    },
     {
       "id": "sugar-apple",
+      "name": "梨迦初走",
+      "kind": "sweets",
+      "local": true,
       "dish": {
-        "en": "Sugar apple (custard apple)",
-        "zh_TW": "釋迦",
-        "fr": "Pomme cannelle"
+        "en": "Sugar apple soft-serve and desserts",
+        "zh_TW": "釋迦霜淇淋、釋迦甜點",
+        "fr": "Glace italienne et desserts à la pomme cannelle"
+      },
+      "hint": {
+        "en": "Below Chulu Ranch in Beinan. Open 09:00–18:00, closed Mondays and Tuesdays. For the fresh fruit, the stands along Route 11 sell it in season (roughly July to April).",
+        "zh_TW": "在卑南初鹿牧場山下。09:00–18:00，週一、週二公休。想買新鮮釋迦，產季（約 7 月到隔年 4 月）台 11 線沿路都有攤子。",
+        "fr": "Au pied du ranch de Chulu, à Beinan. Ouvert 9 h–18 h, fermé lundi et mardi. Pour le fruit frais, les étals de la route 11 en vendent en saison (environ de juillet à avril)."
+      },
+      "address_zh": "臺東縣卑南鄉文泰路18號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Taitung grows most of Taiwan's sugar apples, and Beinan township alone has more than half of the county's pineapple sugar apple orchards. Most are eaten fresh; a little is made into ice cream and ice lollies.",
+        "zh_TW": "台灣的釋迦大多產在台東，光卑南鄉就占全縣鳳梨釋迦面積的一半以上。釋迦多半直接吃鮮果，少量做成冰淇淋和冰棒。",
+        "fr": "Taitung produit l’essentiel des pommes cannelles de Taïwan, et le seul canton de Beinan compte plus de la moitié des vergers d’ananas-cannelle du comté. On les mange surtout frais ; une petite part devient glaces et sorbets."
+      },
+      "source": "web:custard-apple.com.tw",
+      "coordinates": {
+        "lat": 22.85054,
+        "lng": 121.09722
       }
     },
     {
       "id": "lanyu-flying-fish",
+      "name": "阿東飛魚刈包（蘭天白嶼Fun鬆玩）",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
-        "en": "Orchid Island flying fish (spring–summer)",
-        "zh_TW": "蘭嶼飛魚（春夏）",
-        "fr": "Poisson volant de l’île des Orchidées (printemps–été)"
+        "en": "Flying fish gua bao and flying fish fried rice",
+        "zh_TW": "飛魚刈包、飛魚炒飯",
+        "fr": "Gua bao au poisson volant et riz sauté au poisson volant"
+      },
+      "hint": {
+        "en": "In Yayo village on Orchid Island, across from the basketball court; about 11:00–20:00, no afternoon break. The gua bao is deboned by hand and served from 15:30: order the day before or it sells out.",
+        "zh_TW": "在蘭嶼椰油部落，籃球場對面；約 11:00–20:00，下午不休息。刈包的飛魚是手工去刺，15:30 後才供應，要前一天預訂，不然常賣完。",
+        "fr": "Au village de Yayo, sur l’île des Orchidées, face au terrain de basket ; environ 11 h–20 h, sans pause l’après-midi. Le poisson du gua bao est désarêté à la main et servi à partir de 15 h 30 : commandez la veille, sinon il est épuisé."
+      },
+      "address_zh": "臺東縣蘭嶼鄉椰油村77號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Flying fish set the calendar of the Tao people of Orchid Island: the season, in spring and summer, opens with rites, and the catch is dried to last the rest of the year.",
+        "zh_TW": "飛魚決定蘭嶼達悟族一年的作息：春夏的飛魚季以祭儀開始，捕到的魚曬成魚乾，吃到季節之外。",
+        "fr": "Le poisson volant rythme l’année des Tao de l’île des Orchidées : la saison, au printemps et en été, s’ouvre par des rites, et la pêche est séchée pour durer le reste de l’année."
+      },
+      "source": "web:journey.tw/flying-fish-guabao/",
+      "coordinates": {
+        "lat": 22.057,
+        "lng": 121.5098
       }
     }
-  ]
+  ],
+  "to_try": []
 }

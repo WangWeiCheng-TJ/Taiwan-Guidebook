@@ -133,16 +133,35 @@
         "lat": 24.05569,
         "lng": 120.43628
       }
-    }
-  ],
-  "to_try": [
+    },
     {
       "id": "kong-rou-fan",
+      "name": "阿泉爌肉飯",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Braised pork belly rice (kong rou fan)",
         "zh_TW": "爌肉飯",
         "fr": "Riz à la poitrine de porc braisée (kong rou fan)"
+      },
+      "hint": {
+        "en": "About 6 minutes' walk from Changhua station. Open from breakfast to early afternoon (about 07:00–13:30); sources disagree on the day off, so check its page.",
+        "zh_TW": "從彰化車站走路約 6 分鐘。從早餐開到午後（約 07:00–13:30）；公休日各來源說法不一，去前先看粉專。",
+        "fr": "À environ 6 minutes à pied de la gare de Changhua. Ouvert du petit-déjeuner au début d’après-midi (environ 7 h–13 h 30) ; les sources divergent sur le jour de fermeture, vérifiez sa page."
+      },
+      "address_zh": "彰化縣彰化市成功路216號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Changhua is Taiwan's kong rou fan town: thick slices of pork belly braised in soy sauce, laid on rice and eaten from breakfast on. A Quan was founded in 1931 as a street stall at the South Gate market; the third generation runs it now.",
+        "zh_TW": "彰化是爌肉飯之城：厚切五花肉用醬油滷透，鋪在白飯上，從早餐就開始吃。阿泉 1931 年從南門市場的擔仔攤起家，現在由第三代經營。",
+        "fr": "Changhua est la ville du kong rou fan : d’épaisses tranches de poitrine de porc mijotées à la sauce soja, posées sur du riz et mangées dès le petit-déjeuner. A Quan a débuté en 1931 comme étal au marché de la porte Sud ; la troisième génération le tient aujourd’hui."
+      },
+      "source": "web:smiletaiwan.cw.com.tw/article/6990",
+      "coordinates": {
+        "lat": 24.08032,
+        "lng": 120.54164
       }
     }
-  ]
+  ],
+  "to_try": []
 }

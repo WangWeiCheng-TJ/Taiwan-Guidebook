@@ -138,11 +138,16 @@
         "zh_TW": "肉類建議點豬肉。",
         "fr": "Côté viande, mieux vaut prendre le porc."
       },
+      "address_zh": "臺南市中西區中正路138巷11號",
       "appeal": "heritage",
       "heritage_note": {
         "en": "Shacha (沙茶) sauce came to Taiwan with Chaoshan migrants after 1949, and shacha hot pot became a favourite in southern Taiwan, Tainan above all: each slice of meat is dipped in the house shacha.",
         "zh_TW": "沙茶醬是 1949 年後隨潮汕移民來到臺灣，沙茶火鍋在南臺灣、尤其臺南特別受歡迎：每片肉都沾店家自調的沙茶醬吃。",
         "fr": "La sauce shacha (沙茶) est arrivée à Taïwan avec les migrants de Chaoshan après 1949, et la fondue au shacha est devenue un favori du sud, de Tainan surtout : chaque tranche de viande se trempe dans le shacha maison."
+      },
+      "coordinates": {
+        "lat": 22.99308,
+        "lng": 120.19953
       }
     },
     {

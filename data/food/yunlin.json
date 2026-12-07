@@ -63,24 +63,63 @@
         "lat": 23.56683,
         "lng": 120.30031
       }
-    }
-  ],
-  "to_try": [
+    },
     {
       "id": "gukeng-coffee",
+      "name": "巴登咖啡",
+      "kind": "drinks",
+      "local": true,
       "dish": {
-        "en": "Gukeng coffee",
-        "zh_TW": "古坑咖啡",
-        "fr": "Café de Gukeng"
+        "en": "Gukeng coffee, brewed in a siphon",
+        "zh_TW": "古坑咖啡（虹吸壺）",
+        "fr": "Café de Gukeng, préparé au siphon"
+      },
+      "hint": {
+        "en": "In the hills at Xiaokeng, Hebao village, about 30 minutes by car from Douliu station. Call ahead to check it is open (05-526-4905).",
+        "zh_TW": "在荷苞村小坑的山上，從斗六車站開車約 30 分鐘。去前先打電話確認有營業（05-526-4905）。",
+        "fr": "Dans les collines de Xiaokeng, village de Hebao, à environ 30 minutes en voiture de la gare de Douliu. Appelez avant pour vérifier l’ouverture (05-526-4905)."
+      },
+      "address_zh": "雲林縣古坑鄉荷苞村小坑5-2號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Coffee was first planted at Hebao in Gukeng under Japanese rule, when it was one of Taiwan's main coffee areas. Badeng, opened in 1984, was Gukeng's first coffee house; it still brews with siphons and uses beans grown by local farmers.",
+        "zh_TW": "古坑荷苞的咖啡從日治時期開始種，當時是台灣主要的咖啡產地之一。巴登 1984 年開業，是古坑第一家咖啡館，至今仍用虹吸壺煮，豆子跟在地農民契作。",
+        "fr": "Le café a été planté à Hebao, à Gukeng, sous la colonisation japonaise, quand c’était l’une des grandes régions caféières de Taïwan. Badeng, ouvert en 1984, fut le premier café de Gukeng ; il prépare toujours au siphon, avec des grains de producteurs locaux."
+      },
+      "source": "web:supertaste.tvbs.com.tw/hot/339616",
+      "coordinates": {
+        "lat": 23.65347,
+        "lng": 120.59218
       }
     },
     {
       "id": "beigang-peanut-candy",
+      "name": "祥記花生酥",
+      "kind": "sweets",
+      "local": true,
       "dish": {
-        "en": "Peanut candy",
-        "zh_TW": "花生糖",
-        "fr": "Nougat aux cacahuètes"
+        "en": "Peanut crisp (hua sheng su)",
+        "zh_TW": "花生酥",
+        "fr": "Croquant aux cacahuètes (hua sheng su)"
+      },
+      "hint": {
+        "en": "On the roundabout by the main gate of Chaotian Temple; expect a queue. About 10:00–19:00 on weekdays, 09:00–20:00 at weekends.",
+        "zh_TW": "在朝天宮正門旁的圓環，常排隊。平日約 10:00–19:00，週末 09:00–20:00。",
+        "fr": "Sur le rond-point près de la porte principale du temple Chaotian ; souvent la queue. Environ 10 h–19 h en semaine, 9 h–20 h le week-end."
+      },
+      "address_zh": "雲林縣北港鎮中山路157號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Yunlin grows more peanuts than any other county in Taiwan, and peanut sweets are the classic gift pilgrims take home from Beigang's Chaotian Temple. Xiang Ji has made peanut crisp beside the temple for about 130 years.",
+        "zh_TW": "雲林是全台花生產量最多的縣，花生糖、花生酥是香客從北港朝天宮帶回家的經典伴手禮。祥記在廟旁做花生酥約 130 年。",
+        "fr": "Yunlin produit plus de cacahuètes que tout autre comté de Taïwan, et les confiseries aux cacahuètes sont le cadeau classique que les pèlerins rapportent du temple Chaotian de Beigang. Xiang Ji fait son croquant à côté du temple depuis environ 130 ans."
+      },
+      "source": "web:supertaste.tvbs.com.tw/food/341307",
+      "coordinates": {
+        "lat": 23.5676,
+        "lng": 120.30452
       }
     }
-  ]
+  ],
+  "to_try": []
 }

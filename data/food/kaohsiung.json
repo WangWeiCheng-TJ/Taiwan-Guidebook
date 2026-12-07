@@ -24,7 +24,11 @@
       },
       "address_zh": "高雄市鼓山區壽山街42之1號",
       "appeal": "pure",
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.62385,
+        "lng": 120.27071
+      }
     },
     {
       "id": "hai-zhi-bing",
@@ -62,6 +66,7 @@
         "zh_TW": "南台灣的速食連鎖，市區很多分店。單點比套餐好。",
         "fr": "Une chaîne de restauration rapide du sud de Taïwan, avec de nombreuses succursales. Commandez à la carte plutôt qu’en menu."
       },
+      "address_zh": "高雄市三民區鼎中路361號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
       "coordinates": {
@@ -80,7 +85,11 @@
       },
       "address_zh": "高雄市新興區六合一路174號",
       "appeal": "pure",
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.63302,
+        "lng": 120.30274
+      }
     },
     {
       "id": "lao-dian-mian-liuhe",
@@ -113,8 +122,13 @@
         "zh_TW": "菊花茶一分甜",
         "fr": "Tisane de chrysanthème, 10 % de sucre"
       },
+      "address_zh": "高雄市三民區鼎中路374號",
       "appeal": "pure",
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 22.66638,
+        "lng": 120.31958
+      }
     },
     {
       "id": "zheng-lao-pai-papaya-milk",
@@ -138,7 +152,11 @@
         "zh_TW": "木瓜打牛奶是南台灣的經典飲品，冰果室和夜市攤賣了幾十年，高雄的店家特別有名。",
         "fr": "La papaye mixée au lait est un classique du sud de Taïwan, vendu depuis des décennies dans les glaciers et marchés de nuit ; les échoppes de Kaohsiung sont parmi les plus connues."
       },
-      "source": "web:supertaste.tvbs.com.tw/food/319695"
+      "source": "web:supertaste.tvbs.com.tw/food/319695",
+      "coordinates": {
+        "lat": 22.63262,
+        "lng": 120.3015
+      }
     },
     {
       "id": "wan-san-xiao-chi-bu",

@@ -58,7 +58,11 @@
         "zh_TW": "澎湖乾燥多風，野地長滿仙人掌。紫紅色的果實做成冰沙般的仙人掌冰，白沙通梁、跨海大橋一帶是發源地。",
         "fr": "Le figuier de Barbarie pousse à l’état sauvage sur les îles sèches et venteuses de Penghu. Son fruit magenta devient une glace façon sorbet, née autour de Tongliang et du Grand Pont, à Baisha."
       },
-      "source": "web:chinatimes.com/hottopic/20200713001204-260818"
+      "source": "web:chinatimes.com/hottopic/20200713001204-260818",
+      "coordinates": {
+        "lat": 23.647,
+        "lng": 119.5534
+      }
     },
     {
       "id": "xiao-ping-de-dian",

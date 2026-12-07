@@ -68,7 +68,11 @@
       },
       "address_zh": "臺中市西區四維街30號",
       "appeal": "pure",
-      "source": "claude:unverified"
+      "source": "claude:unverified",
+      "coordinates": {
+        "lat": 24.13762,
+        "lng": 120.6756
+      }
     },
     {
       "id": "tai-yang-tang-lao-dian",

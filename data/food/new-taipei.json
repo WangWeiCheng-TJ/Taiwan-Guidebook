@@ -124,6 +124,7 @@
         "zh_TW": "炸排飯",
         "fr": "Riz à la côtelette de porc frite"
       },
+      "address_zh": "新北市淡水區中正路一段62巷8號",
       "appeal": "pure",
       "source": "threads:@zeke_6973",
       "coordinates": {
@@ -142,7 +143,11 @@
       },
       "address_zh": "新北市淡水區中正路233-3號",
       "appeal": "pure",
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.1702,
+        "lng": 121.4393
+      }
     }
   ]
 }

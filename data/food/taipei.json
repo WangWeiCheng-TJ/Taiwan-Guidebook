@@ -19,7 +19,11 @@
       },
       "address_zh": "臺北市文山區景美街5巷2之1號",
       "appeal": "pure",
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.99328,
+        "lng": 121.54175
+      }
     },
     {
       "id": "zheng-teng-he-fried-chicken",
@@ -143,8 +147,13 @@
         "zh_TW": "蛋餅",
         "fr": "Crêpe à l’œuf"
       },
+      "address_zh": "臺北市文山區景美街83號",
       "appeal": "pure",
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.9919,
+        "lng": 121.54175
+      }
     },
     {
       "id": "jin-luo-zhou-noodles",
@@ -247,7 +256,11 @@
       },
       "address_zh": "臺北市文山區景興路274之2號",
       "appeal": "pure",
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 24.99382,
+        "lng": 121.54455
+      }
     },
     {
       "id": "muzha-ice-house",
@@ -353,8 +366,13 @@
         "zh_TW": "乾麵可加溫泉蛋；紅油很辣。",
         "fr": "Ajoutez un œuf mollet aux nouilles sèches ; l’huile pimentée est forte."
       },
+      "address_zh": "臺北市大安區大安路一段52巷24號",
       "appeal": "pure",
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.04311,
+        "lng": 121.54534
+      }
     },
     {
       "id": "patty-addy-burger",
@@ -404,9 +422,13 @@
         "zh_TW": "店面很小。",
         "fr": "La boutique est minuscule."
       },
-      "address_zh": "臺北市信義路四段60-100號",
+      "address_zh": "臺北市大安區信義路四段60之100號",
       "appeal": "pure",
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.03309,
+        "lng": 121.54584
+      }
     },
     {
       "id": "hong-ye-cake",
@@ -424,7 +446,11 @@
         "zh_TW": "臺北的老字號蛋糕店，以傳統口味蛋糕聞名；黑森林是臺灣麵包店的經典，是許多臺北人童年生日的味道。",
         "fr": "Une pâtisserie de longue date à Taipei, connue pour ses gâteaux à l’ancienne. Sa forêt-noire est un classique des boulangeries taïwanaises, le goût des anniversaires d’enfance pour beaucoup."
       },
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.03764,
+        "lng": 121.53624
+      }
     },
     {
       "id": "yi-he-bai-tang",
@@ -457,9 +483,13 @@
         "zh_TW": "拉麵",
         "fr": "Ramen"
       },
-      "address_zh": "臺北市仁愛路四段228-6號",
+      "address_zh": "臺北市大安區仁愛路四段228-6號",
       "appeal": "pure",
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.03726,
+        "lng": 121.55216
+      }
     },
     {
       "id": "curry-lab-tokyo",
@@ -707,7 +737,12 @@
         "zh_TW": "鼎泰豐 1958 年在臺北信義路開業時是油行，1970 年代初改賣小籠包；摺痕細密的小籠包讓它開遍全世界，至今仍是臺北的代表。",
         "fr": "Din Tai Fung est né en 1958 comme commerce d’huile de cuisson, rue Xinyi à Taipei, avant de passer aux xiaolongbao au début des années 1970. Ses raviolis finement plissés en ont fait une chaîne mondiale et une institution de Taipei."
       },
-      "source": "threads:@zeke_6973"
+      "address_zh": "臺北市信義區松仁路58號（遠百信義A13 1–2樓）",
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.03697,
+        "lng": 121.56791
+      }
     },
     {
       "id": "momo-paradise-fuxing",
@@ -991,9 +1026,13 @@
         "zh_TW": "烤蔬菜、日式咖哩",
         "fr": "Légumes grillés, curry japonais"
       },
-      "address_zh": "臺北市中華路二段75巷19-1號",
+      "address_zh": "臺北市中正區中華路二段75巷19-1號",
       "appeal": "pure",
-      "source": "threads:@zeke_6973"
+      "source": "threads:@zeke_6973",
+      "coordinates": {
+        "lat": 25.0327,
+        "lng": 121.5065
+      }
     },
     {
       "id": "feng-yue-bakery",

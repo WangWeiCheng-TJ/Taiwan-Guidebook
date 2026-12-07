@@ -86,7 +86,11 @@
         "zh_TW": "金門的蚵是插在潮間帶的石條上養的「石蚵」，不用蚵架，個頭小、口感紮實；蚵仔煎煎得酥脆，放滿石蚵。",
         "fr": "Les huîtres de Kinmen poussent sur des pierres plantées dans l’estran, sans radeaux : elles sont petites et fermes. L’omelette est frite croustillante et pleine d’huîtres."
       },
-      "source": "web:supertaste.tvbs.com.tw/hot/326106"
+      "source": "web:supertaste.tvbs.com.tw/hot/326106",
+      "coordinates": {
+        "lat": 24.41155,
+        "lng": 118.29639
+      }
     },
     {
       "id": "kinmen-kaoliang-jinning",
