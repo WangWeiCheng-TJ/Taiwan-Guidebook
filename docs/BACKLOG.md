@@ -8,7 +8,7 @@ Built (on `main`; live at https://taiwan-guidebook.vercel.app and https://wangwe
 
 - Food for every city (Wave E, on `feat/pwa-poc`, not released): a `data/food/<city>.json` for all 19 cities and counties that have places. Keelung, Taoyuan, Kaohsiung, Yilan and Hualien have picks from the owner's notes; Changhua, Hsinchu City, Taichung and Chiayi City have a few Claude picks marked `"source": "claude:unverified"`; the other ten have `to_try` dishes only. Every pick has `appeal` (`heritage` / `pure`), and an `address_zh` where one is known. Checklist in [drafts/README.md](drafts/README.md#food-picks-for-the-new-cities).
 - Places nationwide (unreviewed, marked "pending owner review"): Wave C (the five Keelung, Taoyuan, Kaohsiung, Yilan and Hualien drafts, plus North and Central Taiwan) and Wave D (Pingtung, Taitung, Penghu, Kinmen, Matsu, Orchid Island) cover all 22 cities and counties in `data/attractions/`. Checklist in [drafts/README.md](drafts/README.md).
-- Knowledge topics and recommended apps: six topics in `data/topics/` (folk religion and temples, Wenchang / Kuixing, temple architecture, layered history in architecture, ordering street food, tea and drinks) and 10 apps in `data/apps.json`, in English, 繁中 and French. The topics are marked as Claude drafts whose sources are not yet checked.
+- Knowledge topics and recommended apps: ten topics in `data/topics/` (folk religion and temples, Wenchang / Kuixing, temple architecture, layered history in architecture, ordering street food, tea and drinks; Wave H5 added night markets, outlying islands, Hakka culture and indigenous Austronesian Taiwan, pending owner review) and 10 apps in `data/apps.json`, in English, 繁中 and French. The topics are marked as Claude drafts whose sources are not yet checked.
 - Numbers and prices helper (`#/phrases/numbers`): type up to six digits, see the number in large Chinese with zhuyin, hear it, show it big; read as a plain number, NT$ (塊), people, items or digit by digit, with 兩 before 百/千/萬 and measure words.
 - Food picks: search (shop, dish, city, kind, in every language) and kind filter chips; a theme switch (auto, light, dark) in the top bar.
 - French: a third UI and content language across the data (`fr` fields, optional, the French UI falls back to English), the build and the views.
@@ -36,7 +36,7 @@ Built (on `main`; live at https://taiwan-guidebook.vercel.app and https://wangwe
 
 Planned (design in [ARCHITECTURE.md](ARCHITECTURE.md)):
 
-- More knowledge topics (the first six are under Status).
+- More knowledge topics (the first ten are under Status).
 - T4b: per-language data across schema, build, generator and app (not before it is planned; see SPEC.md, "Not in scope yet").
 - A `story` content type linking several places.
 - More UI and content languages (French is done).
