@@ -208,10 +208,11 @@ test('phraseSay: the tts respelling when present (also after the party size chan
   assert.equal(phraseSay(withParty(tickets, 3)), '請給我三張票');
 });
 
-test('foodDriverSay: the shop\'s name, then its city', () => {
+test('foodDriverSay: the shop\'s name, then its address, or its city when it has none', () => {
   const tainan = foodFor(guidebook.food, 'Tainan City');
   const pick = tainan.picks[0];
-  assert.equal(foodDriverSay(tainan, pick), `${pick.name}，${tainan.city_zh}`);
+  assert.equal(foodDriverSay(tainan, { ...pick, address_zh: undefined }), `${pick.name}，${tainan.city_zh}`);
+  assert.equal(foodDriverSay(tainan, { ...pick, address_zh: '臺南市中西區民族路二段1號' }), `${pick.name}，臺南市中西區民族路二段1號`);
 });
 
 test('the closing hint names the Close button: on a phone the backdrop around the panel is too thin to tap', () => {

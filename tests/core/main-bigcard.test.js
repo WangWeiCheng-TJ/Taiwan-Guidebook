@@ -166,11 +166,11 @@ test('the phrase card\'s 🔊 reads the phrase', async () => {
   await settle();
 });
 
-test('a food pick\'s driver card reads the shop\'s name and city', async () => {
+test('a food pick\'s driver card reads the shop\'s name and address (its city when it has none)', async () => {
   const tainan = foodFor(guidebook.food, 'Tainan City');
   const pick = tainan.picks[0];
   click({ action: 'food-driver', city: 'Tainan City', id: pick.id });
-  assert.ok(dom.bigcard.innerHTML.includes(`data-say="${pick.name}，${tainan.city_zh}"`));
+  assert.ok(dom.bigcard.innerHTML.includes(`data-say="${pick.name}，${pick.address_zh || tainan.city_zh}"`));
   tapCard(dom.bigcard);
   await settle();
   assert.equal(dom.bigcard.hidden, true);

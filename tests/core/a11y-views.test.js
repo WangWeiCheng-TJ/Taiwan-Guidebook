@@ -104,17 +104,21 @@ test('big cards: the Chinese is zh-TW and the English gloss en, whatever the UI 
 
   assert.equal(phraseCard(hello), '<div class="big" lang="zh-TW">你好</div><div class="hint" lang="en">Hello</div>');
 
-  const food = foodDriverCard(tainan, oyster);
+  const food = foodDriverCard(tainan, { ...oyster, address_zh: undefined });
   assert.ok(food.includes(`<div class="big" lang="zh-TW">${oyster.name}</div>`));
   assert.ok(food.includes(`<div class="mid" lang="zh-TW">${tainan.city_zh}</div>`));
+  const addressed = foodDriverCard(tainan, { ...oyster, address_zh: '臺南市中西區民族路二段1號' });
+  assert.ok(addressed.includes('<div class="mid" lang="zh-TW">臺南市中西區民族路二段1號</div>'));
+  assert.ok(!addressed.includes(`<div class="mid" lang="zh-TW">${tainan.city_zh}</div>`));
   assert.ok(food.includes('<div class="mid" lang="zh-TW">請帶我到這裡，謝謝。</div>'));
   assert.match(food, /<div class="hint" lang="en">/);
 });
 
-test('foodDriverCard escapes the pick and city names', () => {
-  const out = foodDriverCard({ ...tainan, city_zh: '<i>台南</i>' }, { ...oyster, name: 'A&B <script>' });
+test('foodDriverCard escapes the pick name, address and city', () => {
+  const out = foodDriverCard({ ...tainan, city_zh: '<i>台南</i>' }, { ...oyster, name: 'A&B <script>', address_zh: undefined });
   assert.ok(out.includes('A&amp;B &lt;script&gt;'));
   assert.ok(out.includes('&lt;i&gt;台南&lt;/i&gt;'));
+  assert.ok(foodDriverCard(tainan, { ...oyster, address_zh: '<b>1號</b>' }).includes('&lt;b&gt;1號&lt;/b&gt;'));
 });
 
 test('phrase cards: the English meaning is marked English (the 中文 UI reads it with a Chinese voice otherwise)', () => {

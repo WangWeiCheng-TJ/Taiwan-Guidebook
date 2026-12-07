@@ -11,7 +11,9 @@ test('foodFor and maps link', () => {
   assert.equal(foodFor(guidebook.food, 'Atlantis'), null);
   assert.equal(foodFor(undefined, 'Tainan City'), null);
   assert.match(foodMapsLink(tainan.picks[0], tainan), /^https:\/\/www\.google\.com\/maps\/search\/\?api=1&query=/);
-  assert.ok(decodeURIComponent(foodMapsLink(tainan.picks[0], tainan)).endsWith(`${tainan.picks[0].name} 臺南市`));
+  const pick = tainan.picks[0];
+  assert.ok(decodeURIComponent(foodMapsLink({ ...pick, address_zh: undefined }, tainan)).endsWith(`${pick.name} 臺南市`));
+  assert.ok(decodeURIComponent(foodMapsLink({ ...pick, address_zh: '臺南市中西區民族路二段1號' }, tainan)).endsWith(`${pick.name} 臺南市中西區民族路二段1號`));
 });
 
 test('foodBlock groups by kind and carries hints', () => {
