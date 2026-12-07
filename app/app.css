@@ -515,6 +515,29 @@ button.linklike.small { font-size: 14px; }
   box-shadow: 0 4px 16px rgba(0, 0, 0, .2);
 }
 
+/* Explore's filter bar (Filters with the number on, Reset, List / Map) and the filter panel under it */
+.filter-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; }
+.filter-bar .seg { margin: 0 0 0 auto; min-width: 9em; }
+.filter-panel { padding: 10px 12px 2px; }
+.filter-group { margin: 0 0 6px; }
+.filter-title { font-size: 13px; font-weight: 700; color: var(--accent); margin: 0 0 4px; align-self: center; }
+/* In the panel the chips wrap: every choice stays in sight */
+.filter-panel .chips { flex-wrap: wrap; padding-right: 0; -webkit-mask-image: none; mask-image: none; margin-bottom: 8px; }
+.pin-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; margin: 0 0 10px; }
+.pin-form label { display: flex; flex-direction: column; gap: 2px; flex: 1 1 8em; font-size: 13px; }
+.pin-form input { min-height: 44px; }
+
+/* Explore's map (Map view): Leaflet draws into the box when online; the legend's swatches match the markers */
+.map-box {
+  height: 58vh; min-height: 280px; max-height: 520px; margin: 0 0 6px;
+  border-radius: var(--radius); background: var(--accent-soft); overflow: hidden;
+}
+.map-box > p { padding: 12px 14px; margin: 0; }
+.map-legend { margin: 0 0 14px; color: var(--muted); }
+.swatch { display: inline-block; width: 12px; height: 12px; border-radius: 99px; vertical-align: -1px; border: 2px solid var(--surface); }
+.swatch.place { background: #0f5f5a; }  /* MARKER.place in mapview.js: the map tiles are light in both schemes */
+.swatch.food { background: #c9752a; margin-left: 8px; }  /* MARKER.food */
+
 /* Food picks: Explore's food browser (search field, kind chips) over the per-city blocks or the matches */
 .food-browse { margin-top: 22px; }
 .food-browse h2 { margin: 0 0 8px; }

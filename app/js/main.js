@@ -13,7 +13,10 @@ import { planFromAiText } from './aiplan.js';
 import { toast, announce, copyText, showBig, hideBig, flipBig, sayOnCard, wakeAgain, speak, openSheet, closeSheet } from './ui.js';
 import { esc } from './util.js';
 import { tr, trMsg, LANG_KEY, nextLang, localized } from './lang.js';
-import { renderExplore } from './views/explore.js';
+import { renderExplore, renderFilterPanel, renderExploreNotes, renderExploreResults, explorePlaces, exploreFood,
+  filtersOf } from './views/explore.js';
+import { emptyFilters, toggleChip, areaCenter, parsePin, AREA_MODES, RADII } from './filter.js';
+import { mapPoints, drawMap, paintMap, dropMap, refitMap } from './mapview.js';
 import { renderPlace, driverCard, driverSay } from './views/place.js';
 import { renderLog } from './views/log.js';
 import { renderAsk, currentPrompt, photoContext, renderLater, laterInfo } from './views/ask.js';
@@ -85,6 +88,50 @@ function render(nav = false, returnTo = null) {
   view.innerHTML = (views[tab] || views.explore)();
   if (focus) refocus(focus);
   else if (nav) focusHeading();
+  mountMap();
+}
+
+// ---------- Explore's map (Map view) ----------
+
+/** What Explore's map shows now (mapview.js mapPoints). */
+function currentMapPoints() {
+  const f = filtersOf(state);
+  return mapPoints(explorePlaces(state), exploreFood(state), {
+    center: areaCenter(f, state.pos), radiusKm: f.radiusKm, pinMode: f.area === 'pin', area: f.area,
+    city: state.exploreCity, district: f.district, name: p => placeName(p, state.lang),
+  });
+}
+
+/**
+ * Draw the map into #explore-map when Explore shows it. Leaflet loads from the network the first time, so
+ * offline (or when it fails) the box says the map needs a connection; the list under it works as always.
+ */
+function mountMap() {
+  const el = document.getElementById('explore-map');
+  if (!el) return dropMap();
+  if (isOffline()) {
+    el.innerHTML = `<p class="muted small">${tr(state.lang, 'map.offline')}</p>`;
+    return;
+  }
+  drawMap(el, currentMapPoints(), movePin).catch(() => {
+    if (el.isConnected) el.innerHTML = `<p class="muted small">${tr(state.lang, isOffline() ? 'map.offline' : 'map.fail')}</p>`;
+  });
+}
+
+/**
+ * A tap on the map in 'pin' mode: the pin moves there. Only the filter panel, the notes and the results are drawn
+ * again, and the map's markers and circle: the map keeps its zoom and position.
+ * @param {import('./types.js').LatLng} at
+ */
+function movePin(at) {
+  if (state.filters.area !== 'pin') return;
+  state.filters = { ...state.filters, pin: at };
+  for (const [id, html] of [['filter-panel', renderFilterPanel], ['explore-notes', renderExploreNotes], ['explore-results', renderExploreResults]]) {
+    const el = document.getElementById(id);
+    if (el) el.innerHTML = html(state);
+  }
+  paintMap(currentMapPoints());
+  announceFood();
 }
 
 // ---------- Focus ----------
@@ -388,6 +435,7 @@ function pickLocation(city) {
   if (!center) return;
   state.pos = { ...center, source: 'pick', label: city, city };
   state.exploreCity = city;
+  state.filters = { ...state.filters, area: 'city', district: '' };
   render();
 }
 
@@ -643,8 +691,38 @@ const actions = {
     const f = findPick(state.data.food, el.dataset.city, el.dataset.id);
     if (f) big(foodDriverCard(f.city, f.pick), foodDriverSay(f.city, f.pick));
   },
-  city: el => { state.exploreCity = el.dataset.city; render(); },
+  city: el => {
+    state.exploreCity = el.dataset.city;
+    // A city chip picks the 'city' area (its districts in the filter panel); All is all Taiwan again
+    state.filters = { ...state.filters, area: el.dataset.city === 'all' ? 'all' : 'city', district: '' };
+    render();
+  },
   'explore-view': el => { state.exploreView = el.dataset.view; render(); },
+  'explore-layout': el => { state.exploreLayout = el.dataset.layout === 'map' ? 'map' : 'list'; render(); },
+  'filter-toggle': () => { state.filterOpen = !state.filterOpen; render(); },
+  'filter-reset': () => {
+    state.filters = emptyFilters();
+    state.exploreCity = 'all';
+    render();
+    announce(tr(state.lang, 'filter.cleared'));
+  },
+  'filter-chip': el => { state.filters = toggleChip(state.filters, el.dataset.dim, el.dataset.value); render(); announceFood(); },
+  'filter-veg': () => { state.filters = { ...state.filters, veg: !state.filters.veg }; render(); announceFood(); },
+  'area-mode': el => {
+    const area = /** @type {import('./filter.js').Filters['area']} */ (el.dataset.mode);
+    if (!AREA_MODES.includes(area)) return;
+    // 'city' keeps the city chip; the other areas are not one city
+    if (area !== 'city') state.exploreCity = 'all';
+    state.filters = { ...state.filters, area, district: '' };
+    if (area === 'pin' && !state.filters.pin && state.pos?.source === 'gps') state.filters.pin = { lat: state.pos.lat, lng: state.pos.lng };
+    render();
+    if (area === 'gps' && state.pos?.source !== 'gps') locateMe(); // renders again once the position comes
+  },
+  'radius-km': el => {
+    const r = Number(el.dataset.km);
+    if (RADII.includes(r)) state.filters = { ...state.filters, radiusKm: r };
+    render();
+  },
   'food-kind': el => { state.foodKind = el.dataset.kind; render(); announceFood(); },
   'number-unit': el => { state.numbers.unit = el.dataset.unit; render(); },
   'number-big': () => {
@@ -881,6 +959,7 @@ view.addEventListener('change', async e => {
     case 'radius': state.ask.radius = Number(el.value); refreshPreview(); break;
     case 'day': state.ask.day = el.value; refreshQuestion(); break;
     case 'area': state.ask.area = el.value; render(); break;
+    case 'district': state.filters = { ...state.filters, district: el.value }; render(); break;
     case 'include-log': state.ask.includeLog = el.checked; refreshPreview(); break;
     case 'want-plan': state.ask.wantPlan = el.checked; refreshPreview(); break;
     case 'photo-kind': state.ask.photo = el.value; refreshPreview(); break; // a radio: no re-render, focus stays
@@ -916,6 +995,15 @@ view.addEventListener('input', e => {
 });
 
 view.addEventListener('submit', e => {
+  if (e.target.dataset.form === 'pin') {
+    e.preventDefault();
+    const els = e.target.elements;
+    const pin = parsePin(els?.lat?.value ?? '', els?.lng?.value ?? '');
+    if (!pin) return toast(tr(state.lang, 'area.badPin'));
+    state.filters = { ...state.filters, pin };
+    refitMap();
+    return render();
+  }
   if (e.target.dataset.form === 'stay') {
     e.preventDefault();
     return saveStay();
@@ -1002,6 +1090,7 @@ function updateNet() {
 window.addEventListener('online', updateNet);
 window.addEventListener('offline', updateNet);
 window.addEventListener('online', laterOnline);
+window.addEventListener('online', mountMap); // Explore's map box said it needs a connection: draw it now
 
 /** #view shows the app (a page, or loadFail): the boot watchdog in index.html stands down. */
 const markStarted = () => view.setAttribute('data-started', '');

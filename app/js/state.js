@@ -9,6 +9,7 @@ import { STAY_KEY, readStays, emptyStay } from './stay.js';
 import { BACKUP_KEY, readMark } from './backup.js';
 import { ASK_LATER_KEY, readLater } from './asklater.js';
 import { THEME_KEY, readTheme } from './theme.js';
+import { emptyFilters } from './filter.js';
 
 /** @typedef {import('./types.js').Guidebook} Guidebook */
 /** @typedef {import('./types.js').Pos} Pos */
@@ -44,6 +45,10 @@ import { THEME_KEY, readTheme } from './theme.js';
  * @property {'all'|'places'|'food'} exploreView  Explore's Places / Food switch (not persisted)
  * @property {string} foodQuery      Explore: what is typed in the food search (not persisted)
  * @property {string} foodKind       Explore: the food kind chip, "all", "local" or a FOOD_KINDS entry (not persisted)
+ * @property {import('./filter.js').Filters} filters  Explore's filters: kind, era, appeal, area (not persisted);
+ *                                   the area's city is exploreCity
+ * @property {boolean} filterOpen    Explore: the filter panel is open (not persisted)
+ * @property {'list'|'map'} exploreLayout  Explore: the list, or the map over the list (not persisted)
  * @property {{ value: string, unit: import('./numbers.js').NumberUnit }} numbers  the Numbers & prices helper's
  *                                   field and unit (not persisted)
  * @property {import('./theme.js').Theme} theme  colour theme, persisted under THEME_KEY
@@ -80,6 +85,9 @@ export const state = {
   exploreView: 'all',
   foodQuery: '',
   foodKind: 'all',
+  filters: emptyFilters(),
+  filterOpen: false,
+  exploreLayout: 'list',
   numbers: { value: '', unit: 'plain' },
   theme: readTheme(readJSON(THEME_KEY, null)),
   draft: emptyDraft(''), // not today(): an app left open past midnight would log under yesterday

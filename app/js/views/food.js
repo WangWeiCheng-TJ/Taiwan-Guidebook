@@ -4,6 +4,7 @@ import { esc } from '../util.js';
 import { tr, localized } from '../lang.js';
 import { foodFor, foodMapsLink } from '../data.js';
 import { aiLinks, sayButton, appealBadge, heritageNote } from './common.js';
+import { filterFood, emptyFilters } from '../filter.js';
 
 export const FOOD_KINDS = ['taiwanese', 'hotpot', 'beef_noodles', 'ramen', 'japanese', 'international', 'sweets', 'drinks', 'bar'];
 
@@ -34,12 +35,13 @@ export function renderFoodSection(s) {
 }
 
 /**
- * The food cities Explore shows: all, or the one its city chip picked.
+ * The food cities Explore shows: all, or the one its city chip picked, with only the picks Explore's filters keep
+ * (filterFood).
  * @param {import('../state.js').AppState} s
  * @returns {import('../data.js').FoodCity[]}
  */
 function foodCities(s) {
-  return (s.data.food || []).filter(c => s.exploreCity === 'all' || c.city_en === s.exploreCity);
+  return filterFood(s.data.food || [], s.filters || emptyFilters(), s.exploreCity, s.pos);
 }
 
 /**
