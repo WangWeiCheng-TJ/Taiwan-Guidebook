@@ -53,24 +53,63 @@
         "lat": 23.47878,
         "lng": 120.44756
       }
-    }
-  ],
-  "to_try": [
+    },
     {
-      "id": "square-crisp",
+      "id": "en-dian-fang-kuai-su",
+      "name": "恩典方塊酥",
+      "kind": "sweets",
+      "local": true,
       "dish": {
         "en": "Square crisps (fang kuai su)",
         "zh_TW": "方塊酥",
         "fr": "Biscuits carrés feuilletés (fang kuai su)"
+      },
+      "hint": {
+        "en": "A shop on Zhongshan Road; a common gift to bring home.",
+        "zh_TW": "在中山路上，常見的伴手禮。",
+        "fr": "Une boutique de la rue Zhongshan ; un cadeau souvent rapporté."
+      },
+      "address_zh": "嘉義市東區中山路221號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Fang kuai su are small square biscuits made of many thin, crisp layers, often with sesame. They are Chiayi's best-known gift pastry.",
+        "zh_TW": "方塊酥是方形的小酥餅，層層薄酥，常加芝麻，是嘉義最有名的伴手禮餅。",
+        "fr": "Le fang kuai su est un petit biscuit carré fait de nombreuses couches fines et croustillantes, souvent au sésame. C’est la pâtisserie à offrir la plus connue de Chiayi."
+      },
+      "source": "web:tw.trip.com/blog/嘉義伴手禮/",
+      "coordinates": {
+        "lat": 23.48187,
+        "lng": 120.45639
       }
     },
     {
-      "id": "chiayi-cold-noodles",
+      "id": "gong-yuan-lao-dian-liang-mian",
+      "name": "公園老店涼麵",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Cold noodles with mayonnaise",
         "zh_TW": "涼麵（加美乃滋）",
         "fr": "Nouilles froides à la mayonnaise"
+      },
+      "hint": {
+        "en": "Near Chiayi Park. Opens at 9 am, takeaway only after 3 pm, closes when sold out.",
+        "zh_TW": "在嘉義公園附近。早上 9 點開，下午 3 點後只外帶，賣完就收。",
+        "fr": "Près du parc de Chiayi. Ouvre à 9 h, à emporter seulement après 15 h, ferme quand tout est vendu."
+      },
+      "address_zh": "嘉義市東區維新路36號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "In Chiayi, cold noodles come with a squeeze of mayonnaise (and often white vinegar) on top of the sesame sauce, a local habit found in few other places.",
+        "zh_TW": "嘉義的涼麵在麻醬上再擠美乃滋（常加白醋），是別處少見的在地吃法。",
+        "fr": "À Chiayi, les nouilles froides reçoivent un trait de mayonnaise (et souvent du vinaigre blanc) par-dessus la sauce au sésame, une habitude locale rare ailleurs."
+      },
+      "source": "web:supertaste.tvbs.com.tw/hot/349448",
+      "coordinates": {
+        "lat": 23.48456,
+        "lng": 120.45849
       }
     }
-  ]
+  ],
+  "to_try": []
 }

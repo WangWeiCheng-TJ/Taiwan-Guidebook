@@ -10,11 +10,12 @@ import { foodFor } from '../../app/js/data.js';
 import { renderAsk, askContext, photoContext, currentPrompt } from '../../app/js/views/ask.js';
 import { foodSheet, dishSheet, menuShop, menuPromptSheet } from '../../app/js/views/food.js';
 import { aiLinks } from '../../app/js/views/common.js';
-import { guidebook } from '../fixtures.js';
+import { guidebook, guidebookWithDishes } from '../fixtures.js';
 
 state.data = guidebook;
 const s = (ask = {}, over = {}) => ({ ...state, data: guidebook, lang: 'en', log: [], trip: null, pos: null, ask: { ...state.ask, ...ask }, ...over });
-const tainan = foodFor(guidebook.food, 'Tainan City');
+const food = guidebookWithDishes.food;
+const tainan = foodFor(food, 'Tainan City');
 const hotpot = tainan.picks.find(p => p.id === 'xiao-hao-zhou-satay-hotpot');
 const rujie = tainan.picks.find(p => p.id === 'ru-jie');
 const milkfish = tainan.to_try.find(d => d.dish.zh_TW === '虱目魚');
@@ -96,7 +97,7 @@ test('photoContext: the party only once set, the note, today and the time; a sho
   assert.equal(c.places, guidebook.places);
   assert.equal(photoContext(s({}, { party: 4, partySet: true })).party, 4);
 
-  const shop = menuShop(guidebook.food, 'Tainan City', hotpot.id, 'pick');
+  const shop = menuShop(food, 'Tainan City', hotpot.id, 'pick');
   const withShop = photoContext(s({ photoNote: 'Vegetarian' }), shop);
   assert.equal(withShop.shop, shop);
   assert.equal(withShop.note, '', 'the note was written for another photo');
@@ -124,20 +125,20 @@ test('the button escapes the city and id', () => {
 
 test('menuShop: a pick with its name, dish and hint; a pick without them; a dish; nothing for unknown ones', () => {
   const where = { city_en: 'Tainan City', city_zh: tainan.city_zh, city_fr: tainan.city_fr };
-  assert.deepEqual(menuShop(guidebook.food, 'Tainan City', hotpot.id, 'pick'),
+  assert.deepEqual(menuShop(food, 'Tainan City', hotpot.id, 'pick'),
     { ...where, name: hotpot.name, dish: hotpot.dish, hint: hotpot.hint });
-  assert.deepEqual(menuShop(guidebook.food, 'Tainan City', rujie.id, 'pick'),
+  assert.deepEqual(menuShop(food, 'Tainan City', rujie.id, 'pick'),
     { ...where, name: rujie.name, hint: rujie.hint });
-  assert.deepEqual(menuShop(guidebook.food, 'Tainan City', milkfish.id, 'dish'),
+  assert.deepEqual(menuShop(food, 'Tainan City', milkfish.id, 'dish'),
     { ...where, dish: milkfish.dish });
-  assert.equal(menuShop(guidebook.food, 'Tainan City', 'no-such-pick', 'pick'), null);
-  assert.equal(menuShop(guidebook.food, 'Tainan City', hotpot.id, 'dish'), null, 'a pick id is not a dish');
-  assert.equal(menuShop(guidebook.food, 'Atlantis', hotpot.id, 'pick'), null);
+  assert.equal(menuShop(food, 'Tainan City', 'no-such-pick', 'pick'), null);
+  assert.equal(menuShop(food, 'Tainan City', hotpot.id, 'dish'), null, 'a pick id is not a dish');
+  assert.equal(menuShop(food, 'Atlantis', hotpot.id, 'pick'), null);
   assert.equal(menuShop(undefined, 'Tainan City', hotpot.id, 'pick'), null);
 });
 
 test('the menu prompt of a pick names it and its dish (prefilled from the sheet)', () => {
-  const p = buildPhotoPrompt(photoContext(s(), menuShop(guidebook.food, 'Tainan City', hotpot.id, 'pick')), 'menu', 'en');
+  const p = buildPhotoPrompt(photoContext(s(), menuShop(food, 'Tainan City', hotpot.id, 'pick')), 'menu', 'en');
   assert.ok(p.includes(`I'm at ${hotpot.name}, a place to eat in Tainan City (${tainan.city_zh})`));
   assert.ok(p.includes(`Recommended here: ${hotpot.dish.en} (${hotpot.dish.zh_TW}).`));
   assert.ok(p.includes(`Their tip: ${hotpot.hint.en}`));

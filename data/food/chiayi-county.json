@@ -2,12 +2,124 @@
   "city_en": "Chiayi County",
   "city_zh": "嘉義縣",
   "city_fr": "Comté de Chiayi",
-  "local_label": { "en": "Chiayi County specialties", "zh_TW": "嘉義縣特色", "fr": "Spécialités du comté de Chiayi" },
-  "picks": [],
-  "to_try": [
-    { "id": "alishan-high-mountain-tea", "dish": {"en": "Alishan high-mountain oolong", "zh_TW": "阿里山高山茶", "fr": "Oolong de haute montagne d’Alishan"} },
-    { "id": "alishan-bento", "dish": {"en": "Forest railway bento", "zh_TW": "阿里山鐵路便當", "fr": "Bento du chemin de fer forestier"} },
-    { "id": "aiyu-jelly", "dish": {"en": "Aiyu jelly", "zh_TW": "愛玉", "fr": "Gelée d’aiyu"} },
-    { "id": "budai-oysters", "dish": {"en": "Budai oysters", "zh_TW": "布袋鮮蚵", "fr": "Huîtres de Budai"} }
-  ]
+  "local_label": {
+    "en": "Chiayi County specialties",
+    "zh_TW": "嘉義縣特色",
+    "fr": "Spécialités du comté de Chiayi"
+  },
+  "picks": [
+    {
+      "id": "sheng-li-farm-tea",
+      "name": "生力農場",
+      "kind": "drinks",
+      "local": true,
+      "dish": {
+        "en": "Alishan high-mountain oolong",
+        "zh_TW": "阿里山高山茶",
+        "fr": "Oolong de haute montagne d’Alishan"
+      },
+      "hint": {
+        "en": "A tea farm at km 55.6 of the Alishan Highway (Route 18), about 1,250 m up; tea-picking visits are offered.",
+        "zh_TW": "在阿里山公路（台 18 線）55.6 公里處，海拔約 1,250 公尺的茶園，可體驗採茶。",
+        "fr": "Une plantation de thé au km 55,6 de la route d’Alishan (route 18), vers 1 250 m d’altitude ; on peut y cueillir le thé."
+      },
+      "address_zh": "嘉義縣番路鄉公田村隙頂9-5號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "The slopes along the road up to Alishan, around Xiding and Shizhuo, grow high-mountain oolong; the cool, misty air gives a light, floral tea.",
+        "zh_TW": "上阿里山的公路沿線，隙頂、石棹一帶的山坡種高山烏龍；涼爽多霧的氣候讓茶湯清香。",
+        "fr": "Les pentes le long de la route d’Alishan, autour de Xiding et Shizhuo, produisent l’oolong de haute montagne ; l’air frais et brumeux donne un thé léger et floral."
+      },
+      "source": "web:gofunit.com/阿里山景觀民宿-生力農場",
+      "coordinates": {
+        "lat": 23.43166,
+        "lng": 120.66445
+      }
+    },
+    {
+      "id": "fenqihu-hotel-bento",
+      "name": "奮起湖大飯店",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Forest railway bento",
+        "zh_TW": "阿里山鐵路便當",
+        "fr": "Bento du chemin de fer forestier"
+      },
+      "hint": {
+        "en": "In Fenqihu old street, about two minutes' walk from the station.",
+        "zh_TW": "在奮起湖老街裡，離車站走路約兩分鐘。",
+        "fr": "Dans la vieille rue de Fenqihu, à deux minutes à pied de la gare."
+      },
+      "address_zh": "嘉義縣竹崎鄉中和村奮起湖178之1號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Fenqihu was the midway stop of the Alishan Forest Railway, where trains paused and passengers bought boxed lunches; the railway bento became the village's trademark.",
+        "zh_TW": "奮起湖是阿里山森林鐵路的中途大站，火車在此停靠、旅客下車買便當，鐵路便當就成了奮起湖的招牌。",
+        "fr": "Fenqihu était l’arrêt à mi-parcours du chemin de fer forestier d’Alishan : les trains s’y arrêtaient et les voyageurs achetaient un repas en boîte, devenu l’emblème du village."
+      },
+      "source": "web:smiletaiwan.cw.com.tw/article/973",
+      "coordinates": {
+        "lat": 23.50536,
+        "lng": 120.69566
+      }
+    },
+    {
+      "id": "ai-yu-bo-e-cuo",
+      "name": "愛玉伯ㄟ厝",
+      "kind": "sweets",
+      "local": true,
+      "dish": {
+        "en": "Aiyu jelly",
+        "zh_TW": "愛玉",
+        "fr": "Gelée d’aiyu"
+      },
+      "hint": {
+        "en": "Handmade from wild aiyu seeds in Fenqihu. Eat in only, no takeaway.",
+        "zh_TW": "在奮起湖，用野生愛玉手工洗製。只能內用，不外帶。",
+        "fr": "Faite à la main à Fenqihu avec des graines d’aiyu sauvage. Sur place uniquement, pas de vente à emporter."
+      },
+      "address_zh": "嘉義縣竹崎鄉中和村奮起湖151號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Aiyu jelly sets when the seeds of a native fig are rubbed in water, with nothing added. Alishan Township grows more aiyu than anywhere else in Taiwan.",
+        "zh_TW": "愛玉是把台灣原生的愛玉子放在水裡搓洗，不加凝固劑就會結凍；阿里山鄉是全台愛玉種植面積最大的地方。",
+        "fr": "La gelée d’aiyu prend quand on frotte dans l’eau les graines d’un figuier indigène, sans rien ajouter. Le canton d’Alishan est le premier producteur d’aiyu de Taïwan."
+      },
+      "source": "web:smiletaiwan.cw.com.tw/article/82",
+      "coordinates": {
+        "lat": 23.50534,
+        "lng": 120.69492
+      }
+    },
+    {
+      "id": "budai-a-po-o-de",
+      "name": "布袋阿婆蚵嗲",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Budai oyster fritters",
+        "zh_TW": "布袋鮮蚵（蚵嗲）",
+        "fr": "Beignets aux huîtres de Budai"
+      },
+      "hint": {
+        "en": "Afternoon only (about 2:30–5 pm, per a blog). Cabbage-and-oyster filling.",
+        "zh_TW": "只賣下午（網誌寫約 14:30–17:00），內餡是高麗菜加鮮蚵。",
+        "fr": "L’après-midi seulement (environ 14 h 30–17 h selon un blog). Farce chou et huîtres."
+      },
+      "address_zh": "嘉義縣布袋鎮後寮路1號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Budai is an oyster-farming port on the Chiayi coast. O-de are fritters of oysters and vegetables in batter, deep-fried, a snack of the southwest coast's oyster towns.",
+        "zh_TW": "布袋是嘉義沿海的養蚵漁港。蚵嗲是鮮蚵和蔬菜裹粉漿油炸，是西南沿海養蚵鄉鎮的小吃。",
+        "fr": "Budai est un port ostréicole de la côte de Chiayi. Les o-de sont des beignets d’huîtres et de légumes frits, en-cas des villes ostréicoles du sud-ouest."
+      },
+      "source": "web:dcard.tw/f/food/p/253461341",
+      "coordinates": {
+        "lat": 23.37865,
+        "lng": 120.15877
+      }
+    }
+  ],
+  "to_try": []
 }

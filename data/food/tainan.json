@@ -445,48 +445,91 @@
         "lat": 22.99266,
         "lng": 120.20595
       }
-    }
-  ],
-  "to_try": [
+    },
     {
-      "id": "milkfish",
+      "id": "a-tang-xian-zhou",
+      "name": "阿堂鹹粥",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
-        "en": "Milkfish",
-        "zh_TW": "虱目魚",
-        "fr": "Poisson-lait (chanos)"
+        "en": "Milkfish congee",
+        "zh_TW": "虱目魚粥",
+        "fr": "Congee au poisson-lait"
+      },
+      "hint": {
+        "en": "A breakfast place: opens around dawn and closes around lunchtime. Reported closed on Tuesdays.",
+        "zh_TW": "早餐店，清晨開到中午左右；有報導說週二公休。",
+        "fr": "Une adresse du petit-déjeuner : ouvre à l’aube, ferme vers midi. Fermé le mardi selon la presse."
+      },
+      "address_zh": "臺南市中西區西門路一段728號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Milkfish has been farmed in the ponds around Tainan for centuries. A bowl of milkfish congee or soup is the classic Tainan breakfast.",
+        "zh_TW": "臺南周邊的魚塭養虱目魚已有幾百年；一碗虱目魚粥或魚湯是臺南人的經典早餐。",
+        "fr": "Le poisson-lait est élevé dans les bassins autour de Tainan depuis des siècles. Un bol de congee ou de soupe de poisson-lait est le petit-déjeuner classique de Tainan."
+      },
+      "source": "web:supertaste.tvbs.com.tw/food/333229",
+      "coordinates": {
+        "lat": 22.98891,
+        "lng": 120.19758
       }
     },
     {
-      "id": "fish-skin-soup",
+      "id": "wang-shi-yu-pi",
+      "name": "王氏魚皮",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Fish skin soup",
         "zh_TW": "魚皮湯",
         "fr": "Soupe de peau de poisson"
+      },
+      "hint": {
+        "en": "In Anping. Opens at 4 am and closes in the early afternoon.",
+        "zh_TW": "在安平。清晨 4 點開，下午兩三點收。",
+        "fr": "À Anping. Ouvre à 4 h et ferme en début d’après-midi."
+      },
+      "address_zh": "臺南市安平區安平路612號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Fish skin soup uses the skin of milkfish, Tainan's farmed fish, cooked briefly in a clear broth; nothing of the fish is wasted.",
+        "zh_TW": "魚皮湯用的是臺南養殖的虱目魚皮，在清湯裡略燙即起；一條魚從頭到皮都不浪費。",
+        "fr": "La soupe de peau de poisson utilise la peau du poisson-lait d’élevage de Tainan, pochée dans un bouillon clair ; rien du poisson ne se perd."
+      },
+      "source": "web:travel.yam.com/article/138097",
+      "coordinates": {
+        "lat": 22.99943,
+        "lng": 120.16607
       }
     },
     {
-      "id": "migao",
-      "dish": {
-        "en": "Sticky rice (migao)",
-        "zh_TW": "米糕",
-        "fr": "Riz gluant (migao)"
-      }
-    },
-    {
-      "id": "beef-soup",
-      "dish": {
-        "en": "Beef soup",
-        "zh_TW": "牛肉湯",
-        "fr": "Soupe de bœuf"
-      }
-    },
-    {
-      "id": "guoshao-yimian",
+      "id": "chun-xian-fang-guo-shao",
+      "name": "醇涎坊古早味鍋燒意麵",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
         "en": "Pot-cooked yi noodles",
         "zh_TW": "鍋燒意麵",
         "fr": "Nouilles yi mijotées en marmite"
+      },
+      "hint": {
+        "en": "On Bao'an Road. Choose yi noodles, udon, rice noodles or glass noodles; queues at weekends.",
+        "zh_TW": "在保安路。可選意麵、烏龍麵、米粉、冬粉；假日常排隊。",
+        "fr": "Rue Bao’an. Au choix nouilles yi, udon, vermicelles de riz ou de soja ; file d’attente le week-end."
+      },
+      "address_zh": "臺南市中西區保安路53號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Guo shao yi mian is fried yi noodles cooked to order in a small pot of bonito broth with fish cake, shrimp and egg, a Tainan everyday meal.",
+        "zh_TW": "鍋燒意麵是把炸過的意麵放進小鍋柴魚高湯現煮，加魚板、蝦和蛋，是臺南人的日常一餐。",
+        "fr": "Le guo shao yi mian : des nouilles yi frites cuites à la commande dans un petit pot de bouillon de bonite, avec pâte de poisson, crevette et œuf ; un repas quotidien à Tainan."
+      },
+      "source": "web:travel.yam.com/article/120563",
+      "coordinates": {
+        "lat": 22.99038,
+        "lng": 120.19612
       }
     }
-  ]
+  ],
+  "to_try": []
 }

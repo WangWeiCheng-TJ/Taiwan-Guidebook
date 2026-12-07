@@ -2,12 +2,124 @@
   "city_en": "Lienchiang County",
   "city_zh": "連江縣",
   "city_fr": "Comté de Lienchiang",
-  "local_label": { "en": "Matsu specialties", "zh_TW": "馬祖特色", "fr": "Spécialités de Matsu" },
-  "picks": [],
-  "to_try": [
-    { "id": "jiguang-bing", "dish": {"en": "Jiguang bread (sesame bagel, often filled)", "zh_TW": "繼光餅", "fr": "Pain Jiguang (petit pain au sésame, souvent garni)"} },
-    { "id": "matsu-fish-noodles", "dish": {"en": "Fish noodles", "zh_TW": "魚麵", "fr": "Nouilles de poisson"} },
-    { "id": "old-wine-vermicelli", "dish": {"en": "Old-wine vermicelli soup", "zh_TW": "老酒麵線", "fr": "Vermicelles au vieux vin de riz"} },
-    { "id": "matsu-mussels", "dish": {"en": "Mussels", "zh_TW": "淡菜", "fr": "Moules"} }
-  ]
+  "local_label": {
+    "en": "Matsu specialties",
+    "zh_TW": "馬祖特色",
+    "fr": "Spécialités de Matsu"
+  },
+  "picks": [
+    {
+      "id": "chao-qun-jiguang-bing",
+      "name": "超群繼光餅",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Jiguang bread (sesame bagel, often filled)",
+        "zh_TW": "繼光餅",
+        "fr": "Pain Jiguang (petit pain au sésame, souvent garni)"
+      },
+      "hint": {
+        "en": "In Nangan, near the Tianhou Temple. Ask for the \"Matsu burger\" with pork chop and spring-onion omelette. Opening hours vary between sources: call first.",
+        "zh_TW": "在南竿天后宮附近。招牌是夾豬排和蔥蛋的「馬祖漢堡」。營業時間各家說法不同，先打電話。",
+        "fr": "À Nangan, près du temple Tianhou. Demandez le « burger de Matsu », côtelette de porc et omelette à la ciboule. Les horaires varient selon les sources : appelez avant."
+      },
+      "address_zh": "連江縣南竿鄉馬祖村93號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Jiguang bing is a small round sesame bread with a hole in the middle, named after the Ming general Qi Jiguang, whose soldiers are said to have carried it on a string while fighting pirates on this coast.",
+        "zh_TW": "繼光餅是中間有孔的小圓芝麻餅，相傳明朝將領戚繼光在閩東沿海抗倭時，士兵把餅串成一串帶在身上，因而得名。",
+        "fr": "Le jiguang bing est un petit pain rond au sésame percé au centre, nommé d’après le général Ming Qi Jiguang, dont les soldats l’auraient porté en chapelet en combattant les pirates sur cette côte."
+      },
+      "source": "web:travel.yam.com/article/134439",
+      "coordinates": {
+        "lat": 26.1599,
+        "lng": 119.91673
+      }
+    },
+    {
+      "id": "a-po-yu-mian",
+      "name": "阿婆魚麵店",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Fish noodles",
+        "zh_TW": "魚麵",
+        "fr": "Nouilles de poisson"
+      },
+      "hint": {
+        "en": "In Tangqi, Beigan. Lunch daily, dinner Friday to Sunday only.",
+        "zh_TW": "在北竿塘岐村。每天中午營業，週五到週日才有晚餐時段。",
+        "fr": "À Tangqi, Beigan. Ouvert le midi tous les jours, le soir du vendredi au dimanche seulement."
+      },
+      "address_zh": "連江縣北竿鄉中山路168號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Matsu fish noodles are made by kneading fresh fish meat into the dough, then drying it in the sun. They are handmade in many steps and cooked in soup or stir-fried.",
+        "zh_TW": "馬祖魚麵是把新鮮魚漿揉進麵團、再拿去日曬，手工步驟很多，可煮湯也可炒。",
+        "fr": "Les nouilles de poisson de Matsu : de la chair de poisson fraîche pétrie dans la pâte, puis séchée au soleil. Faites à la main en de nombreuses étapes, servies en soupe ou sautées."
+      },
+      "source": "web:travel.yam.com/article/128248",
+      "coordinates": {
+        "lat": 26.22348,
+        "lng": 119.99815
+      }
+    },
+    {
+      "id": "jing-wo-xiao-chi-bu",
+      "name": "鏡沃小吃部",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Old-wine vermicelli soup",
+        "zh_TW": "老酒麵線",
+        "fr": "Vermicelles au vieux vin de riz"
+      },
+      "hint": {
+        "en": "In Qinbi village, Beigan. Strong on the wine; ask for less if you prefer. Popular items sell out, so call ahead.",
+        "zh_TW": "在北竿芹壁村。酒味偏重，怕酒可請老闆調淡。熱門品項容易賣完，建議先打電話預留。",
+        "fr": "Au village de Qinbi, Beigan. Le vin se sent bien ; demandez moins si vous préférez. Les plats populaires s’épuisent : appelez avant."
+      },
+      "address_zh": "連江縣北竿鄉芹壁村75號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Matsu lao jiu is a home-brewed yellow rice wine. Vermicelli in a broth of the wine, with a fried egg, is what Matsu families serve on birthdays and to warm up in winter.",
+        "zh_TW": "馬祖老酒是自家釀的黃酒；用老酒煮的麵線加荷包蛋，是馬祖人生日和冬天暖身吃的。",
+        "fr": "Le lao jiu de Matsu est un vin de riz jaune fait maison. Des vermicelles dans un bouillon au vin, avec un œuf frit, se servent aux anniversaires et pour se réchauffer l’hiver."
+      },
+      "source": "web:travel.yam.com/article/114630",
+      "coordinates": {
+        "lat": 26.22437,
+        "lng": 119.98271
+      }
+    },
+    {
+      "id": "jin-sha-xiao-guan",
+      "name": "津沙小館",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Stir-fried mussels",
+        "zh_TW": "熱炒淡菜",
+        "fr": "Moules sautées"
+      },
+      "hint": {
+        "en": "In Jinsha village, Nangan. The owner farms the mussels. Mostly set menus for groups; book ahead. Closed Mondays.",
+        "zh_TW": "在南竿津沙聚落，老闆自己養淡菜。以合菜為主，建議訂位。週一公休。",
+        "fr": "Au village de Jinsha, Nangan. Les moules viennent de l’élevage de la maison. Surtout des menus pour groupes ; réservez. Fermé le lundi."
+      },
+      "address_zh": "連江縣南竿鄉津沙村61號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Mussels are farmed on ropes in the clean, cold waters around Matsu, the islands' main shellfish crop.",
+        "zh_TW": "馬祖周邊海水乾淨冰冷，淡菜用吊繩養殖，是島上最主要的貝類產業。",
+        "fr": "Les moules sont élevées sur cordes dans les eaux froides et propres autour de Matsu ; c’est le principal coquillage des îles."
+      },
+      "source": "web:supertaste.tvbs.com.tw/hot/354420",
+      "coordinates": {
+        "lat": 26.1458,
+        "lng": 119.91332
+      }
+    }
+  ],
+  "to_try": []
 }

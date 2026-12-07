@@ -2,12 +2,120 @@
   "city_en": "Penghu County",
   "city_zh": "澎湖縣",
   "city_fr": "Comté de Penghu",
-  "local_label": { "en": "Penghu specialties", "zh_TW": "澎湖特色", "fr": "Spécialités de Penghu" },
-  "picks": [],
-  "to_try": [
-    { "id": "brown-sugar-cake", "dish": {"en": "Brown sugar cake", "zh_TW": "黑糖糕", "fr": "Gâteau au sucre brun"} },
-    { "id": "cactus-ice", "dish": {"en": "Cactus fruit ice", "zh_TW": "仙人掌冰", "fr": "Glace au fruit de cactus"} },
-    { "id": "penghu-squid", "dish": {"en": "Small squid", "zh_TW": "小管", "fr": "Petits calmars"} },
-    { "id": "penghu-pumpkin-rice-noodles", "dish": {"en": "Pumpkin rice noodles", "zh_TW": "金瓜炒米粉", "fr": "Vermicelles de riz sautés à la citrouille"} }
-  ]
+  "local_label": {
+    "en": "Penghu specialties",
+    "zh_TW": "澎湖特色",
+    "fr": "Spécialités de Penghu"
+  },
+  "picks": [
+    {
+      "id": "yuan-li-xuan-brown-sugar-cake",
+      "name": "源利軒",
+      "kind": "sweets",
+      "local": true,
+      "dish": {
+        "en": "Brown sugar cake",
+        "zh_TW": "黑糖糕",
+        "fr": "Gâteau au sucre brun"
+      },
+      "hint": {
+        "en": "In Magong. Often named as the first brown sugar cake shop; four generations of the same family.",
+        "zh_TW": "在馬公。常被稱為黑糖糕創始店，傳了四代。",
+        "fr": "À Magong. Souvent citée comme la première boutique de gâteau au sucre brun ; quatre générations de la même famille."
+      },
+      "address_zh": "澎湖縣馬公市光復路115號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Penghu's brown sugar cake is a soft, springy steamed cake, a cousin of the fa gao; it is the islands' standard gift to bring home.",
+        "zh_TW": "澎湖黑糖糕是蒸出來的鬆軟Q彈糕點，類似發糕，是澎湖最常見的伴手禮。",
+        "fr": "Le gâteau au sucre brun de Penghu est un gâteau vapeur moelleux et élastique, cousin du fa gao ; c’est le cadeau qu’on rapporte des îles."
+      },
+      "source": "web:m.bendibao.com/show459769_6.html",
+      "coordinates": {
+        "lat": 23.57281,
+        "lng": 119.57167
+      }
+    },
+    {
+      "id": "yi-jia-cactus-ice",
+      "name": "易家仙人掌冰",
+      "kind": "sweets",
+      "local": true,
+      "dish": {
+        "en": "Cactus fruit ice",
+        "zh_TW": "仙人掌冰",
+        "fr": "Glace au fruit de cactus"
+      },
+      "hint": {
+        "en": "Purple-walled shop by the Penghu Great Bridge in Baisha. Address from a 2013 article: check before going.",
+        "zh_TW": "在白沙鄉跨海大橋旁，紫紅色牆面。地址出自 2013 年的文章，去前先確認。",
+        "fr": "Boutique aux murs pourpres près du Grand Pont de Penghu, à Baisha. Adresse tirée d’un article de 2013 : vérifiez avant."
+      },
+      "address_zh": "澎湖縣白沙鄉191-2號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Prickly-pear cactus grows wild on Penghu's dry, windy islands. Its magenta fruit is made into a sorbet-like ice; the shops around Tongliang and the Great Bridge in Baisha are where it started.",
+        "zh_TW": "澎湖乾燥多風，野地長滿仙人掌。紫紅色的果實做成冰沙般的仙人掌冰，白沙通梁、跨海大橋一帶是發源地。",
+        "fr": "Le figuier de Barbarie pousse à l’état sauvage sur les îles sèches et venteuses de Penghu. Son fruit magenta devient une glace façon sorbet, née autour de Tongliang et du Grand Pont, à Baisha."
+      },
+      "source": "web:chinatimes.com/hottopic/20200713001204-260818"
+    },
+    {
+      "id": "xiao-ping-de-dian",
+      "name": "小萍的店",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Small squid vermicelli soup",
+        "zh_TW": "小管麵線",
+        "fr": "Vermicelles aux petits calmars"
+      },
+      "hint": {
+        "en": "In Xiyu, by the Whale Cave; daytime only (about 7 am–5 pm).",
+        "zh_TW": "在西嶼鯨魚洞旁，只開白天（約 7:00–17:00）。",
+        "fr": "À Xiyu, près de la grotte de la Baleine ; ouvert en journée seulement (environ 7 h–17 h)."
+      },
+      "address_zh": "澎湖縣西嶼鄉小門村11之3號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Small squid (xiao guan) are Penghu's signature summer catch, landed fresh each morning; a bowl of vermicelli soup with them is the islands' everyday seafood meal.",
+        "zh_TW": "小管是澎湖夏天最有代表性的漁獲，每天清晨新鮮上岸；一碗小管麵線就是島上的日常海味。",
+        "fr": "Les petits calmars (xiao guan) sont la prise estivale emblématique de Penghu, débarqués frais chaque matin ; un bol de vermicelles aux calmars est le repas de la mer au quotidien."
+      },
+      "source": "web:vocus.cc/article/694e7615fd89780001b4a314",
+      "coordinates": {
+        "lat": 23.65177,
+        "lng": 119.52065
+      }
+    },
+    {
+      "id": "ma-lu-yi-shao-rou-fan",
+      "name": "馬路益燒肉飯",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Pumpkin rice noodles",
+        "zh_TW": "金瓜炒米粉",
+        "fr": "Vermicelles de riz sautés à la citrouille"
+      },
+      "hint": {
+        "en": "Facing the Magong City God Temple; also known for roast pork rice and small squid vermicelli. Opening days vary, check the shop's page.",
+        "zh_TW": "在媽宮城隍廟正對面；燒肉飯和小管麵線也有名。營業時間不固定，先看粉專。",
+        "fr": "Face au temple du Dieu de la ville de Magong ; connu aussi pour le riz au porc rôti et les vermicelles aux calmars. Horaires variables : consultez la page de la boutique."
+      },
+      "address_zh": "澎湖縣馬公市光明路21號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Penghu's sandy fields grow small, dense pumpkins (jin gua). Stir-fried into rice noodles with dried shrimp, they turn the noodles orange and sweet: a home dish of the islands.",
+        "zh_TW": "澎湖的沙地種出小而紮實的金瓜，和蝦米一起炒進米粉，米粉染成金黃又帶甜，是島上的家常菜。",
+        "fr": "Les champs sableux de Penghu donnent de petites citrouilles denses (jin gua). Sautées avec des vermicelles de riz et des crevettes séchées, elles les colorent d’orange et les sucrent : un plat familial des îles."
+      },
+      "source": "web:uptogo.com.tw/美食/馬路益菜單/",
+      "coordinates": {
+        "lat": 23.56619,
+        "lng": 119.56588
+      }
+    }
+  ],
+  "to_try": []
 }

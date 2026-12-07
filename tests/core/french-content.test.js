@@ -10,7 +10,7 @@ import { foodSheet, dishSheet, renderFoodSection } from '../../app/js/views/food
 import { phraseMeaning } from '../../app/js/views/common.js';
 import { withParty } from '../../app/js/party.js';
 import { foodFor } from '../../app/js/data.js';
-import { guidebook, chihkan } from '../fixtures.js';
+import { guidebook, chihkan, sampleDishes } from '../fixtures.js';
 
 state.data = guidebook;
 const s = (over = {}) => ({ ...state, data: guidebook, ...over });
@@ -153,7 +153,7 @@ test('food (French UI): French dish, hint, label and city; the Chinese dish name
   assert.ok(sheet.includes(esc(tainan.city_fr)));
   assert.ok(sheet.includes(esc(tainan.local_label.fr)), 'a local pick shows the French label');
 
-  const dish = tainan.to_try[0];
+  const dish = sampleDishes[0];
   assert.ok(dishSheet(tainan, dish, 'fr').includes(`<div class="dish">${esc(dish.dish.fr)}</div>`));
 
   const section = renderFoodSection(s({ lang: 'fr', exploreCity: 'Tainan City' }));

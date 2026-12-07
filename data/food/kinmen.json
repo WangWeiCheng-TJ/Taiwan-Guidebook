@@ -2,12 +2,120 @@
   "city_en": "Kinmen County",
   "city_zh": "金門縣",
   "city_fr": "Comté de Kinmen",
-  "local_label": { "en": "Kinmen specialties", "zh_TW": "金門特色", "fr": "Spécialités de Kinmen" },
-  "picks": [],
-  "to_try": [
-    { "id": "kinmen-congee", "dish": {"en": "Cantonese-style congee (breakfast)", "zh_TW": "廣東粥（早餐）", "fr": "Congee à la cantonaise (petit-déjeuner)"} },
-    { "id": "gong-tang", "dish": {"en": "Peanut brittle (gong tang)", "zh_TW": "貢糖", "fr": "Nougat aux cacahuètes (gong tang)"} },
-    { "id": "kinmen-oyster-omelette", "dish": {"en": "Oyster omelette with Kinmen oysters", "zh_TW": "石蚵蚵仔煎", "fr": "Omelette aux huîtres de Kinmen"} },
-    { "id": "kaoliang-liquor", "dish": {"en": "Kaoliang (sorghum liquor)", "zh_TW": "金門高粱酒", "fr": "Kaoliang (alcool de sorgho)"} }
-  ]
+  "local_label": {
+    "en": "Kinmen specialties",
+    "zh_TW": "金門特色",
+    "fr": "Spécialités de Kinmen"
+  },
+  "picks": [
+    {
+      "id": "yong-chun-congee",
+      "name": "永春廣東粥",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Cantonese-style congee (breakfast)",
+        "zh_TW": "廣東粥（早餐）",
+        "fr": "Congee à la cantonaise (petit-déjeuner)"
+      },
+      "hint": {
+        "en": "In Jincheng. Mornings only (about 6 am–1:30 pm) until sold out; reported closed on Tuesdays. Pair it with a fried dough stick.",
+        "zh_TW": "在金城。只開早上（約 6:00–13:30），賣完為止；報導說週二公休。配油條吃。",
+        "fr": "À Jincheng. Le matin seulement (environ 6 h–13 h 30), jusqu’à épuisement ; fermé le mardi selon la presse. À manger avec un beignet youtiao."
+      },
+      "address_zh": "金門縣金城鎮莒光路162之2號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Kinmen's \"Cantonese\" congee is cooked until the rice dissolves into a smooth paste, then topped with pork, liver and egg. It is the island's breakfast, eaten with fried dough sticks.",
+        "zh_TW": "金門的廣東粥把米熬到化開、看不到米粒，再加豬肉、豬肝和蛋，是金門人的早餐，常配油條。",
+        "fr": "Le congee « cantonais » de Kinmen est cuit jusqu’à ce que le riz fonde en une crème lisse, puis garni de porc, de foie et d’œuf. C’est le petit-déjeuner de l’île, avec des beignets youtiao."
+      },
+      "source": "web:supertaste.tvbs.com.tw/food/329222",
+      "coordinates": {
+        "lat": 24.43382,
+        "lng": 118.31619
+      }
+    },
+    {
+      "id": "tian-gong-gong-tang",
+      "name": "天工貢糖",
+      "kind": "sweets",
+      "local": true,
+      "dish": {
+        "en": "Peanut brittle (gong tang)",
+        "zh_TW": "貢糖",
+        "fr": "Nougat aux cacahuètes (gong tang)"
+      },
+      "hint": {
+        "en": "A Jincheng gong tang maker of over 50 years; there is also a branch in Jinhu.",
+        "zh_TW": "金城的貢糖老店，開業超過 50 年；金湖另有分店。",
+        "fr": "Un fabricant de gong tang de Jincheng depuis plus de 50 ans ; une succursale aussi à Jinhu."
+      },
+      "address_zh": "金門縣金城鎮中興路135號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Gong tang is roasted peanuts pounded with malt sugar into flaky, crumbly sweets. It is Kinmen's classic gift, alongside kaoliang liquor.",
+        "zh_TW": "貢糖是把烤花生和麥芽糖反覆搥打成酥鬆的糖塊，和高粱酒並列金門最經典的伴手禮。",
+        "fr": "Le gong tang : des cacahuètes grillées pilées avec du sucre de malt en friandises friables. C’est le cadeau classique de Kinmen, avec l’alcool de kaoliang."
+      },
+      "source": "web:travel.yam.com/article/136141",
+      "coordinates": {
+        "lat": 24.43303,
+        "lng": 118.31742
+      }
+    },
+    {
+      "id": "jin-dao-di-oyster-omelette",
+      "name": "金道地小吃店",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Oyster omelette with Kinmen oysters",
+        "zh_TW": "石蚵蚵仔煎",
+        "fr": "Omelette aux huîtres de Kinmen"
+      },
+      "hint": {
+        "en": "In the old Shuitou village; also serves oyster vermicelli.",
+        "zh_TW": "在水頭聚落裡，也有蚵仔麵線。",
+        "fr": "Dans le vieux village de Shuitou ; sert aussi des vermicelles aux huîtres."
+      },
+      "address_zh": "金門縣金城鎮前水頭15號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Kinmen's oysters grow on stones set in the tidal flats, not on rafts, so they are small and firm. Here the oyster omelette is fried crisp and packed with them.",
+        "zh_TW": "金門的蚵是插在潮間帶的石條上養的「石蚵」，不用蚵架，個頭小、口感紮實；蚵仔煎煎得酥脆，放滿石蚵。",
+        "fr": "Les huîtres de Kinmen poussent sur des pierres plantées dans l’estran, sans radeaux : elles sont petites et fermes. L’omelette est frite croustillante et pleine d’huîtres."
+      },
+      "source": "web:supertaste.tvbs.com.tw/hot/326106"
+    },
+    {
+      "id": "kinmen-kaoliang-jinning",
+      "name": "金門酒廠 金寧廠",
+      "kind": "drinks",
+      "local": true,
+      "dish": {
+        "en": "Kaoliang (sorghum liquor)",
+        "zh_TW": "金門高粱酒",
+        "fr": "Kaoliang (alcool de sorgho)"
+      },
+      "hint": {
+        "en": "The distillery shop is free to visit, with free tastings; the giant bottle outside is a photo spot.",
+        "zh_TW": "酒廠門市免門票，可免費試喝；門口的大酒瓶是拍照點。",
+        "fr": "La boutique de la distillerie se visite gratuitement, dégustation offerte ; la bouteille géante à l’entrée est un lieu de photo."
+      },
+      "address_zh": "金門縣金寧鄉桃園路1號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Kaoliang is a strong, clear liquor distilled from sorghum. The state-owned Kinmen distillery has made it since the 1950s, and it remains the island's best-known product.",
+        "zh_TW": "高粱酒是用高粱釀的烈性白酒。公營的金門酒廠從 1950 年代起生產，至今仍是金門最有名的產品。",
+        "fr": "Le kaoliang est un alcool blanc fort distillé à partir du sorgho. La distillerie publique de Kinmen le produit depuis les années 1950 ; il reste le produit le plus connu de l’île."
+      },
+      "source": "web:travel.yam.com/article/78436",
+      "coordinates": {
+        "lat": 24.43101,
+        "lng": 118.34352
+      }
+    }
+  ],
+  "to_try": []
 }

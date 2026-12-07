@@ -115,24 +115,59 @@
       },
       "appeal": "pure",
       "source": "threads:@zeke_6973"
-    }
-  ],
-  "to_try": [
+    },
     {
-      "id": "papaya-milk",
+      "id": "zheng-lao-pai-papaya-milk",
+      "name": "鄭老牌木瓜牛奶",
+      "kind": "drinks",
+      "local": true,
       "dish": {
         "en": "Papaya milk",
         "zh_TW": "木瓜牛奶",
         "fr": "Lait à la papaye"
-      }
+      },
+      "hint": {
+        "en": "At the Zhongshan Road entrance of Liuhe Night Market; open evenings until late. Formosa Boulevard MRT, exit 11.",
+        "zh_TW": "在六合夜市靠中山路的入口，晚上開到深夜。捷運美麗島站 11 號出口。",
+        "fr": "À l’entrée côté rue Zhongshan du marché de nuit de Liuhe ; ouvert le soir jusque tard. MRT Formosa Boulevard, sortie 11."
+      },
+      "address_zh": "高雄市新興區六合二路1號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Papaya blended with milk is a southern Taiwan classic, sold for decades at fruit-ice shops and night-market stalls; Kaohsiung's shops are among the best known.",
+        "zh_TW": "木瓜打牛奶是南台灣的經典飲品，冰果室和夜市攤賣了幾十年，高雄的店家特別有名。",
+        "fr": "La papaye mixée au lait est un classique du sud de Taïwan, vendu depuis des décennies dans les glaciers et marchés de nuit ; les échoppes de Kaohsiung sont parmi les plus connues."
+      },
+      "source": "web:supertaste.tvbs.com.tw/food/319695"
     },
     {
-      "id": "cijin-seafood",
+      "id": "wan-san-xiao-chi-bu",
+      "name": "萬三小吃部",
+      "kind": "taiwanese",
+      "local": true,
       "dish": {
-        "en": "Cijin seafood",
-        "zh_TW": "旗津海產",
-        "fr": "Fruits de mer de Cijin"
+        "en": "Cijin seafood stir-fries",
+        "zh_TW": "旗津海產熱炒",
+        "fr": "Fruits de mer sautés de Cijin"
+      },
+      "hint": {
+        "en": "A big, busy stir-fry hall; you buy tickets for dishes rather than ordering at the table. Near Zhongzhou on Cijin, south of the old street.",
+        "zh_TW": "大型熱炒店，人很多；點菜用買票的方式。在旗津中洲一帶，老街南邊。",
+        "fr": "Une grande salle de plats sautés, très animée ; on achète des tickets au lieu de commander à table. Vers Zhongzhou, au sud de la vieille rue de Cijin."
+      },
+      "address_zh": "高雄市旗津區中洲二路162號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Cijin is a long sandbar island and the city's oldest fishing settlement; seafood from the boats is cooked in the halls along its streets.",
+        "zh_TW": "旗津是一條狹長沙洲，也是高雄最早的漁村；漁船上岸的海鮮就在街邊的海產店現炒。",
+        "fr": "Cijin est une longue île de sable et le plus ancien village de pêcheurs de la ville ; les produits des bateaux sont cuisinés dans les restaurants de ses rues."
+      },
+      "source": "web:smiletaiwan.cw.com.tw/article/252",
+      "coordinates": {
+        "lat": 22.58764,
+        "lng": 120.28752
       }
     }
-  ]
+  ],
+  "to_try": []
 }

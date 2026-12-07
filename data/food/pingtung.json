@@ -2,12 +2,119 @@
   "city_en": "Pingtung County",
   "city_zh": "屏東縣",
   "city_fr": "Comté de Pingtung",
-  "local_label": { "en": "Pingtung specialties", "zh_TW": "屏東特色", "fr": "Spécialités de Pingtung" },
-  "picks": [],
-  "to_try": [
-    { "id": "wanluan-pork-knuckle", "dish": {"en": "Wanluan pork knuckle", "zh_TW": "萬巒豬腳", "fr": "Jarret de porc de Wanluan"} },
-    { "id": "donggang-bluefin-tuna", "dish": {"en": "Donggang bluefin tuna (May–June)", "zh_TW": "東港黑鮪魚（5–6 月）", "fr": "Thon rouge de Donggang (mai–juin)"} },
-    { "id": "hengchun-mung-bean-garlic", "dish": {"en": "Shelled mung bean dessert soup (lü dou suan)", "zh_TW": "綠豆蒜", "fr": "Soupe sucrée de haricots mungo décortiqués (lü dou suan)"} },
-    { "id": "xiaoliuqiu-mahua", "dish": {"en": "Xiaoliuqiu fried dough twists", "zh_TW": "小琉球麻花捲", "fr": "Torsades de pâte frite de Xiaoliuqiu"} }
-  ]
+  "local_label": {
+    "en": "Pingtung specialties",
+    "zh_TW": "屏東特色",
+    "fr": "Spécialités de Pingtung"
+  },
+  "picks": [
+    {
+      "id": "hai-hong-wanluan-pork-knuckle",
+      "name": "海鴻飯店",
+      "kind": "taiwanese",
+      "local": true,
+      "dish": {
+        "en": "Wanluan pork knuckle",
+        "zh_TW": "萬巒豬腳",
+        "fr": "Jarret de porc de Wanluan"
+      },
+      "hint": {
+        "en": "On the short pork-knuckle street at the start of Minhe Road. Eat it with the house soy-paste dip.",
+        "zh_TW": "在民和路前段的豬腳街。沾店家調的醬油膏吃。",
+        "fr": "Dans la courte rue du jarret, au début de la rue Minhe. À tremper dans la sauce soja épaisse de la maison."
+      },
+      "address_zh": "屏東縣萬巒鄉民和路16號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Wanluan is a Hakka town famous across Taiwan for braised pork knuckle, served sliced with a garlic soy dip. President Chiang Ching-kuo's 1981 visit to Hai Hong made it the best-known shop.",
+        "zh_TW": "萬巒是客家庄，滷豬腳全台聞名，切片沾蒜味醬油膏吃。1981 年蔣經國到海鴻吃豬腳，讓這家店最出名。",
+        "fr": "Wanluan est un bourg hakka célèbre dans tout Taïwan pour son jarret braisé, servi en tranches avec une sauce soja à l’ail. La visite du président Chiang Ching-kuo chez Hai Hong en 1981 en a fait l’adresse la plus connue."
+      },
+      "source": "web:supertaste.tvbs.com.tw/hot/328955",
+      "coordinates": {
+        "lat": 22.57753,
+        "lng": 120.57157
+      }
+    },
+    {
+      "id": "yu-lang-sashimi-donggang",
+      "name": "漁郎生魚片&握壽司專門店",
+      "kind": "japanese",
+      "local": true,
+      "dish": {
+        "en": "Donggang bluefin tuna sashimi (April–June)",
+        "zh_TW": "東港黑鮪魚生魚片（4–6 月）",
+        "fr": "Sashimi de thon rouge de Donggang (avril–juin)"
+      },
+      "hint": {
+        "en": "Stall 331 inside Huaqiao Market. Reported closed on Tuesdays.",
+        "zh_TW": "在華僑市場內 331 號攤。報導說週二公休。",
+        "fr": "Stand 331 du marché Huaqiao. Fermé le mardi selon la presse."
+      },
+      "address_zh": "屏東縣東港鎮朝隆路39號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Pacific bluefin tuna pass off southern Taiwan each spring, and Donggang's boats land them from about April to June; the town holds a bluefin tuna festival in season.",
+        "zh_TW": "太平洋黑鮪魚每年春天洄游經過南台灣，東港漁船約在 4 到 6 月捕撈上岸，產季時東港會辦黑鮪魚季。",
+        "fr": "Le thon rouge du Pacifique passe au large du sud de Taïwan chaque printemps ; les bateaux de Donggang le débarquent d’avril à juin environ, et la ville fête alors le thon rouge."
+      },
+      "source": "web:mirrormedia.mg/story/20250328food001",
+      "coordinates": {
+        "lat": 22.46847,
+        "lng": 120.44533
+      }
+    },
+    {
+      "id": "ke-ji-lu-dou-zhuan",
+      "name": "柯記綠豆饌",
+      "kind": "sweets",
+      "local": true,
+      "dish": {
+        "en": "Shelled mung bean dessert soup (lü dou suan)",
+        "zh_TW": "綠豆蒜",
+        "fr": "Soupe sucrée de haricots mungo décortiqués (lü dou suan)"
+      },
+      "hint": {
+        "en": "In Hengchun old town; the shopfront is easy to walk past.",
+        "zh_TW": "在恆春老街一帶，店面不起眼，容易走過頭。",
+        "fr": "Dans la vieille ville de Hengchun ; la devanture discrète se rate facilement."
+      },
+      "address_zh": "屏東縣恆春鎮福德路69號",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Lü dou suan is not garlic: it is hulled, split mung beans that look like garlic cloves, cooked in brown-sugar syrup and served hot or over ice. It is a Pingtung dessert.",
+        "zh_TW": "綠豆蒜不是蒜，是去殼的綠豆仁，形狀像蒜瓣，用黑糖漿煮，可熱吃也可加冰，是屏東的甜湯。",
+        "fr": "Le lü dou suan n’a rien d’ail : ce sont des haricots mungo décortiqués et fendus, qui ressemblent à des gousses d’ail, cuits dans un sirop de sucre brun et servis chauds ou glacés. Un dessert de Pingtung."
+      },
+      "source": "web:smiletaiwan.cw.com.tw/article/6598",
+      "coordinates": {
+        "lat": 22.00394,
+        "lng": 120.74466
+      }
+    },
+    {
+      "id": "wang-lao-shi-mahua",
+      "name": "王老師手工麻花捲",
+      "kind": "sweets",
+      "local": true,
+      "dish": {
+        "en": "Xiaoliuqiu fried dough twists",
+        "zh_TW": "小琉球麻花捲",
+        "fr": "Torsades de pâte frite de Xiaoliuqiu"
+      },
+      "hint": {
+        "en": "Described as the first mahua shop on the island; many flavours.",
+        "zh_TW": "有報導稱是小琉球麻花捲的創始店，口味很多。",
+        "fr": "Présentée comme la première boutique de mahua de l’île ; nombreux parfums."
+      },
+      "address_zh": "屏東縣琉球鄉三民路84號",
+      "appeal": "pure",
+      "source": "web:funtime.com.tw/blog/funtime/xiaoliuqiu-souvenirs",
+      "coordinates": {
+        "lat": 22.34882,
+        "lng": 120.38775
+      }
+    }
+  ],
+  "to_try": []
 }

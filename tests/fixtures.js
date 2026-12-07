@@ -5,6 +5,18 @@ import { readFileSync } from 'node:fs';
 export const guidebook = JSON.parse(readFileSync(new URL('../app/data/guidebook.json', import.meta.url), 'utf8'));
 export const places = guidebook.places;
 
+/** Dishes to try with no shop chosen yet. Tainan's real ones all have shops now, so the tests use these. */
+export const sampleDishes = [
+  { id: 'milkfish', dish: { en: 'Milkfish', zh_TW: '虱目魚', fr: 'Poisson-lait (chanos)' } },
+  { id: 'fish-skin-soup', dish: { en: 'Fish skin soup', zh_TW: '魚皮湯', fr: 'Soupe de peau de poisson' } },
+];
+
+/** The guidebook with sampleDishes as Tainan's dishes to try */
+export const guidebookWithDishes = {
+  ...guidebook,
+  food: guidebook.food.map(c => (c.city_en === 'Tainan City' ? { ...c, to_try: sampleDishes } : c)),
+};
+
 export const chihkan = places.find(p => p.id === 'chihkan-tower');
 export const dadaocheng = places.find(p => p.id === 'dadaocheng-dihua-street');
 

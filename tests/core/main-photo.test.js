@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { installDom, settle, FakeElement } from '../fake-dom.js';
-import { guidebook } from '../fixtures.js';
+import { guidebookWithDishes as guidebook } from '../fixtures.js';
 
 const dom = installDom({ hash: '#/ask', guidebook });
 const { state } = await import('../../app/js/state.js');

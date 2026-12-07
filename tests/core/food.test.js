@@ -2,9 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { foodFor, foodMapsLink } from '../../app/js/data.js';
 import { foodBlock, buildAskPrompt } from '../../app/js/prompt.js';
-import { guidebook, places, sampleLog } from '../fixtures.js';
+import { guidebook, guidebookWithDishes, places, sampleLog } from '../fixtures.js';
 
-const tainan = foodFor(guidebook.food, 'Tainan City');
+const tainan = foodFor(guidebookWithDishes.food, 'Tainan City');
 
 test('foodFor and maps link', () => {
   assert.ok(tainan.picks.length > 10);
