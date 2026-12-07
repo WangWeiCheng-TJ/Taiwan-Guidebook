@@ -1,0 +1,176 @@
+{
+  "id": "penghu-erkan-village",
+  "name": {
+    "zh_TW": "二崁聚落",
+    "en": "Erkan Historic Village",
+    "fr": "Village historique d’Erkan"
+  },
+  "location": {
+    "city_zh": "澎湖縣",
+    "city_en": "Penghu County",
+    "city_fr": "Comté de Penghu",
+    "district_zh": "西嶼鄉",
+    "district_en": "Xiyu Township",
+    "district_fr": "Canton de Xiyu",
+    "address_zh": "澎湖縣西嶼鄉二崁村",
+    "address_en": "Erkan Village, Xiyu Township, Penghu County",
+    "coordinates": {
+      "lat": 23.6190,
+      "lng": 119.5070
+    }
+  },
+  "category": "traditional_residence",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "heritage_status": "Settlement preservation area (聚落保存)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "A single-clan village founded by the Chen family in the Qing period; its basalt and coral-stone houses were built in the early 20th century with money family members made trading Chinese medicine in Taiwan.",
+    "zh_TW": "清代陳氏家族開墾的單姓聚落；玄武岩與咾咕石的古厝，多建於20世紀初，資金來自族人在台灣經營中藥材生意的收入。",
+    "fr": "Un village d’un seul clan fondé par la famille Chen sous les Qing ; ses maisons de basalte et de pierre corallienne furent bâties au début du XXe siècle grâce à l’argent gagné par des membres de la famille dans le commerce de la médecine chinoise à Taïwan."
+  },
+  "summary": {
+    "zh_TW": "西嶼島上的老聚落，玄武岩、咾咕石砌成的閩南式古厝依坡排列，石牆圍出菜宅防風。村裡可以喝杏仁茶、聽褒歌，看澎湖人如何在強風中生活。",
+    "en": "An old village on Xiyu island where Hokkien-style houses of basalt and coral stone step down a slope, and stone-walled plots shelter the vegetables from the wind. Drink almond tea, hear local folk songs and see how Penghu families lived with the wind.",
+    "fr": "Un vieux village de l’île de Xiyu où des maisons de style hokkien en basalte et pierre corallienne s’étagent sur une pente, et où des enclos de pierre abritent les potagers du vent. On y boit du thé aux amandes, on y écoute des chants populaires et on y voit comment les familles de Penghu vivaient avec le vent."
+  },
+  "historical_narrative": {
+    "zh_TW": "二崁的陳氏祖先在清代從福建金門一帶移居澎湖，後定居西嶼，形成單姓聚落。日治初期，族人赴台灣經營中藥材生意致富，回鄉興建一批講究的大宅，以玄武岩、咾咕石和紅磚混砌，裝飾精緻。戰後人口外移，聚落一度沒落，1990年代起居民與政府合作整修，二崁成為澎湖保存最完整的傳統聚落之一，以聚落保存的方式管理。",
+    "en": "The Chen ancestors of Erkan came to Penghu from the Kinmen area of Fujian in the Qing period and settled on Xiyu, forming a single-clan village. In the early Japanese era family members grew rich trading Chinese medicine in Taiwan and came back to build fine houses mixing basalt, coral stone (咾咕石) and red brick, with careful decoration. After the war people moved away and the village declined; from the 1990s residents and the government restored it, and Erkan is now one of the best-kept traditional settlements in Penghu, managed as a preserved settlement.",
+    "fr": "Les ancêtres Chen d’Erkan vinrent à Penghu depuis la région de Kinmen, au Fujian, sous les Qing, et s’installèrent sur Xiyu, fondant un village d’un seul clan. Au début de l’époque japonaise, des membres de la famille s’enrichirent dans le commerce de la médecine chinoise à Taïwan et revinrent bâtir de belles demeures mêlant basalte, pierre corallienne (咾咕石) et brique rouge, soigneusement décorées. Après la guerre, les habitants partirent et le village déclina ; à partir des années 1990, habitants et pouvoirs publics le restaurèrent, et Erkan est aujourd’hui l’un des villages traditionnels les mieux conservés de Penghu, géré comme site de préservation."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Qing era",
+      "era_category": "Qing Dynasty",
+      "event_zh": "陳氏祖先移居西嶼，形成單姓聚落。",
+      "event_en": "The Chen ancestors settle on Xiyu and found a single-clan village.",
+      "event_fr": "Les ancêtres Chen s’installent sur Xiyu et fondent un village d’un seul clan."
+    },
+    {
+      "year_or_era": "1910s",
+      "era_category": "Japanese Colonial",
+      "event_zh": "族人經營中藥材致富，興建陳家古厝。",
+      "event_en": "Family members grow rich in the medicine trade and build the Chen family houses.",
+      "event_fr": "Enrichis par le commerce des remèdes, des membres de la famille bâtissent les maisons Chen."
+    },
+    {
+      "year_or_era": "Post-war",
+      "era_category": "Post-WWII",
+      "event_zh": "人口外移，聚落沒落。",
+      "event_en": "People move away and the village declines.",
+      "event_fr": "Les habitants partent et le village décline."
+    },
+    {
+      "year_or_era": "1990s–2000s",
+      "era_category": "Modern Era",
+      "event_zh": "居民與政府合作整修，以聚落保存方式管理。",
+      "event_en": "Residents and the government restore the village as a preserved settlement.",
+      "event_fr": "Habitants et pouvoirs publics restaurent le village comme site de préservation."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "二崁完整呈現澎湖人如何用在地石材對抗強風與鹽分，也記錄了離島家族靠台灣本島生意致富再回鄉的歷程。",
+    "why_it_matters_en": "Erkan shows how Penghu people used local stone against wind and salt, and how island families made money on the main island and invested it back home.",
+    "why_it_matters_fr": "Erkan montre comment les habitants de Penghu utilisaient la pierre locale contre le vent et le sel, et comment les familles insulaires réinvestissaient chez elles l’argent gagné sur l’île principale.",
+    "architectural_highlights_zh": "黑色玄武岩、白色咾咕石與紅磚交錯的牆面，搭配閩南式燕尾脊與泥塑；村外有石牆圍成的菜宅。",
+    "architectural_highlights_en": "Walls alternating black basalt, white coral stone and red brick, with Hokkien swallowtail ridges and moulded plaster; outside the village, vegetable plots are enclosed by stone windbreaks (菜宅).",
+    "architectural_highlights_fr": "Des murs alternant basalte noir, pierre corallienne blanche et brique rouge, avec des faîtes en queue d’hirondelle et des moulures en plâtre de style hokkien ; hors du village, des potagers sont enclos de murets de pierre coupe-vent (菜宅).",
+    "intangible_culture_zh": "傳香古厝有褒歌與布袋戲演出，村內也以杏仁茶、香草聞名。",
+    "intangible_culture_en": "The Chuanxiang old house hosts local folk song (褒歌) and glove-puppet shows; the village is also known for almond tea and herbs.",
+    "intangible_culture_fr": "La vieille maison Chuanxiang accueille des chants populaires (褒歌) et des spectacles de marionnettes à gaine ; le village est aussi connu pour son thé aux amandes et ses herbes aromatiques."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "People still live here: keep out of houses that are not open to visitors, don't climb the stone walls and keep your voice down in the lanes.",
+    "etiquette_tips_zh": "這裡仍有住戶：未開放的屋舍請勿進入，不要攀爬石牆，在巷弄中請放低音量。",
+    "etiquette_tips_fr": "Des gens y vivent encore : n’entrez pas dans les maisons fermées au public, ne grimpez pas sur les murets et parlez à voix basse dans les ruelles.",
+    "must_see_spots_en": [
+      "Chen family old houses",
+      "Stone-walled vegetable plots",
+      "Almond tea and folk song at an old house"
+    ],
+    "must_see_spots_zh": [
+      "陳家古厝",
+      "菜宅",
+      "古厝裡的杏仁茶與褒歌"
+    ],
+    "must_see_spots_fr": [
+      "Les vieilles maisons de la famille Chen",
+      "Les potagers clos de pierre",
+      "Thé aux amandes et chants dans une vieille maison"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Chen family old houses",
+          "zh_TW": "陳家古厝",
+          "fr": "Les vieilles maisons de la famille Chen"
+        },
+        "why": {
+          "en": "The finest houses of the village, where you can see the mix of basalt, coral stone and brick up close.",
+          "zh_TW": "村中最講究的古厝，可以近看玄武岩、咾咕石與紅磚的混砌。",
+          "fr": "Les plus belles maisons du village, où l’on voit de près l’assemblage de basalte, de pierre corallienne et de brique."
+        }
+      },
+      {
+        "name": {
+          "en": "Stone-walled vegetable plots",
+          "zh_TW": "菜宅",
+          "fr": "Les potagers clos de pierre"
+        },
+        "why": {
+          "en": "Small fields walled in stone so crops survive Penghu's winter winds; a landscape found only on these islands.",
+          "zh_TW": "以石牆圍起的小田，讓作物撐過澎湖冬季強風，是澎湖獨有的景觀。",
+          "fr": "De petits champs ceints de pierre pour que les cultures résistent aux vents d’hiver ; un paysage propre à ces îles."
+        }
+      },
+      {
+        "name": {
+          "en": "Almond tea and folk song at an old house",
+          "zh_TW": "古厝裡的杏仁茶與褒歌",
+          "fr": "Thé aux amandes et chants dans une vieille maison"
+        },
+        "why": {
+          "en": "Sit in an old courtyard with a bowl of almond tea; on some days locals sing the call-and-response songs of Penghu.",
+          "zh_TW": "在古厝院子喝一碗杏仁茶；有些日子能聽到在地人唱澎湖褒歌。",
+          "fr": "Asseyez-vous dans une vieille cour avec un bol de thé aux amandes ; certains jours, des habitants chantent les chants alternés de Penghu."
+        }
+      }
+    ],
+    "recommended_duration_min": 90,
+    "transportation_en": "About 30 to 40 minutes from Magong by scooter or taxi, crossing the Penghu Great Bridge to Xiyu. Tourist shuttle buses run in summer.",
+    "transportation_zh": "從馬公騎機車或搭計程車約30至40分鐘，經跨海大橋到西嶼。夏季有觀光公車。",
+    "transportation_fr": "Environ 30 à 40 minutes de Magong en scooter ou en taxi, en franchissant le grand pont de Penghu jusqu’à Xiyu. Des navettes touristiques circulent l’été.",
+    "best_time_to_visit": "April to October; late afternoon light suits the stone walls. Winter wind is strong but the village is quiet.",
+    "best_time_to_visit_zh": "4月至10月；傍晚光線照在石牆上最好看。冬季風大但遊客少。",
+    "best_time_to_visit_fr": "D’avril à octobre ; la lumière de fin d’après-midi met en valeur les murs de pierre. L’hiver est venteux mais le village est calme."
+  },
+  "tags": [
+    "basalt_houses",
+    "coral_stone",
+    "clan_village",
+    "windbreak_fields",
+    "penghu"
+  ],
+  "metadata": {
+    "source": "Penghu National Scenic Area Administration, Penghu County Cultural Affairs Bureau and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%B4%81%E8%81%9A%E8%90%BD",
+      "https://www.penghu-nsa.gov.tw/"
+    ],
+    "to_verify": [
+      "Origin of the Chen ancestors (Kinmen?) and settlement date",
+      "Build years of the Chen houses (1910s?)",
+      "Heritage designation: 聚落保存 / 文化景觀 and its year",
+      "Whether 傳香古厝 still holds 褒歌 and puppet shows",
+      "Coordinates and travel time from Magong",
+      "Whether an entry fee is charged"
+    ]
+  }
+}

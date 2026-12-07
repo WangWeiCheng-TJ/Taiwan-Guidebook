@@ -1,0 +1,177 @@
+{
+  "id": "hengchun-old-town",
+  "name": {
+    "zh_TW": "恆春古城",
+    "en": "Hengchun Old Town",
+    "fr": "Vieille ville de Hengchun"
+  },
+  "location": {
+    "city_zh": "屏東縣",
+    "city_en": "Pingtung County",
+    "city_fr": "Comté de Pingtung",
+    "district_zh": "恆春鎮",
+    "district_en": "Hengchun Township",
+    "district_fr": "Bourg de Hengchun",
+    "address_zh": "屏東縣恆春鎮南門路（恆春古城南門）",
+    "address_en": "South Gate, Nanmen Rd., Hengchun Township, Pingtung County",
+    "coordinates": {
+      "lat": 22.0006,
+      "lng": 120.7449
+    }
+  },
+  "category": "historical_fortress",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1875,
+  "heritage_status": "National Monument (國定古蹟)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "The Qing court walled Hengchun in 1875, right after the 1874 Japanese expedition to southern Taiwan, to bring the far south under direct rule; its four gates are the most complete set left on the island.",
+    "zh_TW": "1874年牡丹社事件後，清廷為將南台灣納入直接治理，於1875年起築恆春城；四座城門至今俱存，是台灣保存最完整的一組城門。",
+    "fr": "La cour Qing fit fortifier Hengchun en 1875, juste après l’expédition japonaise de 1874 dans le sud de Taïwan, pour placer l’extrême sud sous son administration directe ; ses quatre portes forment l’ensemble le plus complet conservé sur l’île."
+  },
+  "summary": {
+    "zh_TW": "恆春半島上的清代城池，四座城門和部分城牆仍在，小鎮的老街就圍在城內。往墾丁的路上很適合停下來走一圈，西門一帶也是電影《海角七號》的取景地。",
+    "en": "A Qing-dynasty walled town on the Hengchun Peninsula, with all four gates and stretches of wall still standing around the small town centre. An easy stop on the way to Kenting; the West Gate area appears in the film Cape No. 7.",
+    "fr": "Une ville fortifiée de l’époque Qing sur la péninsule de Hengchun, dont les quatre portes et des pans de muraille entourent encore le petit centre. Une halte facile sur la route de Kenting ; les abords de la porte Ouest apparaissent dans le film Cape No. 7."
+  },
+  "historical_narrative": {
+    "zh_TW": "恆春舊稱瑯嶠，清代長期被視為「番界」以外的地區。1871年琉球漂流民在此遇害，日本以此為由於1874年出兵，即牡丹社事件。事件後沈葆楨奏請設縣築城，1875年設恆春縣，城池隨即動工，數年後完工，以磚石砌成，開東、西、南、北四門。日治時期城牆部分拆除，城門留存。戰後城門與殘存城牆指定為古蹟，今為國定古蹟。",
+    "en": "Hengchun, once called Langqiao (瑯嶠), long lay beyond the line the Qing treated as its frontier. In 1871 shipwrecked Ryukyuan sailors were killed in the area, and Japan used this as the reason for its 1874 expedition (the Mudan Incident). Afterwards the official Shen Baozhen asked the court to set up a county and wall its seat; Hengchun County was created in 1875 and the walls, in brick and stone with four gates, were finished a few years later. Parts of the wall were taken down under Japanese rule, but the gates survived. After the war they were listed as heritage, and the town wall is now a National Monument.",
+    "fr": "Hengchun, autrefois appelée Langqiao (瑯嶠), resta longtemps au-delà de la limite que les Qing considéraient comme leur frontière. En 1871, des marins des Ryukyu naufragés y furent tués, et le Japon s’en servit pour justifier son expédition de 1874 (l’incident de Mudan). Le haut fonctionnaire Shen Baozhen demanda ensuite à la cour de créer un district et d’en fortifier le chef-lieu ; le district de Hengchun fut créé en 1875 et les murailles de brique et de pierre, percées de quatre portes, furent achevées quelques années plus tard. Une partie du mur fut démolie sous l’administration japonaise, mais les portes subsistèrent. Classées après la guerre, les murailles sont aujourd’hui monument national."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1874",
+      "era_category": "Qing Dynasty",
+      "event_zh": "牡丹社事件，日本出兵恆春半島。",
+      "event_en": "Mudan Incident: Japan sends troops to the Hengchun Peninsula.",
+      "event_fr": "Incident de Mudan : le Japon envoie des troupes sur la péninsule de Hengchun."
+    },
+    {
+      "year_or_era": "1875",
+      "era_category": "Qing Dynasty",
+      "event_zh": "設恆春縣，城池動工。",
+      "event_en": "Hengchun County is created and work on the walls begins.",
+      "event_fr": "Création du district de Hengchun et début de la construction des murailles."
+    },
+    {
+      "year_or_era": "Japanese era",
+      "era_category": "Japanese Colonial",
+      "event_zh": "部分城牆拆除，四座城門保留。",
+      "event_en": "Parts of the wall are pulled down; the four gates are kept.",
+      "event_fr": "Une partie du mur est abattue ; les quatre portes sont conservées."
+    },
+    {
+      "year_or_era": "2008",
+      "era_category": "Modern Era",
+      "event_zh": "電影《海角七號》在恆春取景，古城成為熱門景點。",
+      "event_en": "The film Cape No. 7 is shot in Hengchun and the old town becomes a popular stop.",
+      "event_fr": "Le film Cape No. 7 est tourné à Hengchun et la vieille ville devient une étape prisée."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "恆春城是清廷在牡丹社事件後改變治台政策的實物證據，也是台灣唯一四門俱存的清代城池。",
+    "why_it_matters_en": "The walls are physical evidence of how the Qing changed its Taiwan policy after the Mudan Incident, and Hengchun is the only Qing walled town in Taiwan with all four gates still standing.",
+    "why_it_matters_fr": "Les murailles témoignent concrètement du changement de politique des Qing à Taïwan après l’incident de Mudan, et Hengchun est la seule ville fortifiée Qing de l’île à avoir gardé ses quatre portes.",
+    "architectural_highlights_zh": "磚石城門上有城樓基座與砲台，東門一帶城牆保存較長，可以登上城牆步行。",
+    "architectural_highlights_en": "Brick and stone gates with gun platforms on top; the longest stretch of wall is near the East Gate, where you can walk along the top.",
+    "architectural_highlights_fr": "Des portes de brique et de pierre surmontées de plateformes d’artillerie ; le plus long pan de mur, près de la porte Est, se parcourt à pied par le haut.",
+    "intangible_culture_zh": "恆春民謠（如〈思想起〉）源自這一帶，鎮上有民謠館與傳唱活動。",
+    "intangible_culture_en": "Hengchun folk song (such as Su-siang-khi, 思想起) comes from this area; the town has a folk song centre and regular performances.",
+    "intangible_culture_fr": "Le chant populaire de Hengchun (comme Su-siang-khi, 思想起) est né dans la région ; la ville possède une maison du chant populaire et accueille des représentations."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "The gates sit in the middle of traffic: cross at the roundabouts with care. Don't climb on the battlements or carve the old bricks.",
+    "etiquette_tips_zh": "城門位於車流中間，過圓環請小心。不要攀爬城垛，也不要在古磚上刻字。",
+    "etiquette_tips_fr": "Les portes se trouvent au milieu de la circulation : traversez les ronds-points prudemment. Ne grimpez pas sur les créneaux et ne gravez rien sur les vieilles briques.",
+    "must_see_spots_en": [
+      "South Gate",
+      "East Gate and the walk along the wall",
+      "West Gate (Cape No. 7 location)"
+    ],
+    "must_see_spots_zh": [
+      "南門",
+      "東門與城牆步道",
+      "西門（《海角七號》場景）"
+    ],
+    "must_see_spots_fr": [
+      "La porte Sud",
+      "La porte Est et la promenade sur la muraille",
+      "La porte Ouest (lieu de tournage de Cape No. 7)"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "South Gate",
+          "zh_TW": "南門",
+          "fr": "La porte Sud"
+        },
+        "why": {
+          "en": "The best-known gate, standing alone in a roundabout; it is the symbol of Hengchun on postcards and road signs.",
+          "zh_TW": "最知名的城門，獨立於圓環中央，是恆春的地標。",
+          "fr": "La porte la plus connue, isolée au milieu d’un rond-point ; c’est le symbole de Hengchun."
+        }
+      },
+      {
+        "name": {
+          "en": "East Gate and the walk along the wall",
+          "zh_TW": "東門與城牆步道",
+          "fr": "La porte Est et la promenade sur la muraille"
+        },
+        "why": {
+          "en": "The longest surviving stretch of wall; walking on top gives a sense of how small the walled town was.",
+          "zh_TW": "保存最長的一段城牆，走在城牆上可以感受城池的規模。",
+          "fr": "Le plus long pan de muraille conservé ; en marchant au sommet, on mesure la petite taille de la ville fortifiée."
+        }
+      },
+      {
+        "name": {
+          "en": "West Gate (Cape No. 7 location)",
+          "zh_TW": "西門（《海角七號》場景）",
+          "fr": "La porte Ouest (lieu de tournage de Cape No. 7)"
+        },
+        "why": {
+          "en": "Next to the old street of shops and snacks; the 2008 film brought Hengchun its first wave of domestic tourism.",
+          "zh_TW": "緊鄰老街商家與小吃；2008年的電影為恆春帶來第一波觀光熱潮。",
+          "fr": "Près de la rue commerçante et de ses en-cas ; le film de 2008 a lancé le tourisme à Hengchun."
+        }
+      }
+    ],
+    "recommended_duration_min": 90,
+    "transportation_en": "Take the Kenting Express bus from Kaohsiung (Zuoying HSR station) to Hengchun Transfer Station, about 2 to 2.5 hours; the gates are a short walk or bike ride from there.",
+    "transportation_zh": "從高鐵左營站搭墾丁快線到恆春轉運站，約2至2.5小時；城門距轉運站步行或騎單車即可到達。",
+    "transportation_fr": "Prendre le bus Kenting Express depuis Kaohsiung (gare TGV de Zuoying) jusqu’à la gare routière de Hengchun, environ 2 h à 2 h 30 ; les portes sont à quelques minutes à pied ou à vélo.",
+    "best_time_to_visit": "October to April, outside the hottest months; late afternoon light on the gates is best. From October the strong 'downslope wind' (落山風) blows.",
+    "best_time_to_visit_zh": "10月至隔年4月，避開最熱的月份；傍晚光線照在城門上最好看。10月起落山風強勁。",
+    "best_time_to_visit_fr": "D’octobre à avril, hors des mois les plus chauds ; la lumière de fin d’après-midi sur les portes est la plus belle. À partir d’octobre souffle le fort vent descendant (落山風).",
+    "always_open": true,
+    "free_entry": true
+  },
+  "tags": [
+    "qing_walled_town",
+    "mudan_incident",
+    "city_gates",
+    "kenting",
+    "cape_no_7"
+  ],
+  "metadata": {
+    "source": "Bureau of Cultural Heritage (國家文化資產網), Pingtung County Government and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E6%81%86%E6%98%A5%E5%8F%A4%E5%9F%8E",
+      "https://nchdb.boch.gov.tw/"
+    ],
+    "to_verify": [
+      "Completion year of the walls (1879?)",
+      "Exact address and coordinates of the South Gate",
+      "Which gate is the Cape No. 7 location (West Gate?)",
+      "Name and status of the folk song centre (恆春民謠館)",
+      "Kenting Express travel time"
+    ]
+  }
+}

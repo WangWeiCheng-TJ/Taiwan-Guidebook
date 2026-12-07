@@ -1,0 +1,175 @@
+{
+  "id": "matsu-beihai-tunnel",
+  "name": {
+    "zh_TW": "南竿北海坑道",
+    "en": "Beihai Tunnel, Nangan",
+    "fr": "Tunnel de Beihai, Nangan"
+  },
+  "location": {
+    "city_zh": "連江縣",
+    "city_en": "Lienchiang County",
+    "city_fr": "Comté de Lienchiang",
+    "district_zh": "南竿鄉",
+    "district_en": "Nangan Township",
+    "district_fr": "Canton de Nangan",
+    "address_zh": "連江縣南竿鄉仁愛村北海坑道",
+    "address_en": "Beihai Tunnel, Ren'ai Village, Nangan Township, Lienchiang County",
+    "coordinates": {
+      "lat": 26.1440,
+      "lng": 119.9180
+    }
+  },
+  "category": "historical_fortress",
+  "eras": [
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1968,
+  "heritage_status": "Part of Matsu National Scenic Area",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Dug by soldiers with hand tools and explosives from 1968 to hide and shelter small boats on the front line facing China; several soldiers are said to have died in the work.",
+    "zh_TW": "1968年起國軍以人力和炸藥開鑿，用來隱藏、停泊前線的小艇；據說施工過程中有官兵殉職。",
+    "fr": "Creusé à partir de 1968 par des soldats, avec des outils à main et des explosifs, pour cacher et abriter de petits bateaux sur la ligne de front face à la Chine ; plusieurs soldats y auraient perdu la vie."
+  },
+  "summary": {
+    "zh_TW": "南竿海岸花崗岩中開鑿出的井字形水道坑道，原為小艇隱蔽停泊之用。沿著水道旁的步道走進幽暗的坑道，水面倒映岩壁，是馬祖最震撼的戰地遺跡。",
+    "en": "A grid of waterways cut into the granite of Nangan's coast, built to hide small boats. A walkway runs beside the water through the dark tunnel, with the rock walls reflected below: Matsu's most striking war relic.",
+    "fr": "Un réseau de voies d’eau en quadrillage taillé dans le granit de la côte de Nangan, conçu pour cacher de petits bateaux. Une passerelle longe l’eau dans le tunnel obscur, où se reflètent les parois : le vestige de guerre le plus saisissant de Matsu."
+  },
+  "historical_narrative": {
+    "zh_TW": "1949年後馬祖成為面對中國大陸的前線。為了讓小艇在戰時能隱蔽停泊、避開砲擊，國軍於1968年起在南竿、北竿、東引等地開鑿北海坑道。南竿的坑道由官兵以鐵鎚、鑽子和炸藥在花崗岩中挖出，歷時數年完成，呈井字形，可容納多艘小艇。工程艱苦，相傳有官兵殉職。戰地政務於1992年解除後，坑道整修開放，現依潮汐時間開放步行參觀，夏季也有藍眼淚與坑道音樂活動。",
+    "en": "After 1949 Matsu became the front line facing mainland China. So that small boats could hide from shelling in wartime, from 1968 the army dug Beihai (North Sea) tunnels on Nangan, Beigan and Dongyin. The Nangan tunnel was cut into granite by soldiers with hammers, drills and explosives over several years; laid out like a grid, it could hold a number of small boats. The work was brutal and soldiers are said to have died. After military administration ended in 1992 the tunnel was restored and opened; it is now visited on foot at times set by the tides.",
+    "fr": "Après 1949, Matsu devint la ligne de front face à la Chine continentale. Pour que de petits bateaux puissent échapper aux tirs en temps de guerre, l’armée creusa à partir de 1968 des tunnels Beihai (« mer du Nord ») à Nangan, Beigan et Dongyin. Celui de Nangan fut taillé dans le granit par des soldats armés de masses, de forets et d’explosifs pendant plusieurs années ; disposé en quadrillage, il pouvait abriter plusieurs petits bateaux. Le travail fut très dur et des soldats y seraient morts. Après la fin de l’administration militaire en 1992, le tunnel fut restauré et ouvert ; il se visite aujourd’hui à pied, à des horaires fixés par les marées."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1949",
+      "era_category": "Post-WWII",
+      "event_zh": "馬祖成為軍事前線。",
+      "event_en": "Matsu becomes a military front line.",
+      "event_fr": "Matsu devient une ligne de front."
+    },
+    {
+      "year_or_era": "1968",
+      "era_category": "Post-WWII",
+      "event_zh": "國軍開始開鑿北海坑道。",
+      "event_en": "The army starts digging the Beihai Tunnel.",
+      "event_fr": "L’armée commence à creuser le tunnel de Beihai."
+    },
+    {
+      "year_or_era": "1992",
+      "era_category": "Post-WWII",
+      "event_zh": "解除戰地政務。",
+      "event_en": "Military administration ends.",
+      "event_fr": "Fin de l’administration militaire."
+    },
+    {
+      "year_or_era": "2000s",
+      "era_category": "Modern Era",
+      "event_zh": "坑道整修，開放步行參觀。",
+      "event_en": "The tunnel is restored and opened to walkers.",
+      "event_fr": "Le tunnel est restauré et ouvert aux promeneurs."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "北海坑道展現冷戰時期前線士兵的血汗，也是馬祖從戰地轉型為觀光地的象徵。",
+    "why_it_matters_en": "The tunnel shows the labour of front-line soldiers in the Cold War and has become the symbol of Matsu's shift from war zone to destination.",
+    "why_it_matters_fr": "Le tunnel témoigne du labeur des soldats du front pendant la guerre froide et symbolise le passage de Matsu de zone de guerre à destination touristique.",
+    "architectural_highlights_zh": "井字形水道高大寬闊，岩壁保留鑿痕，步道沿水道環繞，燈光照在水面上形成倒影。",
+    "architectural_highlights_en": "Tall, wide waterways in a grid, with chisel marks on the rock; the walkway loops round the water and lights reflect on its surface.",
+    "architectural_highlights_fr": "De hautes et larges voies d’eau en quadrillage, aux parois marquées par les outils ; la passerelle fait le tour de l’eau, où se reflètent les lumières.",
+    "intangible_culture_zh": "坑道曾舉辦音樂會，夏季夜晚附近海域可能出現藍眼淚（夜光藻）。",
+    "intangible_culture_en": "Concerts have been held in the tunnel, and on summer nights the 'blue tears' (bioluminescent plankton) may light up the nearby sea.",
+    "intangible_culture_fr": "Des concerts ont été donnés dans le tunnel, et les nuits d’été les « larmes bleues » (plancton bioluminescent) peuvent illuminer la mer voisine."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Check the tide table: the tunnel closes at high tide. The walkway is wet and narrow, so wear shoes with grip, keep to the rail and don't throw anything into the water.",
+    "etiquette_tips_zh": "請先查潮汐時間，漲潮時坑道關閉。步道潮濕狹窄，請穿防滑鞋、扶著欄杆，不要往水裡丟東西。",
+    "etiquette_tips_fr": "Consultez l’horaire des marées : le tunnel ferme à marée haute. La passerelle est étroite et mouillée ; portez des chaussures qui accrochent, tenez la rambarde et ne jetez rien dans l’eau.",
+    "must_see_spots_en": [
+      "The walkway round the waterways",
+      "The tunnel mouth from the sea side",
+      "Iron Fort (鐵堡) nearby"
+    ],
+    "must_see_spots_zh": [
+      "環繞水道的步道",
+      "坑道出海口",
+      "附近的鐵堡"
+    ],
+    "must_see_spots_fr": [
+      "La passerelle autour des voies d’eau",
+      "L’embouchure du tunnel côté mer",
+      "Le fort de Fer (鐵堡), tout proche"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "The walkway round the waterways",
+          "zh_TW": "環繞水道的步道",
+          "fr": "La passerelle autour des voies d’eau"
+        },
+        "why": {
+          "en": "Walking the full loop shows the scale of what soldiers dug by hand; the reflections on still water are remarkable.",
+          "zh_TW": "走完一圈才感受得到官兵以人力開鑿的規模；靜水倒影非常壯觀。",
+          "fr": "Faire la boucle complète montre l’ampleur de ce que les soldats ont creusé à la main ; les reflets sur l’eau calme sont saisissants."
+        }
+      },
+      {
+        "name": {
+          "en": "The tunnel mouth from the sea side",
+          "zh_TW": "坑道出海口",
+          "fr": "L’embouchure du tunnel côté mer"
+        },
+        "why": {
+          "en": "Where boats once slipped in; the opening is almost invisible from offshore.",
+          "zh_TW": "小艇當年由此進出，從外海幾乎看不見入口。",
+          "fr": "C’est par là que les bateaux entraient ; l’ouverture est presque invisible depuis le large."
+        }
+      },
+      {
+        "name": {
+          "en": "Iron Fort (鐵堡) nearby",
+          "zh_TW": "附近的鐵堡",
+          "fr": "Le fort de Fer (鐵堡), tout proche"
+        },
+        "why": {
+          "en": "A small rock outpost with gun ports on the same coast, once held by frogman units; a short ride away.",
+          "zh_TW": "同一段海岸上的礁岩據點，有射口，曾由蛙人部隊駐守；騎車不遠即到。",
+          "fr": "Un petit poste rocheux percé de meurtrières sur la même côte, autrefois tenu par des hommes-grenouilles ; à quelques minutes."
+        }
+      }
+    ],
+    "recommended_duration_min": 60,
+    "transportation_en": "Fly from Taipei Songshan to Nangan Airport (about 50 minutes, often cancelled by fog) or take the overnight Taiwan–Matsu ferry from Keelung. The tunnel is about 10 to 15 minutes by scooter or taxi from the airport or Fu'ao harbour.",
+    "transportation_zh": "從台北松山機場飛南竿機場約50分鐘（常因霧停飛），或從基隆搭台馬輪夜航。坑道距機場或福澳港騎機車或搭計程車約10至15分鐘。",
+    "transportation_fr": "Vol de Taipei Songshan à l’aéroport de Nangan (environ 50 minutes, souvent annulé par le brouillard) ou ferry de nuit Taïwan–Matsu depuis Keelung. Le tunnel est à 10 à 15 minutes en scooter ou en taxi de l’aéroport ou du port de Fu’ao.",
+    "best_time_to_visit": "May to September, at low tide; April to June brings fog and possible blue tears at night. Check the posted opening times first.",
+    "best_time_to_visit_zh": "5月至9月、退潮時段；4至6月多霧，夜晚可能看到藍眼淚。請先查詢公告的開放時間。",
+    "best_time_to_visit_fr": "De mai à septembre, à marée basse ; d’avril à juin, brouillard et parfois larmes bleues la nuit. Vérifiez d’abord les horaires affichés."
+  },
+  "tags": [
+    "matsu",
+    "cold_war",
+    "military_tunnel",
+    "granite",
+    "blue_tears"
+  ],
+  "metadata": {
+    "source": "Matsu National Scenic Area Administration and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E5%9D%91%E9%81%93",
+      "https://www.matsu-nsa.gov.tw/"
+    ],
+    "to_verify": [
+      "Start year (1968) and completion year",
+      "Soldier deaths during construction (often repeated, needs a source)",
+      "Tunnel dimensions and boat capacity (not stated in the draft)",
+      "Address (仁愛村?) and coordinates",
+      "Tide-based opening rules and hours",
+      "Iron Fort distance and its history",
+      "Whether entry is free"
+    ]
+  }
+}

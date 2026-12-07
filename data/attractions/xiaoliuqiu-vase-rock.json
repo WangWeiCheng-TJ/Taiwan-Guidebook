@@ -1,0 +1,164 @@
+{
+  "id": "xiaoliuqiu-vase-rock",
+  "name": {
+    "zh_TW": "小琉球花瓶岩",
+    "en": "Xiaoliuqiu (Liuqiu Island) and Vase Rock",
+    "fr": "Xiaoliuqiu (île de Liuqiu) et le rocher du Vase"
+  },
+  "location": {
+    "city_zh": "屏東縣",
+    "city_en": "Pingtung County",
+    "city_fr": "Comté de Pingtung",
+    "district_zh": "琉球鄉",
+    "district_en": "Liuqiu Township",
+    "district_fr": "Canton de Liuqiu",
+    "address_zh": "屏東縣琉球鄉中山路（白沙尾觀光港旁）",
+    "address_en": "Zhongshan Rd., near Baishawei Harbour, Liuqiu Township, Pingtung County",
+    "coordinates": {
+      "lat": 22.3556,
+      "lng": 120.3793
+    }
+  },
+  "category": "natural_cultural_landscape",
+  "eras": [
+    "Prehistoric & Indigenous",
+    "Dutch & Spanish Era (1624–1662)",
+    "Qing Dynasty (1683–1895)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "heritage_status": "Part of Dapeng Bay National Scenic Area (大鵬灣國家風景區)",
+  "appeal": "pure",
+  "summary": {
+    "zh_TW": "台灣本島西南外海的珊瑚礁小島，騎機車一圈約一小時。花瓶岩是海蝕作用留下的珊瑚礁岩柱，附近淺海常能看到綠蠵龜。",
+    "en": "A small coral island off south-west Taiwan that you can circle by scooter in about an hour. Vase Rock is a sea-eroded pillar of coral limestone, and green sea turtles are often seen in the shallow water nearby.",
+    "fr": "Une petite île corallienne au large du sud-ouest de Taïwan, dont on fait le tour en scooter en une heure environ. Le rocher du Vase est une colonne de calcaire corallien sculptée par la mer, et l’on aperçoit souvent des tortues vertes dans les eaux peu profondes alentour."
+  },
+  "historical_narrative": {
+    "zh_TW": "小琉球是台灣唯一較大的珊瑚礁島嶼。島上原住民在荷蘭文獻中稱為Lamey。1636年荷蘭東印度公司出兵，島民躲入洞穴後遭圍困，許多人死亡、其餘被遷離，島上原住民社會因此消失；今日的「烏鬼洞」常被與這段歷史連結。清代起閩南漁民移入，形成以捕魚為主的聚落。近年小琉球成為熱門度假島，以浮潛和看海龜聞名。",
+    "en": "Xiaoliuqiu is Taiwan's only sizeable coral island. Dutch records call its indigenous inhabitants Lamey. In 1636 the Dutch East India Company attacked; islanders who hid in a cave were trapped, many died and the rest were deported, ending the island's indigenous society. The cave now called Black Devil Cave (烏鬼洞) is often linked to these events. From the Qing period Hokkien fishermen settled the island. Today it is a popular holiday island, known for snorkelling and turtles.",
+    "fr": "Xiaoliuqiu est la seule île corallienne d’une certaine taille à Taïwan. Les archives néerlandaises appellent ses habitants autochtones Lamey. En 1636, la Compagnie néerlandaise des Indes orientales attaqua l’île ; des habitants réfugiés dans une grotte furent pris au piège, beaucoup moururent et les survivants furent déportés, ce qui mit fin à la société autochtone de l’île. La grotte appelée aujourd’hui grotte du Diable noir (烏鬼洞) est souvent associée à ces événements. À partir de l’époque Qing, des pêcheurs hokkien s’y installèrent. C’est aujourd’hui une île de vacances prisée pour la plongée en apnée et les tortues."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1636",
+      "era_category": "Dutch Formosa",
+      "event_zh": "荷蘭東印度公司攻擊島上原住民，島民遭殺害或遷離。",
+      "event_en": "The Dutch East India Company attacks the island's indigenous people, who are killed or deported.",
+      "event_fr": "La Compagnie néerlandaise des Indes orientales attaque les habitants autochtones, tués ou déportés."
+    },
+    {
+      "year_or_era": "Qing era",
+      "era_category": "Qing Dynasty",
+      "event_zh": "閩南漁民移入，形成漁村。",
+      "event_en": "Hokkien fishermen settle and build fishing villages.",
+      "event_fr": "Des pêcheurs hokkien s’installent et fondent des villages de pêche."
+    },
+    {
+      "year_or_era": "2000s",
+      "era_category": "Modern Era",
+      "event_zh": "納入大鵬灣國家風景區，觀光與海龜生態成為主要產業。",
+      "event_en": "The island joins the Dapeng Bay National Scenic Area; tourism and turtle watching become its main business.",
+      "event_fr": "L’île intègre la zone panoramique nationale de Dapeng Bay ; le tourisme et l’observation des tortues deviennent son activité principale."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "島上可以近距離看到隆起的珊瑚礁地形和野生海龜，也保有台灣南部漁村的信仰與生活。",
+    "why_it_matters_en": "You can see raised coral-reef landforms and wild turtles up close, alongside the faith and daily life of a southern Taiwanese fishing community.",
+    "why_it_matters_fr": "On y voit de près des reliefs de récif corallien soulevé et des tortues sauvages, ainsi que la vie et la ferveur religieuse d’une communauté de pêcheurs du sud de Taïwan.",
+    "architectural_highlights_zh": "花瓶岩頂部長著植物、底部被海浪侵蝕變細，形似花瓶；沿岸還有美人洞、山豬溝等珊瑚礁岩景觀。",
+    "architectural_highlights_en": "Vase Rock is narrowed at the base by waves and topped with plants, like a vase of flowers; the coast also has coral rock formations such as Beauty Cave (美人洞) and Wild Boar Trench (山豬溝).",
+    "architectural_highlights_fr": "Le rocher du Vase, rétréci à sa base par les vagues et couronné de végétation, évoque un vase fleuri ; la côte compte d’autres formations coralliennes comme la grotte de la Belle (美人洞) et le ravin du Sanglier (山豬溝).",
+    "intangible_culture_zh": "碧雲寺與三隆宮的迎王祭典（約三年一科）是島上最重要的宗教活動。",
+    "intangible_culture_en": "The Welcoming the Royal Lords festival (迎王) of Sanlong Temple, held about every three years, is the island's main religious event.",
+    "intangible_culture_fr": "La fête d’accueil des Seigneurs royaux (迎王) du temple Sanlong, organisée environ tous les trois ans, est le grand événement religieux de l’île."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Keep at least 3 metres from turtles, never touch or feed them and don't use flash. Wear reef-safe sunscreen. Walks in the intertidal zone need a registered guide.",
+    "etiquette_tips_zh": "與海龜保持至少3公尺距離，不觸摸、不餵食、不使用閃光燈。請使用對珊瑚友善的防曬品。潮間帶導覽須跟隨合格解說員。",
+    "etiquette_tips_fr": "Restez à au moins 3 mètres des tortues, ne les touchez pas, ne les nourrissez pas et n’utilisez pas de flash. Utilisez une crème solaire sans danger pour les coraux. Les balades sur l’estran se font avec un guide agréé.",
+    "must_see_spots_en": [
+      "Vase Rock",
+      "Turtles in the shallows",
+      "Sunset at Sunset Pavilion"
+    ],
+    "must_see_spots_zh": [
+      "花瓶岩",
+      "淺海的海龜",
+      "落日亭看夕陽"
+    ],
+    "must_see_spots_fr": [
+      "Le rocher du Vase",
+      "Les tortues dans les hauts-fonds",
+      "Le coucher de soleil au pavillon du Couchant"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Vase Rock",
+          "zh_TW": "花瓶岩",
+          "fr": "Le rocher du Vase"
+        },
+        "why": {
+          "en": "The island's emblem, a few minutes from the ferry pier; at low tide you can walk close to it.",
+          "zh_TW": "小琉球的象徵，離碼頭只要幾分鐘；退潮時可以走近。",
+          "fr": "L’emblème de l’île, à quelques minutes de l’embarcadère ; à marée basse, on peut s’en approcher à pied."
+        }
+      },
+      {
+        "name": {
+          "en": "Turtles in the shallows",
+          "zh_TW": "淺海的海龜",
+          "fr": "Les tortues dans les hauts-fonds"
+        },
+        "why": {
+          "en": "Green sea turtles graze on algae close to shore; snorkelling tours see them on most days.",
+          "zh_TW": "綠蠵龜在近岸吃藻類，浮潛行程大多能看到。",
+          "fr": "Les tortues vertes broutent les algues près du rivage ; les sorties en apnée en croisent presque tous les jours."
+        }
+      },
+      {
+        "name": {
+          "en": "Sunset at Sunset Pavilion",
+          "zh_TW": "落日亭看夕陽",
+          "fr": "Le coucher de soleil au pavillon du Couchant"
+        },
+        "why": {
+          "en": "The island's west side faces the Taiwan Strait; on clear evenings the sun sets straight into the sea.",
+          "zh_TW": "島的西側面向台灣海峽，晴天傍晚可以看到夕陽直接落入海中。",
+          "fr": "La côte ouest fait face au détroit de Taïwan ; par temps clair, le soleil se couche directement dans la mer."
+        }
+      }
+    ],
+    "recommended_duration_min": 480,
+    "transportation_en": "Ferry from Donggang (東港) to Baishawei harbour, about 25 to 30 minutes; Donggang is reached by bus or taxi from Kaohsiung. Rent a scooter or electric bike on the island; Vase Rock is beside the harbour.",
+    "transportation_zh": "從東港搭船到白沙尾觀光港約25至30分鐘；東港可從高雄搭客運或計程車前往。島上租機車或電動自行車，花瓶岩就在港口旁。",
+    "transportation_fr": "Ferry de Donggang (東港) jusqu’au port de Baishawei, environ 25 à 30 minutes ; Donggang est accessible en bus ou en taxi depuis Kaohsiung. Louez un scooter ou un vélo électrique sur l’île ; le rocher du Vase est à côté du port.",
+    "best_time_to_visit": "April to October for snorkelling; come at low tide for Vase Rock and on weekdays to avoid crowds.",
+    "best_time_to_visit_zh": "4月至10月適合浮潛；看花瓶岩選退潮時，平日人較少。",
+    "best_time_to_visit_fr": "D’avril à octobre pour la plongée en apnée ; venez à marée basse pour le rocher du Vase et en semaine pour éviter la foule."
+  },
+  "tags": [
+    "coral_island",
+    "green_sea_turtles",
+    "snorkelling",
+    "lamey",
+    "island_hopping"
+  ],
+  "metadata": {
+    "source": "Dapeng Bay National Scenic Area Administration and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%90%89%E7%90%83",
+      "https://www.dbnsa.gov.tw/"
+    ],
+    "to_verify": [
+      "Ferry time from Donggang and pier name",
+      "Vase Rock address and coordinates",
+      "Turtle distance rule (3 m?) and intertidal guide requirement",
+      "Interval of the 迎王 festival and which temple hosts it",
+      "Link between Black Devil Cave and the 1636 massacre (disputed)"
+    ]
+  }
+}

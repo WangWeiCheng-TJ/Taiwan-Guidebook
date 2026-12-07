@@ -3,7 +3,7 @@
     "title": "Taiwan Historical & Cultural Attractions Open Database",
     "title_zh": "臺灣景點歷史沿革與文化旅遊資料庫",
     "version": "1.0.0",
-    "total_count": 22,
+    "total_count": 32,
     "generated_at": "2026-12-07",
     "license": "CC-BY-4.0",
     "repository": "https://github.com/WangWeiCheng-TJ/Taiwan-Guidebook"
@@ -947,6 +947,178 @@
       }
     },
     {
+      "id": "chishang-brown-boulevard",
+      "name": {
+        "zh_TW": "池上伯朗大道與大坡池",
+        "en": "Chishang Brown Boulevard and Dapo Pond",
+        "fr": "Avenue Brown de Chishang et étang de Dapo"
+      },
+      "location": {
+        "city_zh": "臺東縣",
+        "city_en": "Taitung County",
+        "city_fr": "Comté de Taitung",
+        "district_zh": "池上鄉",
+        "district_en": "Chishang Township",
+        "district_fr": "Canton de Chishang",
+        "address_zh": "臺東縣池上鄉伯朗大道",
+        "address_en": "Brown Boulevard, Chishang Township, Taitung County",
+        "coordinates": {
+          "lat": 23.1065,
+          "lng": 121.2275
+        }
+      },
+      "category": "natural_cultural_landscape",
+      "eras": [
+        "Prehistoric & Indigenous",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "heritage_status": "Part of East Rift Valley National Scenic Area (花東縱谷國家風景區)",
+      "appeal": "pure",
+      "summary": {
+        "zh_TW": "花東縱谷中的稻田小路，兩側沒有電線桿，一路望向中央山脈和海岸山脈。騎單車穿過稻田，再到鄉間的大坡池看水鳥和倒影。",
+        "en": "A farm road through the rice paddies of the East Rift Valley, with no power poles to break the view of the Central and Coastal Mountain Ranges. Cycle through the fields, then stop at Dapo Pond for water birds and reflections.",
+        "fr": "Une route agricole au milieu des rizières de la vallée du Rift oriental, sans aucun poteau électrique pour gâcher la vue sur la chaîne Centrale et la chaîne Côtière. On traverse les champs à vélo avant de s’arrêter à l’étang de Dapo, pour les oiseaux d’eau et les reflets."
+      },
+      "historical_narrative": {
+        "zh_TW": "池上位於花東縱谷南段，阿美族和布農族在此生活已久，清末起漢人陸續入墾。日治時期修築水圳、擴大水田，池上米因新武呂溪的水質和溫差而聞名。戰後池上米成為台灣知名的稻米品牌。1990年代一則伯朗咖啡廣告在這條田間小路拍攝，「伯朗大道」因此得名；2013年長榮航空廣告中金城武坐過的茄苳樹讓這裡爆紅。地方為保全景觀將電線地下化，並自2009年起舉辦池上秋收稻穗藝術節。大坡池是縱谷中的天然濕地，位於鄉內西側。",
+        "en": "Chishang lies in the southern East Rift Valley, long home to the Amis and Bunun peoples; Han farmers arrived from the late Qing. Under Japanese rule irrigation channels were dug and paddy fields expanded, and Chishang rice became known for the clean water of the Xinwulu River and the wide day-night temperature range. After the war it became one of Taiwan's best-known rice brands. In the 1990s a Mr. Brown Coffee advert was filmed on this farm road, which gave it its name; in 2013 an EVA Air advert with the actor Takeshi Kaneshiro under a lone tree made it famous. The township buried the power lines to protect the view and has held an autumn harvest arts festival since 2009. Dapo Pond is a natural wetland on the west side of the township.",
+        "fr": "Chishang se trouve dans le sud de la vallée du Rift oriental, territoire ancien des Amis et des Bunun ; les cultivateurs han y arrivèrent à la fin des Qing. Sous l’administration japonaise, des canaux d’irrigation furent creusés et les rizières agrandies ; le riz de Chishang se fit connaître grâce à l’eau pure de la rivière Xinwulu et aux forts écarts de température entre le jour et la nuit. Après la guerre, il devint l’une des marques de riz les plus réputées de Taïwan. Dans les années 1990, une publicité pour le café Mr. Brown fut tournée sur ce chemin agricole, qui en tira son nom ; en 2013, une publicité d’EVA Air avec l’acteur Takeshi Kaneshiro sous un arbre solitaire le rendit célèbre. La commune a enterré les lignes électriques pour préserver la vue et organise depuis 2009 un festival artistique des moissons d’automne. L’étang de Dapo est une zone humide naturelle à l’ouest de la commune."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Japanese era",
+          "era_category": "Japanese Colonial",
+          "event_zh": "修築水圳、擴大水田，池上米開始聞名。",
+          "event_en": "Irrigation channels and new paddies; Chishang rice gains its reputation.",
+          "event_fr": "Canaux d’irrigation et nouvelles rizières ; le riz de Chishang se fait un nom."
+        },
+        {
+          "year_or_era": "1990s",
+          "era_category": "Modern Era",
+          "event_zh": "伯朗咖啡廣告在此拍攝，「伯朗大道」得名。",
+          "event_en": "A Mr. Brown Coffee advert is filmed here, giving the road its name.",
+          "event_fr": "Une publicité pour le café Mr. Brown y est tournée et donne son nom à la route."
+        },
+        {
+          "year_or_era": "2009",
+          "era_category": "Modern Era",
+          "event_zh": "首屆池上秋收稻穗藝術節。",
+          "event_en": "First Chishang Autumn Rice Harvest Arts Festival.",
+          "event_fr": "Premier festival artistique des moissons d’automne de Chishang."
+        },
+        {
+          "year_or_era": "2013",
+          "era_category": "Modern Era",
+          "event_zh": "長榮航空廣告的「金城武樹」讓伯朗大道爆紅。",
+          "event_en": "The 'Takeshi Kaneshiro tree' from an EVA Air advert makes the road famous.",
+          "event_fr": "« L’arbre de Takeshi Kaneshiro », vu dans une publicité d’EVA Air, rend la route célèbre."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "一個鄉鎮為了保住稻田景觀而把電線地下化，並在田中央辦音樂會，是台灣農村景觀保存的代表例子。",
+        "why_it_matters_en": "A rural township that buried its power lines to keep the paddy view and holds concerts in the middle of the fields: a leading example of landscape care in rural Taiwan.",
+        "why_it_matters_fr": "Une commune rurale qui a enterré ses lignes électriques pour préserver la vue sur les rizières et organise des concerts au milieu des champs : un exemple marquant de protection du paysage dans les campagnes taïwanaises.",
+        "architectural_highlights_zh": "筆直的田間小路、整片沒有建物和電線桿的稻田，背景是兩側山脈；大坡池有環湖步道。",
+        "architectural_highlights_en": "Straight farm lanes and open paddies without buildings or poles, framed by mountains on both sides; Dapo Pond has a lakeside path.",
+        "architectural_highlights_fr": "Des chemins agricoles rectilignes et des rizières dégagées, sans bâtiments ni poteaux, encadrées de montagnes des deux côtés ; l’étang de Dapo est bordé d’un sentier.",
+        "intangible_culture_zh": "池上飯包（便當）源自當地，鄉內有便當文化故事館。",
+        "intangible_culture_en": "The Chishang lunchbox (池上飯包) comes from here; the township has a small lunchbox museum.",
+        "intangible_culture_fr": "La boîte-repas de Chishang (池上飯包) est née ici ; la commune possède un petit musée qui lui est consacré."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "The paddies are working farms: stay on the road, don't walk into the fields for photos and give way to farm vehicles.",
+        "etiquette_tips_zh": "稻田是農民的生計：請走在道路上，不要為了拍照踏進田裡，並禮讓農用車輛。",
+        "etiquette_tips_fr": "Les rizières sont des exploitations en activité : restez sur la route, n’entrez pas dans les champs pour les photos et laissez passer les engins agricoles.",
+        "must_see_spots_en": [
+          "Brown Boulevard by bike",
+          "The 'Takeshi Kaneshiro tree'",
+          "Dapo Pond"
+        ],
+        "must_see_spots_zh": [
+          "騎單車走伯朗大道",
+          "金城武樹",
+          "大坡池"
+        ],
+        "must_see_spots_fr": [
+          "L’avenue Brown à vélo",
+          "« L’arbre de Takeshi Kaneshiro »",
+          "L’étang de Dapo"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Brown Boulevard by bike",
+              "zh_TW": "騎單車走伯朗大道",
+              "fr": "L’avenue Brown à vélo"
+            },
+            "why": {
+              "en": "The flat lanes are made for cycling; the colour changes from green to gold as the two rice crops ripen.",
+              "zh_TW": "平坦的田間小路最適合騎車；兩期稻作成熟前後，景色由綠轉金。",
+              "fr": "Les chemins plats se prêtent au vélo ; la couleur passe du vert à l’or au fil des deux récoltes de riz."
+            }
+          },
+          {
+            "name": {
+              "en": "The 'Takeshi Kaneshiro tree'",
+              "zh_TW": "金城武樹",
+              "fr": "« L’arbre de Takeshi Kaneshiro »"
+            },
+            "why": {
+              "en": "The lone tree from the 2013 advert that put Chishang on the map.",
+              "zh_TW": "2013年廣告中的那棵樹，讓池上一夕成名。",
+              "fr": "L’arbre solitaire de la publicité de 2013 qui a fait connaître Chishang."
+            }
+          },
+          {
+            "name": {
+              "en": "Dapo Pond",
+              "zh_TW": "大坡池",
+              "fr": "L’étang de Dapo"
+            },
+            "why": {
+              "en": "A quiet natural wetland with a path round it, good at dawn or dusk for birds and mountain reflections.",
+              "zh_TW": "安靜的天然濕地，有環湖步道，清晨或傍晚可看水鳥和山的倒影。",
+              "fr": "Une zone humide naturelle et calme, avec un sentier de tour ; idéale à l’aube ou au crépuscule pour les oiseaux et les reflets des montagnes."
+            }
+          }
+        ],
+        "recommended_duration_min": 180,
+        "transportation_en": "Train to Chishang Station on the Taitung line (about 1 hour from Taitung or 1.5 to 2 hours from Hualien). Bike rental shops are by the station; the boulevard is about 3 km away.",
+        "transportation_zh": "搭台鐵到池上車站（台東約1小時、花蓮約1.5至2小時）。車站旁有單車出租，伯朗大道距車站約3公里。",
+        "transportation_fr": "Train jusqu’à la gare de Chishang sur la ligne de Taitung (environ 1 h depuis Taitung, 1 h 30 à 2 h depuis Hualien). Des loueurs de vélos se trouvent près de la gare ; l’avenue est à environ 3 km.",
+        "best_time_to_visit": "June–July and October–November when the rice is golden before harvest; April–May and August–September for green fields. Early morning has the best light and least wind.",
+        "best_time_to_visit_zh": "6至7月與10至11月收割前稻穗金黃；4至5月與8至9月是綠色稻田。清晨光線最好、風也最小。",
+        "best_time_to_visit_fr": "Juin–juillet et octobre–novembre, quand le riz est doré avant la récolte ; avril–mai et août–septembre pour les champs verts. Le petit matin offre la plus belle lumière et le moins de vent.",
+        "always_open": true
+      },
+      "tags": [
+        "rice_paddies",
+        "east_rift_valley",
+        "cycling",
+        "chishang_rice",
+        "harvest_festival"
+      ],
+      "metadata": {
+        "source": "East Rift Valley National Scenic Area Administration, Chishang Township Office and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E4%BC%AF%E6%9C%97%E5%A4%A7%E9%81%93",
+          "https://www.erv-nsa.gov.tw/"
+        ],
+        "to_verify": [
+          "Year of the Mr. Brown Coffee advert",
+          "Whether the 'Takeshi Kaneshiro tree' is still standing (damaged by a typhoon in 2014?)",
+          "First year of the harvest festival (2009?)",
+          "Harvest months for the two crops",
+          "Coordinates of the boulevard midpoint and distance from the station",
+          "Whether a fee or entry control applies during the festival"
+        ]
+      }
+    },
+    {
       "id": "dadaocheng-dihua-street",
       "name": {
         "zh_TW": "大稻埕迪化街歷史街區",
@@ -1521,6 +1693,183 @@
           "https://www.tshs.ntpc.gov.tw/files/file_pool/1/0M129647813827932684/Fort%20San%20Domingo%202022.pdf",
           "https://www.tshs.ntpc.gov.tw/files/file_pool/1/0M129646913653498027/%E6%AD%B7%E5%8F%B2%E6%B7%AC%E9%8D%8A%20%E9%A2%A8%E8%8F%AF%E7%9B%A1%E7%8F%BE%E2%80%93%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E6%91%BA%E9%A0%81.pdf",
           "https://www.tshs.ntpc.gov.tw/files/file_pool/1/0P057364759406896328/%E5%B8%B6%E4%B8%8D%E8%B5%B0%E7%9A%84%E9%A4%A8%E8%97%8F-%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%9C%92%E5%8D%80%E5%81%B5%E6%8E%A2%E7%AD%86%E8%A8%98.pdf"
+        ]
+      }
+    },
+    {
+      "id": "hengchun-old-town",
+      "name": {
+        "zh_TW": "恆春古城",
+        "en": "Hengchun Old Town",
+        "fr": "Vieille ville de Hengchun"
+      },
+      "location": {
+        "city_zh": "屏東縣",
+        "city_en": "Pingtung County",
+        "city_fr": "Comté de Pingtung",
+        "district_zh": "恆春鎮",
+        "district_en": "Hengchun Township",
+        "district_fr": "Bourg de Hengchun",
+        "address_zh": "屏東縣恆春鎮南門路（恆春古城南門）",
+        "address_en": "South Gate, Nanmen Rd., Hengchun Township, Pingtung County",
+        "coordinates": {
+          "lat": 22.0006,
+          "lng": 120.7449
+        }
+      },
+      "category": "historical_fortress",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1875,
+      "heritage_status": "National Monument (國定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "The Qing court walled Hengchun in 1875, right after the 1874 Japanese expedition to southern Taiwan, to bring the far south under direct rule; its four gates are the most complete set left on the island.",
+        "zh_TW": "1874年牡丹社事件後，清廷為將南台灣納入直接治理，於1875年起築恆春城；四座城門至今俱存，是台灣保存最完整的一組城門。",
+        "fr": "La cour Qing fit fortifier Hengchun en 1875, juste après l’expédition japonaise de 1874 dans le sud de Taïwan, pour placer l’extrême sud sous son administration directe ; ses quatre portes forment l’ensemble le plus complet conservé sur l’île."
+      },
+      "summary": {
+        "zh_TW": "恆春半島上的清代城池，四座城門和部分城牆仍在，小鎮的老街就圍在城內。往墾丁的路上很適合停下來走一圈，西門一帶也是電影《海角七號》的取景地。",
+        "en": "A Qing-dynasty walled town on the Hengchun Peninsula, with all four gates and stretches of wall still standing around the small town centre. An easy stop on the way to Kenting; the West Gate area appears in the film Cape No. 7.",
+        "fr": "Une ville fortifiée de l’époque Qing sur la péninsule de Hengchun, dont les quatre portes et des pans de muraille entourent encore le petit centre. Une halte facile sur la route de Kenting ; les abords de la porte Ouest apparaissent dans le film Cape No. 7."
+      },
+      "historical_narrative": {
+        "zh_TW": "恆春舊稱瑯嶠，清代長期被視為「番界」以外的地區。1871年琉球漂流民在此遇害，日本以此為由於1874年出兵，即牡丹社事件。事件後沈葆楨奏請設縣築城，1875年設恆春縣，城池隨即動工，數年後完工，以磚石砌成，開東、西、南、北四門。日治時期城牆部分拆除，城門留存。戰後城門與殘存城牆指定為古蹟，今為國定古蹟。",
+        "en": "Hengchun, once called Langqiao (瑯嶠), long lay beyond the line the Qing treated as its frontier. In 1871 shipwrecked Ryukyuan sailors were killed in the area, and Japan used this as the reason for its 1874 expedition (the Mudan Incident). Afterwards the official Shen Baozhen asked the court to set up a county and wall its seat; Hengchun County was created in 1875 and the walls, in brick and stone with four gates, were finished a few years later. Parts of the wall were taken down under Japanese rule, but the gates survived. After the war they were listed as heritage, and the town wall is now a National Monument.",
+        "fr": "Hengchun, autrefois appelée Langqiao (瑯嶠), resta longtemps au-delà de la limite que les Qing considéraient comme leur frontière. En 1871, des marins des Ryukyu naufragés y furent tués, et le Japon s’en servit pour justifier son expédition de 1874 (l’incident de Mudan). Le haut fonctionnaire Shen Baozhen demanda ensuite à la cour de créer un district et d’en fortifier le chef-lieu ; le district de Hengchun fut créé en 1875 et les murailles de brique et de pierre, percées de quatre portes, furent achevées quelques années plus tard. Une partie du mur fut démolie sous l’administration japonaise, mais les portes subsistèrent. Classées après la guerre, les murailles sont aujourd’hui monument national."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1874",
+          "era_category": "Qing Dynasty",
+          "event_zh": "牡丹社事件，日本出兵恆春半島。",
+          "event_en": "Mudan Incident: Japan sends troops to the Hengchun Peninsula.",
+          "event_fr": "Incident de Mudan : le Japon envoie des troupes sur la péninsule de Hengchun."
+        },
+        {
+          "year_or_era": "1875",
+          "era_category": "Qing Dynasty",
+          "event_zh": "設恆春縣，城池動工。",
+          "event_en": "Hengchun County is created and work on the walls begins.",
+          "event_fr": "Création du district de Hengchun et début de la construction des murailles."
+        },
+        {
+          "year_or_era": "Japanese era",
+          "era_category": "Japanese Colonial",
+          "event_zh": "部分城牆拆除，四座城門保留。",
+          "event_en": "Parts of the wall are pulled down; the four gates are kept.",
+          "event_fr": "Une partie du mur est abattue ; les quatre portes sont conservées."
+        },
+        {
+          "year_or_era": "2008",
+          "era_category": "Modern Era",
+          "event_zh": "電影《海角七號》在恆春取景，古城成為熱門景點。",
+          "event_en": "The film Cape No. 7 is shot in Hengchun and the old town becomes a popular stop.",
+          "event_fr": "Le film Cape No. 7 est tourné à Hengchun et la vieille ville devient une étape prisée."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "恆春城是清廷在牡丹社事件後改變治台政策的實物證據，也是台灣唯一四門俱存的清代城池。",
+        "why_it_matters_en": "The walls are physical evidence of how the Qing changed its Taiwan policy after the Mudan Incident, and Hengchun is the only Qing walled town in Taiwan with all four gates still standing.",
+        "why_it_matters_fr": "Les murailles témoignent concrètement du changement de politique des Qing à Taïwan après l’incident de Mudan, et Hengchun est la seule ville fortifiée Qing de l’île à avoir gardé ses quatre portes.",
+        "architectural_highlights_zh": "磚石城門上有城樓基座與砲台，東門一帶城牆保存較長，可以登上城牆步行。",
+        "architectural_highlights_en": "Brick and stone gates with gun platforms on top; the longest stretch of wall is near the East Gate, where you can walk along the top.",
+        "architectural_highlights_fr": "Des portes de brique et de pierre surmontées de plateformes d’artillerie ; le plus long pan de mur, près de la porte Est, se parcourt à pied par le haut.",
+        "intangible_culture_zh": "恆春民謠（如〈思想起〉）源自這一帶，鎮上有民謠館與傳唱活動。",
+        "intangible_culture_en": "Hengchun folk song (such as Su-siang-khi, 思想起) comes from this area; the town has a folk song centre and regular performances.",
+        "intangible_culture_fr": "Le chant populaire de Hengchun (comme Su-siang-khi, 思想起) est né dans la région ; la ville possède une maison du chant populaire et accueille des représentations."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "The gates sit in the middle of traffic: cross at the roundabouts with care. Don't climb on the battlements or carve the old bricks.",
+        "etiquette_tips_zh": "城門位於車流中間，過圓環請小心。不要攀爬城垛，也不要在古磚上刻字。",
+        "etiquette_tips_fr": "Les portes se trouvent au milieu de la circulation : traversez les ronds-points prudemment. Ne grimpez pas sur les créneaux et ne gravez rien sur les vieilles briques.",
+        "must_see_spots_en": [
+          "South Gate",
+          "East Gate and the walk along the wall",
+          "West Gate (Cape No. 7 location)"
+        ],
+        "must_see_spots_zh": [
+          "南門",
+          "東門與城牆步道",
+          "西門（《海角七號》場景）"
+        ],
+        "must_see_spots_fr": [
+          "La porte Sud",
+          "La porte Est et la promenade sur la muraille",
+          "La porte Ouest (lieu de tournage de Cape No. 7)"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "South Gate",
+              "zh_TW": "南門",
+              "fr": "La porte Sud"
+            },
+            "why": {
+              "en": "The best-known gate, standing alone in a roundabout; it is the symbol of Hengchun on postcards and road signs.",
+              "zh_TW": "最知名的城門，獨立於圓環中央，是恆春的地標。",
+              "fr": "La porte la plus connue, isolée au milieu d’un rond-point ; c’est le symbole de Hengchun."
+            }
+          },
+          {
+            "name": {
+              "en": "East Gate and the walk along the wall",
+              "zh_TW": "東門與城牆步道",
+              "fr": "La porte Est et la promenade sur la muraille"
+            },
+            "why": {
+              "en": "The longest surviving stretch of wall; walking on top gives a sense of how small the walled town was.",
+              "zh_TW": "保存最長的一段城牆，走在城牆上可以感受城池的規模。",
+              "fr": "Le plus long pan de muraille conservé ; en marchant au sommet, on mesure la petite taille de la ville fortifiée."
+            }
+          },
+          {
+            "name": {
+              "en": "West Gate (Cape No. 7 location)",
+              "zh_TW": "西門（《海角七號》場景）",
+              "fr": "La porte Ouest (lieu de tournage de Cape No. 7)"
+            },
+            "why": {
+              "en": "Next to the old street of shops and snacks; the 2008 film brought Hengchun its first wave of domestic tourism.",
+              "zh_TW": "緊鄰老街商家與小吃；2008年的電影為恆春帶來第一波觀光熱潮。",
+              "fr": "Près de la rue commerçante et de ses en-cas ; le film de 2008 a lancé le tourisme à Hengchun."
+            }
+          }
+        ],
+        "recommended_duration_min": 90,
+        "transportation_en": "Take the Kenting Express bus from Kaohsiung (Zuoying HSR station) to Hengchun Transfer Station, about 2 to 2.5 hours; the gates are a short walk or bike ride from there.",
+        "transportation_zh": "從高鐵左營站搭墾丁快線到恆春轉運站，約2至2.5小時；城門距轉運站步行或騎單車即可到達。",
+        "transportation_fr": "Prendre le bus Kenting Express depuis Kaohsiung (gare TGV de Zuoying) jusqu’à la gare routière de Hengchun, environ 2 h à 2 h 30 ; les portes sont à quelques minutes à pied ou à vélo.",
+        "best_time_to_visit": "October to April, outside the hottest months; late afternoon light on the gates is best. From October the strong 'downslope wind' (落山風) blows.",
+        "best_time_to_visit_zh": "10月至隔年4月，避開最熱的月份；傍晚光線照在城門上最好看。10月起落山風強勁。",
+        "best_time_to_visit_fr": "D’octobre à avril, hors des mois les plus chauds ; la lumière de fin d’après-midi sur les portes est la plus belle. À partir d’octobre souffle le fort vent descendant (落山風).",
+        "always_open": true,
+        "free_entry": true
+      },
+      "tags": [
+        "qing_walled_town",
+        "mudan_incident",
+        "city_gates",
+        "kenting",
+        "cape_no_7"
+      ],
+      "metadata": {
+        "source": "Bureau of Cultural Heritage (國家文化資產網), Pingtung County Government and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E6%81%86%E6%98%A5%E5%8F%A4%E5%9F%8E",
+          "https://nchdb.boch.gov.tw/"
+        ],
+        "to_verify": [
+          "Completion year of the walls (1879?)",
+          "Exact address and coordinates of the South Gate",
+          "Which gate is the Cape No. 7 location (West Gate?)",
+          "Name and status of the folk song centre (恆春民謠館)",
+          "Kenting Express travel time"
         ]
       }
     },
@@ -2448,6 +2797,533 @@
       }
     },
     {
+      "id": "kinmen-shuitou-village",
+      "name": {
+        "zh_TW": "水頭聚落與得月樓",
+        "en": "Shuitou Village and Deyue Tower",
+        "fr": "Village de Shuitou et tour Deyue"
+      },
+      "location": {
+        "city_zh": "金門縣",
+        "city_en": "Kinmen County",
+        "city_fr": "Comté de Kinmen",
+        "district_zh": "金城鎮",
+        "district_en": "Jincheng Township",
+        "district_fr": "Bourg de Jincheng",
+        "address_zh": "金門縣金城鎮前水頭（得月樓）",
+        "address_en": "Deyue Tower, Qianshuitou, Jincheng Township, Kinmen County",
+        "coordinates": {
+          "lat": 24.413,
+          "lng": 118.292
+        }
+      },
+      "category": "traditional_residence",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1931,
+      "heritage_status": "Part of Kinmen National Park; several buildings listed as heritage",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "A Huang-clan village whose emigrants made fortunes in Southeast Asia and sent money home; in 1931 one of them built Deyue Tower, a gun tower to protect the family's Western-style houses from bandits.",
+        "zh_TW": "黃氏宗族聚落，族人下南洋經商致富後匯款回鄉；1931年黃輝煌興建得月樓，作為保護洋樓、防範盜匪的槍樓。",
+        "fr": "Un village du clan Huang dont les émigrés firent fortune en Asie du Sud-Est et envoyèrent leur argent au pays ; en 1931, l’un d’eux fit bâtir la tour Deyue, une tour de tir pour protéger les maisons de style occidental de la famille contre les bandits."
+      },
+      "summary": {
+        "zh_TW": "金門西南岸的僑鄉，紅磚閩南古厝與南洋風格洋樓並排。得月樓是金門最知名的槍樓，旁邊的金水學校是僑匯興辦的小學，現為僑鄉文化展示館。",
+        "en": "An emigrant village on Kinmen's south-west coast where red-brick Hokkien houses stand beside Southeast Asian-style mansions. Deyue Tower is Kinmen's best-known gun tower, and the nearby Jinshui School, a primary school funded by emigrants' money, now tells the story of the overseas Chinese.",
+        "fr": "Un village d’émigrés sur la côte sud-ouest de Kinmen, où les maisons hokkien de brique rouge côtoient des demeures de style d’Asie du Sud-Est. La tour Deyue est la tour de tir la plus connue de Kinmen, et l’école Jinshui voisine, financée par l’argent des émigrés, raconte l’histoire des Chinois d’outre-mer."
+      },
+      "historical_narrative": {
+        "zh_TW": "水頭以黃姓為主，明清以來在此聚居。清末到民國初年，許多族人遠赴印尼、新加坡等地經商，將收入匯回家鄉興建大宅與學校。1931年旅居印尼的黃輝煌建造洋樓「得月樓」，並築起四層高的槍樓，防範當時猖獗的海盜與盜匪。1932年族人集資興建金水學校。1949年後金門成為前線，聚落進入軍管時期。1992年解除戰地政務後，水頭納入金門國家公園，古厝陸續修復為民宿和展示館，水頭碼頭也成為小三通往返廈門的港口。",
+        "en": "Shuitou is mainly a Huang-clan village, settled since the Ming and Qing. From the late Qing to the early Republic many men went to Indonesia, Singapore and elsewhere to trade and sent money home for houses and schools. In 1931 Huang Huihuang, based in Indonesia, built the Deyue mansion with a four-storey gun tower against the pirates and bandits of the time. In 1932 the clan funded the Jinshui School. After 1949 Kinmen became a front line under military rule. When military administration ended in 1992, Shuitou became part of Kinmen National Park; old houses were restored as guesthouses and exhibition spaces, and Shuitou pier became the port for ferries to Xiamen.",
+        "fr": "Shuitou est surtout un village du clan Huang, peuplé depuis les Ming et les Qing. De la fin des Qing au début de la République, de nombreux hommes partirent commercer en Indonésie, à Singapour et ailleurs, et envoyèrent leur argent au pays pour bâtir maisons et écoles. En 1931, Huang Huihuang, établi en Indonésie, fit construire la demeure Deyue avec une tour de tir de quatre étages contre les pirates et les bandits de l’époque. En 1932, le clan finança l’école Jinshui. Après 1949, Kinmen devint une ligne de front sous administration militaire. Lorsque celle-ci prit fin en 1992, Shuitou fut intégré au parc national de Kinmen ; les vieilles maisons furent restaurées en maisons d’hôtes et lieux d’exposition, et l’embarcadère de Shuitou devint le port des ferries pour Xiamen."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Late Qing – 1930s",
+          "era_category": "Late Qing",
+          "event_zh": "族人下南洋經商，僑匯回鄉興建大宅。",
+          "event_en": "Clan members trade in Southeast Asia and send money home for houses.",
+          "event_fr": "Des membres du clan commercent en Asie du Sud-Est et envoient leur argent pour bâtir des maisons."
+        },
+        {
+          "year_or_era": "1931",
+          "era_category": "Modern Era",
+          "event_zh": "黃輝煌興建得月樓與槍樓。",
+          "event_en": "Huang Huihuang builds the Deyue mansion and its gun tower.",
+          "event_fr": "Huang Huihuang fait bâtir la demeure Deyue et sa tour de tir."
+        },
+        {
+          "year_or_era": "1932",
+          "era_category": "Modern Era",
+          "event_zh": "族人集資興建金水學校。",
+          "event_en": "The clan funds the Jinshui School.",
+          "event_fr": "Le clan finance l’école Jinshui."
+        },
+        {
+          "year_or_era": "1992",
+          "era_category": "Post-WWII",
+          "event_zh": "金門解除戰地政務，水頭後納入金門國家公園。",
+          "event_en": "Military administration ends in Kinmen; Shuitou later joins Kinmen National Park.",
+          "event_fr": "Fin de l’administration militaire à Kinmen ; Shuitou intègre ensuite le parc national."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "水頭是金門僑鄉文化的縮影：南洋的財富、閩南的家族傳統與戰地歷史疊在同一座村子裡。",
+        "why_it_matters_en": "Shuitou sums up Kinmen's emigrant culture: Southeast Asian wealth, Hokkien clan tradition and front-line history layered in one village.",
+        "why_it_matters_fr": "Shuitou résume la culture d’émigration de Kinmen : richesse venue d’Asie du Sud-Est, tradition clanique hokkien et histoire de ligne de front, superposées dans un seul village.",
+        "architectural_highlights_zh": "閩南式燕尾脊古厝與帶拱廊、山牆裝飾的南洋洋樓並存；得月樓槍樓設有射口與瞭望台。",
+        "architectural_highlights_en": "Hokkien houses with swallowtail ridges stand next to colonial-style mansions with arcades and decorated gables; Deyue's gun tower has firing slits and a lookout.",
+        "architectural_highlights_fr": "Des maisons hokkien aux faîtes en queue d’hirondelle voisinent avec des demeures de style colonial à arcades et frontons décorés ; la tour Deyue possède des meurtrières et un poste de guet.",
+        "intangible_culture_zh": "宗祠祭祖與僑鄉的家書、僑批文化仍是聚落記憶的一部分。",
+        "intangible_culture_en": "Ancestral rites in the clan hall and the culture of letters and remittances (僑批) from emigrants remain part of the village's memory.",
+        "intangible_culture_fr": "Les rites ancestraux dans la salle du clan et la culture des lettres et envois d’argent des émigrés (僑批) font toujours partie de la mémoire du village."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Many houses are private homes or guesthouses: only enter buildings marked as open. Don't sit on the altars or touch offerings in the clan halls.",
+        "etiquette_tips_zh": "許多古厝是私人住宅或民宿，只進入標示開放的建築。在宗祠內不要坐在供桌上或觸碰供品。",
+        "etiquette_tips_fr": "Beaucoup de maisons sont privées ou servent de maisons d’hôtes : n’entrez que dans les bâtiments signalés comme ouverts. Ne vous asseyez pas sur les autels et ne touchez pas aux offrandes des salles de clan.",
+        "must_see_spots_en": [
+          "Deyue Tower",
+          "Jinshui School",
+          "Huang family Youtang villa"
+        ],
+        "must_see_spots_zh": [
+          "得月樓",
+          "金水學校",
+          "黃氏酉堂別業"
+        ],
+        "must_see_spots_fr": [
+          "La tour Deyue",
+          "L’école Jinshui",
+          "La villa Youtang de la famille Huang"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Deyue Tower",
+              "zh_TW": "得月樓",
+              "fr": "La tour Deyue"
+            },
+            "why": {
+              "en": "The tallest building in the village, built to watch for bandits; it shows how insecure the coast was in the 1930s.",
+              "zh_TW": "村中最高的建築，用來監看盜匪，反映1930年代海岸的不安。",
+              "fr": "Le plus haut bâtiment du village, construit pour guetter les bandits ; il montre l’insécurité de la côte dans les années 1930."
+            }
+          },
+          {
+            "name": {
+              "en": "Jinshui School",
+              "zh_TW": "金水學校",
+              "fr": "L’école Jinshui"
+            },
+            "why": {
+              "en": "A Western-style school paid for by emigrants, now an exhibition on Kinmen people overseas.",
+              "zh_TW": "僑匯興建的西式學校，現在展示金門人出洋的故事。",
+              "fr": "Une école de style occidental financée par les émigrés, aujourd’hui consacrée aux Kinmenais d’outre-mer."
+            }
+          },
+          {
+            "name": {
+              "en": "Huang family Youtang villa",
+              "zh_TW": "黃氏酉堂別業",
+              "fr": "La villa Youtang de la famille Huang"
+            },
+            "why": {
+              "en": "An older Qing-era garden residence with a pond in front, a contrast to the 20th-century mansions.",
+              "zh_TW": "清代的庭園宅第，門前有水池，和20世紀的洋樓形成對比。",
+              "fr": "Une résidence-jardin plus ancienne, de l’époque Qing, avec un bassin devant, en contraste avec les demeures du XXe siècle."
+            }
+          }
+        ],
+        "recommended_duration_min": 120,
+        "transportation_en": "Fly to Kinmen (Shangyi) Airport, about 1 hour from Taipei. Shuitou is about 10 to 15 minutes by bus or taxi from Jincheng bus station; rent a scooter to tour the island.",
+        "transportation_zh": "從台北飛金門尚義機場約1小時。從金城車站搭公車或計程車到水頭約10至15分鐘；環島建議租機車。",
+        "transportation_fr": "Vol jusqu’à l’aéroport de Kinmen (Shangyi), environ 1 heure depuis Taipei. Shuitou est à 10 à 15 minutes en bus ou en taxi de la gare routière de Jincheng ; louez un scooter pour faire le tour de l’île.",
+        "best_time_to_visit": "October to December or March to May; spring fog can delay flights. Weekday mornings are quietest.",
+        "best_time_to_visit_zh": "10月至12月或3月至5月；春季常起霧，航班可能延誤。平日早上最安靜。",
+        "best_time_to_visit_fr": "D’octobre à décembre ou de mars à mai ; le brouillard de printemps peut retarder les vols. Les matins de semaine sont les plus calmes."
+      },
+      "tags": [
+        "overseas_chinese",
+        "gun_tower",
+        "huang_clan",
+        "kinmen_national_park",
+        "hokkien_houses"
+      ],
+      "metadata": {
+        "source": "Kinmen National Park and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E6%B0%B4%E9%A0%AD%E8%81%9A%E8%90%BD",
+          "https://www.kmnp.gov.tw/"
+        ],
+        "to_verify": [
+          "Deyue Tower build year (1931) and builder Huang Huihuang (黃輝煌)",
+          "Jinshui School year (1932) and current use",
+          "Number of storeys of the gun tower",
+          "Heritage status of 酉堂別業 (national monument?)",
+          "Exact address and coordinates of Deyue Tower",
+          "Opening hours and whether entry is free"
+        ]
+      }
+    },
+    {
+      "id": "kinmen-zhaishan-tunnel",
+      "name": {
+        "zh_TW": "翟山坑道",
+        "en": "Zhaishan Tunnel",
+        "fr": "Tunnel de Zhaishan"
+      },
+      "location": {
+        "city_zh": "金門縣",
+        "city_en": "Kinmen County",
+        "city_fr": "Comté de Kinmen",
+        "district_zh": "金城鎮",
+        "district_en": "Jincheng Township",
+        "district_fr": "Bourg de Jincheng",
+        "address_zh": "金門縣金城鎮古城村翟山坑道",
+        "address_en": "Zhaishan Tunnel, Gucheng Village, Jincheng Township, Kinmen County",
+        "coordinates": {
+          "lat": 24.3985,
+          "lng": 118.3205
+        }
+      },
+      "category": "historical_fortress",
+      "eras": [
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1961,
+      "heritage_status": "Part of Kinmen National Park",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Soldiers blasted this waterway into solid granite in the 1960s, during the Cold War standoff across the Strait, so small landing craft could resupply Kinmen under shelter from shellfire.",
+        "zh_TW": "1960年代兩岸對峙期間，國軍在花崗岩中炸出這條水道，讓小型登陸艇能在砲火下隱蔽地為金門運補。",
+        "fr": "Dans les années 1960, en pleine confrontation de guerre froide dans le détroit, des soldats creusèrent à l’explosif cette voie d’eau dans le granit massif pour que de petites barges de débarquement puissent ravitailler Kinmen à l’abri des obus."
+      },
+      "summary": {
+        "zh_TW": "金門南岸花崗岩山體裡的地下水道坑道，呈A字形，可容小艇進出靠泊。走在幽暗的水道旁，能想像冷戰時期金門前線的運補方式；這裡也是坑道音樂節的演出場地。",
+        "en": "An underground waterway cut through the granite on Kinmen's south coast, shaped like an A so small boats could come in, berth and leave. Walking beside the dark water you get a sense of how the Cold War front line was supplied; it is also a venue for the Kinmen Tunnel Music Festival.",
+        "fr": "Une voie d’eau souterraine taillée dans le granit sur la côte sud de Kinmen, en forme de A pour que de petits bateaux puissent entrer, accoster et repartir. En longeant l’eau sombre, on comprend comment ce front de la guerre froide était ravitaillé ; le lieu accueille aussi le festival de musique des tunnels de Kinmen."
+      },
+      "historical_narrative": {
+        "zh_TW": "1958年八二三砲戰後，金門的海上運補常受砲火威脅。國軍於1961年開始在翟山花崗岩中開鑿坑道，以人工和炸藥施工，數年後完工，坑道內可停泊多艘小型登陸艇（LCVP），在砲擊中仍能卸載物資。隨著兩岸情勢趨緩，坑道逐漸停用。1992年金門解除戰地政務、1995年設立金門國家公園後，翟山坑道於1998年整修開放參觀。",
+        "en": "After the Second Taiwan Strait Crisis of 1958 (the 823 Artillery Bombardment), sea supply to Kinmen was constantly exposed to shelling. In 1961 the army began cutting a tunnel into the granite of Zhaishan by hand and with explosives; when it was finished a few years later, several small landing craft (LCVPs) could berth inside and unload even under bombardment. As tensions eased the tunnel fell out of use. After military administration ended in 1992 and Kinmen National Park was set up in 1995, the tunnel was restored and opened to visitors in 1998.",
+        "fr": "Après la deuxième crise du détroit de Taïwan en 1958 (le bombardement du 23 août), le ravitaillement de Kinmen par la mer était constamment exposé aux tirs. En 1961, l’armée commença à creuser un tunnel dans le granit de Zhaishan, à la main et à l’explosif ; une fois achevé quelques années plus tard, plusieurs petites barges de débarquement (LCVP) pouvaient y accoster et décharger même sous les bombardements. Avec la détente, le tunnel fut abandonné. Après la fin de l’administration militaire en 1992 et la création du parc national de Kinmen en 1995, il fut restauré et ouvert au public en 1998."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1958",
+          "era_category": "Post-WWII",
+          "event_zh": "八二三砲戰，金門海上運補受威脅。",
+          "event_en": "The 823 Artillery Bombardment threatens Kinmen's sea supply.",
+          "event_fr": "Le bombardement du 23 août menace le ravitaillement maritime de Kinmen."
+        },
+        {
+          "year_or_era": "1961",
+          "era_category": "Post-WWII",
+          "event_zh": "國軍開始開鑿翟山坑道。",
+          "event_en": "The army starts cutting the Zhaishan Tunnel.",
+          "event_fr": "L’armée commence à creuser le tunnel de Zhaishan."
+        },
+        {
+          "year_or_era": "1966",
+          "era_category": "Post-WWII",
+          "event_zh": "坑道完工，供小型登陸艇運補使用。",
+          "event_en": "The tunnel is finished and used by small landing craft.",
+          "event_fr": "Le tunnel est achevé et utilisé par de petites barges de débarquement."
+        },
+        {
+          "year_or_era": "1998",
+          "era_category": "Modern Era",
+          "event_zh": "整修後開放民眾參觀。",
+          "event_en": "Restored and opened to the public.",
+          "event_fr": "Restauré et ouvert au public."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "翟山坑道是金門作為冷戰前線最具代表性的軍事工程之一，展現了島嶼在長期砲擊下的生存方式。",
+        "why_it_matters_en": "One of the most striking military works of Kinmen's Cold War front line, showing how the island kept going under years of shelling.",
+        "why_it_matters_fr": "L’un des ouvrages militaires les plus frappants du front de guerre froide de Kinmen, qui montre comment l’île a tenu pendant des années de bombardements.",
+        "architectural_highlights_zh": "A字形水道貫穿花崗岩山體，兩端通往海面；人行步道沿水道而行，岩壁上仍可見開鑿痕跡。",
+        "architectural_highlights_en": "An A-shaped waterway runs through the granite hill with both ends opening to the sea; a footpath follows the water, and drill and blast marks are still visible on the rock.",
+        "architectural_highlights_fr": "Une voie d’eau en forme de A traverse la colline de granit, ses deux extrémités ouvrant sur la mer ; un sentier longe l’eau, et les traces de forage et d’explosion sont encore visibles sur la roche.",
+        "intangible_culture_zh": "坑道音樂節利用坑道的特殊音響效果舉辦音樂會。",
+        "intangible_culture_en": "The Kinmen Tunnel Music Festival uses the tunnel's acoustics for concerts.",
+        "intangible_culture_fr": "Le festival de musique des tunnels de Kinmen exploite l’acoustique du tunnel pour ses concerts."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "The path is damp and dim: wear shoes with grip, keep to the railings and don't throw anything into the water. Keep voices low; sound carries far in the tunnel.",
+        "etiquette_tips_zh": "步道潮濕昏暗，請穿防滑鞋、沿欄杆行走，不要往水中丟東西。坑道迴音大，請放低音量。",
+        "etiquette_tips_fr": "Le sentier est humide et sombre : portez des chaussures qui accrochent, restez près des rambardes et ne jetez rien dans l’eau. Parlez bas, le son porte loin dans le tunnel.",
+        "must_see_spots_en": [
+          "The A-shaped waterway",
+          "Tunnel entrance and memorial wall",
+          "Coastal military relics outside"
+        ],
+        "must_see_spots_zh": [
+          "A字形水道",
+          "坑道入口與紀念碑牆",
+          "外側海岸軍事遺跡"
+        ],
+        "must_see_spots_fr": [
+          "La voie d’eau en forme de A",
+          "L’entrée du tunnel et le mur commémoratif",
+          "Les vestiges militaires sur la côte"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "The A-shaped waterway",
+              "zh_TW": "A字形水道",
+              "fr": "La voie d’eau en forme de A"
+            },
+            "why": {
+              "en": "Walk to where the two arms meet and look out to sea: this is how boats slipped in and out unseen.",
+              "zh_TW": "走到兩條水道交會處望向海面，就能理解小艇如何隱蔽進出。",
+              "fr": "Allez jusqu’à la jonction des deux bras et regardez vers la mer : c’est ainsi que les bateaux entraient et sortaient sans être vus."
+            }
+          },
+          {
+            "name": {
+              "en": "Tunnel entrance and memorial wall",
+              "zh_TW": "坑道入口與紀念碑牆",
+              "fr": "L’entrée du tunnel et le mur commémoratif"
+            },
+            "why": {
+              "en": "The inscriptions and displays explain how and by whom the tunnel was dug.",
+              "zh_TW": "碑文和展示說明坑道由誰、如何開鑿。",
+              "fr": "Les inscriptions et panneaux expliquent comment et par qui le tunnel a été creusé."
+            }
+          },
+          {
+            "name": {
+              "en": "Coastal military relics outside",
+              "zh_TW": "外側海岸軍事遺跡",
+              "fr": "Les vestiges militaires sur la côte"
+            },
+            "why": {
+              "en": "Old gun positions and anti-landing spikes along the shore show the defence line around the tunnel.",
+              "zh_TW": "海岸邊的舊砲陣地與反登陸樁，呈現坑道周邊的防線。",
+              "fr": "Anciennes positions d’artillerie et pieux anti-débarquement le long du rivage montrent la ligne de défense autour du tunnel."
+            }
+          }
+        ],
+        "recommended_duration_min": 60,
+        "transportation_en": "About 10 minutes by scooter or taxi from Jincheng town, or 10 minutes from Kinmen (Shangyi) Airport; some local bus routes stop nearby.",
+        "transportation_zh": "從金城市區騎機車或搭計程車約10分鐘，距金門尚義機場也約10分鐘；部分公車路線在附近設站。",
+        "transportation_fr": "Environ 10 minutes en scooter ou en taxi depuis Jincheng, ou depuis l’aéroport de Kinmen (Shangyi) ; certaines lignes de bus locales s’arrêtent à proximité.",
+        "best_time_to_visit": "Any time of year; the tunnel stays cool in summer. Check the music festival dates if you want to hear a concert inside.",
+        "best_time_to_visit_zh": "全年皆宜，夏天坑道內也很涼爽。想聽坑道音樂會請查詢音樂節日期。",
+        "best_time_to_visit_fr": "Toute l’année ; le tunnel reste frais en été. Consultez les dates du festival si vous voulez y entendre un concert."
+      },
+      "tags": [
+        "cold_war",
+        "military_tunnel",
+        "granite",
+        "kinmen_national_park",
+        "tunnel_music_festival"
+      ],
+      "metadata": {
+        "source": "Kinmen National Park and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E7%BF%9F%E5%B1%B1%E5%9D%91%E9%81%93",
+          "https://www.kmnp.gov.tw/"
+        ],
+        "to_verify": [
+          "Construction years (1961–1966) and opening year (1998)",
+          "Tunnel dimensions and how many LCVPs it held (not stated in the draft)",
+          "Village name in the address (古城村?) and coordinates",
+          "Whether the Tunnel Music Festival is still held here",
+          "Opening hours, and closures for maintenance or high tide",
+          "Whether entry is free"
+        ]
+      }
+    },
+    {
+      "id": "lanyu-orchid-island",
+      "name": {
+        "zh_TW": "蘭嶼野銀部落地下屋",
+        "en": "Orchid Island (Lanyu): Tao Underground Houses of Ivalino",
+        "fr": "Île des Orchidées (Lanyu) : maisons semi-enterrées tao d’Ivalino"
+      },
+      "location": {
+        "city_zh": "臺東縣",
+        "city_en": "Taitung County",
+        "city_fr": "Comté de Taitung",
+        "district_zh": "蘭嶼鄉",
+        "district_en": "Lanyu Township",
+        "district_fr": "Canton de Lanyu",
+        "address_zh": "臺東縣蘭嶼鄉東清村野銀部落",
+        "address_en": "Ivalino (Yeyin) village, Dongqing, Lanyu Township, Taitung County",
+        "coordinates": {
+          "lat": 22.043,
+          "lng": 121.579
+        }
+      },
+      "category": "indigenous_cultural_site",
+      "eras": [
+        "Prehistoric & Indigenous",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "heritage_status": "Living Tao community (not a museum)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "The Tao (Yami) people built their homes half underground against typhoons; Ivalino is the village where most of these houses still stand after the government replaced most of them with concrete in the 1960s–70s.",
+        "zh_TW": "達悟族（雅美族）為抵禦颱風而建造半地下的家屋；1960至70年代政府大舉以水泥國宅取代後，野銀是保存傳統地下屋最多的部落。",
+        "fr": "Les Tao (Yami) construisaient leurs maisons à moitié enterrées pour résister aux typhons ; Ivalino est le village qui en conserve le plus, après le remplacement de la plupart d’entre elles par du béton dans les années 1960–70."
+      },
+      "summary": {
+        "zh_TW": "台灣東南外海的火山島，是達悟族的家園。野銀部落保留了成排的傳統地下屋、工作房和涼台，海邊停著雕刻彩繪的拼板舟。這是居民的家，不是展示場。",
+        "en": "A volcanic island off south-east Taiwan, home of the Tao people. In Ivalino village rows of traditional underground houses, work houses and raised resting platforms remain, and carved, painted plank boats rest on the shore. These are people's homes, not exhibits.",
+        "fr": "Une île volcanique au large du sud-est de Taïwan, patrie du peuple tao. Dans le village d’Ivalino subsistent des rangées de maisons semi-enterrées traditionnelles, d’ateliers et de plateformes de repos surélevées, et des barques de planches sculptées et peintes reposent sur le rivage. Ce sont des maisons habitées, pas des pièces de musée."
+      },
+      "historical_narrative": {
+        "zh_TW": "達悟族是台灣唯一的海洋民族原住民，語言與菲律賓巴丹群島相近，生活以飛魚季為核心，有嚴謹的禁忌與歲時祭儀。日治時期蘭嶼被劃為人類學研究區，限制外人進入。戰後政府在1960至70年代推動「改善山胞住宅」，拆除許多地下屋改建水泥房，但水泥屋不適合海島氣候。1982年起核廢料貯存場在島上啟用，引發長期的反核廢運動。野銀部落仍保有成片的傳統屋舍，是理解達悟建築與生活的最好地方。",
+        "en": "The Tao are Taiwan's only seafaring indigenous people; their language is close to that of the Batanes Islands in the Philippines, and their year centres on the flying fish season, with strict taboos and rituals. Under Japanese rule the island was kept as an anthropological research area and closed to outsiders. In the 1960s and 70s the post-war government's housing programme demolished many underground houses and replaced them with concrete blocks poorly suited to the island's climate. From 1982 a nuclear waste storage site operated on the island, prompting a long protest movement. Ivalino still keeps a cluster of traditional houses and is the best place to understand Tao architecture and life.",
+        "fr": "Les Tao sont le seul peuple autochtone marin de Taïwan ; leur langue est proche de celle des îles Batanes, aux Philippines, et leur année s’organise autour de la saison des poissons volants, avec des tabous et des rites stricts. Sous l’administration japonaise, l’île fut réservée à la recherche anthropologique et fermée aux étrangers. Dans les années 1960 et 1970, le programme de logement du gouvernement d’après-guerre fit démolir de nombreuses maisons semi-enterrées, remplacées par des blocs de béton mal adaptés au climat de l’île. À partir de 1982, un site de stockage de déchets nucléaires y fut exploité, suscitant un long mouvement de protestation. Ivalino garde encore un ensemble de maisons traditionnelles : c’est le meilleur endroit pour comprendre l’architecture et la vie des Tao."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Pre-modern",
+          "era_category": "Prehistoric & Indigenous",
+          "event_zh": "達悟族在島上建立部落，與巴丹群島往來。",
+          "event_en": "The Tao settle the island and keep ties with the Batanes Islands.",
+          "event_fr": "Les Tao s’établissent sur l’île et entretiennent des liens avec les îles Batanes."
+        },
+        {
+          "year_or_era": "Japanese era",
+          "era_category": "Japanese Colonial",
+          "event_zh": "蘭嶼劃為人類學研究區，限制外人進入。",
+          "event_en": "The island is set aside for anthropological research and closed to outsiders.",
+          "event_fr": "L’île est réservée à la recherche anthropologique et fermée aux étrangers."
+        },
+        {
+          "year_or_era": "1960s–1970s",
+          "era_category": "Post-WWII",
+          "event_zh": "國宅計畫拆除多數傳統地下屋。",
+          "event_en": "A housing programme demolishes most traditional underground houses.",
+          "event_fr": "Un programme de logement fait démolir la plupart des maisons semi-enterrées."
+        },
+        {
+          "year_or_era": "1982",
+          "era_category": "Modern Era",
+          "event_zh": "蘭嶼核廢料貯存場啟用，反核廢運動隨之展開。",
+          "event_en": "The nuclear waste storage site opens; a protest movement follows.",
+          "event_fr": "Ouverture du site de stockage de déchets nucléaires ; un mouvement de protestation s’ensuit."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "地下屋是達悟族適應颱風與海島環境的建築智慧，也見證了國家政策對原住民生活的衝擊。",
+        "why_it_matters_en": "The underground houses show how the Tao adapted to typhoons and island life, and they bear witness to how state policy disrupted indigenous life.",
+        "why_it_matters_fr": "Les maisons semi-enterrées montrent comment les Tao se sont adaptés aux typhons et à la vie insulaire, et témoignent de l’impact des politiques de l’État sur la vie autochtone.",
+        "architectural_highlights_zh": "主屋挖入地面、以石塊砌牆，屋頂貼近地表以避風；旁邊有地上的工作房和高架涼台，形成一組家屋。",
+        "architectural_highlights_en": "The main house is dug into the ground with stone-lined walls and a roof close to ground level against the wind; beside it stand a work house and a raised open platform, together forming one household.",
+        "architectural_highlights_fr": "La maison principale est creusée dans le sol, avec des murs de pierre et un toit au ras du sol pour échapper au vent ; à côté se dressent un atelier et une plateforme ouverte surélevée, formant ensemble un foyer.",
+        "intangible_culture_zh": "飛魚季的招魚祭、拼板舟（tatala）的製作與下水禮，是達悟文化的核心。",
+        "intangible_culture_en": "The flying fish rituals and the building and launching of plank boats (tatala) are at the heart of Tao culture.",
+        "intangible_culture_fr": "Les rites des poissons volants ainsi que la construction et la mise à l’eau des barques de planches (tatala) sont au cœur de la culture tao."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Ask before photographing people, houses or boats, and accept a no. Never touch or sit in a tatala, don't walk into homes or onto platforms uninvited, and don't touch drying flying fish. Consider a local Tao guide.",
+        "etiquette_tips_zh": "拍攝人、屋舍或船之前先詢問，對方拒絕就不要拍。不要觸摸或坐上拼板舟，未經邀請不要進入屋舍或涼台，也不要碰曬乾中的飛魚。建議請在地達悟族導覽。",
+        "etiquette_tips_fr": "Demandez avant de photographier des personnes, des maisons ou des barques, et acceptez un refus. Ne touchez jamais une tatala et ne vous y asseyez pas, n’entrez pas dans les maisons ni sur les plateformes sans invitation et ne touchez pas les poissons volants qui sèchent. Pensez à un guide tao local.",
+        "must_see_spots_en": [
+          "Ivalino underground houses",
+          "Tatala plank boats on the shore",
+          "The coastal road round the island"
+        ],
+        "must_see_spots_zh": [
+          "野銀部落地下屋",
+          "岸邊的拼板舟",
+          "環島公路"
+        ],
+        "must_see_spots_fr": [
+          "Les maisons semi-enterrées d’Ivalino",
+          "Les barques tatala sur le rivage",
+          "La route côtière qui fait le tour de l’île"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Ivalino underground houses",
+              "zh_TW": "野銀部落地下屋",
+              "fr": "Les maisons semi-enterrées d’Ivalino"
+            },
+            "why": {
+              "en": "The largest surviving group of traditional Tao homes; a local guide can explain how each part of the household is used.",
+              "zh_TW": "保存最多傳統家屋的部落；在地導覽可以說明家屋各部分的用途。",
+              "fr": "Le plus grand ensemble de maisons tao traditionnelles ; un guide local explique l’usage de chaque partie du foyer."
+            }
+          },
+          {
+            "name": {
+              "en": "Tatala plank boats on the shore",
+              "zh_TW": "岸邊的拼板舟",
+              "fr": "Les barques tatala sur le rivage"
+            },
+            "why": {
+              "en": "Built from many wooden planks without nails and painted with the eye of the boat; look, but do not touch.",
+              "zh_TW": "以多塊木板拼合而成、不用鐵釘，船身繪有船眼紋；請只看不摸。",
+              "fr": "Assemblées de nombreuses planches sans clous et peintes de « l’œil du bateau » ; regardez sans toucher."
+            }
+          },
+          {
+            "name": {
+              "en": "The coastal road round the island",
+              "zh_TW": "環島公路",
+              "fr": "La route côtière qui fait le tour de l’île"
+            },
+            "why": {
+              "en": "About 37 km of road past villages, volcanic rocks and goats; a scooter loop takes half a day with stops.",
+              "zh_TW": "約37公里，沿途經過部落、火山岩和山羊；騎機車含停留約半天。",
+              "fr": "Environ 37 km de route le long des villages, des roches volcaniques et des chèvres ; une demi-journée en scooter avec les arrêts."
+            }
+          }
+        ],
+        "recommended_duration_min": 1440,
+        "transportation_en": "Fly from Taitung Airport (about 25 minutes, small plane, book early) or take the ferry from Fugang port in Taitung (about 2 to 2.5 hours; seasonal ferries also run from Houbihu in Kenting). Rent a scooter on the island; Ivalino is on the east coast.",
+        "transportation_zh": "從台東機場搭小飛機約25分鐘（需提早訂位），或從台東富岡漁港搭船約2至2.5小時（旺季也有墾丁後壁湖船班）。島上租機車，野銀部落在東岸。",
+        "transportation_fr": "Vol depuis l’aéroport de Taitung (environ 25 minutes en petit avion, à réserver tôt) ou ferry depuis le port de Fugang à Taitung (environ 2 h à 2 h 30 ; des ferries saisonniers partent aussi de Houbihu, à Kenting). Louez un scooter sur l’île ; Ivalino est sur la côte est.",
+        "best_time_to_visit": "April to October; the sea is rough in winter and boats are often cancelled. During the flying fish season (about February to June) observe the extra taboos around boats and fish.",
+        "best_time_to_visit_zh": "4月至10月；冬季風浪大，船班常取消。飛魚季（約2月至6月）期間請特別尊重船隻與漁獲相關的禁忌。",
+        "best_time_to_visit_fr": "D’avril à octobre ; en hiver la mer est forte et les bateaux souvent annulés. Pendant la saison des poissons volants (environ de février à juin), respectez les tabous supplémentaires autour des barques et du poisson."
+      },
+      "tags": [
+        "tao_yami",
+        "underground_houses",
+        "tatala",
+        "flying_fish",
+        "offshore_island"
+      ],
+      "metadata": {
+        "source": "Council of Indigenous Peoples, Lanyu Township Office, East Coast National Scenic Area and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E8%98%AD%E5%B6%BC",
+          "https://zh.wikipedia.org/wiki/%E9%87%8E%E9%8A%80%E9%83%A8%E8%90%BD"
+        ],
+        "to_verify": [
+          "Village and address: Ivalino (野銀) belongs to 東清村?",
+          "Coordinates of the underground house cluster",
+          "Years of the housing programme (1966–1980?)",
+          "Flying fish season months and visitor taboos",
+          "Flight time, ferry times and the Houbihu route",
+          "Road length round the island (about 37 km?)",
+          "Whether a visitor fee or registration applies"
+        ]
+      }
+    },
+    {
       "id": "longteng-broken-bridge",
       "name": {
         "zh_TW": "龍騰斷橋與勝興車站",
@@ -2814,6 +3690,712 @@
           "https://tourism.chcg.gov.tw/AttractionsContent.aspx?id=91&chk=fb6ba20e-68ce-4ef8-80ac-dd3693ecf7d0",
           "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=10",
           "https://city.gvm.com.tw/article/86673"
+        ]
+      }
+    },
+    {
+      "id": "matsu-beihai-tunnel",
+      "name": {
+        "zh_TW": "南竿北海坑道",
+        "en": "Beihai Tunnel, Nangan",
+        "fr": "Tunnel de Beihai, Nangan"
+      },
+      "location": {
+        "city_zh": "連江縣",
+        "city_en": "Lienchiang County",
+        "city_fr": "Comté de Lienchiang",
+        "district_zh": "南竿鄉",
+        "district_en": "Nangan Township",
+        "district_fr": "Canton de Nangan",
+        "address_zh": "連江縣南竿鄉仁愛村北海坑道",
+        "address_en": "Beihai Tunnel, Ren'ai Village, Nangan Township, Lienchiang County",
+        "coordinates": {
+          "lat": 26.144,
+          "lng": 119.918
+        }
+      },
+      "category": "historical_fortress",
+      "eras": [
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1968,
+      "heritage_status": "Part of Matsu National Scenic Area",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Dug by soldiers with hand tools and explosives from 1968 to hide and shelter small boats on the front line facing China; several soldiers are said to have died in the work.",
+        "zh_TW": "1968年起國軍以人力和炸藥開鑿，用來隱藏、停泊前線的小艇；據說施工過程中有官兵殉職。",
+        "fr": "Creusé à partir de 1968 par des soldats, avec des outils à main et des explosifs, pour cacher et abriter de petits bateaux sur la ligne de front face à la Chine ; plusieurs soldats y auraient perdu la vie."
+      },
+      "summary": {
+        "zh_TW": "南竿海岸花崗岩中開鑿出的井字形水道坑道，原為小艇隱蔽停泊之用。沿著水道旁的步道走進幽暗的坑道，水面倒映岩壁，是馬祖最震撼的戰地遺跡。",
+        "en": "A grid of waterways cut into the granite of Nangan's coast, built to hide small boats. A walkway runs beside the water through the dark tunnel, with the rock walls reflected below: Matsu's most striking war relic.",
+        "fr": "Un réseau de voies d’eau en quadrillage taillé dans le granit de la côte de Nangan, conçu pour cacher de petits bateaux. Une passerelle longe l’eau dans le tunnel obscur, où se reflètent les parois : le vestige de guerre le plus saisissant de Matsu."
+      },
+      "historical_narrative": {
+        "zh_TW": "1949年後馬祖成為面對中國大陸的前線。為了讓小艇在戰時能隱蔽停泊、避開砲擊，國軍於1968年起在南竿、北竿、東引等地開鑿北海坑道。南竿的坑道由官兵以鐵鎚、鑽子和炸藥在花崗岩中挖出，歷時數年完成，呈井字形，可容納多艘小艇。工程艱苦，相傳有官兵殉職。戰地政務於1992年解除後，坑道整修開放，現依潮汐時間開放步行參觀，夏季也有藍眼淚與坑道音樂活動。",
+        "en": "After 1949 Matsu became the front line facing mainland China. So that small boats could hide from shelling in wartime, from 1968 the army dug Beihai (North Sea) tunnels on Nangan, Beigan and Dongyin. The Nangan tunnel was cut into granite by soldiers with hammers, drills and explosives over several years; laid out like a grid, it could hold a number of small boats. The work was brutal and soldiers are said to have died. After military administration ended in 1992 the tunnel was restored and opened; it is now visited on foot at times set by the tides.",
+        "fr": "Après 1949, Matsu devint la ligne de front face à la Chine continentale. Pour que de petits bateaux puissent échapper aux tirs en temps de guerre, l’armée creusa à partir de 1968 des tunnels Beihai (« mer du Nord ») à Nangan, Beigan et Dongyin. Celui de Nangan fut taillé dans le granit par des soldats armés de masses, de forets et d’explosifs pendant plusieurs années ; disposé en quadrillage, il pouvait abriter plusieurs petits bateaux. Le travail fut très dur et des soldats y seraient morts. Après la fin de l’administration militaire en 1992, le tunnel fut restauré et ouvert ; il se visite aujourd’hui à pied, à des horaires fixés par les marées."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1949",
+          "era_category": "Post-WWII",
+          "event_zh": "馬祖成為軍事前線。",
+          "event_en": "Matsu becomes a military front line.",
+          "event_fr": "Matsu devient une ligne de front."
+        },
+        {
+          "year_or_era": "1968",
+          "era_category": "Post-WWII",
+          "event_zh": "國軍開始開鑿北海坑道。",
+          "event_en": "The army starts digging the Beihai Tunnel.",
+          "event_fr": "L’armée commence à creuser le tunnel de Beihai."
+        },
+        {
+          "year_or_era": "1992",
+          "era_category": "Post-WWII",
+          "event_zh": "解除戰地政務。",
+          "event_en": "Military administration ends.",
+          "event_fr": "Fin de l’administration militaire."
+        },
+        {
+          "year_or_era": "2000s",
+          "era_category": "Modern Era",
+          "event_zh": "坑道整修，開放步行參觀。",
+          "event_en": "The tunnel is restored and opened to walkers.",
+          "event_fr": "Le tunnel est restauré et ouvert aux promeneurs."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "北海坑道展現冷戰時期前線士兵的血汗，也是馬祖從戰地轉型為觀光地的象徵。",
+        "why_it_matters_en": "The tunnel shows the labour of front-line soldiers in the Cold War and has become the symbol of Matsu's shift from war zone to destination.",
+        "why_it_matters_fr": "Le tunnel témoigne du labeur des soldats du front pendant la guerre froide et symbolise le passage de Matsu de zone de guerre à destination touristique.",
+        "architectural_highlights_zh": "井字形水道高大寬闊，岩壁保留鑿痕，步道沿水道環繞，燈光照在水面上形成倒影。",
+        "architectural_highlights_en": "Tall, wide waterways in a grid, with chisel marks on the rock; the walkway loops round the water and lights reflect on its surface.",
+        "architectural_highlights_fr": "De hautes et larges voies d’eau en quadrillage, aux parois marquées par les outils ; la passerelle fait le tour de l’eau, où se reflètent les lumières.",
+        "intangible_culture_zh": "坑道曾舉辦音樂會，夏季夜晚附近海域可能出現藍眼淚（夜光藻）。",
+        "intangible_culture_en": "Concerts have been held in the tunnel, and on summer nights the 'blue tears' (bioluminescent plankton) may light up the nearby sea.",
+        "intangible_culture_fr": "Des concerts ont été donnés dans le tunnel, et les nuits d’été les « larmes bleues » (plancton bioluminescent) peuvent illuminer la mer voisine."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Check the tide table: the tunnel closes at high tide. The walkway is wet and narrow, so wear shoes with grip, keep to the rail and don't throw anything into the water.",
+        "etiquette_tips_zh": "請先查潮汐時間，漲潮時坑道關閉。步道潮濕狹窄，請穿防滑鞋、扶著欄杆，不要往水裡丟東西。",
+        "etiquette_tips_fr": "Consultez l’horaire des marées : le tunnel ferme à marée haute. La passerelle est étroite et mouillée ; portez des chaussures qui accrochent, tenez la rambarde et ne jetez rien dans l’eau.",
+        "must_see_spots_en": [
+          "The walkway round the waterways",
+          "The tunnel mouth from the sea side",
+          "Iron Fort (鐵堡) nearby"
+        ],
+        "must_see_spots_zh": [
+          "環繞水道的步道",
+          "坑道出海口",
+          "附近的鐵堡"
+        ],
+        "must_see_spots_fr": [
+          "La passerelle autour des voies d’eau",
+          "L’embouchure du tunnel côté mer",
+          "Le fort de Fer (鐵堡), tout proche"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "The walkway round the waterways",
+              "zh_TW": "環繞水道的步道",
+              "fr": "La passerelle autour des voies d’eau"
+            },
+            "why": {
+              "en": "Walking the full loop shows the scale of what soldiers dug by hand; the reflections on still water are remarkable.",
+              "zh_TW": "走完一圈才感受得到官兵以人力開鑿的規模；靜水倒影非常壯觀。",
+              "fr": "Faire la boucle complète montre l’ampleur de ce que les soldats ont creusé à la main ; les reflets sur l’eau calme sont saisissants."
+            }
+          },
+          {
+            "name": {
+              "en": "The tunnel mouth from the sea side",
+              "zh_TW": "坑道出海口",
+              "fr": "L’embouchure du tunnel côté mer"
+            },
+            "why": {
+              "en": "Where boats once slipped in; the opening is almost invisible from offshore.",
+              "zh_TW": "小艇當年由此進出，從外海幾乎看不見入口。",
+              "fr": "C’est par là que les bateaux entraient ; l’ouverture est presque invisible depuis le large."
+            }
+          },
+          {
+            "name": {
+              "en": "Iron Fort (鐵堡) nearby",
+              "zh_TW": "附近的鐵堡",
+              "fr": "Le fort de Fer (鐵堡), tout proche"
+            },
+            "why": {
+              "en": "A small rock outpost with gun ports on the same coast, once held by frogman units; a short ride away.",
+              "zh_TW": "同一段海岸上的礁岩據點，有射口，曾由蛙人部隊駐守；騎車不遠即到。",
+              "fr": "Un petit poste rocheux percé de meurtrières sur la même côte, autrefois tenu par des hommes-grenouilles ; à quelques minutes."
+            }
+          }
+        ],
+        "recommended_duration_min": 60,
+        "transportation_en": "Fly from Taipei Songshan to Nangan Airport (about 50 minutes, often cancelled by fog) or take the overnight Taiwan–Matsu ferry from Keelung. The tunnel is about 10 to 15 minutes by scooter or taxi from the airport or Fu'ao harbour.",
+        "transportation_zh": "從台北松山機場飛南竿機場約50分鐘（常因霧停飛），或從基隆搭台馬輪夜航。坑道距機場或福澳港騎機車或搭計程車約10至15分鐘。",
+        "transportation_fr": "Vol de Taipei Songshan à l’aéroport de Nangan (environ 50 minutes, souvent annulé par le brouillard) ou ferry de nuit Taïwan–Matsu depuis Keelung. Le tunnel est à 10 à 15 minutes en scooter ou en taxi de l’aéroport ou du port de Fu’ao.",
+        "best_time_to_visit": "May to September, at low tide; April to June brings fog and possible blue tears at night. Check the posted opening times first.",
+        "best_time_to_visit_zh": "5月至9月、退潮時段；4至6月多霧，夜晚可能看到藍眼淚。請先查詢公告的開放時間。",
+        "best_time_to_visit_fr": "De mai à septembre, à marée basse ; d’avril à juin, brouillard et parfois larmes bleues la nuit. Vérifiez d’abord les horaires affichés."
+      },
+      "tags": [
+        "matsu",
+        "cold_war",
+        "military_tunnel",
+        "granite",
+        "blue_tears"
+      ],
+      "metadata": {
+        "source": "Matsu National Scenic Area Administration and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E5%9D%91%E9%81%93",
+          "https://www.matsu-nsa.gov.tw/"
+        ],
+        "to_verify": [
+          "Start year (1968) and completion year",
+          "Soldier deaths during construction (often repeated, needs a source)",
+          "Tunnel dimensions and boat capacity (not stated in the draft)",
+          "Address (仁愛村?) and coordinates",
+          "Tide-based opening rules and hours",
+          "Iron Fort distance and its history",
+          "Whether entry is free"
+        ]
+      }
+    },
+    {
+      "id": "matsu-qinbi-village",
+      "name": {
+        "zh_TW": "北竿芹壁聚落",
+        "en": "Qinbi Village, Beigan",
+        "fr": "Village de Qinbi, Beigan"
+      },
+      "location": {
+        "city_zh": "連江縣",
+        "city_en": "Lienchiang County",
+        "city_fr": "Comté de Lienchiang",
+        "district_zh": "北竿鄉",
+        "district_en": "Beigan Township",
+        "district_fr": "Canton de Beigan",
+        "address_zh": "連江縣北竿鄉芹壁村",
+        "address_en": "Qinbi Village, Beigan Township, Lienchiang County",
+        "coordinates": {
+          "lat": 26.2245,
+          "lng": 119.9895
+        }
+      },
+      "category": "traditional_residence",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "heritage_status": "Settlement preservation area (聚落保存)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "A fishing village built by settlers from the Changle area of eastern Fujian; its granite houses date mostly from the shrimp-fishing boom of the early 20th century and are the best-kept eastern Fujian settlement in Matsu.",
+        "zh_TW": "由閩東長樂一帶移民建立的漁村；花崗岩石屋多建於20世紀初蝦皮漁業興盛時期，是馬祖保存最完整的閩東聚落。",
+        "fr": "Un village de pêcheurs fondé par des colons venus de la région de Changle, dans l’est du Fujian ; ses maisons de granit datent pour la plupart de l’essor de la pêche aux crevettes au début du XXe siècle, et c’est l’ensemble de style Fujian oriental le mieux conservé de Matsu."
+      },
+      "summary": {
+        "zh_TW": "依山面海的花崗岩石屋聚落，屋頂壓著石塊防風，正對海中的龜島。許多石屋整修成民宿和咖啡館，是馬祖最有代表性的風景。",
+        "en": "Granite houses climbing a hillside above the sea, roofs weighted with stones against the wind, facing Turtle Island in the bay. Many houses are now guesthouses and cafés; it is the classic view of Matsu.",
+        "fr": "Des maisons de granit accrochées à une colline au-dessus de la mer, aux toits lestés de pierres contre le vent, face à l’îlot de la Tortue dans la baie. Beaucoup sont devenues maisons d’hôtes et cafés ; c’est la vue emblématique de Matsu."
+      },
+      "historical_narrative": {
+        "zh_TW": "芹壁的居民多來自福建長樂，清代起季節性來此捕魚，後定居。20世紀初，馬祖海域的蝦皮漁業興盛，芹壁漁民致富，興建了一批以花崗岩砌成的閩東式石屋。地方傳說中也有海盜陳忠平在此建屋的故事。1949年後馬祖成為軍事前線，實施戰地政務，漁業衰退、人口外移，聚落幾乎廢棄。1992年解除戰地政務後，芹壁被列為聚落保存，石屋陸續修復為民宿和咖啡館。",
+        "en": "Most of Qinbi's families came from Changle in Fujian, fishing here seasonally from the Qing period before settling. In the early 20th century the shrimp fishery around Matsu boomed, and Qinbi's fishermen built a group of eastern-Fujian-style houses in granite. Local legend also says the pirate Chen Zhongping built a house here. After 1949 Matsu became a military front line under military administration; fishing declined, people left and the village was almost abandoned. After military administration ended in 1992, Qinbi was listed as a preserved settlement and the houses were gradually restored as guesthouses and cafés.",
+        "fr": "La plupart des familles de Qinbi venaient de Changle, au Fujian ; elles y pêchaient de façon saisonnière depuis l’époque Qing avant de s’y établir. Au début du XXe siècle, la pêche aux petites crevettes connut un essor autour de Matsu, et les pêcheurs de Qinbi bâtirent un ensemble de maisons de granit de style Fujian oriental. Une légende locale raconte aussi que le pirate Chen Zhongping y fit construire une maison. Après 1949, Matsu devint une ligne de front sous administration militaire ; la pêche déclina, les habitants partirent et le village fut presque abandonné. Après la fin de l’administration militaire en 1992, Qinbi fut classé comme site de préservation et ses maisons peu à peu restaurées en maisons d’hôtes et cafés."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Qing era",
+          "era_category": "Qing Dynasty",
+          "event_zh": "長樂漁民季節性來此捕魚，後定居。",
+          "event_en": "Fishermen from Changle come seasonally, then settle.",
+          "event_fr": "Des pêcheurs de Changle viennent en saison, puis s’installent."
+        },
+        {
+          "year_or_era": "Early 20th century",
+          "era_category": "Modern Era",
+          "event_zh": "蝦皮漁業興盛，興建花崗岩石屋。",
+          "event_en": "The shrimp fishery booms and the granite houses are built.",
+          "event_fr": "Essor de la pêche aux crevettes ; construction des maisons de granit."
+        },
+        {
+          "year_or_era": "1949–1992",
+          "era_category": "Post-WWII",
+          "event_zh": "戰地政務時期，漁業衰退、人口外移。",
+          "event_en": "Military administration; fishing declines and people leave.",
+          "event_fr": "Administration militaire ; la pêche décline et les habitants partent."
+        },
+        {
+          "year_or_era": "1990s–2000s",
+          "era_category": "Modern Era",
+          "event_zh": "列為聚落保存，石屋修復為民宿。",
+          "event_en": "Listed as a preserved settlement; houses restored as guesthouses.",
+          "event_fr": "Classé site de préservation ; maisons restaurées en maisons d’hôtes."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "芹壁是台灣少見的閩東石屋聚落，也記錄了馬祖從漁村、戰地到觀光島嶼的轉變。",
+        "why_it_matters_en": "One of the few eastern Fujian stone villages in Taiwan's territory, recording Matsu's change from fishing village to war zone to tourist island.",
+        "why_it_matters_fr": "L’un des rares villages de pierre de style Fujian oriental sur le territoire taïwanais, témoin du passage de Matsu de village de pêcheurs à zone de guerre puis à île touristique.",
+        "architectural_highlights_zh": "方正的花崗岩石屋（俗稱「一顆印」），封火山牆高聳，屋瓦上壓石防風，窗小以抵禦海風與盜匪。",
+        "architectural_highlights_en": "Square granite houses (the 'single seal' 一顆印 form), tall fire gables, roof tiles held down by stones against the wind and small windows against sea wind and pirates.",
+        "architectural_highlights_fr": "Des maisons carrées en granit (forme dite « du sceau unique », 一顆印), de hauts pignons coupe-feu, des tuiles lestées de pierres contre le vent et de petites fenêtres contre le vent de mer et les pirates.",
+        "intangible_culture_zh": "村內的天后宮與鐵甲元帥廟，以及馬祖的擺暝（元宵祭典），保留閩東信仰習俗。",
+        "intangible_culture_en": "The village temples and Matsu's Baimang (擺暝) Lantern Festival rites keep eastern Fujian religious customs alive.",
+        "intangible_culture_fr": "Les temples du village et les rites Baimang (擺暝) de la fête des Lanternes à Matsu perpétuent les coutumes religieuses du Fujian oriental."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "The lanes are steep and some houses are private: knock before entering courtyards and keep noise down in the evening, when guests are staying.",
+        "etiquette_tips_zh": "巷弄陡峭，部分石屋是私人住宅：進入院子前先敲門，晚上有住客時請降低音量。",
+        "etiquette_tips_fr": "Les ruelles sont raides et certaines maisons privées : frappez avant d’entrer dans une cour et faites peu de bruit le soir, quand les hôtes séjournent.",
+        "must_see_spots_en": [
+          "View over the village and Turtle Island",
+          "The pirate house",
+          "The stone lanes at sunset"
+        ],
+        "must_see_spots_zh": [
+          "俯瞰聚落與龜島",
+          "海盜屋",
+          "黃昏的石巷"
+        ],
+        "must_see_spots_fr": [
+          "La vue sur le village et l’îlot de la Tortue",
+          "La maison du pirate",
+          "Les ruelles de pierre au coucher du soleil"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "View over the village and Turtle Island",
+              "zh_TW": "俯瞰聚落與龜島",
+              "fr": "La vue sur le village et l’îlot de la Tortue"
+            },
+            "why": {
+              "en": "From the road above, the stone roofs step down to the bay with Turtle Island offshore: Matsu's most photographed scene.",
+              "zh_TW": "從上方道路望下，石屋頂層層延伸到海灣，龜島就在外海，是馬祖最常被拍攝的畫面。",
+              "fr": "Depuis la route en surplomb, les toits de pierre descendent vers la baie, l’îlot de la Tortue au large : la scène la plus photographiée de Matsu."
+            }
+          },
+          {
+            "name": {
+              "en": "The pirate house",
+              "zh_TW": "海盜屋",
+              "fr": "La maison du pirate"
+            },
+            "why": {
+              "en": "Said to have been built by the pirate Chen Zhongping; it is grander than its neighbours.",
+              "zh_TW": "相傳為海盜陳忠平所建，比鄰近石屋更氣派。",
+              "fr": "On dit qu’elle fut bâtie par le pirate Chen Zhongping ; elle est plus imposante que ses voisines."
+            }
+          },
+          {
+            "name": {
+              "en": "The stone lanes at sunset",
+              "zh_TW": "黃昏的石巷",
+              "fr": "Les ruelles de pierre au coucher du soleil"
+            },
+            "why": {
+              "en": "Evening light turns the granite warm gold; stay the night to see the village after the day visitors leave.",
+              "zh_TW": "傍晚光線讓花崗岩轉為金黃；住一晚可以看到遊客離開後的聚落。",
+              "fr": "La lumière du soir dore le granit ; restez une nuit pour voir le village après le départ des visiteurs."
+            }
+          }
+        ],
+        "recommended_duration_min": 120,
+        "transportation_en": "Fly from Taipei Songshan to Beigan Airport (about 50 minutes, often cancelled by fog), or take the overnight Taiwan–Matsu ferry from Keelung to Nangan and a short boat to Beigan. Qinbi is about 10 minutes by scooter or taxi from Beigan Airport.",
+        "transportation_zh": "從台北松山機場飛北竿機場約50分鐘（常因霧停飛），或從基隆搭台馬輪夜航到南竿，再轉船到北竿。芹壁距北竿機場騎機車或搭計程車約10分鐘。",
+        "transportation_fr": "Vol de Taipei Songshan à l’aéroport de Beigan (environ 50 minutes, souvent annulé par le brouillard), ou ferry de nuit Taïwan–Matsu de Keelung à Nangan, puis court trajet en bateau jusqu’à Beigan. Qinbi est à une dizaine de minutes en scooter ou en taxi de l’aéroport de Beigan.",
+        "best_time_to_visit": "May to October; April to June is foggy and flights are often grounded. Winter is cold and windy.",
+        "best_time_to_visit_zh": "5月至10月；4至6月多霧，航班常停飛。冬季寒冷多風。",
+        "best_time_to_visit_fr": "De mai à octobre ; d’avril à juin, le brouillard cloue souvent les avions au sol. L’hiver est froid et venteux.",
+        "always_open": true
+      },
+      "tags": [
+        "matsu",
+        "eastern_fujian",
+        "granite_houses",
+        "fishing_village",
+        "military_frontline"
+      ],
+      "metadata": {
+        "source": "Matsu National Scenic Area Administration, Lienchiang County Government and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E8%8A%B9%E5%A3%81%E8%81%9A%E8%90%BD",
+          "https://www.matsu-nsa.gov.tw/"
+        ],
+        "to_verify": [
+          "Settlers' origin (Changle) and settlement period",
+          "Build period of the stone houses",
+          "Heritage designation and year",
+          "Pirate house story and the name 陳忠平",
+          "Names of the village temples",
+          "Flight time and the fog season",
+          "Coordinates"
+        ]
+      }
+    },
+    {
+      "id": "penghu-erkan-village",
+      "name": {
+        "zh_TW": "二崁聚落",
+        "en": "Erkan Historic Village",
+        "fr": "Village historique d’Erkan"
+      },
+      "location": {
+        "city_zh": "澎湖縣",
+        "city_en": "Penghu County",
+        "city_fr": "Comté de Penghu",
+        "district_zh": "西嶼鄉",
+        "district_en": "Xiyu Township",
+        "district_fr": "Canton de Xiyu",
+        "address_zh": "澎湖縣西嶼鄉二崁村",
+        "address_en": "Erkan Village, Xiyu Township, Penghu County",
+        "coordinates": {
+          "lat": 23.619,
+          "lng": 119.507
+        }
+      },
+      "category": "traditional_residence",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "heritage_status": "Settlement preservation area (聚落保存)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "A single-clan village founded by the Chen family in the Qing period; its basalt and coral-stone houses were built in the early 20th century with money family members made trading Chinese medicine in Taiwan.",
+        "zh_TW": "清代陳氏家族開墾的單姓聚落；玄武岩與咾咕石的古厝，多建於20世紀初，資金來自族人在台灣經營中藥材生意的收入。",
+        "fr": "Un village d’un seul clan fondé par la famille Chen sous les Qing ; ses maisons de basalte et de pierre corallienne furent bâties au début du XXe siècle grâce à l’argent gagné par des membres de la famille dans le commerce de la médecine chinoise à Taïwan."
+      },
+      "summary": {
+        "zh_TW": "西嶼島上的老聚落，玄武岩、咾咕石砌成的閩南式古厝依坡排列，石牆圍出菜宅防風。村裡可以喝杏仁茶、聽褒歌，看澎湖人如何在強風中生活。",
+        "en": "An old village on Xiyu island where Hokkien-style houses of basalt and coral stone step down a slope, and stone-walled plots shelter the vegetables from the wind. Drink almond tea, hear local folk songs and see how Penghu families lived with the wind.",
+        "fr": "Un vieux village de l’île de Xiyu où des maisons de style hokkien en basalte et pierre corallienne s’étagent sur une pente, et où des enclos de pierre abritent les potagers du vent. On y boit du thé aux amandes, on y écoute des chants populaires et on y voit comment les familles de Penghu vivaient avec le vent."
+      },
+      "historical_narrative": {
+        "zh_TW": "二崁的陳氏祖先在清代從福建金門一帶移居澎湖，後定居西嶼，形成單姓聚落。日治初期，族人赴台灣經營中藥材生意致富，回鄉興建一批講究的大宅，以玄武岩、咾咕石和紅磚混砌，裝飾精緻。戰後人口外移，聚落一度沒落，1990年代起居民與政府合作整修，二崁成為澎湖保存最完整的傳統聚落之一，以聚落保存的方式管理。",
+        "en": "The Chen ancestors of Erkan came to Penghu from the Kinmen area of Fujian in the Qing period and settled on Xiyu, forming a single-clan village. In the early Japanese era family members grew rich trading Chinese medicine in Taiwan and came back to build fine houses mixing basalt, coral stone (咾咕石) and red brick, with careful decoration. After the war people moved away and the village declined; from the 1990s residents and the government restored it, and Erkan is now one of the best-kept traditional settlements in Penghu, managed as a preserved settlement.",
+        "fr": "Les ancêtres Chen d’Erkan vinrent à Penghu depuis la région de Kinmen, au Fujian, sous les Qing, et s’installèrent sur Xiyu, fondant un village d’un seul clan. Au début de l’époque japonaise, des membres de la famille s’enrichirent dans le commerce de la médecine chinoise à Taïwan et revinrent bâtir de belles demeures mêlant basalte, pierre corallienne (咾咕石) et brique rouge, soigneusement décorées. Après la guerre, les habitants partirent et le village déclina ; à partir des années 1990, habitants et pouvoirs publics le restaurèrent, et Erkan est aujourd’hui l’un des villages traditionnels les mieux conservés de Penghu, géré comme site de préservation."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Qing era",
+          "era_category": "Qing Dynasty",
+          "event_zh": "陳氏祖先移居西嶼，形成單姓聚落。",
+          "event_en": "The Chen ancestors settle on Xiyu and found a single-clan village.",
+          "event_fr": "Les ancêtres Chen s’installent sur Xiyu et fondent un village d’un seul clan."
+        },
+        {
+          "year_or_era": "1910s",
+          "era_category": "Japanese Colonial",
+          "event_zh": "族人經營中藥材致富，興建陳家古厝。",
+          "event_en": "Family members grow rich in the medicine trade and build the Chen family houses.",
+          "event_fr": "Enrichis par le commerce des remèdes, des membres de la famille bâtissent les maisons Chen."
+        },
+        {
+          "year_or_era": "Post-war",
+          "era_category": "Post-WWII",
+          "event_zh": "人口外移，聚落沒落。",
+          "event_en": "People move away and the village declines.",
+          "event_fr": "Les habitants partent et le village décline."
+        },
+        {
+          "year_or_era": "1990s–2000s",
+          "era_category": "Modern Era",
+          "event_zh": "居民與政府合作整修，以聚落保存方式管理。",
+          "event_en": "Residents and the government restore the village as a preserved settlement.",
+          "event_fr": "Habitants et pouvoirs publics restaurent le village comme site de préservation."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "二崁完整呈現澎湖人如何用在地石材對抗強風與鹽分，也記錄了離島家族靠台灣本島生意致富再回鄉的歷程。",
+        "why_it_matters_en": "Erkan shows how Penghu people used local stone against wind and salt, and how island families made money on the main island and invested it back home.",
+        "why_it_matters_fr": "Erkan montre comment les habitants de Penghu utilisaient la pierre locale contre le vent et le sel, et comment les familles insulaires réinvestissaient chez elles l’argent gagné sur l’île principale.",
+        "architectural_highlights_zh": "黑色玄武岩、白色咾咕石與紅磚交錯的牆面，搭配閩南式燕尾脊與泥塑；村外有石牆圍成的菜宅。",
+        "architectural_highlights_en": "Walls alternating black basalt, white coral stone and red brick, with Hokkien swallowtail ridges and moulded plaster; outside the village, vegetable plots are enclosed by stone windbreaks (菜宅).",
+        "architectural_highlights_fr": "Des murs alternant basalte noir, pierre corallienne blanche et brique rouge, avec des faîtes en queue d’hirondelle et des moulures en plâtre de style hokkien ; hors du village, des potagers sont enclos de murets de pierre coupe-vent (菜宅).",
+        "intangible_culture_zh": "傳香古厝有褒歌與布袋戲演出，村內也以杏仁茶、香草聞名。",
+        "intangible_culture_en": "The Chuanxiang old house hosts local folk song (褒歌) and glove-puppet shows; the village is also known for almond tea and herbs.",
+        "intangible_culture_fr": "La vieille maison Chuanxiang accueille des chants populaires (褒歌) et des spectacles de marionnettes à gaine ; le village est aussi connu pour son thé aux amandes et ses herbes aromatiques."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "People still live here: keep out of houses that are not open to visitors, don't climb the stone walls and keep your voice down in the lanes.",
+        "etiquette_tips_zh": "這裡仍有住戶：未開放的屋舍請勿進入，不要攀爬石牆，在巷弄中請放低音量。",
+        "etiquette_tips_fr": "Des gens y vivent encore : n’entrez pas dans les maisons fermées au public, ne grimpez pas sur les murets et parlez à voix basse dans les ruelles.",
+        "must_see_spots_en": [
+          "Chen family old houses",
+          "Stone-walled vegetable plots",
+          "Almond tea and folk song at an old house"
+        ],
+        "must_see_spots_zh": [
+          "陳家古厝",
+          "菜宅",
+          "古厝裡的杏仁茶與褒歌"
+        ],
+        "must_see_spots_fr": [
+          "Les vieilles maisons de la famille Chen",
+          "Les potagers clos de pierre",
+          "Thé aux amandes et chants dans une vieille maison"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Chen family old houses",
+              "zh_TW": "陳家古厝",
+              "fr": "Les vieilles maisons de la famille Chen"
+            },
+            "why": {
+              "en": "The finest houses of the village, where you can see the mix of basalt, coral stone and brick up close.",
+              "zh_TW": "村中最講究的古厝，可以近看玄武岩、咾咕石與紅磚的混砌。",
+              "fr": "Les plus belles maisons du village, où l’on voit de près l’assemblage de basalte, de pierre corallienne et de brique."
+            }
+          },
+          {
+            "name": {
+              "en": "Stone-walled vegetable plots",
+              "zh_TW": "菜宅",
+              "fr": "Les potagers clos de pierre"
+            },
+            "why": {
+              "en": "Small fields walled in stone so crops survive Penghu's winter winds; a landscape found only on these islands.",
+              "zh_TW": "以石牆圍起的小田，讓作物撐過澎湖冬季強風，是澎湖獨有的景觀。",
+              "fr": "De petits champs ceints de pierre pour que les cultures résistent aux vents d’hiver ; un paysage propre à ces îles."
+            }
+          },
+          {
+            "name": {
+              "en": "Almond tea and folk song at an old house",
+              "zh_TW": "古厝裡的杏仁茶與褒歌",
+              "fr": "Thé aux amandes et chants dans une vieille maison"
+            },
+            "why": {
+              "en": "Sit in an old courtyard with a bowl of almond tea; on some days locals sing the call-and-response songs of Penghu.",
+              "zh_TW": "在古厝院子喝一碗杏仁茶；有些日子能聽到在地人唱澎湖褒歌。",
+              "fr": "Asseyez-vous dans une vieille cour avec un bol de thé aux amandes ; certains jours, des habitants chantent les chants alternés de Penghu."
+            }
+          }
+        ],
+        "recommended_duration_min": 90,
+        "transportation_en": "About 30 to 40 minutes from Magong by scooter or taxi, crossing the Penghu Great Bridge to Xiyu. Tourist shuttle buses run in summer.",
+        "transportation_zh": "從馬公騎機車或搭計程車約30至40分鐘，經跨海大橋到西嶼。夏季有觀光公車。",
+        "transportation_fr": "Environ 30 à 40 minutes de Magong en scooter ou en taxi, en franchissant le grand pont de Penghu jusqu’à Xiyu. Des navettes touristiques circulent l’été.",
+        "best_time_to_visit": "April to October; late afternoon light suits the stone walls. Winter wind is strong but the village is quiet.",
+        "best_time_to_visit_zh": "4月至10月；傍晚光線照在石牆上最好看。冬季風大但遊客少。",
+        "best_time_to_visit_fr": "D’avril à octobre ; la lumière de fin d’après-midi met en valeur les murs de pierre. L’hiver est venteux mais le village est calme."
+      },
+      "tags": [
+        "basalt_houses",
+        "coral_stone",
+        "clan_village",
+        "windbreak_fields",
+        "penghu"
+      ],
+      "metadata": {
+        "source": "Penghu National Scenic Area Administration, Penghu County Cultural Affairs Bureau and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%B4%81%E8%81%9A%E8%90%BD",
+          "https://www.penghu-nsa.gov.tw/"
+        ],
+        "to_verify": [
+          "Origin of the Chen ancestors (Kinmen?) and settlement date",
+          "Build years of the Chen houses (1910s?)",
+          "Heritage designation: 聚落保存 / 文化景觀 and its year",
+          "Whether 傳香古厝 still holds 褒歌 and puppet shows",
+          "Coordinates and travel time from Magong",
+          "Whether an entry fee is charged"
+        ]
+      }
+    },
+    {
+      "id": "penghu-tianhou-temple",
+      "name": {
+        "zh_TW": "澎湖天后宮與中央老街",
+        "en": "Penghu Tianhou Temple and Zhongyang Old Street",
+        "fr": "Temple Tianhou de Penghu et vieille rue Zhongyang"
+      },
+      "location": {
+        "city_zh": "澎湖縣",
+        "city_en": "Penghu County",
+        "city_fr": "Comté de Penghu",
+        "district_zh": "馬公市",
+        "district_en": "Magong City",
+        "district_fr": "Ville de Magong",
+        "address_zh": "澎湖縣馬公市正義街1號",
+        "address_en": "No. 1, Zhengyi St., Magong City, Penghu County",
+        "coordinates": {
+          "lat": 23.5641,
+          "lng": 119.5651
+        }
+      },
+      "category": "temple_shrine",
+      "eras": [
+        "Kingdom of Tungning (1661–1683)",
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "heritage_status": "National Monument (國定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Generally held to be the oldest Mazu temple in Taiwan, already standing in the late Ming; a 1604 stone tablet found here records a Ming general ordering the Dutch to leave Penghu.",
+        "zh_TW": "一般認為是台灣最古老的媽祖廟，明末即已存在；廟中出土的1604年石碑記載明朝將領沈有容諭退荷蘭人離開澎湖。",
+        "fr": "Considéré comme le plus ancien temple de Mazu de Taïwan, il existait déjà à la fin des Ming ; une stèle de 1604 découverte sur place relate l’ordre donné aux Néerlandais par un général Ming de quitter Penghu."
+      },
+      "summary": {
+        "zh_TW": "馬公港邊的媽祖廟，木雕和彩繪出自1920年代潮州名匠之手。廟後就是中央老街，石板巷裡有四眼井和老屋，是馬公最早的街區。",
+        "en": "A Mazu temple by Magong harbour, with woodcarving and painting by a Chaozhou master of the 1920s. Behind it lies Zhongyang Old Street, Magong's oldest quarter, with stone-paved lanes, old houses and the Four-Eyed Well.",
+        "fr": "Un temple de Mazu au bord du port de Magong, dont les boiseries et les peintures sont l’œuvre d’un maître de Chaozhou des années 1920. Derrière lui s’étend la vieille rue Zhongyang, le plus ancien quartier de Magong, avec ses ruelles pavées, ses vieilles maisons et le puits aux Quatre Yeux."
+      },
+      "historical_narrative": {
+        "zh_TW": "澎湖是福建漁民往來台灣海峽的中繼站，媽祖信仰很早就在此生根。天后宮的創建年代說法不一，但明末已見記載。1604年荷蘭人韋麻郎占據澎湖，明將沈有容率軍前來諭退，1919年整修時在廟中挖出記載此事的石碑。1683年施琅在澎湖海戰擊敗明鄭水師，奏稱得媽祖助戰，清廷因此敕封天后，廟也改稱天后宮。現存建築是1922至1923年由潮州匠師藍木主持重建，日治時期馬公的街市也以此為中心發展。廟旁的中央街與四眼井一帶，是馬公最早形成的商業街。",
+        "en": "Penghu was a stopover for Fujian fishermen crossing the Taiwan Strait, and Mazu worship took root early. Accounts differ on when the temple was founded, but it is recorded in the late Ming. In 1604 the Dutch under Wybrand van Warwijck occupied Penghu and the Ming general Shen Yourong came to order them out; a tablet recording this was dug up in the temple during repairs in 1919. In 1683 the Qing admiral Shi Lang defeated the Zheng fleet at the Battle of Penghu and credited Mazu with his victory; the court gave her the title Tianhou (Empress of Heaven) and the temple took that name. The present building was rebuilt in 1922–1923 under the Chaozhou master Lan Mu. Zhongyang Street and the Four-Eyed Well beside it form Magong's earliest market street.",
+        "fr": "Penghu était une escale pour les pêcheurs du Fujian traversant le détroit de Taïwan, et le culte de Mazu s’y implanta tôt. La date de fondation du temple varie selon les sources, mais il est attesté à la fin des Ming. En 1604, les Néerlandais de Wybrand van Warwijck occupèrent Penghu et le général Ming Shen Yourong vint leur ordonner de partir ; une stèle relatant l’épisode fut exhumée dans le temple lors de travaux en 1919. En 1683, l’amiral Qing Shi Lang vainquit la flotte des Zheng à la bataille de Penghu et attribua sa victoire à Mazu ; la cour lui conféra le titre de Tianhou (Impératrice céleste) et le temple prit ce nom. Le bâtiment actuel fut reconstruit en 1922–1923 sous la direction du maître de Chaozhou Lan Mu. La rue Zhongyang et le puits aux Quatre Yeux voisins forment la plus ancienne rue commerçante de Magong."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1604",
+          "era_category": "Late Ming",
+          "event_zh": "沈有容諭退占據澎湖的荷蘭人。",
+          "event_en": "Shen Yourong orders the Dutch occupying Penghu to leave.",
+          "event_fr": "Shen Yourong ordonne aux Néerlandais occupant Penghu de partir."
+        },
+        {
+          "year_or_era": "1683",
+          "era_category": "Kingdom of Tungning",
+          "event_zh": "施琅在澎湖海戰獲勝，媽祖受封天后，廟改稱天后宮。",
+          "event_en": "Shi Lang wins the Battle of Penghu; Mazu is titled Tianhou and the temple renamed.",
+          "event_fr": "Shi Lang remporte la bataille de Penghu ; Mazu reçoit le titre de Tianhou et le temple est rebaptisé."
+        },
+        {
+          "year_or_era": "1919",
+          "era_category": "Japanese Colonial",
+          "event_zh": "整修時出土「沈有容諭退紅毛番韋麻郎等」石碑。",
+          "event_en": "Repairs uncover the Shen Yourong tablet.",
+          "event_fr": "Des travaux mettent au jour la stèle de Shen Yourong."
+        },
+        {
+          "year_or_era": "1922–1923",
+          "era_category": "Japanese Colonial",
+          "event_zh": "潮州匠師藍木主持重建，成為今日樣貌。",
+          "event_en": "Rebuilt under the Chaozhou master Lan Mu into its present form.",
+          "event_fr": "Reconstruit sous la direction du maître de Chaozhou Lan Mu, dans sa forme actuelle."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "天后宮見證了澎湖作為海峽門戶的地位，也是明、荷、鄭、清各方勢力交會的實物證據。",
+        "why_it_matters_en": "The temple marks Penghu's role as the gateway to the Strait, where Ming, Dutch, Zheng and Qing powers met.",
+        "why_it_matters_fr": "Le temple rappelle le rôle de Penghu comme porte du détroit, où se croisèrent les Ming, les Néerlandais, les Zheng et les Qing.",
+        "architectural_highlights_zh": "潮州式建築，屋脊低平、木雕細緻，未使用鐵釘；彩繪與剪黏保存良好。",
+        "architectural_highlights_en": "Chaozhou-style building with low, gentle roof ridges and fine woodcarving joined without nails; the paintings and cut-shard decorations are well preserved.",
+        "architectural_highlights_fr": "Un édifice de style Chaozhou, aux faîtes de toit bas et doux, avec des boiseries fines assemblées sans clous ; peintures et décors en tessons découpés sont bien conservés.",
+        "intangible_culture_zh": "農曆三月媽祖誕辰前後有祭典與遶境。",
+        "intangible_culture_en": "Festivals and processions are held around Mazu's birthday in the third lunar month.",
+        "intangible_culture_fr": "Fêtes et processions ont lieu autour de l’anniversaire de Mazu, au troisième mois lunaire."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Enter by the right-hand door and leave by the left, don't step on the raised thresholds and don't photograph worshippers' faces. Lower your voice in the main hall.",
+        "etiquette_tips_zh": "從右側龍門進、左側虎門出，不要踩門檻，不要拍攝信眾的臉。正殿內請放低音量。",
+        "etiquette_tips_fr": "Entrez par la porte de droite et sortez par celle de gauche, ne marchez pas sur les seuils surélevés et ne photographiez pas le visage des fidèles. Parlez à voix basse dans la salle principale.",
+        "must_see_spots_en": [
+          "Shen Yourong tablet",
+          "Woodcarving of the main hall",
+          "Four-Eyed Well on Zhongyang Street"
+        ],
+        "must_see_spots_zh": [
+          "沈有容諭退紅毛番碑",
+          "正殿木雕",
+          "中央街四眼井"
+        ],
+        "must_see_spots_fr": [
+          "La stèle de Shen Yourong",
+          "Les boiseries de la salle principale",
+          "Le puits aux Quatre Yeux, rue Zhongyang"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Shen Yourong tablet",
+              "zh_TW": "沈有容諭退紅毛番碑",
+              "fr": "La stèle de Shen Yourong"
+            },
+            "why": {
+              "en": "One of the oldest inscriptions in Taiwan, and early written proof of Dutch activity in the Strait.",
+              "zh_TW": "台灣現存最古老的碑文之一，也是荷蘭人在海峽活動的早期文字證據。",
+              "fr": "L’une des plus anciennes inscriptions de Taïwan, et une trace écrite précoce de la présence néerlandaise dans le détroit."
+            }
+          },
+          {
+            "name": {
+              "en": "Woodcarving of the main hall",
+              "zh_TW": "正殿木雕",
+              "fr": "Les boiseries de la salle principale"
+            },
+            "why": {
+              "en": "Look up at the brackets and beams: the 1920s Chaozhou carving is among the finest in Taiwan.",
+              "zh_TW": "抬頭看斗栱與樑架，1920年代的潮州木雕是全台精品。",
+              "fr": "Levez les yeux vers les consoles et les poutres : les sculptures de Chaozhou des années 1920 comptent parmi les plus belles de Taïwan."
+            }
+          },
+          {
+            "name": {
+              "en": "Four-Eyed Well on Zhongyang Street",
+              "zh_TW": "中央街四眼井",
+              "fr": "Le puits aux Quatre Yeux, rue Zhongyang"
+            },
+            "why": {
+              "en": "A well with four openings so several families could draw water at once; the lanes around it are Magong's oldest.",
+              "zh_TW": "井口分成四個，方便多戶同時汲水；周圍巷弄是馬公最古老的街區。",
+              "fr": "Un puits à quatre ouvertures pour que plusieurs familles puissent puiser en même temps ; les ruelles autour sont les plus anciennes de Magong."
+            }
+          }
+        ],
+        "recommended_duration_min": 90,
+        "transportation_en": "Fly to Penghu (Magong) Airport, about 50 minutes from Taipei, Taichung or Kaohsiung, or take a ferry from Kaohsiung or Chiayi (Budai). The temple is in central Magong, a short walk from the harbour.",
+        "transportation_zh": "從台北、台中或高雄飛往澎湖馬公機場約50分鐘，或從高雄、嘉義布袋搭船。天后宮在馬公市區，離港口步行可到。",
+        "transportation_fr": "Vol jusqu’à l’aéroport de Penghu (Magong), environ 50 minutes depuis Taipei, Taichung ou Kaohsiung, ou ferry depuis Kaohsiung ou Chiayi (Budai). Le temple est au centre de Magong, à quelques minutes à pied du port.",
+        "best_time_to_visit": "April to October; winter is very windy and flights or ferries may be cancelled. Mornings are quieter in the temple.",
+        "best_time_to_visit_zh": "4月至10月；冬季東北季風強，航班或船班可能取消。早上廟裡比較安靜。",
+        "best_time_to_visit_fr": "D’avril à octobre ; l’hiver est très venteux et vols ou ferries peuvent être annulés. Le temple est plus calme le matin.",
+        "free_entry": true
+      },
+      "tags": [
+        "mazu",
+        "oldest_temple",
+        "chaozhou_woodcarving",
+        "dutch_penghu",
+        "old_street"
+      ],
+      "metadata": {
+        "source": "Bureau of Cultural Heritage (國家文化資產網), Penghu County Government and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E6%BE%8E%E6%B9%96%E5%A4%A9%E5%90%8E%E5%AE%AE",
+          "https://nchdb.boch.gov.tw/"
+        ],
+        "to_verify": [
+          "Founding date (1592? earlier?) and 'oldest Mazu temple' claim",
+          "Year the tablet was found (1919?) and its exact title",
+          "Rebuild years (1922–1923) and the master's name 藍木",
+          "Whether the woodwork is joined without nails",
+          "Flight and ferry times",
+          "Coordinates"
         ]
       }
     },
@@ -3929,6 +5511,170 @@
           "Reopening dates after the 1999 earthquake, ticket and guided-tour rules",
           "Address of the visitor entrance and coordinates",
           "Bus routes and travel times"
+        ]
+      }
+    },
+    {
+      "id": "xiaoliuqiu-vase-rock",
+      "name": {
+        "zh_TW": "小琉球花瓶岩",
+        "en": "Xiaoliuqiu (Liuqiu Island) and Vase Rock",
+        "fr": "Xiaoliuqiu (île de Liuqiu) et le rocher du Vase"
+      },
+      "location": {
+        "city_zh": "屏東縣",
+        "city_en": "Pingtung County",
+        "city_fr": "Comté de Pingtung",
+        "district_zh": "琉球鄉",
+        "district_en": "Liuqiu Township",
+        "district_fr": "Canton de Liuqiu",
+        "address_zh": "屏東縣琉球鄉中山路（白沙尾觀光港旁）",
+        "address_en": "Zhongshan Rd., near Baishawei Harbour, Liuqiu Township, Pingtung County",
+        "coordinates": {
+          "lat": 22.3556,
+          "lng": 120.3793
+        }
+      },
+      "category": "natural_cultural_landscape",
+      "eras": [
+        "Prehistoric & Indigenous",
+        "Dutch & Spanish Era (1624–1662)",
+        "Qing Dynasty (1683–1895)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "heritage_status": "Part of Dapeng Bay National Scenic Area (大鵬灣國家風景區)",
+      "appeal": "pure",
+      "summary": {
+        "zh_TW": "台灣本島西南外海的珊瑚礁小島，騎機車一圈約一小時。花瓶岩是海蝕作用留下的珊瑚礁岩柱，附近淺海常能看到綠蠵龜。",
+        "en": "A small coral island off south-west Taiwan that you can circle by scooter in about an hour. Vase Rock is a sea-eroded pillar of coral limestone, and green sea turtles are often seen in the shallow water nearby.",
+        "fr": "Une petite île corallienne au large du sud-ouest de Taïwan, dont on fait le tour en scooter en une heure environ. Le rocher du Vase est une colonne de calcaire corallien sculptée par la mer, et l’on aperçoit souvent des tortues vertes dans les eaux peu profondes alentour."
+      },
+      "historical_narrative": {
+        "zh_TW": "小琉球是台灣唯一較大的珊瑚礁島嶼。島上原住民在荷蘭文獻中稱為Lamey。1636年荷蘭東印度公司出兵，島民躲入洞穴後遭圍困，許多人死亡、其餘被遷離，島上原住民社會因此消失；今日的「烏鬼洞」常被與這段歷史連結。清代起閩南漁民移入，形成以捕魚為主的聚落。近年小琉球成為熱門度假島，以浮潛和看海龜聞名。",
+        "en": "Xiaoliuqiu is Taiwan's only sizeable coral island. Dutch records call its indigenous inhabitants Lamey. In 1636 the Dutch East India Company attacked; islanders who hid in a cave were trapped, many died and the rest were deported, ending the island's indigenous society. The cave now called Black Devil Cave (烏鬼洞) is often linked to these events. From the Qing period Hokkien fishermen settled the island. Today it is a popular holiday island, known for snorkelling and turtles.",
+        "fr": "Xiaoliuqiu est la seule île corallienne d’une certaine taille à Taïwan. Les archives néerlandaises appellent ses habitants autochtones Lamey. En 1636, la Compagnie néerlandaise des Indes orientales attaqua l’île ; des habitants réfugiés dans une grotte furent pris au piège, beaucoup moururent et les survivants furent déportés, ce qui mit fin à la société autochtone de l’île. La grotte appelée aujourd’hui grotte du Diable noir (烏鬼洞) est souvent associée à ces événements. À partir de l’époque Qing, des pêcheurs hokkien s’y installèrent. C’est aujourd’hui une île de vacances prisée pour la plongée en apnée et les tortues."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1636",
+          "era_category": "Dutch Formosa",
+          "event_zh": "荷蘭東印度公司攻擊島上原住民，島民遭殺害或遷離。",
+          "event_en": "The Dutch East India Company attacks the island's indigenous people, who are killed or deported.",
+          "event_fr": "La Compagnie néerlandaise des Indes orientales attaque les habitants autochtones, tués ou déportés."
+        },
+        {
+          "year_or_era": "Qing era",
+          "era_category": "Qing Dynasty",
+          "event_zh": "閩南漁民移入，形成漁村。",
+          "event_en": "Hokkien fishermen settle and build fishing villages.",
+          "event_fr": "Des pêcheurs hokkien s’installent et fondent des villages de pêche."
+        },
+        {
+          "year_or_era": "2000s",
+          "era_category": "Modern Era",
+          "event_zh": "納入大鵬灣國家風景區，觀光與海龜生態成為主要產業。",
+          "event_en": "The island joins the Dapeng Bay National Scenic Area; tourism and turtle watching become its main business.",
+          "event_fr": "L’île intègre la zone panoramique nationale de Dapeng Bay ; le tourisme et l’observation des tortues deviennent son activité principale."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "島上可以近距離看到隆起的珊瑚礁地形和野生海龜，也保有台灣南部漁村的信仰與生活。",
+        "why_it_matters_en": "You can see raised coral-reef landforms and wild turtles up close, alongside the faith and daily life of a southern Taiwanese fishing community.",
+        "why_it_matters_fr": "On y voit de près des reliefs de récif corallien soulevé et des tortues sauvages, ainsi que la vie et la ferveur religieuse d’une communauté de pêcheurs du sud de Taïwan.",
+        "architectural_highlights_zh": "花瓶岩頂部長著植物、底部被海浪侵蝕變細，形似花瓶；沿岸還有美人洞、山豬溝等珊瑚礁岩景觀。",
+        "architectural_highlights_en": "Vase Rock is narrowed at the base by waves and topped with plants, like a vase of flowers; the coast also has coral rock formations such as Beauty Cave (美人洞) and Wild Boar Trench (山豬溝).",
+        "architectural_highlights_fr": "Le rocher du Vase, rétréci à sa base par les vagues et couronné de végétation, évoque un vase fleuri ; la côte compte d’autres formations coralliennes comme la grotte de la Belle (美人洞) et le ravin du Sanglier (山豬溝).",
+        "intangible_culture_zh": "碧雲寺與三隆宮的迎王祭典（約三年一科）是島上最重要的宗教活動。",
+        "intangible_culture_en": "The Welcoming the Royal Lords festival (迎王) of Sanlong Temple, held about every three years, is the island's main religious event.",
+        "intangible_culture_fr": "La fête d’accueil des Seigneurs royaux (迎王) du temple Sanlong, organisée environ tous les trois ans, est le grand événement religieux de l’île."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Keep at least 3 metres from turtles, never touch or feed them and don't use flash. Wear reef-safe sunscreen. Walks in the intertidal zone need a registered guide.",
+        "etiquette_tips_zh": "與海龜保持至少3公尺距離，不觸摸、不餵食、不使用閃光燈。請使用對珊瑚友善的防曬品。潮間帶導覽須跟隨合格解說員。",
+        "etiquette_tips_fr": "Restez à au moins 3 mètres des tortues, ne les touchez pas, ne les nourrissez pas et n’utilisez pas de flash. Utilisez une crème solaire sans danger pour les coraux. Les balades sur l’estran se font avec un guide agréé.",
+        "must_see_spots_en": [
+          "Vase Rock",
+          "Turtles in the shallows",
+          "Sunset at Sunset Pavilion"
+        ],
+        "must_see_spots_zh": [
+          "花瓶岩",
+          "淺海的海龜",
+          "落日亭看夕陽"
+        ],
+        "must_see_spots_fr": [
+          "Le rocher du Vase",
+          "Les tortues dans les hauts-fonds",
+          "Le coucher de soleil au pavillon du Couchant"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Vase Rock",
+              "zh_TW": "花瓶岩",
+              "fr": "Le rocher du Vase"
+            },
+            "why": {
+              "en": "The island's emblem, a few minutes from the ferry pier; at low tide you can walk close to it.",
+              "zh_TW": "小琉球的象徵，離碼頭只要幾分鐘；退潮時可以走近。",
+              "fr": "L’emblème de l’île, à quelques minutes de l’embarcadère ; à marée basse, on peut s’en approcher à pied."
+            }
+          },
+          {
+            "name": {
+              "en": "Turtles in the shallows",
+              "zh_TW": "淺海的海龜",
+              "fr": "Les tortues dans les hauts-fonds"
+            },
+            "why": {
+              "en": "Green sea turtles graze on algae close to shore; snorkelling tours see them on most days.",
+              "zh_TW": "綠蠵龜在近岸吃藻類，浮潛行程大多能看到。",
+              "fr": "Les tortues vertes broutent les algues près du rivage ; les sorties en apnée en croisent presque tous les jours."
+            }
+          },
+          {
+            "name": {
+              "en": "Sunset at Sunset Pavilion",
+              "zh_TW": "落日亭看夕陽",
+              "fr": "Le coucher de soleil au pavillon du Couchant"
+            },
+            "why": {
+              "en": "The island's west side faces the Taiwan Strait; on clear evenings the sun sets straight into the sea.",
+              "zh_TW": "島的西側面向台灣海峽，晴天傍晚可以看到夕陽直接落入海中。",
+              "fr": "La côte ouest fait face au détroit de Taïwan ; par temps clair, le soleil se couche directement dans la mer."
+            }
+          }
+        ],
+        "recommended_duration_min": 480,
+        "transportation_en": "Ferry from Donggang (東港) to Baishawei harbour, about 25 to 30 minutes; Donggang is reached by bus or taxi from Kaohsiung. Rent a scooter or electric bike on the island; Vase Rock is beside the harbour.",
+        "transportation_zh": "從東港搭船到白沙尾觀光港約25至30分鐘；東港可從高雄搭客運或計程車前往。島上租機車或電動自行車，花瓶岩就在港口旁。",
+        "transportation_fr": "Ferry de Donggang (東港) jusqu’au port de Baishawei, environ 25 à 30 minutes ; Donggang est accessible en bus ou en taxi depuis Kaohsiung. Louez un scooter ou un vélo électrique sur l’île ; le rocher du Vase est à côté du port.",
+        "best_time_to_visit": "April to October for snorkelling; come at low tide for Vase Rock and on weekdays to avoid crowds.",
+        "best_time_to_visit_zh": "4月至10月適合浮潛；看花瓶岩選退潮時，平日人較少。",
+        "best_time_to_visit_fr": "D’avril à octobre pour la plongée en apnée ; venez à marée basse pour le rocher du Vase et en semaine pour éviter la foule."
+      },
+      "tags": [
+        "coral_island",
+        "green_sea_turtles",
+        "snorkelling",
+        "lamey",
+        "island_hopping"
+      ],
+      "metadata": {
+        "source": "Dapeng Bay National Scenic Area Administration and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%90%89%E7%90%83",
+          "https://www.dbnsa.gov.tw/"
+        ],
+        "to_verify": [
+          "Ferry time from Donggang and pier name",
+          "Vase Rock address and coordinates",
+          "Turtle distance rule (3 m?) and intertidal guide requirement",
+          "Interval of the 迎王 festival and which temple hosts it",
+          "Link between Black Devil Cave and the 1636 massacre (disputed)"
         ]
       }
     },

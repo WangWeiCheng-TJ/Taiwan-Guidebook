@@ -1,0 +1,176 @@
+{
+  "id": "kinmen-shuitou-village",
+  "name": {
+    "zh_TW": "水頭聚落與得月樓",
+    "en": "Shuitou Village and Deyue Tower",
+    "fr": "Village de Shuitou et tour Deyue"
+  },
+  "location": {
+    "city_zh": "金門縣",
+    "city_en": "Kinmen County",
+    "city_fr": "Comté de Kinmen",
+    "district_zh": "金城鎮",
+    "district_en": "Jincheng Township",
+    "district_fr": "Bourg de Jincheng",
+    "address_zh": "金門縣金城鎮前水頭（得月樓）",
+    "address_en": "Deyue Tower, Qianshuitou, Jincheng Township, Kinmen County",
+    "coordinates": {
+      "lat": 24.4130,
+      "lng": 118.2920
+    }
+  },
+  "category": "traditional_residence",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1931,
+  "heritage_status": "Part of Kinmen National Park; several buildings listed as heritage",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "A Huang-clan village whose emigrants made fortunes in Southeast Asia and sent money home; in 1931 one of them built Deyue Tower, a gun tower to protect the family's Western-style houses from bandits.",
+    "zh_TW": "黃氏宗族聚落，族人下南洋經商致富後匯款回鄉；1931年黃輝煌興建得月樓，作為保護洋樓、防範盜匪的槍樓。",
+    "fr": "Un village du clan Huang dont les émigrés firent fortune en Asie du Sud-Est et envoyèrent leur argent au pays ; en 1931, l’un d’eux fit bâtir la tour Deyue, une tour de tir pour protéger les maisons de style occidental de la famille contre les bandits."
+  },
+  "summary": {
+    "zh_TW": "金門西南岸的僑鄉，紅磚閩南古厝與南洋風格洋樓並排。得月樓是金門最知名的槍樓，旁邊的金水學校是僑匯興辦的小學，現為僑鄉文化展示館。",
+    "en": "An emigrant village on Kinmen's south-west coast where red-brick Hokkien houses stand beside Southeast Asian-style mansions. Deyue Tower is Kinmen's best-known gun tower, and the nearby Jinshui School, a primary school funded by emigrants' money, now tells the story of the overseas Chinese.",
+    "fr": "Un village d’émigrés sur la côte sud-ouest de Kinmen, où les maisons hokkien de brique rouge côtoient des demeures de style d’Asie du Sud-Est. La tour Deyue est la tour de tir la plus connue de Kinmen, et l’école Jinshui voisine, financée par l’argent des émigrés, raconte l’histoire des Chinois d’outre-mer."
+  },
+  "historical_narrative": {
+    "zh_TW": "水頭以黃姓為主，明清以來在此聚居。清末到民國初年，許多族人遠赴印尼、新加坡等地經商，將收入匯回家鄉興建大宅與學校。1931年旅居印尼的黃輝煌建造洋樓「得月樓」，並築起四層高的槍樓，防範當時猖獗的海盜與盜匪。1932年族人集資興建金水學校。1949年後金門成為前線，聚落進入軍管時期。1992年解除戰地政務後，水頭納入金門國家公園，古厝陸續修復為民宿和展示館，水頭碼頭也成為小三通往返廈門的港口。",
+    "en": "Shuitou is mainly a Huang-clan village, settled since the Ming and Qing. From the late Qing to the early Republic many men went to Indonesia, Singapore and elsewhere to trade and sent money home for houses and schools. In 1931 Huang Huihuang, based in Indonesia, built the Deyue mansion with a four-storey gun tower against the pirates and bandits of the time. In 1932 the clan funded the Jinshui School. After 1949 Kinmen became a front line under military rule. When military administration ended in 1992, Shuitou became part of Kinmen National Park; old houses were restored as guesthouses and exhibition spaces, and Shuitou pier became the port for ferries to Xiamen.",
+    "fr": "Shuitou est surtout un village du clan Huang, peuplé depuis les Ming et les Qing. De la fin des Qing au début de la République, de nombreux hommes partirent commercer en Indonésie, à Singapour et ailleurs, et envoyèrent leur argent au pays pour bâtir maisons et écoles. En 1931, Huang Huihuang, établi en Indonésie, fit construire la demeure Deyue avec une tour de tir de quatre étages contre les pirates et les bandits de l’époque. En 1932, le clan finança l’école Jinshui. Après 1949, Kinmen devint une ligne de front sous administration militaire. Lorsque celle-ci prit fin en 1992, Shuitou fut intégré au parc national de Kinmen ; les vieilles maisons furent restaurées en maisons d’hôtes et lieux d’exposition, et l’embarcadère de Shuitou devint le port des ferries pour Xiamen."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Late Qing – 1930s",
+      "era_category": "Late Qing",
+      "event_zh": "族人下南洋經商，僑匯回鄉興建大宅。",
+      "event_en": "Clan members trade in Southeast Asia and send money home for houses.",
+      "event_fr": "Des membres du clan commercent en Asie du Sud-Est et envoient leur argent pour bâtir des maisons."
+    },
+    {
+      "year_or_era": "1931",
+      "era_category": "Modern Era",
+      "event_zh": "黃輝煌興建得月樓與槍樓。",
+      "event_en": "Huang Huihuang builds the Deyue mansion and its gun tower.",
+      "event_fr": "Huang Huihuang fait bâtir la demeure Deyue et sa tour de tir."
+    },
+    {
+      "year_or_era": "1932",
+      "era_category": "Modern Era",
+      "event_zh": "族人集資興建金水學校。",
+      "event_en": "The clan funds the Jinshui School.",
+      "event_fr": "Le clan finance l’école Jinshui."
+    },
+    {
+      "year_or_era": "1992",
+      "era_category": "Post-WWII",
+      "event_zh": "金門解除戰地政務，水頭後納入金門國家公園。",
+      "event_en": "Military administration ends in Kinmen; Shuitou later joins Kinmen National Park.",
+      "event_fr": "Fin de l’administration militaire à Kinmen ; Shuitou intègre ensuite le parc national."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "水頭是金門僑鄉文化的縮影：南洋的財富、閩南的家族傳統與戰地歷史疊在同一座村子裡。",
+    "why_it_matters_en": "Shuitou sums up Kinmen's emigrant culture: Southeast Asian wealth, Hokkien clan tradition and front-line history layered in one village.",
+    "why_it_matters_fr": "Shuitou résume la culture d’émigration de Kinmen : richesse venue d’Asie du Sud-Est, tradition clanique hokkien et histoire de ligne de front, superposées dans un seul village.",
+    "architectural_highlights_zh": "閩南式燕尾脊古厝與帶拱廊、山牆裝飾的南洋洋樓並存；得月樓槍樓設有射口與瞭望台。",
+    "architectural_highlights_en": "Hokkien houses with swallowtail ridges stand next to colonial-style mansions with arcades and decorated gables; Deyue's gun tower has firing slits and a lookout.",
+    "architectural_highlights_fr": "Des maisons hokkien aux faîtes en queue d’hirondelle voisinent avec des demeures de style colonial à arcades et frontons décorés ; la tour Deyue possède des meurtrières et un poste de guet.",
+    "intangible_culture_zh": "宗祠祭祖與僑鄉的家書、僑批文化仍是聚落記憶的一部分。",
+    "intangible_culture_en": "Ancestral rites in the clan hall and the culture of letters and remittances (僑批) from emigrants remain part of the village's memory.",
+    "intangible_culture_fr": "Les rites ancestraux dans la salle du clan et la culture des lettres et envois d’argent des émigrés (僑批) font toujours partie de la mémoire du village."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Many houses are private homes or guesthouses: only enter buildings marked as open. Don't sit on the altars or touch offerings in the clan halls.",
+    "etiquette_tips_zh": "許多古厝是私人住宅或民宿，只進入標示開放的建築。在宗祠內不要坐在供桌上或觸碰供品。",
+    "etiquette_tips_fr": "Beaucoup de maisons sont privées ou servent de maisons d’hôtes : n’entrez que dans les bâtiments signalés comme ouverts. Ne vous asseyez pas sur les autels et ne touchez pas aux offrandes des salles de clan.",
+    "must_see_spots_en": [
+      "Deyue Tower",
+      "Jinshui School",
+      "Huang family Youtang villa"
+    ],
+    "must_see_spots_zh": [
+      "得月樓",
+      "金水學校",
+      "黃氏酉堂別業"
+    ],
+    "must_see_spots_fr": [
+      "La tour Deyue",
+      "L’école Jinshui",
+      "La villa Youtang de la famille Huang"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Deyue Tower",
+          "zh_TW": "得月樓",
+          "fr": "La tour Deyue"
+        },
+        "why": {
+          "en": "The tallest building in the village, built to watch for bandits; it shows how insecure the coast was in the 1930s.",
+          "zh_TW": "村中最高的建築，用來監看盜匪，反映1930年代海岸的不安。",
+          "fr": "Le plus haut bâtiment du village, construit pour guetter les bandits ; il montre l’insécurité de la côte dans les années 1930."
+        }
+      },
+      {
+        "name": {
+          "en": "Jinshui School",
+          "zh_TW": "金水學校",
+          "fr": "L’école Jinshui"
+        },
+        "why": {
+          "en": "A Western-style school paid for by emigrants, now an exhibition on Kinmen people overseas.",
+          "zh_TW": "僑匯興建的西式學校，現在展示金門人出洋的故事。",
+          "fr": "Une école de style occidental financée par les émigrés, aujourd’hui consacrée aux Kinmenais d’outre-mer."
+        }
+      },
+      {
+        "name": {
+          "en": "Huang family Youtang villa",
+          "zh_TW": "黃氏酉堂別業",
+          "fr": "La villa Youtang de la famille Huang"
+        },
+        "why": {
+          "en": "An older Qing-era garden residence with a pond in front, a contrast to the 20th-century mansions.",
+          "zh_TW": "清代的庭園宅第，門前有水池，和20世紀的洋樓形成對比。",
+          "fr": "Une résidence-jardin plus ancienne, de l’époque Qing, avec un bassin devant, en contraste avec les demeures du XXe siècle."
+        }
+      }
+    ],
+    "recommended_duration_min": 120,
+    "transportation_en": "Fly to Kinmen (Shangyi) Airport, about 1 hour from Taipei. Shuitou is about 10 to 15 minutes by bus or taxi from Jincheng bus station; rent a scooter to tour the island.",
+    "transportation_zh": "從台北飛金門尚義機場約1小時。從金城車站搭公車或計程車到水頭約10至15分鐘；環島建議租機車。",
+    "transportation_fr": "Vol jusqu’à l’aéroport de Kinmen (Shangyi), environ 1 heure depuis Taipei. Shuitou est à 10 à 15 minutes en bus ou en taxi de la gare routière de Jincheng ; louez un scooter pour faire le tour de l’île.",
+    "best_time_to_visit": "October to December or March to May; spring fog can delay flights. Weekday mornings are quietest.",
+    "best_time_to_visit_zh": "10月至12月或3月至5月；春季常起霧，航班可能延誤。平日早上最安靜。",
+    "best_time_to_visit_fr": "D’octobre à décembre ou de mars à mai ; le brouillard de printemps peut retarder les vols. Les matins de semaine sont les plus calmes."
+  },
+  "tags": [
+    "overseas_chinese",
+    "gun_tower",
+    "huang_clan",
+    "kinmen_national_park",
+    "hokkien_houses"
+  ],
+  "metadata": {
+    "source": "Kinmen National Park and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E6%B0%B4%E9%A0%AD%E8%81%9A%E8%90%BD",
+      "https://www.kmnp.gov.tw/"
+    ],
+    "to_verify": [
+      "Deyue Tower build year (1931) and builder Huang Huihuang (黃輝煌)",
+      "Jinshui School year (1932) and current use",
+      "Number of storeys of the gun tower",
+      "Heritage status of 酉堂別業 (national monument?)",
+      "Exact address and coordinates of Deyue Tower",
+      "Opening hours and whether entry is free"
+    ]
+  }
+}

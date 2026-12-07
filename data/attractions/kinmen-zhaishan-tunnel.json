@@ -1,0 +1,174 @@
+{
+  "id": "kinmen-zhaishan-tunnel",
+  "name": {
+    "zh_TW": "翟山坑道",
+    "en": "Zhaishan Tunnel",
+    "fr": "Tunnel de Zhaishan"
+  },
+  "location": {
+    "city_zh": "金門縣",
+    "city_en": "Kinmen County",
+    "city_fr": "Comté de Kinmen",
+    "district_zh": "金城鎮",
+    "district_en": "Jincheng Township",
+    "district_fr": "Bourg de Jincheng",
+    "address_zh": "金門縣金城鎮古城村翟山坑道",
+    "address_en": "Zhaishan Tunnel, Gucheng Village, Jincheng Township, Kinmen County",
+    "coordinates": {
+      "lat": 24.3985,
+      "lng": 118.3205
+    }
+  },
+  "category": "historical_fortress",
+  "eras": [
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1961,
+  "heritage_status": "Part of Kinmen National Park",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Soldiers blasted this waterway into solid granite in the 1960s, during the Cold War standoff across the Strait, so small landing craft could resupply Kinmen under shelter from shellfire.",
+    "zh_TW": "1960年代兩岸對峙期間，國軍在花崗岩中炸出這條水道，讓小型登陸艇能在砲火下隱蔽地為金門運補。",
+    "fr": "Dans les années 1960, en pleine confrontation de guerre froide dans le détroit, des soldats creusèrent à l’explosif cette voie d’eau dans le granit massif pour que de petites barges de débarquement puissent ravitailler Kinmen à l’abri des obus."
+  },
+  "summary": {
+    "zh_TW": "金門南岸花崗岩山體裡的地下水道坑道，呈A字形，可容小艇進出靠泊。走在幽暗的水道旁，能想像冷戰時期金門前線的運補方式；這裡也是坑道音樂節的演出場地。",
+    "en": "An underground waterway cut through the granite on Kinmen's south coast, shaped like an A so small boats could come in, berth and leave. Walking beside the dark water you get a sense of how the Cold War front line was supplied; it is also a venue for the Kinmen Tunnel Music Festival.",
+    "fr": "Une voie d’eau souterraine taillée dans le granit sur la côte sud de Kinmen, en forme de A pour que de petits bateaux puissent entrer, accoster et repartir. En longeant l’eau sombre, on comprend comment ce front de la guerre froide était ravitaillé ; le lieu accueille aussi le festival de musique des tunnels de Kinmen."
+  },
+  "historical_narrative": {
+    "zh_TW": "1958年八二三砲戰後，金門的海上運補常受砲火威脅。國軍於1961年開始在翟山花崗岩中開鑿坑道，以人工和炸藥施工，數年後完工，坑道內可停泊多艘小型登陸艇（LCVP），在砲擊中仍能卸載物資。隨著兩岸情勢趨緩，坑道逐漸停用。1992年金門解除戰地政務、1995年設立金門國家公園後，翟山坑道於1998年整修開放參觀。",
+    "en": "After the Second Taiwan Strait Crisis of 1958 (the 823 Artillery Bombardment), sea supply to Kinmen was constantly exposed to shelling. In 1961 the army began cutting a tunnel into the granite of Zhaishan by hand and with explosives; when it was finished a few years later, several small landing craft (LCVPs) could berth inside and unload even under bombardment. As tensions eased the tunnel fell out of use. After military administration ended in 1992 and Kinmen National Park was set up in 1995, the tunnel was restored and opened to visitors in 1998.",
+    "fr": "Après la deuxième crise du détroit de Taïwan en 1958 (le bombardement du 23 août), le ravitaillement de Kinmen par la mer était constamment exposé aux tirs. En 1961, l’armée commença à creuser un tunnel dans le granit de Zhaishan, à la main et à l’explosif ; une fois achevé quelques années plus tard, plusieurs petites barges de débarquement (LCVP) pouvaient y accoster et décharger même sous les bombardements. Avec la détente, le tunnel fut abandonné. Après la fin de l’administration militaire en 1992 et la création du parc national de Kinmen en 1995, il fut restauré et ouvert au public en 1998."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1958",
+      "era_category": "Post-WWII",
+      "event_zh": "八二三砲戰，金門海上運補受威脅。",
+      "event_en": "The 823 Artillery Bombardment threatens Kinmen's sea supply.",
+      "event_fr": "Le bombardement du 23 août menace le ravitaillement maritime de Kinmen."
+    },
+    {
+      "year_or_era": "1961",
+      "era_category": "Post-WWII",
+      "event_zh": "國軍開始開鑿翟山坑道。",
+      "event_en": "The army starts cutting the Zhaishan Tunnel.",
+      "event_fr": "L’armée commence à creuser le tunnel de Zhaishan."
+    },
+    {
+      "year_or_era": "1966",
+      "era_category": "Post-WWII",
+      "event_zh": "坑道完工，供小型登陸艇運補使用。",
+      "event_en": "The tunnel is finished and used by small landing craft.",
+      "event_fr": "Le tunnel est achevé et utilisé par de petites barges de débarquement."
+    },
+    {
+      "year_or_era": "1998",
+      "era_category": "Modern Era",
+      "event_zh": "整修後開放民眾參觀。",
+      "event_en": "Restored and opened to the public.",
+      "event_fr": "Restauré et ouvert au public."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "翟山坑道是金門作為冷戰前線最具代表性的軍事工程之一，展現了島嶼在長期砲擊下的生存方式。",
+    "why_it_matters_en": "One of the most striking military works of Kinmen's Cold War front line, showing how the island kept going under years of shelling.",
+    "why_it_matters_fr": "L’un des ouvrages militaires les plus frappants du front de guerre froide de Kinmen, qui montre comment l’île a tenu pendant des années de bombardements.",
+    "architectural_highlights_zh": "A字形水道貫穿花崗岩山體，兩端通往海面；人行步道沿水道而行，岩壁上仍可見開鑿痕跡。",
+    "architectural_highlights_en": "An A-shaped waterway runs through the granite hill with both ends opening to the sea; a footpath follows the water, and drill and blast marks are still visible on the rock.",
+    "architectural_highlights_fr": "Une voie d’eau en forme de A traverse la colline de granit, ses deux extrémités ouvrant sur la mer ; un sentier longe l’eau, et les traces de forage et d’explosion sont encore visibles sur la roche.",
+    "intangible_culture_zh": "坑道音樂節利用坑道的特殊音響效果舉辦音樂會。",
+    "intangible_culture_en": "The Kinmen Tunnel Music Festival uses the tunnel's acoustics for concerts.",
+    "intangible_culture_fr": "Le festival de musique des tunnels de Kinmen exploite l’acoustique du tunnel pour ses concerts."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "The path is damp and dim: wear shoes with grip, keep to the railings and don't throw anything into the water. Keep voices low; sound carries far in the tunnel.",
+    "etiquette_tips_zh": "步道潮濕昏暗，請穿防滑鞋、沿欄杆行走，不要往水中丟東西。坑道迴音大，請放低音量。",
+    "etiquette_tips_fr": "Le sentier est humide et sombre : portez des chaussures qui accrochent, restez près des rambardes et ne jetez rien dans l’eau. Parlez bas, le son porte loin dans le tunnel.",
+    "must_see_spots_en": [
+      "The A-shaped waterway",
+      "Tunnel entrance and memorial wall",
+      "Coastal military relics outside"
+    ],
+    "must_see_spots_zh": [
+      "A字形水道",
+      "坑道入口與紀念碑牆",
+      "外側海岸軍事遺跡"
+    ],
+    "must_see_spots_fr": [
+      "La voie d’eau en forme de A",
+      "L’entrée du tunnel et le mur commémoratif",
+      "Les vestiges militaires sur la côte"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "The A-shaped waterway",
+          "zh_TW": "A字形水道",
+          "fr": "La voie d’eau en forme de A"
+        },
+        "why": {
+          "en": "Walk to where the two arms meet and look out to sea: this is how boats slipped in and out unseen.",
+          "zh_TW": "走到兩條水道交會處望向海面，就能理解小艇如何隱蔽進出。",
+          "fr": "Allez jusqu’à la jonction des deux bras et regardez vers la mer : c’est ainsi que les bateaux entraient et sortaient sans être vus."
+        }
+      },
+      {
+        "name": {
+          "en": "Tunnel entrance and memorial wall",
+          "zh_TW": "坑道入口與紀念碑牆",
+          "fr": "L’entrée du tunnel et le mur commémoratif"
+        },
+        "why": {
+          "en": "The inscriptions and displays explain how and by whom the tunnel was dug.",
+          "zh_TW": "碑文和展示說明坑道由誰、如何開鑿。",
+          "fr": "Les inscriptions et panneaux expliquent comment et par qui le tunnel a été creusé."
+        }
+      },
+      {
+        "name": {
+          "en": "Coastal military relics outside",
+          "zh_TW": "外側海岸軍事遺跡",
+          "fr": "Les vestiges militaires sur la côte"
+        },
+        "why": {
+          "en": "Old gun positions and anti-landing spikes along the shore show the defence line around the tunnel.",
+          "zh_TW": "海岸邊的舊砲陣地與反登陸樁，呈現坑道周邊的防線。",
+          "fr": "Anciennes positions d’artillerie et pieux anti-débarquement le long du rivage montrent la ligne de défense autour du tunnel."
+        }
+      }
+    ],
+    "recommended_duration_min": 60,
+    "transportation_en": "About 10 minutes by scooter or taxi from Jincheng town, or 10 minutes from Kinmen (Shangyi) Airport; some local bus routes stop nearby.",
+    "transportation_zh": "從金城市區騎機車或搭計程車約10分鐘，距金門尚義機場也約10分鐘；部分公車路線在附近設站。",
+    "transportation_fr": "Environ 10 minutes en scooter ou en taxi depuis Jincheng, ou depuis l’aéroport de Kinmen (Shangyi) ; certaines lignes de bus locales s’arrêtent à proximité.",
+    "best_time_to_visit": "Any time of year; the tunnel stays cool in summer. Check the music festival dates if you want to hear a concert inside.",
+    "best_time_to_visit_zh": "全年皆宜，夏天坑道內也很涼爽。想聽坑道音樂會請查詢音樂節日期。",
+    "best_time_to_visit_fr": "Toute l’année ; le tunnel reste frais en été. Consultez les dates du festival si vous voulez y entendre un concert."
+  },
+  "tags": [
+    "cold_war",
+    "military_tunnel",
+    "granite",
+    "kinmen_national_park",
+    "tunnel_music_festival"
+  ],
+  "metadata": {
+    "source": "Kinmen National Park and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E7%BF%9F%E5%B1%B1%E5%9D%91%E9%81%93",
+      "https://www.kmnp.gov.tw/"
+    ],
+    "to_verify": [
+      "Construction years (1961–1966) and opening year (1998)",
+      "Tunnel dimensions and how many LCVPs it held (not stated in the draft)",
+      "Village name in the address (古城村?) and coordinates",
+      "Whether the Tunnel Music Festival is still held here",
+      "Opening hours, and closures for maintenance or high tide",
+      "Whether entry is free"
+    ]
+  }
+}

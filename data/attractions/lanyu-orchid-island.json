@@ -1,0 +1,177 @@
+{
+  "id": "lanyu-orchid-island",
+  "name": {
+    "zh_TW": "蘭嶼野銀部落地下屋",
+    "en": "Orchid Island (Lanyu): Tao Underground Houses of Ivalino",
+    "fr": "Île des Orchidées (Lanyu) : maisons semi-enterrées tao d’Ivalino"
+  },
+  "location": {
+    "city_zh": "臺東縣",
+    "city_en": "Taitung County",
+    "city_fr": "Comté de Taitung",
+    "district_zh": "蘭嶼鄉",
+    "district_en": "Lanyu Township",
+    "district_fr": "Canton de Lanyu",
+    "address_zh": "臺東縣蘭嶼鄉東清村野銀部落",
+    "address_en": "Ivalino (Yeyin) village, Dongqing, Lanyu Township, Taitung County",
+    "coordinates": {
+      "lat": 22.0430,
+      "lng": 121.5790
+    }
+  },
+  "category": "indigenous_cultural_site",
+  "eras": [
+    "Prehistoric & Indigenous",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "heritage_status": "Living Tao community (not a museum)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "The Tao (Yami) people built their homes half underground against typhoons; Ivalino is the village where most of these houses still stand after the government replaced most of them with concrete in the 1960s–70s.",
+    "zh_TW": "達悟族（雅美族）為抵禦颱風而建造半地下的家屋；1960至70年代政府大舉以水泥國宅取代後，野銀是保存傳統地下屋最多的部落。",
+    "fr": "Les Tao (Yami) construisaient leurs maisons à moitié enterrées pour résister aux typhons ; Ivalino est le village qui en conserve le plus, après le remplacement de la plupart d’entre elles par du béton dans les années 1960–70."
+  },
+  "summary": {
+    "zh_TW": "台灣東南外海的火山島，是達悟族的家園。野銀部落保留了成排的傳統地下屋、工作房和涼台，海邊停著雕刻彩繪的拼板舟。這是居民的家，不是展示場。",
+    "en": "A volcanic island off south-east Taiwan, home of the Tao people. In Ivalino village rows of traditional underground houses, work houses and raised resting platforms remain, and carved, painted plank boats rest on the shore. These are people's homes, not exhibits.",
+    "fr": "Une île volcanique au large du sud-est de Taïwan, patrie du peuple tao. Dans le village d’Ivalino subsistent des rangées de maisons semi-enterrées traditionnelles, d’ateliers et de plateformes de repos surélevées, et des barques de planches sculptées et peintes reposent sur le rivage. Ce sont des maisons habitées, pas des pièces de musée."
+  },
+  "historical_narrative": {
+    "zh_TW": "達悟族是台灣唯一的海洋民族原住民，語言與菲律賓巴丹群島相近，生活以飛魚季為核心，有嚴謹的禁忌與歲時祭儀。日治時期蘭嶼被劃為人類學研究區，限制外人進入。戰後政府在1960至70年代推動「改善山胞住宅」，拆除許多地下屋改建水泥房，但水泥屋不適合海島氣候。1982年起核廢料貯存場在島上啟用，引發長期的反核廢運動。野銀部落仍保有成片的傳統屋舍，是理解達悟建築與生活的最好地方。",
+    "en": "The Tao are Taiwan's only seafaring indigenous people; their language is close to that of the Batanes Islands in the Philippines, and their year centres on the flying fish season, with strict taboos and rituals. Under Japanese rule the island was kept as an anthropological research area and closed to outsiders. In the 1960s and 70s the post-war government's housing programme demolished many underground houses and replaced them with concrete blocks poorly suited to the island's climate. From 1982 a nuclear waste storage site operated on the island, prompting a long protest movement. Ivalino still keeps a cluster of traditional houses and is the best place to understand Tao architecture and life.",
+    "fr": "Les Tao sont le seul peuple autochtone marin de Taïwan ; leur langue est proche de celle des îles Batanes, aux Philippines, et leur année s’organise autour de la saison des poissons volants, avec des tabous et des rites stricts. Sous l’administration japonaise, l’île fut réservée à la recherche anthropologique et fermée aux étrangers. Dans les années 1960 et 1970, le programme de logement du gouvernement d’après-guerre fit démolir de nombreuses maisons semi-enterrées, remplacées par des blocs de béton mal adaptés au climat de l’île. À partir de 1982, un site de stockage de déchets nucléaires y fut exploité, suscitant un long mouvement de protestation. Ivalino garde encore un ensemble de maisons traditionnelles : c’est le meilleur endroit pour comprendre l’architecture et la vie des Tao."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Pre-modern",
+      "era_category": "Prehistoric & Indigenous",
+      "event_zh": "達悟族在島上建立部落，與巴丹群島往來。",
+      "event_en": "The Tao settle the island and keep ties with the Batanes Islands.",
+      "event_fr": "Les Tao s’établissent sur l’île et entretiennent des liens avec les îles Batanes."
+    },
+    {
+      "year_or_era": "Japanese era",
+      "era_category": "Japanese Colonial",
+      "event_zh": "蘭嶼劃為人類學研究區，限制外人進入。",
+      "event_en": "The island is set aside for anthropological research and closed to outsiders.",
+      "event_fr": "L’île est réservée à la recherche anthropologique et fermée aux étrangers."
+    },
+    {
+      "year_or_era": "1960s–1970s",
+      "era_category": "Post-WWII",
+      "event_zh": "國宅計畫拆除多數傳統地下屋。",
+      "event_en": "A housing programme demolishes most traditional underground houses.",
+      "event_fr": "Un programme de logement fait démolir la plupart des maisons semi-enterrées."
+    },
+    {
+      "year_or_era": "1982",
+      "era_category": "Modern Era",
+      "event_zh": "蘭嶼核廢料貯存場啟用，反核廢運動隨之展開。",
+      "event_en": "The nuclear waste storage site opens; a protest movement follows.",
+      "event_fr": "Ouverture du site de stockage de déchets nucléaires ; un mouvement de protestation s’ensuit."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "地下屋是達悟族適應颱風與海島環境的建築智慧，也見證了國家政策對原住民生活的衝擊。",
+    "why_it_matters_en": "The underground houses show how the Tao adapted to typhoons and island life, and they bear witness to how state policy disrupted indigenous life.",
+    "why_it_matters_fr": "Les maisons semi-enterrées montrent comment les Tao se sont adaptés aux typhons et à la vie insulaire, et témoignent de l’impact des politiques de l’État sur la vie autochtone.",
+    "architectural_highlights_zh": "主屋挖入地面、以石塊砌牆，屋頂貼近地表以避風；旁邊有地上的工作房和高架涼台，形成一組家屋。",
+    "architectural_highlights_en": "The main house is dug into the ground with stone-lined walls and a roof close to ground level against the wind; beside it stand a work house and a raised open platform, together forming one household.",
+    "architectural_highlights_fr": "La maison principale est creusée dans le sol, avec des murs de pierre et un toit au ras du sol pour échapper au vent ; à côté se dressent un atelier et une plateforme ouverte surélevée, formant ensemble un foyer.",
+    "intangible_culture_zh": "飛魚季的招魚祭、拼板舟（tatala）的製作與下水禮，是達悟文化的核心。",
+    "intangible_culture_en": "The flying fish rituals and the building and launching of plank boats (tatala) are at the heart of Tao culture.",
+    "intangible_culture_fr": "Les rites des poissons volants ainsi que la construction et la mise à l’eau des barques de planches (tatala) sont au cœur de la culture tao."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Ask before photographing people, houses or boats, and accept a no. Never touch or sit in a tatala, don't walk into homes or onto platforms uninvited, and don't touch drying flying fish. Consider a local Tao guide.",
+    "etiquette_tips_zh": "拍攝人、屋舍或船之前先詢問，對方拒絕就不要拍。不要觸摸或坐上拼板舟，未經邀請不要進入屋舍或涼台，也不要碰曬乾中的飛魚。建議請在地達悟族導覽。",
+    "etiquette_tips_fr": "Demandez avant de photographier des personnes, des maisons ou des barques, et acceptez un refus. Ne touchez jamais une tatala et ne vous y asseyez pas, n’entrez pas dans les maisons ni sur les plateformes sans invitation et ne touchez pas les poissons volants qui sèchent. Pensez à un guide tao local.",
+    "must_see_spots_en": [
+      "Ivalino underground houses",
+      "Tatala plank boats on the shore",
+      "The coastal road round the island"
+    ],
+    "must_see_spots_zh": [
+      "野銀部落地下屋",
+      "岸邊的拼板舟",
+      "環島公路"
+    ],
+    "must_see_spots_fr": [
+      "Les maisons semi-enterrées d’Ivalino",
+      "Les barques tatala sur le rivage",
+      "La route côtière qui fait le tour de l’île"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Ivalino underground houses",
+          "zh_TW": "野銀部落地下屋",
+          "fr": "Les maisons semi-enterrées d’Ivalino"
+        },
+        "why": {
+          "en": "The largest surviving group of traditional Tao homes; a local guide can explain how each part of the household is used.",
+          "zh_TW": "保存最多傳統家屋的部落；在地導覽可以說明家屋各部分的用途。",
+          "fr": "Le plus grand ensemble de maisons tao traditionnelles ; un guide local explique l’usage de chaque partie du foyer."
+        }
+      },
+      {
+        "name": {
+          "en": "Tatala plank boats on the shore",
+          "zh_TW": "岸邊的拼板舟",
+          "fr": "Les barques tatala sur le rivage"
+        },
+        "why": {
+          "en": "Built from many wooden planks without nails and painted with the eye of the boat; look, but do not touch.",
+          "zh_TW": "以多塊木板拼合而成、不用鐵釘，船身繪有船眼紋；請只看不摸。",
+          "fr": "Assemblées de nombreuses planches sans clous et peintes de « l’œil du bateau » ; regardez sans toucher."
+        }
+      },
+      {
+        "name": {
+          "en": "The coastal road round the island",
+          "zh_TW": "環島公路",
+          "fr": "La route côtière qui fait le tour de l’île"
+        },
+        "why": {
+          "en": "About 37 km of road past villages, volcanic rocks and goats; a scooter loop takes half a day with stops.",
+          "zh_TW": "約37公里，沿途經過部落、火山岩和山羊；騎機車含停留約半天。",
+          "fr": "Environ 37 km de route le long des villages, des roches volcaniques et des chèvres ; une demi-journée en scooter avec les arrêts."
+        }
+      }
+    ],
+    "recommended_duration_min": 1440,
+    "transportation_en": "Fly from Taitung Airport (about 25 minutes, small plane, book early) or take the ferry from Fugang port in Taitung (about 2 to 2.5 hours; seasonal ferries also run from Houbihu in Kenting). Rent a scooter on the island; Ivalino is on the east coast.",
+    "transportation_zh": "從台東機場搭小飛機約25分鐘（需提早訂位），或從台東富岡漁港搭船約2至2.5小時（旺季也有墾丁後壁湖船班）。島上租機車，野銀部落在東岸。",
+    "transportation_fr": "Vol depuis l’aéroport de Taitung (environ 25 minutes en petit avion, à réserver tôt) ou ferry depuis le port de Fugang à Taitung (environ 2 h à 2 h 30 ; des ferries saisonniers partent aussi de Houbihu, à Kenting). Louez un scooter sur l’île ; Ivalino est sur la côte est.",
+    "best_time_to_visit": "April to October; the sea is rough in winter and boats are often cancelled. During the flying fish season (about February to June) observe the extra taboos around boats and fish.",
+    "best_time_to_visit_zh": "4月至10月；冬季風浪大，船班常取消。飛魚季（約2月至6月）期間請特別尊重船隻與漁獲相關的禁忌。",
+    "best_time_to_visit_fr": "D’avril à octobre ; en hiver la mer est forte et les bateaux souvent annulés. Pendant la saison des poissons volants (environ de février à juin), respectez les tabous supplémentaires autour des barques et du poisson."
+  },
+  "tags": [
+    "tao_yami",
+    "underground_houses",
+    "tatala",
+    "flying_fish",
+    "offshore_island"
+  ],
+  "metadata": {
+    "source": "Council of Indigenous Peoples, Lanyu Township Office, East Coast National Scenic Area and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E8%98%AD%E5%B6%BC",
+      "https://zh.wikipedia.org/wiki/%E9%87%8E%E9%8A%80%E9%83%A8%E8%90%BD"
+    ],
+    "to_verify": [
+      "Village and address: Ivalino (野銀) belongs to 東清村?",
+      "Coordinates of the underground house cluster",
+      "Years of the housing programme (1966–1980?)",
+      "Flying fish season months and visitor taboos",
+      "Flight time, ferry times and the Houbihu route",
+      "Road length round the island (about 37 km?)",
+      "Whether a visitor fee or registration applies"
+    ]
+  }
+}

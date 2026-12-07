@@ -1,0 +1,172 @@
+{
+  "id": "chishang-brown-boulevard",
+  "name": {
+    "zh_TW": "池上伯朗大道與大坡池",
+    "en": "Chishang Brown Boulevard and Dapo Pond",
+    "fr": "Avenue Brown de Chishang et étang de Dapo"
+  },
+  "location": {
+    "city_zh": "臺東縣",
+    "city_en": "Taitung County",
+    "city_fr": "Comté de Taitung",
+    "district_zh": "池上鄉",
+    "district_en": "Chishang Township",
+    "district_fr": "Canton de Chishang",
+    "address_zh": "臺東縣池上鄉伯朗大道",
+    "address_en": "Brown Boulevard, Chishang Township, Taitung County",
+    "coordinates": {
+      "lat": 23.1065,
+      "lng": 121.2275
+    }
+  },
+  "category": "natural_cultural_landscape",
+  "eras": [
+    "Prehistoric & Indigenous",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "heritage_status": "Part of East Rift Valley National Scenic Area (花東縱谷國家風景區)",
+  "appeal": "pure",
+  "summary": {
+    "zh_TW": "花東縱谷中的稻田小路，兩側沒有電線桿，一路望向中央山脈和海岸山脈。騎單車穿過稻田，再到鄉間的大坡池看水鳥和倒影。",
+    "en": "A farm road through the rice paddies of the East Rift Valley, with no power poles to break the view of the Central and Coastal Mountain Ranges. Cycle through the fields, then stop at Dapo Pond for water birds and reflections.",
+    "fr": "Une route agricole au milieu des rizières de la vallée du Rift oriental, sans aucun poteau électrique pour gâcher la vue sur la chaîne Centrale et la chaîne Côtière. On traverse les champs à vélo avant de s’arrêter à l’étang de Dapo, pour les oiseaux d’eau et les reflets."
+  },
+  "historical_narrative": {
+    "zh_TW": "池上位於花東縱谷南段，阿美族和布農族在此生活已久，清末起漢人陸續入墾。日治時期修築水圳、擴大水田，池上米因新武呂溪的水質和溫差而聞名。戰後池上米成為台灣知名的稻米品牌。1990年代一則伯朗咖啡廣告在這條田間小路拍攝，「伯朗大道」因此得名；2013年長榮航空廣告中金城武坐過的茄苳樹讓這裡爆紅。地方為保全景觀將電線地下化，並自2009年起舉辦池上秋收稻穗藝術節。大坡池是縱谷中的天然濕地，位於鄉內西側。",
+    "en": "Chishang lies in the southern East Rift Valley, long home to the Amis and Bunun peoples; Han farmers arrived from the late Qing. Under Japanese rule irrigation channels were dug and paddy fields expanded, and Chishang rice became known for the clean water of the Xinwulu River and the wide day-night temperature range. After the war it became one of Taiwan's best-known rice brands. In the 1990s a Mr. Brown Coffee advert was filmed on this farm road, which gave it its name; in 2013 an EVA Air advert with the actor Takeshi Kaneshiro under a lone tree made it famous. The township buried the power lines to protect the view and has held an autumn harvest arts festival since 2009. Dapo Pond is a natural wetland on the west side of the township.",
+    "fr": "Chishang se trouve dans le sud de la vallée du Rift oriental, territoire ancien des Amis et des Bunun ; les cultivateurs han y arrivèrent à la fin des Qing. Sous l’administration japonaise, des canaux d’irrigation furent creusés et les rizières agrandies ; le riz de Chishang se fit connaître grâce à l’eau pure de la rivière Xinwulu et aux forts écarts de température entre le jour et la nuit. Après la guerre, il devint l’une des marques de riz les plus réputées de Taïwan. Dans les années 1990, une publicité pour le café Mr. Brown fut tournée sur ce chemin agricole, qui en tira son nom ; en 2013, une publicité d’EVA Air avec l’acteur Takeshi Kaneshiro sous un arbre solitaire le rendit célèbre. La commune a enterré les lignes électriques pour préserver la vue et organise depuis 2009 un festival artistique des moissons d’automne. L’étang de Dapo est une zone humide naturelle à l’ouest de la commune."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Japanese era",
+      "era_category": "Japanese Colonial",
+      "event_zh": "修築水圳、擴大水田，池上米開始聞名。",
+      "event_en": "Irrigation channels and new paddies; Chishang rice gains its reputation.",
+      "event_fr": "Canaux d’irrigation et nouvelles rizières ; le riz de Chishang se fait un nom."
+    },
+    {
+      "year_or_era": "1990s",
+      "era_category": "Modern Era",
+      "event_zh": "伯朗咖啡廣告在此拍攝，「伯朗大道」得名。",
+      "event_en": "A Mr. Brown Coffee advert is filmed here, giving the road its name.",
+      "event_fr": "Une publicité pour le café Mr. Brown y est tournée et donne son nom à la route."
+    },
+    {
+      "year_or_era": "2009",
+      "era_category": "Modern Era",
+      "event_zh": "首屆池上秋收稻穗藝術節。",
+      "event_en": "First Chishang Autumn Rice Harvest Arts Festival.",
+      "event_fr": "Premier festival artistique des moissons d’automne de Chishang."
+    },
+    {
+      "year_or_era": "2013",
+      "era_category": "Modern Era",
+      "event_zh": "長榮航空廣告的「金城武樹」讓伯朗大道爆紅。",
+      "event_en": "The 'Takeshi Kaneshiro tree' from an EVA Air advert makes the road famous.",
+      "event_fr": "« L’arbre de Takeshi Kaneshiro », vu dans une publicité d’EVA Air, rend la route célèbre."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "一個鄉鎮為了保住稻田景觀而把電線地下化，並在田中央辦音樂會，是台灣農村景觀保存的代表例子。",
+    "why_it_matters_en": "A rural township that buried its power lines to keep the paddy view and holds concerts in the middle of the fields: a leading example of landscape care in rural Taiwan.",
+    "why_it_matters_fr": "Une commune rurale qui a enterré ses lignes électriques pour préserver la vue sur les rizières et organise des concerts au milieu des champs : un exemple marquant de protection du paysage dans les campagnes taïwanaises.",
+    "architectural_highlights_zh": "筆直的田間小路、整片沒有建物和電線桿的稻田，背景是兩側山脈；大坡池有環湖步道。",
+    "architectural_highlights_en": "Straight farm lanes and open paddies without buildings or poles, framed by mountains on both sides; Dapo Pond has a lakeside path.",
+    "architectural_highlights_fr": "Des chemins agricoles rectilignes et des rizières dégagées, sans bâtiments ni poteaux, encadrées de montagnes des deux côtés ; l’étang de Dapo est bordé d’un sentier.",
+    "intangible_culture_zh": "池上飯包（便當）源自當地，鄉內有便當文化故事館。",
+    "intangible_culture_en": "The Chishang lunchbox (池上飯包) comes from here; the township has a small lunchbox museum.",
+    "intangible_culture_fr": "La boîte-repas de Chishang (池上飯包) est née ici ; la commune possède un petit musée qui lui est consacré."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "The paddies are working farms: stay on the road, don't walk into the fields for photos and give way to farm vehicles.",
+    "etiquette_tips_zh": "稻田是農民的生計：請走在道路上，不要為了拍照踏進田裡，並禮讓農用車輛。",
+    "etiquette_tips_fr": "Les rizières sont des exploitations en activité : restez sur la route, n’entrez pas dans les champs pour les photos et laissez passer les engins agricoles.",
+    "must_see_spots_en": [
+      "Brown Boulevard by bike",
+      "The 'Takeshi Kaneshiro tree'",
+      "Dapo Pond"
+    ],
+    "must_see_spots_zh": [
+      "騎單車走伯朗大道",
+      "金城武樹",
+      "大坡池"
+    ],
+    "must_see_spots_fr": [
+      "L’avenue Brown à vélo",
+      "« L’arbre de Takeshi Kaneshiro »",
+      "L’étang de Dapo"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Brown Boulevard by bike",
+          "zh_TW": "騎單車走伯朗大道",
+          "fr": "L’avenue Brown à vélo"
+        },
+        "why": {
+          "en": "The flat lanes are made for cycling; the colour changes from green to gold as the two rice crops ripen.",
+          "zh_TW": "平坦的田間小路最適合騎車；兩期稻作成熟前後，景色由綠轉金。",
+          "fr": "Les chemins plats se prêtent au vélo ; la couleur passe du vert à l’or au fil des deux récoltes de riz."
+        }
+      },
+      {
+        "name": {
+          "en": "The 'Takeshi Kaneshiro tree'",
+          "zh_TW": "金城武樹",
+          "fr": "« L’arbre de Takeshi Kaneshiro »"
+        },
+        "why": {
+          "en": "The lone tree from the 2013 advert that put Chishang on the map.",
+          "zh_TW": "2013年廣告中的那棵樹，讓池上一夕成名。",
+          "fr": "L’arbre solitaire de la publicité de 2013 qui a fait connaître Chishang."
+        }
+      },
+      {
+        "name": {
+          "en": "Dapo Pond",
+          "zh_TW": "大坡池",
+          "fr": "L’étang de Dapo"
+        },
+        "why": {
+          "en": "A quiet natural wetland with a path round it, good at dawn or dusk for birds and mountain reflections.",
+          "zh_TW": "安靜的天然濕地，有環湖步道，清晨或傍晚可看水鳥和山的倒影。",
+          "fr": "Une zone humide naturelle et calme, avec un sentier de tour ; idéale à l’aube ou au crépuscule pour les oiseaux et les reflets des montagnes."
+        }
+      }
+    ],
+    "recommended_duration_min": 180,
+    "transportation_en": "Train to Chishang Station on the Taitung line (about 1 hour from Taitung or 1.5 to 2 hours from Hualien). Bike rental shops are by the station; the boulevard is about 3 km away.",
+    "transportation_zh": "搭台鐵到池上車站（台東約1小時、花蓮約1.5至2小時）。車站旁有單車出租，伯朗大道距車站約3公里。",
+    "transportation_fr": "Train jusqu’à la gare de Chishang sur la ligne de Taitung (environ 1 h depuis Taitung, 1 h 30 à 2 h depuis Hualien). Des loueurs de vélos se trouvent près de la gare ; l’avenue est à environ 3 km.",
+    "best_time_to_visit": "June–July and October–November when the rice is golden before harvest; April–May and August–September for green fields. Early morning has the best light and least wind.",
+    "best_time_to_visit_zh": "6至7月與10至11月收割前稻穗金黃；4至5月與8至9月是綠色稻田。清晨光線最好、風也最小。",
+    "best_time_to_visit_fr": "Juin–juillet et octobre–novembre, quand le riz est doré avant la récolte ; avril–mai et août–septembre pour les champs verts. Le petit matin offre la plus belle lumière et le moins de vent.",
+    "always_open": true
+  },
+  "tags": [
+    "rice_paddies",
+    "east_rift_valley",
+    "cycling",
+    "chishang_rice",
+    "harvest_festival"
+  ],
+  "metadata": {
+    "source": "East Rift Valley National Scenic Area Administration, Chishang Township Office and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E4%BC%AF%E6%9C%97%E5%A4%A7%E9%81%93",
+      "https://www.erv-nsa.gov.tw/"
+    ],
+    "to_verify": [
+      "Year of the Mr. Brown Coffee advert",
+      "Whether the 'Takeshi Kaneshiro tree' is still standing (damaged by a typhoon in 2014?)",
+      "First year of the harvest festival (2009?)",
+      "Harvest months for the two crops",
+      "Coordinates of the boulevard midpoint and distance from the station",
+      "Whether a fee or entry control applies during the festival"
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "id": "penghu-tianhou-temple",
+  "name": {
+    "zh_TW": "澎湖天后宮與中央老街",
+    "en": "Penghu Tianhou Temple and Zhongyang Old Street",
+    "fr": "Temple Tianhou de Penghu et vieille rue Zhongyang"
+  },
+  "location": {
+    "city_zh": "澎湖縣",
+    "city_en": "Penghu County",
+    "city_fr": "Comté de Penghu",
+    "district_zh": "馬公市",
+    "district_en": "Magong City",
+    "district_fr": "Ville de Magong",
+    "address_zh": "澎湖縣馬公市正義街1號",
+    "address_en": "No. 1, Zhengyi St., Magong City, Penghu County",
+    "coordinates": {
+      "lat": 23.5641,
+      "lng": 119.5651
+    }
+  },
+  "category": "temple_shrine",
+  "eras": [
+    "Kingdom of Tungning (1661–1683)",
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "heritage_status": "National Monument (國定古蹟)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Generally held to be the oldest Mazu temple in Taiwan, already standing in the late Ming; a 1604 stone tablet found here records a Ming general ordering the Dutch to leave Penghu.",
+    "zh_TW": "一般認為是台灣最古老的媽祖廟，明末即已存在；廟中出土的1604年石碑記載明朝將領沈有容諭退荷蘭人離開澎湖。",
+    "fr": "Considéré comme le plus ancien temple de Mazu de Taïwan, il existait déjà à la fin des Ming ; une stèle de 1604 découverte sur place relate l’ordre donné aux Néerlandais par un général Ming de quitter Penghu."
+  },
+  "summary": {
+    "zh_TW": "馬公港邊的媽祖廟，木雕和彩繪出自1920年代潮州名匠之手。廟後就是中央老街，石板巷裡有四眼井和老屋，是馬公最早的街區。",
+    "en": "A Mazu temple by Magong harbour, with woodcarving and painting by a Chaozhou master of the 1920s. Behind it lies Zhongyang Old Street, Magong's oldest quarter, with stone-paved lanes, old houses and the Four-Eyed Well.",
+    "fr": "Un temple de Mazu au bord du port de Magong, dont les boiseries et les peintures sont l’œuvre d’un maître de Chaozhou des années 1920. Derrière lui s’étend la vieille rue Zhongyang, le plus ancien quartier de Magong, avec ses ruelles pavées, ses vieilles maisons et le puits aux Quatre Yeux."
+  },
+  "historical_narrative": {
+    "zh_TW": "澎湖是福建漁民往來台灣海峽的中繼站，媽祖信仰很早就在此生根。天后宮的創建年代說法不一，但明末已見記載。1604年荷蘭人韋麻郎占據澎湖，明將沈有容率軍前來諭退，1919年整修時在廟中挖出記載此事的石碑。1683年施琅在澎湖海戰擊敗明鄭水師，奏稱得媽祖助戰，清廷因此敕封天后，廟也改稱天后宮。現存建築是1922至1923年由潮州匠師藍木主持重建，日治時期馬公的街市也以此為中心發展。廟旁的中央街與四眼井一帶，是馬公最早形成的商業街。",
+    "en": "Penghu was a stopover for Fujian fishermen crossing the Taiwan Strait, and Mazu worship took root early. Accounts differ on when the temple was founded, but it is recorded in the late Ming. In 1604 the Dutch under Wybrand van Warwijck occupied Penghu and the Ming general Shen Yourong came to order them out; a tablet recording this was dug up in the temple during repairs in 1919. In 1683 the Qing admiral Shi Lang defeated the Zheng fleet at the Battle of Penghu and credited Mazu with his victory; the court gave her the title Tianhou (Empress of Heaven) and the temple took that name. The present building was rebuilt in 1922–1923 under the Chaozhou master Lan Mu. Zhongyang Street and the Four-Eyed Well beside it form Magong's earliest market street.",
+    "fr": "Penghu était une escale pour les pêcheurs du Fujian traversant le détroit de Taïwan, et le culte de Mazu s’y implanta tôt. La date de fondation du temple varie selon les sources, mais il est attesté à la fin des Ming. En 1604, les Néerlandais de Wybrand van Warwijck occupèrent Penghu et le général Ming Shen Yourong vint leur ordonner de partir ; une stèle relatant l’épisode fut exhumée dans le temple lors de travaux en 1919. En 1683, l’amiral Qing Shi Lang vainquit la flotte des Zheng à la bataille de Penghu et attribua sa victoire à Mazu ; la cour lui conféra le titre de Tianhou (Impératrice céleste) et le temple prit ce nom. Le bâtiment actuel fut reconstruit en 1922–1923 sous la direction du maître de Chaozhou Lan Mu. La rue Zhongyang et le puits aux Quatre Yeux voisins forment la plus ancienne rue commerçante de Magong."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1604",
+      "era_category": "Late Ming",
+      "event_zh": "沈有容諭退占據澎湖的荷蘭人。",
+      "event_en": "Shen Yourong orders the Dutch occupying Penghu to leave.",
+      "event_fr": "Shen Yourong ordonne aux Néerlandais occupant Penghu de partir."
+    },
+    {
+      "year_or_era": "1683",
+      "era_category": "Kingdom of Tungning",
+      "event_zh": "施琅在澎湖海戰獲勝，媽祖受封天后，廟改稱天后宮。",
+      "event_en": "Shi Lang wins the Battle of Penghu; Mazu is titled Tianhou and the temple renamed.",
+      "event_fr": "Shi Lang remporte la bataille de Penghu ; Mazu reçoit le titre de Tianhou et le temple est rebaptisé."
+    },
+    {
+      "year_or_era": "1919",
+      "era_category": "Japanese Colonial",
+      "event_zh": "整修時出土「沈有容諭退紅毛番韋麻郎等」石碑。",
+      "event_en": "Repairs uncover the Shen Yourong tablet.",
+      "event_fr": "Des travaux mettent au jour la stèle de Shen Yourong."
+    },
+    {
+      "year_or_era": "1922–1923",
+      "era_category": "Japanese Colonial",
+      "event_zh": "潮州匠師藍木主持重建，成為今日樣貌。",
+      "event_en": "Rebuilt under the Chaozhou master Lan Mu into its present form.",
+      "event_fr": "Reconstruit sous la direction du maître de Chaozhou Lan Mu, dans sa forme actuelle."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "天后宮見證了澎湖作為海峽門戶的地位，也是明、荷、鄭、清各方勢力交會的實物證據。",
+    "why_it_matters_en": "The temple marks Penghu's role as the gateway to the Strait, where Ming, Dutch, Zheng and Qing powers met.",
+    "why_it_matters_fr": "Le temple rappelle le rôle de Penghu comme porte du détroit, où se croisèrent les Ming, les Néerlandais, les Zheng et les Qing.",
+    "architectural_highlights_zh": "潮州式建築，屋脊低平、木雕細緻，未使用鐵釘；彩繪與剪黏保存良好。",
+    "architectural_highlights_en": "Chaozhou-style building with low, gentle roof ridges and fine woodcarving joined without nails; the paintings and cut-shard decorations are well preserved.",
+    "architectural_highlights_fr": "Un édifice de style Chaozhou, aux faîtes de toit bas et doux, avec des boiseries fines assemblées sans clous ; peintures et décors en tessons découpés sont bien conservés.",
+    "intangible_culture_zh": "農曆三月媽祖誕辰前後有祭典與遶境。",
+    "intangible_culture_en": "Festivals and processions are held around Mazu's birthday in the third lunar month.",
+    "intangible_culture_fr": "Fêtes et processions ont lieu autour de l’anniversaire de Mazu, au troisième mois lunaire."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Enter by the right-hand door and leave by the left, don't step on the raised thresholds and don't photograph worshippers' faces. Lower your voice in the main hall.",
+    "etiquette_tips_zh": "從右側龍門進、左側虎門出，不要踩門檻，不要拍攝信眾的臉。正殿內請放低音量。",
+    "etiquette_tips_fr": "Entrez par la porte de droite et sortez par celle de gauche, ne marchez pas sur les seuils surélevés et ne photographiez pas le visage des fidèles. Parlez à voix basse dans la salle principale.",
+    "must_see_spots_en": [
+      "Shen Yourong tablet",
+      "Woodcarving of the main hall",
+      "Four-Eyed Well on Zhongyang Street"
+    ],
+    "must_see_spots_zh": [
+      "沈有容諭退紅毛番碑",
+      "正殿木雕",
+      "中央街四眼井"
+    ],
+    "must_see_spots_fr": [
+      "La stèle de Shen Yourong",
+      "Les boiseries de la salle principale",
+      "Le puits aux Quatre Yeux, rue Zhongyang"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Shen Yourong tablet",
+          "zh_TW": "沈有容諭退紅毛番碑",
+          "fr": "La stèle de Shen Yourong"
+        },
+        "why": {
+          "en": "One of the oldest inscriptions in Taiwan, and early written proof of Dutch activity in the Strait.",
+          "zh_TW": "台灣現存最古老的碑文之一，也是荷蘭人在海峽活動的早期文字證據。",
+          "fr": "L’une des plus anciennes inscriptions de Taïwan, et une trace écrite précoce de la présence néerlandaise dans le détroit."
+        }
+      },
+      {
+        "name": {
+          "en": "Woodcarving of the main hall",
+          "zh_TW": "正殿木雕",
+          "fr": "Les boiseries de la salle principale"
+        },
+        "why": {
+          "en": "Look up at the brackets and beams: the 1920s Chaozhou carving is among the finest in Taiwan.",
+          "zh_TW": "抬頭看斗栱與樑架，1920年代的潮州木雕是全台精品。",
+          "fr": "Levez les yeux vers les consoles et les poutres : les sculptures de Chaozhou des années 1920 comptent parmi les plus belles de Taïwan."
+        }
+      },
+      {
+        "name": {
+          "en": "Four-Eyed Well on Zhongyang Street",
+          "zh_TW": "中央街四眼井",
+          "fr": "Le puits aux Quatre Yeux, rue Zhongyang"
+        },
+        "why": {
+          "en": "A well with four openings so several families could draw water at once; the lanes around it are Magong's oldest.",
+          "zh_TW": "井口分成四個，方便多戶同時汲水；周圍巷弄是馬公最古老的街區。",
+          "fr": "Un puits à quatre ouvertures pour que plusieurs familles puissent puiser en même temps ; les ruelles autour sont les plus anciennes de Magong."
+        }
+      }
+    ],
+    "recommended_duration_min": 90,
+    "transportation_en": "Fly to Penghu (Magong) Airport, about 50 minutes from Taipei, Taichung or Kaohsiung, or take a ferry from Kaohsiung or Chiayi (Budai). The temple is in central Magong, a short walk from the harbour.",
+    "transportation_zh": "從台北、台中或高雄飛往澎湖馬公機場約50分鐘，或從高雄、嘉義布袋搭船。天后宮在馬公市區，離港口步行可到。",
+    "transportation_fr": "Vol jusqu’à l’aéroport de Penghu (Magong), environ 50 minutes depuis Taipei, Taichung ou Kaohsiung, ou ferry depuis Kaohsiung ou Chiayi (Budai). Le temple est au centre de Magong, à quelques minutes à pied du port.",
+    "best_time_to_visit": "April to October; winter is very windy and flights or ferries may be cancelled. Mornings are quieter in the temple.",
+    "best_time_to_visit_zh": "4月至10月；冬季東北季風強，航班或船班可能取消。早上廟裡比較安靜。",
+    "best_time_to_visit_fr": "D’avril à octobre ; l’hiver est très venteux et vols ou ferries peuvent être annulés. Le temple est plus calme le matin.",
+    "free_entry": true
+  },
+  "tags": [
+    "mazu",
+    "oldest_temple",
+    "chaozhou_woodcarving",
+    "dutch_penghu",
+    "old_street"
+  ],
+  "metadata": {
+    "source": "Bureau of Cultural Heritage (國家文化資產網), Penghu County Government and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E6%BE%8E%E6%B9%96%E5%A4%A9%E5%90%8E%E5%AE%AE",
+      "https://nchdb.boch.gov.tw/"
+    ],
+    "to_verify": [
+      "Founding date (1592? earlier?) and 'oldest Mazu temple' claim",
+      "Year the tablet was found (1919?) and its exact title",
+      "Rebuild years (1922–1923) and the master's name 藍木",
+      "Whether the woodwork is joined without nails",
+      "Flight and ferry times",
+      "Coordinates"
+    ]
+  }
+}

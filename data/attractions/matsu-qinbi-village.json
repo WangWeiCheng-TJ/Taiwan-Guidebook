@@ -1,0 +1,177 @@
+{
+  "id": "matsu-qinbi-village",
+  "name": {
+    "zh_TW": "北竿芹壁聚落",
+    "en": "Qinbi Village, Beigan",
+    "fr": "Village de Qinbi, Beigan"
+  },
+  "location": {
+    "city_zh": "連江縣",
+    "city_en": "Lienchiang County",
+    "city_fr": "Comté de Lienchiang",
+    "district_zh": "北竿鄉",
+    "district_en": "Beigan Township",
+    "district_fr": "Canton de Beigan",
+    "address_zh": "連江縣北竿鄉芹壁村",
+    "address_en": "Qinbi Village, Beigan Township, Lienchiang County",
+    "coordinates": {
+      "lat": 26.2245,
+      "lng": 119.9895
+    }
+  },
+  "category": "traditional_residence",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "heritage_status": "Settlement preservation area (聚落保存)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "A fishing village built by settlers from the Changle area of eastern Fujian; its granite houses date mostly from the shrimp-fishing boom of the early 20th century and are the best-kept eastern Fujian settlement in Matsu.",
+    "zh_TW": "由閩東長樂一帶移民建立的漁村；花崗岩石屋多建於20世紀初蝦皮漁業興盛時期，是馬祖保存最完整的閩東聚落。",
+    "fr": "Un village de pêcheurs fondé par des colons venus de la région de Changle, dans l’est du Fujian ; ses maisons de granit datent pour la plupart de l’essor de la pêche aux crevettes au début du XXe siècle, et c’est l’ensemble de style Fujian oriental le mieux conservé de Matsu."
+  },
+  "summary": {
+    "zh_TW": "依山面海的花崗岩石屋聚落，屋頂壓著石塊防風，正對海中的龜島。許多石屋整修成民宿和咖啡館，是馬祖最有代表性的風景。",
+    "en": "Granite houses climbing a hillside above the sea, roofs weighted with stones against the wind, facing Turtle Island in the bay. Many houses are now guesthouses and cafés; it is the classic view of Matsu.",
+    "fr": "Des maisons de granit accrochées à une colline au-dessus de la mer, aux toits lestés de pierres contre le vent, face à l’îlot de la Tortue dans la baie. Beaucoup sont devenues maisons d’hôtes et cafés ; c’est la vue emblématique de Matsu."
+  },
+  "historical_narrative": {
+    "zh_TW": "芹壁的居民多來自福建長樂，清代起季節性來此捕魚，後定居。20世紀初，馬祖海域的蝦皮漁業興盛，芹壁漁民致富，興建了一批以花崗岩砌成的閩東式石屋。地方傳說中也有海盜陳忠平在此建屋的故事。1949年後馬祖成為軍事前線，實施戰地政務，漁業衰退、人口外移，聚落幾乎廢棄。1992年解除戰地政務後，芹壁被列為聚落保存，石屋陸續修復為民宿和咖啡館。",
+    "en": "Most of Qinbi's families came from Changle in Fujian, fishing here seasonally from the Qing period before settling. In the early 20th century the shrimp fishery around Matsu boomed, and Qinbi's fishermen built a group of eastern-Fujian-style houses in granite. Local legend also says the pirate Chen Zhongping built a house here. After 1949 Matsu became a military front line under military administration; fishing declined, people left and the village was almost abandoned. After military administration ended in 1992, Qinbi was listed as a preserved settlement and the houses were gradually restored as guesthouses and cafés.",
+    "fr": "La plupart des familles de Qinbi venaient de Changle, au Fujian ; elles y pêchaient de façon saisonnière depuis l’époque Qing avant de s’y établir. Au début du XXe siècle, la pêche aux petites crevettes connut un essor autour de Matsu, et les pêcheurs de Qinbi bâtirent un ensemble de maisons de granit de style Fujian oriental. Une légende locale raconte aussi que le pirate Chen Zhongping y fit construire une maison. Après 1949, Matsu devint une ligne de front sous administration militaire ; la pêche déclina, les habitants partirent et le village fut presque abandonné. Après la fin de l’administration militaire en 1992, Qinbi fut classé comme site de préservation et ses maisons peu à peu restaurées en maisons d’hôtes et cafés."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Qing era",
+      "era_category": "Qing Dynasty",
+      "event_zh": "長樂漁民季節性來此捕魚，後定居。",
+      "event_en": "Fishermen from Changle come seasonally, then settle.",
+      "event_fr": "Des pêcheurs de Changle viennent en saison, puis s’installent."
+    },
+    {
+      "year_or_era": "Early 20th century",
+      "era_category": "Modern Era",
+      "event_zh": "蝦皮漁業興盛，興建花崗岩石屋。",
+      "event_en": "The shrimp fishery booms and the granite houses are built.",
+      "event_fr": "Essor de la pêche aux crevettes ; construction des maisons de granit."
+    },
+    {
+      "year_or_era": "1949–1992",
+      "era_category": "Post-WWII",
+      "event_zh": "戰地政務時期，漁業衰退、人口外移。",
+      "event_en": "Military administration; fishing declines and people leave.",
+      "event_fr": "Administration militaire ; la pêche décline et les habitants partent."
+    },
+    {
+      "year_or_era": "1990s–2000s",
+      "era_category": "Modern Era",
+      "event_zh": "列為聚落保存，石屋修復為民宿。",
+      "event_en": "Listed as a preserved settlement; houses restored as guesthouses.",
+      "event_fr": "Classé site de préservation ; maisons restaurées en maisons d’hôtes."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "芹壁是台灣少見的閩東石屋聚落，也記錄了馬祖從漁村、戰地到觀光島嶼的轉變。",
+    "why_it_matters_en": "One of the few eastern Fujian stone villages in Taiwan's territory, recording Matsu's change from fishing village to war zone to tourist island.",
+    "why_it_matters_fr": "L’un des rares villages de pierre de style Fujian oriental sur le territoire taïwanais, témoin du passage de Matsu de village de pêcheurs à zone de guerre puis à île touristique.",
+    "architectural_highlights_zh": "方正的花崗岩石屋（俗稱「一顆印」），封火山牆高聳，屋瓦上壓石防風，窗小以抵禦海風與盜匪。",
+    "architectural_highlights_en": "Square granite houses (the 'single seal' 一顆印 form), tall fire gables, roof tiles held down by stones against the wind and small windows against sea wind and pirates.",
+    "architectural_highlights_fr": "Des maisons carrées en granit (forme dite « du sceau unique », 一顆印), de hauts pignons coupe-feu, des tuiles lestées de pierres contre le vent et de petites fenêtres contre le vent de mer et les pirates.",
+    "intangible_culture_zh": "村內的天后宮與鐵甲元帥廟，以及馬祖的擺暝（元宵祭典），保留閩東信仰習俗。",
+    "intangible_culture_en": "The village temples and Matsu's Baimang (擺暝) Lantern Festival rites keep eastern Fujian religious customs alive.",
+    "intangible_culture_fr": "Les temples du village et les rites Baimang (擺暝) de la fête des Lanternes à Matsu perpétuent les coutumes religieuses du Fujian oriental."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "The lanes are steep and some houses are private: knock before entering courtyards and keep noise down in the evening, when guests are staying.",
+    "etiquette_tips_zh": "巷弄陡峭，部分石屋是私人住宅：進入院子前先敲門，晚上有住客時請降低音量。",
+    "etiquette_tips_fr": "Les ruelles sont raides et certaines maisons privées : frappez avant d’entrer dans une cour et faites peu de bruit le soir, quand les hôtes séjournent.",
+    "must_see_spots_en": [
+      "View over the village and Turtle Island",
+      "The pirate house",
+      "The stone lanes at sunset"
+    ],
+    "must_see_spots_zh": [
+      "俯瞰聚落與龜島",
+      "海盜屋",
+      "黃昏的石巷"
+    ],
+    "must_see_spots_fr": [
+      "La vue sur le village et l’îlot de la Tortue",
+      "La maison du pirate",
+      "Les ruelles de pierre au coucher du soleil"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "View over the village and Turtle Island",
+          "zh_TW": "俯瞰聚落與龜島",
+          "fr": "La vue sur le village et l’îlot de la Tortue"
+        },
+        "why": {
+          "en": "From the road above, the stone roofs step down to the bay with Turtle Island offshore: Matsu's most photographed scene.",
+          "zh_TW": "從上方道路望下，石屋頂層層延伸到海灣，龜島就在外海，是馬祖最常被拍攝的畫面。",
+          "fr": "Depuis la route en surplomb, les toits de pierre descendent vers la baie, l’îlot de la Tortue au large : la scène la plus photographiée de Matsu."
+        }
+      },
+      {
+        "name": {
+          "en": "The pirate house",
+          "zh_TW": "海盜屋",
+          "fr": "La maison du pirate"
+        },
+        "why": {
+          "en": "Said to have been built by the pirate Chen Zhongping; it is grander than its neighbours.",
+          "zh_TW": "相傳為海盜陳忠平所建，比鄰近石屋更氣派。",
+          "fr": "On dit qu’elle fut bâtie par le pirate Chen Zhongping ; elle est plus imposante que ses voisines."
+        }
+      },
+      {
+        "name": {
+          "en": "The stone lanes at sunset",
+          "zh_TW": "黃昏的石巷",
+          "fr": "Les ruelles de pierre au coucher du soleil"
+        },
+        "why": {
+          "en": "Evening light turns the granite warm gold; stay the night to see the village after the day visitors leave.",
+          "zh_TW": "傍晚光線讓花崗岩轉為金黃；住一晚可以看到遊客離開後的聚落。",
+          "fr": "La lumière du soir dore le granit ; restez une nuit pour voir le village après le départ des visiteurs."
+        }
+      }
+    ],
+    "recommended_duration_min": 120,
+    "transportation_en": "Fly from Taipei Songshan to Beigan Airport (about 50 minutes, often cancelled by fog), or take the overnight Taiwan–Matsu ferry from Keelung to Nangan and a short boat to Beigan. Qinbi is about 10 minutes by scooter or taxi from Beigan Airport.",
+    "transportation_zh": "從台北松山機場飛北竿機場約50分鐘（常因霧停飛），或從基隆搭台馬輪夜航到南竿，再轉船到北竿。芹壁距北竿機場騎機車或搭計程車約10分鐘。",
+    "transportation_fr": "Vol de Taipei Songshan à l’aéroport de Beigan (environ 50 minutes, souvent annulé par le brouillard), ou ferry de nuit Taïwan–Matsu de Keelung à Nangan, puis court trajet en bateau jusqu’à Beigan. Qinbi est à une dizaine de minutes en scooter ou en taxi de l’aéroport de Beigan.",
+    "best_time_to_visit": "May to October; April to June is foggy and flights are often grounded. Winter is cold and windy.",
+    "best_time_to_visit_zh": "5月至10月；4至6月多霧，航班常停飛。冬季寒冷多風。",
+    "best_time_to_visit_fr": "De mai à octobre ; d’avril à juin, le brouillard cloue souvent les avions au sol. L’hiver est froid et venteux.",
+    "always_open": true
+  },
+  "tags": [
+    "matsu",
+    "eastern_fujian",
+    "granite_houses",
+    "fishing_village",
+    "military_frontline"
+  ],
+  "metadata": {
+    "source": "Matsu National Scenic Area Administration, Lienchiang County Government and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E8%8A%B9%E5%A3%81%E8%81%9A%E8%90%BD",
+      "https://www.matsu-nsa.gov.tw/"
+    ],
+    "to_verify": [
+      "Settlers' origin (Changle) and settlement period",
+      "Build period of the stone houses",
+      "Heritage designation and year",
+      "Pirate house story and the name 陳忠平",
+      "Names of the village temples",
+      "Flight time and the fog season",
+      "Coordinates"
+    ]
+  }
+}
