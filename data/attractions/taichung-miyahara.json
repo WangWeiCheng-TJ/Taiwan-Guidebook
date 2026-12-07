@@ -1,0 +1,176 @@
+{
+  "id": "taichung-miyahara",
+  "name": {
+    "zh_TW": "宮原眼科",
+    "en": "Miyahara",
+    "fr": "Miyahara"
+  },
+  "location": {
+    "city_zh": "臺中市",
+    "city_en": "Taichung City",
+    "city_fr": "Taichung",
+    "district_zh": "中區",
+    "district_en": "Central District",
+    "district_fr": "District Centre",
+    "address_zh": "臺中市中區中山路20號",
+    "address_en": "No. 20, Zhongshan Rd., Central Dist., Taichung City",
+    "coordinates": {
+      "lat": 24.1376,
+      "lng": 120.6834
+    }
+  },
+  "category": "colonial_architecture",
+  "eras": [
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1927,
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Built in 1927 as the eye clinic of the Japanese doctor Miyahara Takekuma, the building became a public health office after 1945, fell into ruin after the 1999 earthquake and was restored as a sweet shop in the 2010s.",
+    "zh_TW": "1927年日本醫師宮原武熊開設的眼科醫院，戰後成為衛生院，九二一地震後荒廢，2010年代修復為甜點店。",
+    "fr": "Bâti en 1927 pour la clinique ophtalmologique du médecin japonais Miyahara Takekuma, le bâtiment devint un bureau de santé publique après 1945, tomba en ruine après le séisme de 1999 et fut restauré en confiserie dans les années 2010."
+  },
+  "summary": {
+    "zh_TW": "臺中車站附近的日治時期紅磚眼科診所，修復後成為甜點與冰淇淋店，內部有頂天立地的木櫃。",
+    "en": "A Japanese-era red-brick eye clinic near Taichung Station, restored as a sweet and ice-cream shop with floor-to-ceiling wooden cabinets.",
+    "fr": "Une ancienne clinique ophtalmologique en brique rouge de l’époque japonaise, près de la gare de Taichung, restaurée en boutique de douceurs et de glaces aux armoires de bois du sol au plafond."
+  },
+  "historical_narrative": {
+    "zh_TW": "1927年，日本眼科醫師宮原武熊在臺中車站前的主要街道開設大型紅磚眼科，當時臺中是新規劃的棋盤式城市。1945年日本統治結束，宮原離臺，建築由政府接收作為臺中市衛生院。之後建築閒置，1999年九二一地震與其後的颱風使屋頂坍塌。臺中一家糕餅業者將它修復，保留紅磚外殼，內部以高聳木櫃陳列，於2010年代初開幕，販售鳳梨酥、茶葉與冰淇淋。它的成功帶動同一業者與其他人修復車站周邊更多老建築。",
+    "en": "In 1927 the Japanese ophthalmologist Miyahara Takekuma (宮原武熊) opened a large red-brick clinic on the main street leading from Taichung Station, then the centre of a new grid-plan city. When Japanese rule ended in 1945 he left Taiwan, and the government used the building as the Taichung Health Bureau. Later it stood empty; the 1999 Jiji earthquake and later storms left it roofless. A Taichung cake company restored it, keeping the brick shell and filling the interior with tall wooden cabinets, and opened it in the early 2010s as a shop for pineapple cakes, tea and ice cream. Its success led the same company and others to restore more old buildings around the station.",
+    "fr": "En 1927, l’ophtalmologiste japonais Miyahara Takekuma (宮原武熊) ouvrit une grande clinique en brique rouge sur l’artère principale partant de la gare de Taichung, alors centre d’une ville nouvelle en damier. À la fin de la domination japonaise en 1945, il quitta Taïwan, et le gouvernement fit du bâtiment le bureau de santé de Taichung. Il resta ensuite vide ; le séisme de Jiji de 1999 et des tempêtes ultérieures le laissèrent sans toit. Une pâtisserie de Taichung le restaura, en conservant l’enveloppe de brique et en garnissant l’intérieur de hautes armoires de bois, et l’ouvrit au début des années 2010 comme boutique de gâteaux à l’ananas, de thé et de glaces. Son succès poussa la même entreprise et d’autres à restaurer d’autres bâtiments anciens autour de la gare."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1927",
+      "era_category": "Japanese Colonial",
+      "event_zh": "宮原武熊開設宮原眼科。",
+      "event_en": "Miyahara Takekuma opens his eye clinic.",
+      "event_fr": "Miyahara Takekuma ouvre sa clinique ophtalmologique."
+    },
+    {
+      "year_or_era": "1945",
+      "era_category": "Modern Era",
+      "event_zh": "日本統治結束，建築改為臺中市衛生院。",
+      "event_en": "Japanese rule ends; the building becomes the Taichung Health Bureau.",
+      "event_fr": "Fin de la domination japonaise ; le bâtiment devient le bureau de santé de Taichung."
+    },
+    {
+      "year_or_era": "1999",
+      "era_category": "Modern Era",
+      "event_zh": "九二一地震重創，建築荒廢。",
+      "event_en": "The Jiji earthquake badly damages the empty building.",
+      "event_fr": "Le séisme de Jiji endommage gravement le bâtiment vide."
+    },
+    {
+      "year_or_era": "2010s",
+      "era_category": "Modern Era",
+      "event_zh": "糕餅業者修復後開幕為甜點店。",
+      "event_en": "A cake company restores it and opens it as a sweet shop.",
+      "event_fr": "Une pâtisserie le restaure et l’ouvre comme boutique de douceurs."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "宮原眼科是臺灣活化日治建築的一個例子：不做成博物館，而是保留舊牆、繼續營業的店。它也帶動了臺中車站一帶舊城區的復甦。",
+    "why_it_matters_en": "Miyahara is an example of how Taiwan reuses its Japanese-era buildings: not as museums but as working shops that keep the old walls. It also helped revive the old centre around Taichung Station.",
+    "architectural_highlights_zh": "紅磚立面配拱窗與石材線腳；內部新做的木櫃高至天花板，像一座圖書館，部分舊磚牆刻意裸露。",
+    "architectural_highlights_en": "A red-brick front with arched windows and stone trim; inside, new timber cabinets rise to the ceiling like a library, with parts of the old brickwork left bare.",
+    "intangible_culture_zh": "臺中的伴手禮文化：買給家人同事的鳳梨酥與臺中名產太陽餅。",
+    "intangible_culture_en": "Taichung's gift-cake culture: pineapple cakes and sun cakes (太陽餅, a Taichung speciality) bought for family and colleagues.",
+    "why_it_matters_fr": "Miyahara montre comment Taïwan réutilise ses bâtiments de l’époque japonaise : non comme des musées, mais comme des commerces en activité qui gardent les vieux murs. Il a aussi contribué à ranimer le vieux centre autour de la gare de Taichung.",
+    "architectural_highlights_fr": "Une façade de brique rouge aux fenêtres cintrées et aux encadrements de pierre ; à l’intérieur, de nouvelles armoires de bois montent jusqu’au plafond comme dans une bibliothèque, et une partie de la vieille maçonnerie reste apparente.",
+    "intangible_culture_fr": "La culture des gâteaux-cadeaux de Taichung : gâteaux à l’ananas et sun cakes (太陽餅, spécialité de Taichung) achetés pour la famille et les collègues."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "It is a busy shop: join the queue for ice cream, don't block the aisles for photos and ask before photographing staff.",
+    "etiquette_tips_zh": "這是營業中的店：買冰淇淋請排隊，拍照時不要擋住走道，拍攝店員前請先詢問。",
+    "etiquette_tips_fr": "C’est une boutique très fréquentée : faites la queue pour les glaces, ne bloquez pas les allées pour les photos et demandez avant de photographier le personnel.",
+    "must_see_spots_en": [
+      "Red-brick front on Zhongshan Road",
+      "The tall wooden cabinet hall",
+      "Green River (Lüchuan) walkway"
+    ],
+    "must_see_spots_zh": [
+      "中山路紅磚立面",
+      "挑高木櫃大廳",
+      "綠川水岸步道"
+    ],
+    "must_see_spots_fr": [
+      "Façade de brique rouge de la rue Zhongshan",
+      "La grande salle aux armoires de bois",
+      "Promenade de la rivière Verte (Lüchuan)"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Red-brick front on Zhongshan Road",
+          "zh_TW": "中山路紅磚立面",
+          "fr": "Façade de brique rouge de la rue Zhongshan"
+        },
+        "why": {
+          "en": "The 1927 front survives with its arched windows; stand across the street to see how it matched the station-front streets of Japanese-era Taichung.",
+          "zh_TW": "1927年的紅磚立面與拱窗保存至今；站到對街，看它如何與日治時期站前街道相呼應。",
+          "fr": "La façade de 1927 a survécu avec ses fenêtres cintrées ; placez-vous de l’autre côté de la rue pour voir comment elle s’accordait aux rues de la gare de Taichung à l’époque japonaise."
+        }
+      },
+      {
+        "name": {
+          "en": "The tall wooden cabinet hall",
+          "zh_TW": "挑高木櫃大廳",
+          "fr": "La grande salle aux armoires de bois"
+        },
+        "why": {
+          "en": "The restorers lined the old clinic with floor-to-ceiling cabinets of sweets and tea, so the shop feels like a library; look up at the old brickwork above them.",
+          "zh_TW": "修復者在舊診所內做了頂天立地的木櫃陳列糕點與茶葉，像一座圖書館；抬頭看看上方的舊磚牆。",
+          "fr": "Les restaurateurs ont garni l’ancienne clinique d’armoires du sol au plafond remplies de douceurs et de thé, si bien que la boutique ressemble à une bibliothèque ; levez les yeux vers la vieille maçonnerie au-dessus."
+        }
+      },
+      {
+        "name": {
+          "en": "Green River (Lüchuan) walkway",
+          "zh_TW": "綠川水岸步道",
+          "fr": "Promenade de la rivière Verte (Lüchuan)"
+        },
+        "why": {
+          "en": "The restored stream beside the building belonged to the canals of Japanese-era Taichung's grid plan; its walkway links Miyahara with Taichung Station.",
+          "zh_TW": "建築旁整治後的綠川，是日治時期臺中棋盤式都市計畫的一部分；水岸步道連接宮原眼科與臺中車站。",
+          "fr": "Le cours d’eau restauré à côté du bâtiment faisait partie des canaux du plan en damier de Taichung à l’époque japonaise ; sa promenade relie Miyahara à la gare de Taichung."
+        }
+      }
+    ],
+    "recommended_duration_min": 45,
+    "transportation_en": "About 5 minutes' walk from Taichung Station (TRA). From HSR Taichung, take a TRA train from Xinwuri to Taichung Station (about 10 minutes).",
+    "transportation_zh": "從臺中火車站步行約5分鐘。搭高鐵者可在新烏日站轉臺鐵到臺中站（約10分鐘）。",
+    "transportation_fr": "À environ 5 minutes à pied de la gare de Taichung (TRA). Depuis la gare THSR de Taichung, prenez un train TRA de Xinwuri à la gare de Taichung (environ 10 minutes).",
+    "best_time_to_visit": "Weekday afternoons; the ice-cream queue is long on weekend evenings.",
+    "best_time_to_visit_zh": "平日下午；週末晚上冰淇淋排隊人潮很長。",
+    "best_time_to_visit_fr": "En semaine l’après-midi ; la file pour les glaces est longue le week-end en soirée.",
+    "free_entry": true
+  },
+  "tags": [
+    "japanese_architecture",
+    "adaptive_reuse",
+    "taichung_station",
+    "desserts",
+    "red_brick"
+  ],
+  "metadata": {
+    "source": "Taichung City Government tourism pages and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/宮原眼科",
+      "https://travel.taichung.gov.tw/"
+    ],
+    "to_verify": [
+      "Opening year of the clinic (1927) and the doctor's name",
+      "Post-war use (臺中市衛生院?) and when it was abandoned",
+      "Which storms collapsed the roof (2008 typhoon?)",
+      "Year the shop opened (2012?) and the company (日出)",
+      "Whether the building has any heritage designation (none is set)",
+      "Green River history and the walkway's extent",
+      "Coordinates"
+    ]
+  }
+}

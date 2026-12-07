@@ -1,0 +1,185 @@
+{
+  "id": "sun-moon-lake-ita-thao",
+  "name": {
+    "zh_TW": "日月潭與伊達邵",
+    "en": "Sun Moon Lake & Ita Thao",
+    "fr": "Lac du Soleil et de la Lune et Ita Thao"
+  },
+  "location": {
+    "city_zh": "南投縣",
+    "city_en": "Nantou County",
+    "city_fr": "Comté de Nantou",
+    "district_zh": "魚池鄉",
+    "district_en": "Yuchi Township",
+    "district_fr": "Canton de Yuchi",
+    "address_zh": "南投縣魚池鄉日月村（伊達邵碼頭）",
+    "address_en": "Ita Thao Pier, Riyue Village, Yuchi Township, Nantou County",
+    "coordinates": {
+      "lat": 23.8508,
+      "lng": 120.9341
+    }
+  },
+  "category": "indigenous_cultural_site",
+  "eras": [
+    "Prehistoric & Indigenous",
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "The lake is the ancestral home of the Thao people, whose sacred Lalu Island shrank when a Japanese hydroelectric dam raised the water in 1934; the Thao were moved to the shore village now called Ita Thao.",
+    "zh_TW": "日月潭是邵族的祖居地。1934年日本人興建水力發電工程抬高水位，邵族聖地拉魯島大幅縮小，族人被遷到今日的伊達邵。",
+    "fr": "Le lac est la terre ancestrale du peuple thao, dont l’île sacrée de Lalu rétrécit quand un barrage hydroélectrique japonais fit monter les eaux en 1934 ; les Thao furent déplacés vers le village de la rive aujourd’hui appelé Ita Thao."
+  },
+  "summary": {
+    "zh_TW": "臺灣中部山區最大的天然湖泊，也是臺灣人數最少的原住民族之一邵族的家園。邵族部落伊達邵位於湖的東南岸。",
+    "en": "Taiwan's largest natural lake, in the central mountains, and the homeland of the Thao, one of the island's smallest indigenous peoples. Their village, Ita Thao, sits on the south-east shore.",
+    "fr": "Le plus grand lac naturel de Taïwan, dans les montagnes du centre, et la terre du peuple thao, l’un des plus petits peuples autochtones de l’île. Leur village, Ita Thao, se trouve sur la rive sud-est."
+  },
+  "historical_narrative": {
+    "zh_TW": "邵族世居日月潭已有數百年。族人傳說祖先追逐一隻白鹿翻山越嶺，發現了魚產豐富的湖泊；湖中央的拉魯島是祖靈居住之地。19世紀漢人移入盆地。1930年代，日本殖民政府開鑿隧道引濁水溪水入湖，並興建水壩與發電廠；1934年完工後湖面上升約20公尺，淹沒邵族的田地與聚落，拉魯島也大半沒入水中。邵族被遷到卜吉社，後稱德化社。戰後日月潭成為臺灣最知名的觀光地之一。1999年九二一地震重創部落。2001年政府正式認定邵族為獨立族群，部落改名為伊達邵。",
+    "en": "The Thao have lived around the lake for centuries. Their tradition tells of hunters who chased a white deer over the mountains and found the lake full of fish, and Lalu Island, in the middle, is where their ancestral spirits live. Han settlers moved into the basin in the 19th century. In the 1930s the Japanese colonial government dug a tunnel to bring water from the Zhuoshui River and built a dam and power station; when it was completed in 1934 the lake rose by about 20 m, drowning Thao fields and villages and most of Lalu Island. The Thao were moved to Barawbaw, later called Dehua Village. After 1945 the lake became one of Taiwan's best-known resorts. The 1999 Jiji earthquake wrecked much of the village. In 2001 the government recognised the Thao as a distinct people, and the village took the name Ita Thao.",
+    "fr": "Les Thao vivent autour du lac depuis des siècles. Leur tradition raconte que des chasseurs, poursuivant un cerf blanc à travers les montagnes, découvrirent le lac riche en poissons ; l’île de Lalu, au milieu, est la demeure des esprits de leurs ancêtres. Des colons han s’installèrent dans le bassin au XIXe siècle. Dans les années 1930, le gouvernement colonial japonais creusa un tunnel pour amener l’eau de la rivière Zhuoshui et bâtit un barrage et une centrale ; à son achèvement en 1934, le lac monta d’environ 20 m, noyant les champs et les villages thao ainsi que la plus grande partie de l’île de Lalu. Les Thao furent déplacés à Barawbaw, plus tard appelé village de Dehua. Après 1945, le lac devint l’un des sites touristiques les plus connus de Taïwan. Le séisme de Jiji de 1999 dévasta une grande partie du village. En 2001, le gouvernement reconnut les Thao comme un peuple distinct, et le village prit le nom d’Ita Thao."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Before 1800s",
+      "era_category": "Indigenous",
+      "event_zh": "邵族世居湖畔，以拉魯島為祖靈聖地。",
+      "event_en": "The Thao live around the lake; Lalu Island is the home of their ancestral spirits.",
+      "event_fr": "Les Thao vivent autour du lac ; l’île de Lalu est la demeure des esprits de leurs ancêtres."
+    },
+    {
+      "year_or_era": "19th century",
+      "era_category": "Qing Dynasty",
+      "event_zh": "漢人移入日月潭盆地。",
+      "event_en": "Han settlers move into the Sun Moon Lake basin.",
+      "event_fr": "Des colons han s’installent dans le bassin du lac."
+    },
+    {
+      "year_or_era": "1934",
+      "era_category": "Japanese Colonial",
+      "event_zh": "水力發電工程完工，湖面上升，邵族聚落被淹並遭遷移。",
+      "event_en": "The hydroelectric project is completed; the lake rises, Thao villages are flooded and their people moved.",
+      "event_fr": "Le projet hydroélectrique est achevé ; le lac monte, les villages thao sont noyés et leurs habitants déplacés."
+    },
+    {
+      "year_or_era": "1999",
+      "era_category": "Modern Era",
+      "event_zh": "九二一地震重創部落；光華島恢復名稱為拉魯島。",
+      "event_en": "The Jiji earthquake wrecks the village; the island's official name is changed back to Lalu.",
+      "event_fr": "Le séisme de Jiji dévaste le village ; l’île reprend officiellement le nom de Lalu."
+    },
+    {
+      "year_or_era": "2001",
+      "era_category": "Modern Era",
+      "event_zh": "邵族獲正式認定為臺灣原住民族，部落改名伊達邵。",
+      "event_en": "The Thao are officially recognised as an indigenous people; the village becomes Ita Thao.",
+      "event_fr": "Les Thao sont officiellement reconnus comme peuple autochtone ; le village devient Ita Thao."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "多數遊客為風景而來；但這座湖也是一個族群的家園，他們因殖民時期的電力工程被迫遷移，之後還得爭取才被正式承認。",
+    "why_it_matters_en": "Most visitors come for the view; the lake is also a living homeland whose people were displaced by a colonial power project and then had to fight to be recognised at all.",
+    "architectural_highlights_zh": "湖邊幾乎沒有老建築留存，地景本身就是見證：抬高的水位、日治時期的發電設施，以及如今只剩一小片樹林、四周圍著浮台的拉魯島。",
+    "architectural_highlights_en": "Little old building survives at the lake. The landscape itself is the monument: the raised waterline, the Japanese-era power works, and Lalu Island, now a small wooded islet ringed by floating platforms.",
+    "intangible_culture_zh": "邵族每戶供奉祖靈籃；農曆八月前後的祖靈祭（過年）由女祭司「先生媽」主持。",
+    "intangible_culture_en": "Each Thao household keeps an ancestral spirit basket, and the community's new-year rites around the eighth lunar month are led by female priests (shinshii).",
+    "why_it_matters_fr": "La plupart des visiteurs viennent pour la vue ; le lac est aussi la terre vivante d’un peuple déplacé par un projet énergétique colonial, qui a ensuite dû se battre pour être simplement reconnu.",
+    "architectural_highlights_fr": "Il reste peu de bâtiments anciens au bord du lac. Le paysage lui-même est le monument : le niveau d’eau relevé, les ouvrages hydroélectriques de l’époque japonaise et l’île de Lalu, aujourd’hui un petit îlot boisé entouré de plateformes flottantes.",
+    "intangible_culture_fr": "Chaque foyer thao garde un panier des esprits ancestraux, et les rites du nouvel an de la communauté, vers le huitième mois lunaire, sont conduits par des prêtresses (shinshii)."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Lalu Island is sacred and closed to visitors; don't try to land on it. In Ita Thao, ask before photographing people or ceremonies, and buy crafts from Thao-run shops where you can.",
+    "etiquette_tips_zh": "拉魯島是聖地，禁止登島。在伊達邵拍攝族人或祭儀前請先詢問，盡量向邵族經營的店家購買工藝品。",
+    "etiquette_tips_fr": "L’île de Lalu est sacrée et fermée aux visiteurs ; n’essayez pas d’y accoster. À Ita Thao, demandez avant de photographier les gens ou les cérémonies, et achetez l’artisanat dans les boutiques tenues par des Thao quand c’est possible.",
+    "must_see_spots_en": [
+      "Lalu Island from the boat",
+      "Ita Thao village",
+      "Lake boat between Shuishe and Ita Thao"
+    ],
+    "must_see_spots_zh": [
+      "從船上看拉魯島",
+      "伊達邵部落",
+      "水社至伊達邵遊湖船"
+    ],
+    "must_see_spots_fr": [
+      "L’île de Lalu depuis le bateau",
+      "Village d’Ita Thao",
+      "Bateau entre Shuishe et Ita Thao"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Lalu Island from the boat",
+          "zh_TW": "從船上看拉魯島",
+          "fr": "L’île de Lalu depuis le bateau"
+        },
+        "why": {
+          "en": "The small island in the lake's centre is the home of the Thao ancestral spirits and is closed to visitors; boats pass close enough to see it.",
+          "zh_TW": "湖中央的小島是邵族祖靈的居所，禁止登島；遊船會從附近經過。",
+          "fr": "La petite île au centre du lac est la demeure des esprits ancestraux thao et reste fermée aux visiteurs ; les bateaux passent assez près pour la voir."
+        }
+      },
+      {
+        "name": {
+          "en": "Ita Thao village",
+          "zh_TW": "伊達邵部落",
+          "fr": "Village d’Ita Thao"
+        },
+        "why": {
+          "en": "The Thao shore village, rebuilt after the 1999 earthquake. Look for Thao-run craft shops and the community's ceremony ground among the tourist streets.",
+          "zh_TW": "九二一後重建的邵族湖畔部落。在觀光街道之間，留意邵族經營的工藝店與部落祭場。",
+          "fr": "Le village thao de la rive, reconstruit après le séisme de 1999. Cherchez, parmi les rues touristiques, les boutiques d’artisanat tenues par des Thao et le terrain de cérémonie de la communauté."
+        }
+      },
+      {
+        "name": {
+          "en": "Lake boat between Shuishe and Ita Thao",
+          "zh_TW": "水社至伊達邵遊湖船",
+          "fr": "Bateau entre Shuishe et Ita Thao"
+        },
+        "why": {
+          "en": "The crossing shows the size of the lake that the 1934 dam created; boats link Shuishe pier, Xuanguang Temple and Ita Thao throughout the day.",
+          "zh_TW": "搭船橫越湖面，感受1934年水壩造成的湖面規模；遊湖船整天往返水社、玄光寺與伊達邵碼頭。",
+          "fr": "La traversée montre l’étendue du lac créé par le barrage de 1934 ; des bateaux relient toute la journée l’embarcadère de Shuishe, le temple Xuanguang et Ita Thao."
+        }
+      }
+    ],
+    "recommended_duration_min": 240,
+    "transportation_en": "From HSR Taichung Station, take the Nantou Bus 6670 (Taiwan Tourist Shuttle Sun Moon Lake Line) to Shuishe, about 1.5 hours, then a lake boat or the round-the-lake bus to Ita Thao.",
+    "transportation_zh": "從高鐵臺中站搭南投客運6670（台灣好行日月潭線）到水社，約1.5小時，再搭遊湖船或環湖公車到伊達邵。",
+    "transportation_fr": "Depuis la gare THSR de Taichung, prenez le bus Nantou 6670 (navette Taiwan Tourist Shuttle, ligne du lac du Soleil et de la Lune) jusqu’à Shuishe (environ 1 h 30), puis un bateau ou le bus du tour du lac jusqu’à Ita Thao.",
+    "best_time_to_visit": "Early morning, when mist lies on the water; weekdays, to avoid weekend crowds.",
+    "best_time_to_visit_zh": "清晨湖面起霧時；選平日避開週末人潮。",
+    "best_time_to_visit_fr": "Tôt le matin, quand la brume couvre l’eau ; en semaine, pour éviter la foule du week-end.",
+    "free_entry": true
+  },
+  "tags": [
+    "thao",
+    "indigenous",
+    "hydroelectric",
+    "lake",
+    "ancestral_spirits"
+  ],
+  "metadata": {
+    "source": "Sun Moon Lake National Scenic Area, Council of Indigenous Peoples and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/日月潭",
+      "https://zh.wikipedia.org/wiki/邵族",
+      "https://www.sunmoonlake.gov.tw/"
+    ],
+    "to_verify": [
+      "Year the dam and power station were completed (1934) and how much the lake rose (about 20 m?)",
+      "Where the Thao were moved (卜吉社 / Barawbaw) and when",
+      "Year Lalu's name was restored (1999?) and the year of recognition (2001)",
+      "Thao new-year rite timing and the term for the priestesses",
+      "Address form for Ita Thao pier and coordinates",
+      "Bus 6670 route and travel time"
+    ]
+  }
+}

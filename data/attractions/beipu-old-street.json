@@ -1,0 +1,180 @@
+{
+  "id": "beipu-old-street",
+  "name": {
+    "zh_TW": "北埔老街與金廣福公館",
+    "en": "Beipu Old Street & Jinguangfu Hall",
+    "fr": "Vieille rue de Beipu et maison Jinguangfu"
+  },
+  "location": {
+    "city_zh": "新竹縣",
+    "city_en": "Hsinchu County",
+    "city_fr": "Comté de Hsinchu",
+    "district_zh": "北埔鄉",
+    "district_en": "Beipu Township",
+    "district_fr": "Canton de Beipu",
+    "address_zh": "新竹縣北埔鄉中正路6號",
+    "address_en": "No. 6, Zhongzheng Rd., Beipu Township, Hsinchu County",
+    "coordinates": {
+      "lat": 24.6998,
+      "lng": 121.0566
+    }
+  },
+  "category": "historic_street_district",
+  "eras": [
+    "Prehistoric & Indigenous",
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1835,
+  "heritage_status": "National Historic Monument (國定古蹟): Jinguangfu Hall",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "In 1835 Hakka and Hokkien settlers pooled their money in the Jinguangfu company to push farming into hills used by the Saisiyat and Atayal; its fortified office still stands at the head of Beipu's lanes.",
+    "zh_TW": "1835年客家與閩南墾戶合組「金廣福」墾號，武裝進入賽夏族與泰雅族的山區拓墾；當年的墾號公館仍立在北埔老街口。",
+    "fr": "En 1835, des colons hakka et hokkien mirent leurs fonds en commun dans la compagnie Jinguangfu pour étendre les cultures dans les collines des Saisiyat et des Atayal ; son bureau fortifié se dresse toujours à l’entrée des ruelles de Beipu."
+  },
+  "summary": {
+    "zh_TW": "圍繞清代拓墾墾號發展起來的客家山城。彎曲的巷弄裡有墾號公館、大宅院和觀音廟，店家賣擂茶與膨風茶。",
+    "en": "A Hakka hill town that grew around a Qing frontier company. Its winding lanes keep the company's walled office, a large family compound and a Guanyin temple, and its shops sell lei cha and Oriental Beauty tea.",
+    "fr": "Une petite ville hakka des collines, née autour d’une compagnie de défrichement de l’époque Qing. Ses ruelles sinueuses abritent le bureau fortifié de la compagnie, une grande demeure familiale et un temple de Guanyin, et ses boutiques vendent du lei cha et du thé Oriental Beauty."
+  },
+  "historical_narrative": {
+    "zh_TW": "1830年代，竹塹的清朝官府希望開墾並防守城東南的山區。1835年，客家墾首姜秀鑾與閩南商人周邦正在官方支持下合組墾號，名稱中的「廣」代表粵籍客家、「福」代表閩籍，這兩個族群在臺灣其他地方常有械鬥。墾號沿山設隘，以武力進入賽夏族與泰雅族的生活領域，雙方衝突不斷、傷亡慘重。北埔成為墾號的根據地：姜家在公館對面建起宅第天水堂，慈天宮則立在街巷中心。1907年，北埔發生客家人與賽夏族人共同參與的抗日事件。如今北埔是北臺灣保存最完整的客家聚落之一。",
+    "en": "In the 1830s the Qing authorities in Zhuqian (Hsinchu) wanted the hills south-east of the town farmed and defended. In 1835 the Hakka leader Jiang Xiuluan (姜秀鑾) and the Hokkien merchant Zhou Bangzheng (周邦正) set up a joint company with official backing. Its name joins 廣 for Guangdong, the Hakka side, and 福 for Fujian, the Hokkien side, groups that often fought each other elsewhere in Taiwan. The company built a line of guard posts and sent armed men into land used by Saisiyat and Atayal communities, with repeated, deadly clashes. Beipu became its base: the Jiang family built their residence, Tianshui Hall, across from the company office, and Citian Temple rose at the centre of the lanes. In 1907 Beipu was the scene of an uprising against Japanese rule in which Hakka and Saisiyat men took part. Today it is one of the best-kept Hakka towns in northern Taiwan.",
+    "fr": "Dans les années 1830, les autorités Qing de Zhuqian (Hsinchu) voulaient faire cultiver et défendre les collines au sud-est de la ville. En 1835, le chef hakka Jiang Xiuluan (姜秀鑾) et le marchand hokkien Zhou Bangzheng (周邦正) fondèrent une compagnie commune avec l’appui officiel. Son nom réunit 廣 pour le Guangdong, côté hakka, et 福 pour le Fujian, côté hokkien, deux groupes qui s’affrontaient souvent ailleurs à Taïwan. La compagnie bâtit une ligne de postes de garde et envoya des hommes armés sur les terres des communautés saisiyat et atayal, au prix d’affrontements répétés et meurtriers. Beipu devint sa base : la famille Jiang bâtit sa résidence, la maison Tianshui, face au bureau de la compagnie, et le temple Citian s’éleva au centre des ruelles. En 1907, Beipu fut le théâtre d’un soulèvement contre la domination japonaise auquel prirent part des Hakka et des Saisiyat. C’est aujourd’hui l’une des villes hakka les mieux préservées du nord de Taïwan."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Before 1830s",
+      "era_category": "Indigenous",
+      "event_zh": "北埔一帶山區為賽夏族與泰雅族的生活領域。",
+      "event_en": "The hills around Beipu are used by Saisiyat and Atayal communities.",
+      "event_fr": "Les collines autour de Beipu sont le territoire de communautés saisiyat et atayal."
+    },
+    {
+      "year_or_era": "1835",
+      "era_category": "Qing Dynasty",
+      "event_zh": "姜秀鑾與周邦正合組金廣福墾號，建公館並沿山設隘。",
+      "event_en": "Jiang Xiuluan and Zhou Bangzheng found the Jinguangfu company, build its office and a line of guard posts.",
+      "event_fr": "Jiang Xiuluan et Zhou Bangzheng fondent la compagnie Jinguangfu, bâtissent son bureau et une ligne de postes de garde."
+    },
+    {
+      "year_or_era": "1907",
+      "era_category": "Japanese Colonial",
+      "event_zh": "北埔事件：客家人與賽夏族人起事抗日，隨即遭鎮壓。",
+      "event_en": "The Beipu Incident: Hakka and Saisiyat men rise against Japanese rule and are quickly put down.",
+      "event_fr": "L’incident de Beipu : des Hakka et des Saisiyat se soulèvent contre la domination japonaise et sont vite réprimés."
+    },
+    {
+      "year_or_era": "1983",
+      "era_category": "Modern Era",
+      "event_zh": "金廣福公館指定為一級古蹟（今國定古蹟）。",
+      "event_en": "Jinguangfu Hall is designated a first-class historic site (now a National Historic Monument).",
+      "event_fr": "La maison Jinguangfu est classée site historique de première catégorie (aujourd’hui monument historique national)."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "北埔說明了清代邊界如何向內山推進：原本敵對的族群聯手對付共同的對手，原住民因此失去山林。這裡也是仍在生活的客家聚落，保有客語、飲食與茶。",
+    "why_it_matters_en": "Beipu shows how the Qing frontier moved inland: settlers from rival groups combined against a common opponent, and the indigenous peoples lost the hills. It is also a living Hakka town, with its language, food and tea.",
+    "architectural_highlights_zh": "金廣福公館是低矮的合院，牆厚並開有槍眼；巷子對面的天水堂是大型客家宅院，樑柱有精細木雕。狹窄彎曲的巷道是為了防禦而設計。",
+    "architectural_highlights_en": "Jinguangfu Hall is a low walled courtyard office with thick walls and gun ports; across the lane, Tianshui Hall is a large Hakka family compound with carved beams. The narrow, bending lanes were laid out to slow attackers.",
+    "intangible_culture_zh": "客家擂茶，以及東方美人茶：在地稱「膨風茶」，因為當年賣價高得像在吹牛。",
+    "intangible_culture_en": "Hakka lei cha (pounded tea), and Oriental Beauty oolong, called 膨風茶 ('bragging tea') locally because its price once sounded like a boast.",
+    "why_it_matters_fr": "Beipu montre comment la frontière Qing a progressé vers l’intérieur : des colons de groupes rivaux s’unirent contre un adversaire commun, et les peuples autochtones perdirent les collines. C’est aussi une ville hakka bien vivante, avec sa langue, sa cuisine et son thé.",
+    "architectural_highlights_fr": "La maison Jinguangfu est un bureau bas à cour fermée, aux murs épais percés de meurtrières ; de l’autre côté de la ruelle, la maison Tianshui est une grande demeure familiale hakka aux poutres sculptées. Les ruelles étroites et coudées étaient tracées pour ralentir les assaillants.",
+    "intangible_culture_fr": "Le lei cha hakka (thé pilé) et l’oolong Oriental Beauty, appelé ici 膨風茶 (« thé de la vantardise ») parce que son prix ressemblait autrefois à une fanfaronnade."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Jinguangfu Hall and Tianshui Hall are still owned by descendants: look from outside unless a door is marked open. Citian Temple is active; keep your voice down in the hall.",
+    "etiquette_tips_zh": "金廣福公館與天水堂仍屬後代私有，除非標示開放，請在外參觀。慈天宮每天有人參拜，殿內請放低音量。",
+    "etiquette_tips_fr": "La maison Jinguangfu et la maison Tianshui appartiennent toujours aux descendants : regardez de l’extérieur sauf si une porte est indiquée ouverte. Le temple Citian est en activité ; parlez bas dans la salle.",
+    "must_see_spots_en": [
+      "Jinguangfu Hall",
+      "Citian Temple",
+      "Lei cha and Oriental Beauty tea"
+    ],
+    "must_see_spots_zh": [
+      "金廣福公館",
+      "慈天宮",
+      "擂茶與膨風茶"
+    ],
+    "must_see_spots_fr": [
+      "Maison Jinguangfu",
+      "Temple Citian",
+      "Lei cha et thé Oriental Beauty"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Jinguangfu Hall",
+          "zh_TW": "金廣福公館",
+          "fr": "Maison Jinguangfu"
+        },
+        "why": {
+          "en": "The office of the 1835 Hakka–Hokkien frontier company. Its walls and gun ports show that it was a defended base, not a merchant's house.",
+          "zh_TW": "1835年閩客合組墾號的辦公處，厚牆與槍眼說明這裡是防禦據點，而不是商人宅邸。",
+          "fr": "Le bureau de la compagnie de défrichement hakka-hokkien de 1835. Ses murs et ses meurtrières montrent qu’il s’agissait d’une base défendue, non d’une maison de marchand."
+        }
+      },
+      {
+        "name": {
+          "en": "Citian Temple",
+          "zh_TW": "慈天宮",
+          "fr": "Temple Citian"
+        },
+        "why": {
+          "en": "The town's Guanyin temple at the centre of the old lanes; Beipu's streets grew outward from its square, and it is still where the town gathers for festivals.",
+          "zh_TW": "北埔的觀音廟，位於老街中心；街道從廟前廣場向外發展，至今仍是地方節慶的聚集處。",
+          "fr": "Le temple de Guanyin de la ville, au centre des vieilles ruelles ; les rues de Beipu se sont développées autour de son parvis, où l’on se rassemble encore pour les fêtes."
+        }
+      },
+      {
+        "name": {
+          "en": "Lei cha and Oriental Beauty tea",
+          "zh_TW": "擂茶與膨風茶",
+          "fr": "Lei cha et thé Oriental Beauty"
+        },
+        "why": {
+          "en": "Grind sesame, peanuts and tea leaves yourself in a ridged bowl at a lei cha shop, then taste the honey-scented oolong that leafhopper bites help make in Beipu's hills.",
+          "zh_TW": "在擂茶店用擂缽親手磨芝麻、花生與茶葉，再嚐嚐北埔山區因小綠葉蟬叮咬而帶蜜香的膨風茶。",
+          "fr": "Broyez vous-même sésame, cacahuètes et feuilles de thé dans un bol strié chez un marchand de lei cha, puis goûtez l’oolong au parfum de miel que les piqûres de cicadelles aident à produire dans les collines de Beipu."
+        }
+      }
+    ],
+    "recommended_duration_min": 120,
+    "transportation_en": "From Hsinchu HSR Station, take the Taiwan Tourist Shuttle Lion's Head Mountain Line to Beipu, about 40 minutes. Local buses also run from Zhudong.",
+    "transportation_zh": "從高鐵新竹站搭台灣好行獅山線至北埔，約40分鐘。也可從竹東搭客運前往。",
+    "transportation_fr": "Depuis la gare THSR de Hsinchu, prenez la navette Taiwan Tourist Shuttle, ligne du mont Lion’s Head, jusqu’à Beipu (environ 40 minutes). Des bus locaux partent aussi de Zhudong.",
+    "best_time_to_visit": "Weekdays; the lanes are crowded on weekend afternoons.",
+    "best_time_to_visit_zh": "平日前往；週末午後巷弄人潮擁擠。",
+    "best_time_to_visit_fr": "En semaine ; les ruelles sont bondées le week-end après-midi.",
+    "free_entry": true
+  },
+  "tags": [
+    "hakka",
+    "qing_frontier",
+    "saisiyat",
+    "oriental_beauty_tea",
+    "lei_cha"
+  ],
+  "metadata": {
+    "source": "Hsinchu County Government tourism pages, Bureau of Cultural Heritage and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E9%87%91%E5%BB%A3%E7%A6%8F%E5%85%AC%E9%A4%A8",
+      "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%9F%94%E4%BA%8B%E4%BB%B6",
+      "https://nchdb.boch.gov.tw/"
+    ],
+    "to_verify": [
+      "Founding year of the company (1834 or 1835) and the names of the two founders",
+      "Year Jinguangfu Hall was built and its designation (first-class site in 1983?)",
+      "Whether the halls are open to visitors, and when",
+      "Citian Temple's main deity and founding year",
+      "1907 Beipu Incident details (who took part)",
+      "Bus line name and travel time from HSR Hsinchu",
+      "Street number and coordinates"
+    ]
+  }
+}

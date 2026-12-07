@@ -1,0 +1,176 @@
+{
+  "id": "hualien-pine-garden",
+  "name": {
+    "zh_TW": "松園別館",
+    "en": "Pine Garden",
+    "fr": "Pine Garden (jardin des Pins)"
+  },
+  "location": {
+    "city_zh": "花蓮縣",
+    "city_en": "Hualien County",
+    "city_fr": "Comté de Hualien",
+    "district_zh": "花蓮市",
+    "district_en": "Hualien City",
+    "district_fr": "Ville de Hualien",
+    "address_zh": "花蓮縣花蓮市松園街65號",
+    "address_en": "No. 65, Songyuan St., Hualien City, Hualien County",
+    "coordinates": {
+      "lat": 23.9787,
+      "lng": 121.6183
+    }
+  },
+  "category": "colonial_architecture",
+  "eras": [
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1942,
+  "heritage_status": "Historic Building (歷史建築)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Built in the early 1940s as a Japanese army office on a pine-covered hill above Hualien harbour, the house passed to the post-war military and was later restored as an arts venue.",
+    "zh_TW": "1940年代初日本陸軍在俯瞰花蓮港的松林小丘上興建的辦公廳舍，戰後由國軍接收，後修復為藝文場館。",
+    "fr": "Bâtie au début des années 1940 comme bureau de l’armée japonaise sur une colline couverte de pins dominant le port de Hualien, la maison passa à l’armée d’après-guerre puis fut restaurée en lieu artistique."
+  },
+  "summary": {
+    "zh_TW": "1940年代初的日本陸軍建築，位於美崙溪出海口上方長滿老松的小丘，俯瞰花蓮港和太平洋。地方流傳特攻隊員曾在這裡喝下出征前的御賜酒；如今是展覽和詩歌活動的場地。",
+    "en": "A Japanese army building from the early 1940s on a hill of old pines above the mouth of the Meilun River, looking over Hualien port and the Pacific. A local story says special-attack pilots drank their last sake here; today it is a venue for exhibitions and poetry.",
+    "fr": "Un bâtiment de l’armée japonaise du début des années 1940, sur une colline plantée de vieux pins au-dessus de l’embouchure de la rivière Meilun, face au port de Hualien et au Pacifique. Selon une histoire locale, des pilotes des unités d’attaque spéciale y auraient bu leur dernier saké ; c’est aujourd’hui un lieu d’expositions et de poésie."
+  },
+  "historical_narrative": {
+    "zh_TW": "1940年代初，日本陸軍在花蓮市街北側的小丘上、琉球松林之間，建造花蓮港陸軍兵事部的辦公廳舍。這裡可以俯瞰港口和海岸。戰後流傳的說法是，特攻隊員出征前曾在此接受天皇御賜的酒；這個故事流傳很廣，但難以找到文獻佐證。1945年後建築由國軍接收，後來閒置。在地居民和文化團體爭取保存，它被登錄為歷史建築，2000年代初起整修開放，成為有展覽、咖啡館和太平洋詩歌節的文化場館。",
+    "en": "In the early 1940s the Japanese army built an office for its Hualien Port military affairs department (花蓮港陸軍兵事部) on a rise north of the town, among Ryukyu pines. The hill overlooked the harbour and the coast. A story told after the war says that pilots of the special-attack (kamikaze) units were given imperial sake here before their last flights; it is widely repeated but hard to document. After 1945 the building passed to the Republic of China military and later stood empty. Residents and cultural groups campaigned to keep it, it was registered as a historic building, and from the early 2000s it was restored and opened as a cultural venue with exhibitions, a café and the Pacific Poetry Festival.",
+    "fr": "Au début des années 1940, l’armée japonaise construisit les bureaux de son département des affaires militaires du port de Hualien (花蓮港陸軍兵事部) sur une hauteur au nord de la ville, parmi des pins des Ryukyu. La colline dominait le port et la côte. Une histoire racontée après la guerre veut que des pilotes des unités d’attaque spéciale (kamikazes) y aient reçu le saké impérial avant leur dernier vol ; elle est souvent répétée, mais difficile à documenter. Après 1945, le bâtiment passa à l’armée de la République de Chine, puis resta vide. Habitants et associations culturelles se mobilisèrent pour le sauver ; il fut inscrit comme bâtiment historique et, à partir du début des années 2000, restauré et ouvert comme lieu culturel, avec des expositions, un café et le Festival de poésie du Pacifique."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1942",
+      "era_category": "Japanese Colonial",
+      "event_zh": "日本陸軍在松林間興建花蓮港陸軍兵事部廳舍。",
+      "event_en": "The Japanese army builds its Hualien Port military affairs office among the pines.",
+      "event_fr": "L’armée japonaise construit les bureaux de son département militaire du port de Hualien parmi les pins."
+    },
+    {
+      "year_or_era": "1944–1945",
+      "era_category": "Japanese Colonial",
+      "event_zh": "特攻隊員御賜酒傳說所指的時期。",
+      "event_en": "Period of the local story about special-attack pilots and imperial sake.",
+      "event_fr": "Période à laquelle se rapporte l’histoire locale des pilotes d’attaque spéciale et du saké impérial."
+    },
+    {
+      "year_or_era": "After 1945",
+      "era_category": "Modern Era",
+      "event_zh": "國軍接收建築，後來閒置。",
+      "event_en": "The ROC military takes over the building; it later stands empty.",
+      "event_fr": "L’armée de la République de Chine reprend le bâtiment, qui reste ensuite vide."
+    },
+    {
+      "year_or_era": "2000s",
+      "era_category": "Modern Era",
+      "event_zh": "登錄為歷史建築，整修後作為文化場館開放。",
+      "event_en": "Registered as a historic building, restored and opened as a cultural venue.",
+      "event_fr": "Inscrit comme bâtiment historique, restauré et ouvert comme lieu culturel."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "花蓮少數留存的日軍建築之一，戰爭歷史與後來的文學活動在這裡交會。從老松和港口景觀，就看得出軍方為什麼選這座小丘。",
+    "why_it_matters_en": "One of the few Japanese military buildings left in Hualien, where the town's war history meets its later literary life. The pines and the view of the port explain why the army chose this hill.",
+    "architectural_highlights_zh": "兩層樓建築，面海一側有拱廊外廊，融合西式與日式元素，四周是老琉球松林。",
+    "architectural_highlights_en": "A two-storey building with arcaded verandas on the seaward side, mixing Western and Japanese elements, set in a grove of old Ryukyu pines.",
+    "intangible_culture_zh": "整修開放後，這裡舉辦太平洋詩歌節和花蓮在地藝術家的展覽。",
+    "intangible_culture_en": "Since its restoration it has hosted the Pacific Poetry Festival (太平洋詩歌節) and exhibitions by Hualien artists.",
+    "why_it_matters_fr": "L’un des rares bâtiments militaires japonais encore debout à Hualien, où l’histoire de la guerre rejoint la vie littéraire qui a suivi. Les pins et la vue sur le port expliquent pourquoi l’armée a choisi cette colline.",
+    "architectural_highlights_fr": "Un bâtiment à deux niveaux, avec des vérandas à arcades côté mer, mêlant éléments occidentaux et japonais, au milieu d’un bosquet de vieux pins des Ryukyu.",
+    "intangible_culture_fr": "Depuis sa restauration, il accueille le Festival de poésie du Pacifique (太平洋詩歌節) et des expositions d’artistes de Hualien."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Rooms are used for exhibitions and a café: keep your voice down, don't climb the trees and don't lean on the old railings.",
+    "etiquette_tips_zh": "室內作為展覽和咖啡館使用：請放低音量，不要攀爬樹木，也不要倚靠老欄杆。",
+    "etiquette_tips_fr": "Les salles servent aux expositions et à un café : parlez à voix basse, ne grimpez pas aux arbres et ne vous appuyez pas sur les vieilles balustrades.",
+    "must_see_spots_en": [
+      "Main building and its verandas",
+      "Old Ryukyu pines",
+      "View over the Meilun River mouth and the Pacific"
+    ],
+    "must_see_spots_zh": [
+      "主建築與外廊",
+      "老琉球松",
+      "美崙溪出海口與太平洋景觀"
+    ],
+    "must_see_spots_fr": [
+      "Le bâtiment principal et ses vérandas",
+      "Les vieux pins des Ryukyu",
+      "Vue sur l’embouchure de la Meilun et le Pacifique"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Main building and its verandas",
+          "zh_TW": "主建築與外廊",
+          "fr": "Le bâtiment principal et ses vérandas"
+        },
+        "why": {
+          "en": "The arcaded verandas face the sea; from the upper floor you can see why the army picked this hill to watch over Hualien port.",
+          "zh_TW": "拱廊外廊面向大海；從二樓望出去，就知道軍方為什麼選這裡監看花蓮港。",
+          "fr": "Les vérandas à arcades font face à la mer ; depuis l’étage, on comprend pourquoi l’armée a choisi cette colline pour surveiller le port de Hualien."
+        }
+      },
+      {
+        "name": {
+          "en": "Old Ryukyu pines",
+          "zh_TW": "老琉球松",
+          "fr": "Les vieux pins des Ryukyu"
+        },
+        "why": {
+          "en": "The pines that give the place its name; the grove shades the whole hill around the building.",
+          "zh_TW": "松園之名的由來；松林遮蔽了建築周圍的整座小丘。",
+          "fr": "Les pins qui donnent son nom au lieu ; le bosquet ombrage toute la colline autour du bâtiment."
+        }
+      },
+      {
+        "name": {
+          "en": "View over the Meilun River mouth and the Pacific",
+          "zh_TW": "美崙溪出海口與太平洋景觀",
+          "fr": "Vue sur l’embouchure de la Meilun et le Pacifique"
+        },
+        "why": {
+          "en": "From the edge of the garden you see where the Meilun River meets the sea and the ships entering Hualien port.",
+          "zh_TW": "從園區邊緣可以看到美崙溪入海口，以及進出花蓮港的船隻。",
+          "fr": "Depuis le bord du jardin, on voit la rivière Meilun se jeter dans la mer et les navires entrer dans le port de Hualien."
+        }
+      }
+    ],
+    "recommended_duration_min": 60,
+    "transportation_en": "About 10 minutes by taxi from Hualien Railway Station, or a 15-minute walk from the downtown area around Zhongshan Road.",
+    "transportation_zh": "從花蓮火車站搭計程車約10分鐘，或從中山路一帶市區步行約15分鐘。",
+    "transportation_fr": "À une dizaine de minutes en taxi de la gare de Hualien, ou à un quart d’heure à pied du centre-ville, autour de la rue Zhongshan.",
+    "best_time_to_visit": "Morning or late afternoon, when the light over the harbour is soft and the garden is cooler.",
+    "best_time_to_visit_zh": "早上或傍晚，港口光線柔和，園區也比較涼爽。",
+    "best_time_to_visit_fr": "Le matin ou en fin d’après-midi, quand la lumière sur le port est douce et le jardin plus frais."
+  },
+  "tags": [
+    "japanese_military",
+    "ryukyu_pines",
+    "hualien_port",
+    "kamikaze_legend",
+    "poetry_festival"
+  ],
+  "metadata": {
+    "source": "Pine Garden website, Hualien County Cultural Affairs Bureau and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E6%9D%BE%E5%9C%92%E5%88%A5%E9%A4%A8",
+      "https://www.pinegarden.com.tw/"
+    ],
+    "to_verify": [
+      "Build year: 1942 or 1943 (established_year is set to 1942)",
+      "Heritage designation and its year (歷史建築?)",
+      "Post-war use: ROC military; also a club for the US military advisory group?",
+      "Number of storeys and the veranda description",
+      "Whether the Pacific Poetry Festival is still held here",
+      "Opening hours and ticket price (not in the draft; add with a source)",
+      "Coordinates and transport times"
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "id": "wufeng-lin-family-mansion",
+  "name": {
+    "zh_TW": "霧峰林家宅園",
+    "en": "Wufeng Lin Family Mansion and Garden",
+    "fr": "Résidence et jardin de la famille Lin de Wufeng"
+  },
+  "location": {
+    "city_zh": "臺中市",
+    "city_en": "Taichung City",
+    "city_fr": "Taichung",
+    "district_zh": "霧峰區",
+    "district_en": "Wufeng District",
+    "district_fr": "District de Wufeng",
+    "address_zh": "臺中市霧峰區民生路42號",
+    "address_en": "No. 42, Minsheng Rd., Wufeng Dist., Taichung City",
+    "coordinates": {
+      "lat": 24.064,
+      "lng": 120.699
+    }
+  },
+  "category": "traditional_residence",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1858,
+  "heritage_status": "National Historic Monument (國定古蹟)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "From the 1850s the Lin family of Wufeng rose from frontier farmers to generals and gentry; in the Japanese era Lin Hsien-tang led the campaign for a Taiwanese parliament from these halls and the Lai Garden.",
+    "zh_TW": "霧峰林家自1850年代起由墾戶躍為武將與士紳；日治時期林獻堂在這裡與萊園推動臺灣議會設置請願運動。",
+    "fr": "À partir des années 1850, la famille Lin de Wufeng passa du statut de colons à celui de généraux et de notables ; à l’époque japonaise, Lin Hsien-tang mena depuis ces salles et le jardin Lai la campagne pour un parlement taïwanais."
+  },
+  "summary": {
+    "zh_TW": "臺灣望族霧峰林家的宅第：出過清代武將、地方士紳，以及日治時期臺灣自治運動的領袖林獻堂。合院、戲台花廳與山坡上的園林在九二一地震後重建。",
+    "en": "The home of one of Taiwan's great families: Qing generals, gentry, and Lin Hsien-tang, leader of the Japanese-era campaign for Taiwanese self-rule. The courtyards, an opera hall and a hillside garden were rebuilt after the 1999 earthquake.",
+    "fr": "La demeure de l’une des grandes familles de Taïwan : généraux Qing, notables et Lin Hsien-tang, chef de la campagne pour l’autonomie taïwanaise à l’époque japonaise. Les cours, une salle d’opéra et un jardin à flanc de colline ont été reconstruits après le séisme de 1999."
+  },
+  "historical_narrative": {
+    "zh_TW": "林家於18世紀自漳州渡臺，定居霧峰（舊稱阿罩霧）。1850至1860年代，林文察為清廷募勇，赴大陸與太平軍作戰；其子林朝棟在1884至85年清法戰爭中抗法，並開山經營樟腦。這一房建起下厝，其中的宮保第因林文察的追贈官銜而得名。堂親一房建起頂厝與藏書樓，1893年林文欽為母親闢建萊園。日治時期，林獻堂以家族財力領導臺灣議會設置請願運動（1921–1934）與臺灣文化協會，櫟社詩人常在萊園雅集。林獻堂於1949年赴日，後客死日本。1999年九二一地震震毀宅園大半，歷經十餘年重建，分階段重新開放。",
+    "en": "The Lin family came from Zhangzhou in the 18th century and settled in Wufeng, then called Ataabu (阿罩霧). In the 1850s and 1860s Lin Wencha (林文察) raised troops for the Qing and fought the Taiping rebels on the mainland; his son Lin Chaodong (林朝棟) fought the French in 1884–85 and opened the central mountains for camphor. Their branch built the Lower House, with the residence named Gongbaodi (宮保第) after Lin Wencha's posthumous title. Their cousins built the Upper House, with its library tower, and in 1893 Lin Wenqin (林文欽) laid out the Lai Garden (萊園) for his mother. Under Japanese rule, Lin Hsien-tang (林獻堂) used the family's wealth to lead the Taiwan Parliament Petition Movement (1921–1934) and the Taiwan Cultural Association; poets of the Li Society met in the garden. Lin left for Japan in 1949 and died there. The 1999 Jiji earthquake flattened much of the complex; it was rebuilt over more than a decade and reopened in stages.",
+    "fr": "La famille Lin vint de Zhangzhou au XVIIIe siècle et s’installa à Wufeng, alors appelée Ataabu (阿罩霧). Dans les années 1850 et 1860, Lin Wencha (林文察) leva des troupes pour les Qing et combattit les rebelles Taiping sur le continent ; son fils Lin Chaodong (林朝棟) combattit les Français en 1884-1885 et ouvrit les montagnes du centre au camphre. Leur branche bâtit la Maison basse, dont la résidence Gongbaodi (宮保第) porte le titre posthume de Lin Wencha. Leurs cousins bâtirent la Maison haute et sa tour-bibliothèque, et en 1893 Lin Wenqin (林文欽) aménagea le jardin Lai (萊園) pour sa mère. Sous la domination japonaise, Lin Hsien-tang (林獻堂) mit la fortune familiale au service du mouvement de pétition pour un parlement taïwanais (1921-1934) et de l’Association culturelle de Taïwan ; les poètes de la Société Li se réunissaient dans le jardin. Lin partit pour le Japon en 1949 et y mourut. Le séisme de Jiji de 1999 rasa une grande partie de l’ensemble ; il fut reconstruit pendant plus de dix ans et rouvert par étapes."
+  },
+  "timeline": [
+    {
+      "year_or_era": "18th century",
+      "era_category": "Qing Dynasty",
+      "event_zh": "林家先祖自漳州渡臺，後定居阿罩霧（霧峰）。",
+      "event_en": "The Lin ancestors cross from Zhangzhou and settle in Ataabu (Wufeng).",
+      "event_fr": "Les ancêtres des Lin traversent depuis Zhangzhou et s’installent à Ataabu (Wufeng)."
+    },
+    {
+      "year_or_era": "1858–1860s",
+      "era_category": "Qing Dynasty",
+      "event_zh": "林文察率鄉勇赴大陸作戰，下厝宮保第開始興建。",
+      "event_en": "Lin Wencha leads militia to fight on the mainland; building of Gongbaodi in the Lower House begins.",
+      "event_fr": "Lin Wencha mène une milice combattre sur le continent ; la construction de Gongbaodi, dans la Maison basse, commence."
+    },
+    {
+      "year_or_era": "1893",
+      "era_category": "Qing Dynasty",
+      "event_zh": "林文欽為母親闢建萊園。",
+      "event_en": "Lin Wenqin lays out the Lai Garden for his mother.",
+      "event_fr": "Lin Wenqin aménage le jardin Lai pour sa mère."
+    },
+    {
+      "year_or_era": "1921–1934",
+      "era_category": "Japanese Colonial",
+      "event_zh": "林獻堂領導臺灣議會設置請願運動。",
+      "event_en": "Lin Hsien-tang leads the Taiwan Parliament Petition Movement.",
+      "event_fr": "Lin Hsien-tang mène le mouvement de pétition pour un parlement taïwanais."
+    },
+    {
+      "year_or_era": "1999",
+      "era_category": "Modern Era",
+      "event_zh": "九二一地震震毀宅園大半，其後展開長期重建。",
+      "event_en": "The Jiji earthquake destroys much of the complex; a long rebuilding follows.",
+      "event_fr": "Le séisme de Jiji détruit une grande partie de l’ensemble ; une longue reconstruction suit."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "這座宅園串起一個家族走過的臺灣近代史：清代的邊疆戰事、與日本周旋的士紳，以及第一次有組織的臺灣自治訴求。它也是全臺規模最大的清代宅第之一。",
+    "why_it_matters_en": "The house traces one family through Taiwan's modern history: Qing frontier wars, gentry who dealt with the Japanese, and the first organised call for Taiwanese self-rule. It is one of the largest Qing-era residence complexes on the island.",
+    "architectural_highlights_zh": "宮保第一進接一進的閩南式廳堂與天井；設有戲台的大花廳；以及萊園的山坡亭台與荷花池。",
+    "architectural_highlights_en": "Gongbaodi, a long chain of southern Fujian halls and courtyards; the Grand Flower Hall (大花廳) with its covered opera stage; and the Lai Garden's hillside pavilions and lotus pond.",
+    "intangible_culture_zh": "在萊園雅集的古典詩社「櫟社」，以及1920年代的政治沙龍。",
+    "intangible_culture_en": "The Li Society (櫟社), a classical poetry club that met in the Lai Garden, and the political salons of the 1920s.",
+    "why_it_matters_fr": "La maison suit une famille à travers l’histoire moderne de Taïwan : guerres de frontière des Qing, notables traitant avec les Japonais, et premier appel organisé à l’autonomie taïwanaise. C’est l’un des plus vastes ensembles résidentiels d’époque Qing de l’île.",
+    "architectural_highlights_fr": "Gongbaodi, une longue suite de salles et de cours de style du Fujian méridional ; le Grand Hall fleuri (大花廳) et sa scène d’opéra couverte ; et les pavillons à flanc de colline et l’étang aux lotus du jardin Lai.",
+    "intangible_culture_fr": "La Société Li (櫟社), cercle de poésie classique qui se réunissait au jardin Lai, et les salons politiques des années 1920."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Some halls can be seen only on guided tours at set times; follow the guide and don't touch carved woodwork. The Lai Garden lies inside a school campus, so check its visiting hours.",
+    "etiquette_tips_zh": "部分廳堂只能跟隨定時導覽參觀，請跟著導覽員，勿觸摸木雕。萊園位於學校校園內，請先確認開放時間。",
+    "etiquette_tips_fr": "Certaines salles ne se visitent qu’avec un guide à heures fixes ; suivez le guide et ne touchez pas les boiseries sculptées. Le jardin Lai se trouve dans l’enceinte d’une école : vérifiez ses heures de visite.",
+    "must_see_spots_en": [
+      "Gongbaodi (Lower House)",
+      "Grand Flower Hall opera stage",
+      "Lai Garden"
+    ],
+    "must_see_spots_zh": [
+      "宮保第（下厝）",
+      "大花廳戲台",
+      "萊園"
+    ],
+    "must_see_spots_fr": [
+      "Gongbaodi (Maison basse)",
+      "Scène d’opéra du Grand Hall fleuri",
+      "Jardin Lai"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Gongbaodi (Lower House)",
+          "zh_TW": "宮保第（下厝）",
+          "fr": "Gongbaodi (Maison basse)"
+        },
+        "why": {
+          "en": "The residence named for Lin Wencha's posthumous title, guardian of the crown prince: a chain of courtyards rebuilt piece by piece after the 1999 earthquake.",
+          "zh_TW": "以林文察追贈的「太子少保」官銜命名的宅第，一進接一進的院落在九二一後逐步重建。",
+          "fr": "La résidence qui porte le titre posthume de Lin Wencha, gardien du prince héritier : une suite de cours reconstruites pièce par pièce après le séisme de 1999."
+        }
+      },
+      {
+        "name": {
+          "en": "Grand Flower Hall opera stage",
+          "zh_TW": "大花廳戲台",
+          "fr": "Scène d’opéra du Grand Hall fleuri"
+        },
+        "why": {
+          "en": "A covered hall with an opera stage where the family entertained guests; it is often described as the only Fuzhou-style opera stage left in Taiwan.",
+          "zh_TW": "林家宴客看戲的有頂大廳，常被稱為全臺僅存的福州式戲台。",
+          "fr": "Une salle couverte avec une scène d’opéra où la famille recevait ses invités ; on la décrit souvent comme la seule scène d’opéra de style de Fuzhou subsistant à Taïwan."
+        }
+      },
+      {
+        "name": {
+          "en": "Lai Garden",
+          "zh_TW": "萊園",
+          "fr": "Jardin Lai"
+        },
+        "why": {
+          "en": "The hillside garden laid out in 1893 for Lin Wenqin's mother, later the meeting place of the Li Society poets and of Lin Hsien-tang's political guests.",
+          "zh_TW": "1893年林文欽為母親闢建的山坡園林，後來是櫟社詩人與林獻堂政治友人聚會的地方。",
+          "fr": "Le jardin à flanc de colline aménagé en 1893 pour la mère de Lin Wenqin, devenu ensuite le lieu de réunion des poètes de la Société Li et des hôtes politiques de Lin Hsien-tang."
+        }
+      }
+    ],
+    "recommended_duration_min": 150,
+    "transportation_en": "From Taichung Station, take a city bus toward Wufeng (about 50 minutes). A taxi from HSR Taichung Station takes about 30 minutes.",
+    "transportation_zh": "從臺中車站搭往霧峰的市區公車，約50分鐘。從高鐵臺中站搭計程車約30分鐘。",
+    "transportation_fr": "Depuis la gare de Taichung, prenez un bus urbain vers Wufeng (environ 50 minutes). En taxi depuis la gare THSR de Taichung, comptez environ 30 minutes.",
+    "best_time_to_visit": "Weekday mornings; check the guided-tour times before you go.",
+    "best_time_to_visit_zh": "平日上午；出發前先確認導覽場次。",
+    "best_time_to_visit_fr": "En semaine, le matin ; vérifiez les horaires des visites guidées avant de partir."
+  },
+  "tags": [
+    "lin_family",
+    "gentry",
+    "home_rule_movement",
+    "lin_hsien_tang",
+    "classical_garden"
+  ],
+  "metadata": {
+    "source": "Wufeng Lin Family Mansion official site, Bureau of Cultural Heritage and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/霧峰林家宅園",
+      "https://zh.wikipedia.org/wiki/林獻堂",
+      "https://nchdb.boch.gov.tw/"
+    ],
+    "to_verify": [
+      "established_year 1858 (start of Gongbaodi?) and the 18th-century arrival",
+      "Lai Garden year (1893) and whether it is inside 明台高中 with limited access",
+      "The 'only Fuzhou-style opera stage in Taiwan' claim",
+      "Reopening dates after the 1999 earthquake, ticket and guided-tour rules",
+      "Address of the visitor entrance and coordinates",
+      "Bus routes and travel times"
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "keelung-miaokou-dianji",
+  "name": {
+    "zh_TW": "基隆奠濟宮與廟口夜市",
+    "en": "Dianji Temple & Miaokou Night Market",
+    "fr": "Temple Dianji et marché de nuit de Miaokou"
+  },
+  "location": {
+    "city_zh": "基隆市",
+    "city_en": "Keelung City",
+    "city_fr": "Keelung",
+    "district_zh": "仁愛區",
+    "district_en": "Ren'ai District",
+    "district_fr": "District de Ren'ai",
+    "address_zh": "基隆市仁愛區仁三路27-2號",
+    "address_en": "No. 27-2, Ren 3rd Rd., Ren'ai Dist., Keelung City",
+    "coordinates": {
+      "lat": 25.1284,
+      "lng": 121.7437
+    }
+  },
+  "category": "temple_shrine",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1875,
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Zhangzhou settlers built Dianji Temple by Keelung harbour in the 1870s; the food stalls that gathered in its forecourt to feed worshippers and dock workers grew into the Miaokou night market.",
+    "zh_TW": "1870年代漳州移民在基隆港邊興建奠濟宮；廟前為香客和碼頭工人擺設的小吃攤，後來發展成廟口夜市。",
+    "fr": "Des colons de Zhangzhou bâtirent le temple Dianji près du port de Keelung dans les années 1870 ; les étals installés sur son parvis pour nourrir fidèles et dockers devinrent le marché de nuit de Miaokou."
+  },
+  "summary": {
+    "zh_TW": "奉祀開漳聖王的清代廟宇，廟前廣場和周邊街道後來發展成基隆最有名的夜市。在地人至今仍把夜市叫做「廟口」。",
+    "en": "A Qing-era temple to Kaizhang Shengwang, patron god of the settlers from Zhangzhou, whose forecourt and surrounding streets grew into Keelung's best-known night market. Locals still call the market Miaokou, 'the temple mouth'.",
+    "fr": "Un temple d’époque Qing dédié à Kaizhang Shengwang, dieu protecteur des colons venus de Zhangzhou, dont le parvis et les rues voisines sont devenus le marché de nuit le plus connu de Keelung. Les habitants l’appellent toujours Miaokou, « la bouche du temple »."
+  },
+  "historical_narrative": {
+    "zh_TW": "來自福建漳州的移民把開漳聖王信仰帶到臺灣；開漳聖王是唐代將領陳元光，相傳開拓了漳州一帶。基隆的漳州移民在1870年代於港邊建起奠濟宮。廟前聚集了小吃攤，供香客和碼頭工人吃食；日治時期港口擴張，廟前廣場成了熱鬧的市街。廟宇在二戰期間受損，戰後重建。仁三路上的攤位後來經過整頓編號，一排排寫著攤號和菜名的黃色燈籠，成了許多旅客對基隆的印象。",
+    "en": "Settlers from Zhangzhou in Fujian brought to Taiwan the cult of Kaizhang Shengwang (開漳聖王), the Tang-dynasty general Chen Yuanguang, remembered for opening up the Zhangzhou region. In Keelung they built Dianji Temple near the harbour in the 1870s. Food stalls gathered in front of it to feed worshippers and dock workers, and under Japanese rule, as the port grew, the temple square became a busy market street. The temple was damaged in the Second World War and rebuilt afterwards. The stalls along Ren 3rd Road were later organised and numbered, and their rows of yellow lanterns, each with the stall number and its dishes, are now the picture most visitors keep of Keelung.",
+    "fr": "Les colons venus de Zhangzhou, dans le Fujian, apportèrent à Taïwan le culte de Kaizhang Shengwang (開漳聖王), le général Chen Yuanguang de la dynastie Tang, à qui l’on attribue la mise en valeur de la région de Zhangzhou. À Keelung, ils bâtirent le temple Dianji près du port dans les années 1870. Des étals de nourriture s’installèrent devant lui pour nourrir fidèles et dockers, et sous la domination japonaise, avec l’essor du port, le parvis devint une rue commerçante animée. Le temple fut endommagé pendant la Seconde Guerre mondiale et reconstruit ensuite. Les étals de la rue Ren 3 furent plus tard organisés et numérotés ; leurs rangées de lanternes jaunes, portant chacune le numéro de l’étal et ses plats, sont aujourd’hui l’image que la plupart des visiteurs gardent de Keelung."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1870s",
+      "era_category": "Qing Dynasty",
+      "event_zh": "漳州移民在基隆港邊興建奠濟宮（各來源記為1873或1875年）。",
+      "event_en": "Zhangzhou settlers build Dianji Temple near Keelung harbour (sources give 1873 or 1875).",
+      "event_fr": "Des colons de Zhangzhou bâtissent le temple Dianji près du port de Keelung (1873 ou 1875 selon les sources)."
+    },
+    {
+      "year_or_era": "1895–1945",
+      "era_category": "Japanese Colonial",
+      "event_zh": "港口擴張，廟前的小吃攤讓廣場成為市街。",
+      "event_en": "The port grows; food stalls in front of the temple turn the square into a market street.",
+      "event_fr": "Le port s’agrandit ; les étals installés devant le temple transforment le parvis en rue commerçante."
+    },
+    {
+      "year_or_era": "1940s",
+      "era_category": "Japanese Colonial",
+      "event_zh": "廟宇在二戰期間受損，戰後重建。",
+      "event_en": "The temple is damaged during the Second World War and rebuilt after it.",
+      "event_fr": "Le temple est endommagé pendant la Seconde Guerre mondiale, puis reconstruit."
+    },
+    {
+      "year_or_era": "Post-WWII",
+      "era_category": "Modern Era",
+      "event_zh": "仁三路攤位整頓編號，掛上統一的黃色燈籠。",
+      "event_en": "The stalls on Ren 3rd Road are organised, numbered and hung with matching yellow lanterns.",
+      "event_fr": "Les étals de la rue Ren 3 sont organisés, numérotés et ornés de lanternes jaunes identiques."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "廟口夜市說明了許多臺灣夜市的起點：廟前為香客擺的小吃攤。這裡的廟仍在夜市正中央，離攤位幾步路就有人在拜拜。",
+    "why_it_matters_en": "Miaokou shows how many Taiwanese night markets began: as stalls feeding the crowds outside a temple. Here the temple is still in the middle, with people praying a few steps from the food.",
+    "architectural_highlights_zh": "閩南式廟宇，屋脊為翹起的燕尾脊，正面有石雕柱。廟身退在仁三路後方，攤位一路擺到廟門前。",
+    "architectural_highlights_en": "A southern Fujian-style temple with upswept swallowtail roof ridges and carved stone columns at the front. It sits back from Ren 3rd Road, so the stalls run right up to its doors.",
+    "intangible_culture_zh": "漳州移民帶來的開漳聖王信仰，以及港都小吃，例如日治時期傳入的基隆天婦羅（魚漿炸物），和手工打到綿密的泡泡冰。",
+    "intangible_culture_en": "Worship of Kaizhang Shengwang brought by the Zhangzhou settlers, and port-town snacks such as Keelung tempura (fish cake, a Japanese-era borrowing) and pàu-pàu ice, shaved ice whipped by hand until creamy.",
+    "why_it_matters_fr": "Miaokou montre comment ont commencé bien des marchés de nuit taïwanais : par des étals nourrissant la foule devant un temple. Ici, le temple est toujours au centre, et l’on prie à quelques pas des stands.",
+    "architectural_highlights_fr": "Un temple de style du Fujian méridional, aux faîtages relevés en queue d’hirondelle et aux colonnes de pierre sculptées en façade. Il est en retrait de la rue Ren 3, si bien que les étals s’alignent jusqu’à ses portes.",
+    "intangible_culture_fr": "Le culte de Kaizhang Shengwang apporté par les colons de Zhangzhou, et des en-cas de ville portuaire comme le tempura de Keelung (pâte de poisson frite, héritée de l’époque japonaise) et la glace pàu-pàu, de la glace pilée battue à la main jusqu’à devenir crémeuse."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "The temple is in daily use: don't carry food inside, keep to the sides of the hall and photograph worshippers only from a distance. The market is packed in the evening; step out of the flow to eat.",
+    "etiquette_tips_zh": "廟宇每天都有人參拜：不要帶食物進廟，走在殿內兩側，拍攝參拜者請保持距離。晚上夜市很擠，吃東西請站到人潮外。",
+    "etiquette_tips_fr": "Le temple est fréquenté chaque jour : n’y entrez pas avec de la nourriture, restez sur les côtés de la salle et ne photographiez les fidèles que de loin. Le marché est bondé le soir ; écartez-vous du flot pour manger.",
+    "must_see_spots_en": [
+      "Dianji Temple and its altar to Kaizhang Shengwang",
+      "Yellow-lantern stalls on Ren 3rd Road",
+      "Pàu-pàu ice and Keelung tempura"
+    ],
+    "must_see_spots_zh": [
+      "奠濟宮與開漳聖王神龕",
+      "仁三路黃燈籠攤位",
+      "泡泡冰與基隆天婦羅"
+    ],
+    "must_see_spots_fr": [
+      "Le temple Dianji et l’autel de Kaizhang Shengwang",
+      "Les étals aux lanternes jaunes de la rue Ren 3",
+      "Glace pàu-pàu et tempura de Keelung"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Dianji Temple and its altar to Kaizhang Shengwang",
+          "zh_TW": "奠濟宮與開漳聖王神龕",
+          "fr": "Le temple Dianji et l’autel de Kaizhang Shengwang"
+        },
+        "why": {
+          "en": "The temple that gave the market its name. Step out of the crowd to see the main altar to the patron god of the Zhangzhou settlers who built it.",
+          "zh_TW": "夜市名稱的由來。走出人潮，看看主祀的開漳聖王，也就是建廟的漳州移民的守護神。",
+          "fr": "Le temple qui a donné son nom au marché. Sortez de la foule pour voir l’autel principal du dieu protecteur des colons de Zhangzhou qui l’ont bâti."
+        }
+      },
+      {
+        "name": {
+          "en": "Yellow-lantern stalls on Ren 3rd Road",
+          "zh_TW": "仁三路黃燈籠攤位",
+          "fr": "Les étals aux lanternes jaunes de la rue Ren 3"
+        },
+        "why": {
+          "en": "Every stall has a number on its lantern, and locals use it for directions: a stall number is enough to find a shop.",
+          "zh_TW": "每個攤位的燈籠上都有攤號，在地人報攤號就找得到店。",
+          "fr": "Chaque étal porte un numéro sur sa lanterne, et les habitants s’en servent pour s’orienter : un numéro suffit pour trouver une échoppe."
+        }
+      },
+      {
+        "name": {
+          "en": "Pàu-pàu ice and Keelung tempura",
+          "zh_TW": "泡泡冰與基隆天婦羅",
+          "fr": "Glace pàu-pàu et tempura de Keelung"
+        },
+        "why": {
+          "en": "Two snacks tied to Keelung. The owner's notes recommend the peanut pàu-pàu ice at 陳記, stall 41.",
+          "zh_TW": "兩樣基隆代表小吃。作者筆記推薦廟口41號攤陳記的花生泡泡冰。",
+          "fr": "Deux en-cas typiques de Keelung. Les notes de l’auteur recommandent la glace pàu-pàu à la cacahuète chez 陳記, étal 41."
+        }
+      }
+    ],
+    "recommended_duration_min": 90,
+    "transportation_en": "About a 10-minute walk from Keelung Railway Station, where buses from Taipei also stop. Ask for Miàokǒu (廟口).",
+    "transportation_zh": "從基隆火車站步行約10分鐘，臺北來的客運也停在車站附近。問路時說「廟口」即可。",
+    "transportation_fr": "À une dizaine de minutes à pied de la gare de Keelung, où s’arrêtent aussi les cars venant de Taipei. Demandez Miàokǒu (廟口).",
+    "best_time_to_visit": "Evening, when all the stalls are open. Some stalls open by day, but the market is at its liveliest after dark.",
+    "best_time_to_visit_zh": "傍晚以後，攤位都開了。部分攤位白天也營業，但入夜後最熱鬧。",
+    "best_time_to_visit_fr": "Le soir, quand tous les étals sont ouverts. Certains ouvrent dans la journée, mais le marché est le plus animé après la tombée de la nuit.",
+    "free_entry": true
+  },
+  "tags": [
+    "night_market",
+    "kaizhang_shengwang",
+    "zhangzhou_settlers",
+    "keelung_harbour",
+    "street_food"
+  ],
+  "metadata": {
+    "source": "Keelung City Government tourism pages and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E5%A5%A0%E6%BF%9F%E5%AE%AE",
+      "https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E5%BB%9F%E5%8F%A3%E5%A4%9C%E5%B8%82",
+      "https://tour.klcg.gov.tw/"
+    ],
+    "to_verify": [
+      "Founding year: 1873 or 1875 (established_year is set to 1875)",
+      "Street number of the temple (27-2?) and coordinates",
+      "War damage in the 1940s and the post-war rebuilding date",
+      "When the stalls were numbered and given matching lanterns",
+      "Roof ridge and stone-column details, on site",
+      "Walking time from Keelung Station"
+    ]
+  }
+}

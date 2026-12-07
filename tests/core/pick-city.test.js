@@ -80,14 +80,14 @@ test('Explore: a picked city shows "I\'m in" and no distances; GPS shows them', 
 });
 
 test('Explore under "All": a picked city\'s own places come first, the rest by distance from it', () => {
-  // From the New Taipei centre, Dadaocheng (Taipei City) is nearer than either New Taipei place.
+  // From the New Taipei centre, a place in another city (Keelung, Taipei) is nearer than either New Taipei place.
   const sorted = [...places].sort((a, b) => distanceTo(a, newTaipei) - distanceTo(b, newTaipei));
-  assert.equal(sorted[0].id, 'dadaocheng-dihua-street');
+  assert.notEqual(sorted[0].location.city_en, 'New Taipei City');
   const html = render(s => renderExplore(s), { pos: newTaipei, exploreCity: 'all' });
   const order = [...html.matchAll(/href="#\/place\/([^"]+)"/g)].map(m => m[1]);
   assert.equal(order.length, places.length);
   assert.deepEqual(order.slice(0, 2).sort(), inCity('New Taipei City'));
-  assert.equal(order[2], 'dadaocheng-dihua-street');
+  assert.equal(order[2], sorted[0].id);
   assert.deepEqual(distances(html), []);
 });
 

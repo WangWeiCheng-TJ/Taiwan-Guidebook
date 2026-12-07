@@ -55,8 +55,8 @@ test('the form holds the draft (escaped) and offers the guidebook cities', () =>
 });
 
 test('a stay saved for a city no longer in the guidebook keeps its city in the form', () => {
-  const out = renderStaySection(s({ stayOpen: true, stays: [tainan], stayDraft: { ...tainan, city: 'Hualien County' } }));
-  assert.ok(out.includes('<option value="Hualien County" selected>Hualien County</option>'));
+  const out = renderStaySection(s({ stayOpen: true, stays: [tainan], stayDraft: { ...tainan, city: 'Taitung County' } }));
+  assert.ok(out.includes('<option value="Taitung County" selected>Taitung County</option>'));
 });
 
 test('saved stays: Take me back, Edit and Remove, labelled with the name; the form behind Add a stay', () => {

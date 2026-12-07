@@ -1,0 +1,199 @@
+{
+  "id": "kaohsiung-pier2-hamasen",
+  "name": {
+    "zh_TW": "駁二藝術特區與哈瑪星",
+    "en": "Pier-2 Art Center & Hamasen",
+    "fr": "Centre d’art Pier-2 et Hamasen"
+  },
+  "location": {
+    "city_zh": "高雄市",
+    "city_en": "Kaohsiung City",
+    "city_fr": "Kaohsiung",
+    "district_zh": "鹽埕區",
+    "district_en": "Yancheng District",
+    "district_fr": "District de Yancheng",
+    "address_zh": "高雄市鹽埕區大勇路1號",
+    "address_en": "No. 1, Dayong Rd., Yancheng Dist., Kaohsiung City",
+    "coordinates": {
+      "lat": 22.6203,
+      "lng": 120.2816
+    }
+  },
+  "category": "industrial_heritage",
+  "eras": [
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Hamasen grew on land filled with harbour spoil when the Japanese built the modern port of Takao in the early 1900s; Pier-2's warehouses served the port until they were turned over to artists in the 2000s.",
+    "zh_TW": "1900年代初日本人興建打狗現代港口，以浚港泥沙填出哈瑪星；駁二倉庫原為港口倉儲，2000年代轉為藝術特區。",
+    "fr": "Hamasen s’est développé sur des terres remblayées avec les déblais du port quand les Japonais bâtirent le port moderne de Takao au début des années 1900 ; les entrepôts de Pier-2 servirent le port avant d’être confiés aux artistes dans les années 2000."
+  },
+  "summary": {
+    "zh_TW": "港邊倉庫改成的藝術特區，旁邊是哈瑪星：日治時期打造高雄（打狗）現代港口時，在填海新生地上建起的街區。舊鐵道調車場、老車站和往旗津的渡輪都在步行範圍內。",
+    "en": "Harbour warehouses turned into an arts district, next to Hamasen, the neighbourhood the Japanese built on reclaimed land when they made Takao (Kaohsiung) a modern port. An old rail yard, a former station and the ferry to Cijin are all within walking distance.",
+    "fr": "Des entrepôts portuaires devenus quartier des arts, à côté de Hamasen, le quartier que les Japonais bâtirent sur des terres gagnées sur la mer en faisant de Takao (Kaohsiung) un port moderne. Une ancienne gare de triage, une ancienne gare et le ferry pour Cijin sont accessibles à pied."
+  },
+  "historical_narrative": {
+    "zh_TW": "20世紀初，日本殖民政府浚深打狗港，把挖出的泥沙填在壽山下的海岸。新生地上鋪了通往碼頭的鐵道，日語稱這些「濱線」為hamasen（浜線），後來成了這一區的臺語地名，寫作「哈瑪星」。哈瑪星成為高雄第一個現代市中心，有車站、官署、商店和住宅。戰後市中心東移，航運型態改變，港邊倉庫逐漸閒置。2000年前後，有人為了在高雄舉辦的國慶煙火尋找存放場地，發現了駁二的空倉庫；藝術家和市府把它們改造成駁二藝術特區，2002年開幕。此後特區擴展到更多倉庫和舊鐵道調車場，舊臨港線鐵道則變成公園和輕軌路線。",
+    "en": "In the early 20th century the Japanese colonial government dredged Takao harbour and used the spoil to fill the shore below Shoushan. Railway lines were laid across the new land to the docks; the Japanese word for these 'beach lines', hamasen (浜線), became the Taiwanese name of the district, written 哈瑪星. Hamasen became Kaohsiung's first modern town centre, with the station, government offices, shops and homes. After the war the city centre moved east, and as shipping changed, the harbour-side warehouses fell out of use. Around 2000, people looking for a place to store fireworks for the National Day celebrations held in Kaohsiung found the empty warehouses at Pier 2; artists and the city turned them into the Pier-2 Art Center, which opened in 2002. The district has since spread over more warehouses and the old rail yard, and the former harbour railway has become a park and the route of the light rail.",
+    "fr": "Au début du XXe siècle, le gouvernement colonial japonais draga le port de Takao et utilisa les déblais pour remblayer le rivage au pied du Shoushan. Des voies ferrées furent posées sur ces nouvelles terres jusqu’aux quais ; le mot japonais désignant ces « lignes de plage », hamasen (浜線), devint le nom taïwanais du quartier, écrit 哈瑪星. Hamasen devint le premier centre-ville moderne de Kaohsiung, avec la gare, des bâtiments administratifs, des commerces et des logements. Après la guerre, le centre se déplaça vers l’est et, avec l’évolution du transport maritime, les entrepôts du port furent délaissés. Vers 2000, des personnes cherchant où stocker les feux d’artifice de la fête nationale célébrée à Kaohsiung découvrirent les entrepôts vides du Pier 2 ; artistes et municipalité en firent le centre d’art Pier-2, ouvert en 2002. Le quartier s’est depuis étendu à d’autres entrepôts et à l’ancienne gare de triage, et l’ancienne voie ferrée du port est devenue un parc et le tracé du tramway."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1900",
+      "era_category": "Japanese Colonial",
+      "event_zh": "打狗停車場啟用，是新鐵道的南端終點，後來成為高雄港站。",
+      "event_en": "Takao Station opens at the southern end of the new railway; it later becomes Kaohsiung Port Station.",
+      "event_fr": "La gare de Takao ouvre à l’extrémité sud de la nouvelle ligne ; elle deviendra la gare du port de Kaohsiung."
+    },
+    {
+      "year_or_era": "1908–1912",
+      "era_category": "Japanese Colonial",
+      "event_zh": "第一期築港工程，浚港的泥沙填出後來的哈瑪星。",
+      "event_en": "First phase of the modern harbour works; dredged spoil fills the shore that becomes Hamasen.",
+      "event_fr": "Première phase des travaux du port moderne ; les déblais du dragage remblaient le rivage qui deviendra Hamasen."
+    },
+    {
+      "year_or_era": "1970s",
+      "era_category": "Modern Era",
+      "event_zh": "駁二倉庫興建，用來存放港口貨物。",
+      "event_en": "The Pier 2 warehouses are built for harbour cargo.",
+      "event_fr": "Construction des entrepôts du Pier 2 pour les marchandises du port."
+    },
+    {
+      "year_or_era": "2002",
+      "era_category": "Modern Era",
+      "event_zh": "閒置倉庫改造為駁二藝術特區開幕。",
+      "event_en": "The empty warehouses open as the Pier-2 Art Center.",
+      "event_fr": "Les entrepôts vides ouvrent sous le nom de centre d’art Pier-2."
+    },
+    {
+      "year_or_era": "2008–2010",
+      "era_category": "Modern Era",
+      "event_zh": "高雄港站停用，之後改為打狗鐵道故事館開放。",
+      "event_en": "Kaohsiung Port Station closes and reopens as the Takao Railway Museum.",
+      "event_fr": "La gare du port de Kaohsiung ferme, puis rouvre comme musée ferroviaire de Takao."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "哈瑪星是現代高雄的起點，駁二則讓人看到港都怎麼重新使用不再需要的倉庫和鐵道調車場。",
+    "why_it_matters_en": "Hamasen is where modern Kaohsiung started, and Pier-2 shows what a port city did with the warehouses and rail yards it no longer needed.",
+    "architectural_highlights_zh": "駁二：樸素的水泥倉庫，大門和裝卸平台都還在，現在是展場、商店和表演空間；舊蓬萊調車場的鐵軌留在草地上。哈瑪星：日治時期的棋盤街道、舊高雄港站，以及1920年代的打狗武德殿。",
+    "architectural_highlights_en": "Pier-2: plain concrete warehouses with large doors and loading bays, now galleries, shops and stages, and the old Penglai rail yard with tracks left in the lawn. Hamasen: the Japanese-era street grid, the former Kaohsiung Port Station and the Takao Wude Hall, a martial arts hall of the 1920s.",
+    "intangible_culture_zh": "港邊生活：從鼓山到旗津的短程渡輪，渡船頭附近的海鮮和刨冰（作者筆記記有渡船頭海之冰）。",
+    "intangible_culture_en": "Harbour life: the short ferry from Gushan to Cijin, seafood and shaved ice near the ferry pier (the owner's notes list 渡船頭海之冰).",
+    "why_it_matters_fr": "Hamasen est le berceau du Kaohsiung moderne, et Pier-2 montre ce qu’une ville portuaire a fait des entrepôts et des gares de triage dont elle n’avait plus besoin.",
+    "architectural_highlights_fr": "Pier-2 : de sobres entrepôts en béton aux grandes portes et quais de chargement, devenus galeries, boutiques et scènes, et l’ancienne gare de triage de Penglai, dont les rails sont restés dans la pelouse. Hamasen : le quadrillage de rues d’époque japonaise, l’ancienne gare du port de Kaohsiung et le Wude Hall de Takao, une salle d’arts martiaux des années 1920.",
+    "intangible_culture_fr": "La vie du port : le court trajet en ferry de Gushan à Cijin, les fruits de mer et la glace pilée près de l’embarcadère (les notes de l’auteur mentionnent 渡船頭海之冰)."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Some exhibitions charge a ticket or forbid photos; check the sign at each door. People live in Hamasen's old houses: keep your voice down in the lanes.",
+    "etiquette_tips_zh": "部分展覽要購票或禁止拍照，進門前看清標示。哈瑪星的老房子仍有人住，巷弄裡請放低音量。",
+    "etiquette_tips_fr": "Certaines expositions sont payantes ou interdisent les photos ; lisez le panneau à chaque porte. Les vieilles maisons de Hamasen sont habitées : parlez à voix basse dans les ruelles.",
+    "must_see_spots_en": [
+      "Pier-2 warehouses and outdoor sculptures",
+      "Takao Railway Museum (former Kaohsiung Port Station)",
+      "Hamasen streets and the Takao Wude Hall",
+      "Gushan Ferry to Cijin"
+    ],
+    "must_see_spots_zh": [
+      "駁二倉庫群與戶外裝置",
+      "打狗鐵道故事館（舊高雄港站）",
+      "哈瑪星街區與打狗武德殿",
+      "鼓山輪渡站往旗津"
+    ],
+    "must_see_spots_fr": [
+      "Les entrepôts de Pier-2 et les sculptures en plein air",
+      "Musée ferroviaire de Takao (ancienne gare du port de Kaohsiung)",
+      "Les rues de Hamasen et le Wude Hall de Takao",
+      "Le ferry de Gushan pour Cijin"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Pier-2 warehouses and outdoor sculptures",
+          "zh_TW": "駁二倉庫群與戶外裝置",
+          "fr": "Les entrepôts de Pier-2 et les sculptures en plein air"
+        },
+        "why": {
+          "en": "Each warehouse is a different gallery, shop or stage and the shows change, so look at what is on. The outdoor works along the harbour are free to see.",
+          "zh_TW": "每座倉庫是不同的展場、商店或舞台，展覽會更換，去之前看看檔期。港邊的戶外裝置免費參觀。",
+          "fr": "Chaque entrepôt abrite une galerie, une boutique ou une scène différente et les expositions changent : regardez le programme. Les œuvres en plein air le long du port sont gratuites."
+        }
+      },
+      {
+        "name": {
+          "en": "Takao Railway Museum (former Kaohsiung Port Station)",
+          "zh_TW": "打狗鐵道故事館（舊高雄港站）",
+          "fr": "Musée ferroviaire de Takao (ancienne gare du port de Kaohsiung)"
+        },
+        "why": {
+          "en": "The old station where the harbour railway began, with its yard and tracks kept around it; it explains how trains built Hamasen.",
+          "zh_TW": "臨港鐵道起點的老車站，周圍的站場和鐵軌都保留下來，說明了鐵道如何造就哈瑪星。",
+          "fr": "L’ancienne gare d’où partait la voie ferrée du port, avec son faisceau de voies conservé autour ; elle explique comment le train a fait naître Hamasen."
+        }
+      },
+      {
+        "name": {
+          "en": "Hamasen streets and the Takao Wude Hall",
+          "zh_TW": "哈瑪星街區與打狗武德殿",
+          "fr": "Les rues de Hamasen et le Wude Hall de Takao"
+        },
+        "why": {
+          "en": "Walk the grid laid out on reclaimed land. The Wude Hall was built for police martial arts training in the 1920s and is open to visitors.",
+          "zh_TW": "走一趟填海新生地上的棋盤街道。武德殿建於1920年代，供警察練武，現在開放參觀。",
+          "fr": "Parcourez le quadrillage tracé sur les terres gagnées sur la mer. Le Wude Hall fut bâti dans les années 1920 pour l’entraînement aux arts martiaux de la police et se visite."
+        }
+      },
+      {
+        "name": {
+          "en": "Gushan Ferry to Cijin",
+          "zh_TW": "鼓山輪渡站往旗津",
+          "fr": "Le ferry de Gushan pour Cijin"
+        },
+        "why": {
+          "en": "A few minutes across the harbour, with locals riding along with their scooters; it gives the best view of the port from the water.",
+          "zh_TW": "幾分鐘就橫渡港口，在地人連機車一起搭；從海上看高雄港，這是最好的角度。",
+          "fr": "Quelques minutes de traversée du port, au milieu des habitants et de leurs scooters ; c’est la meilleure vue du port depuis l’eau."
+        }
+      }
+    ],
+    "recommended_duration_min": 180,
+    "transportation_en": "Kaohsiung MRT Orange Line to Yanchengpu (O2), then a 5-minute walk; or the Circular Light Rail to Pier-2 Dayi or Pier-2 Penglai. Hamasen is by MRT Sizihwan (O1) and the Hamasen light rail stop.",
+    "transportation_zh": "搭高雄捷運橘線到鹽埕埔站（O2），步行約5分鐘；或搭環狀輕軌到駁二大義站、駁二蓬萊站。哈瑪星在捷運西子灣站（O1）和輕軌哈瑪星站旁。",
+    "transportation_fr": "Prenez la ligne orange du métro de Kaohsiung jusqu’à Yanchengpu (O2), puis 5 minutes à pied ; ou le tramway circulaire jusqu’à Pier-2 Dayi ou Pier-2 Penglai. Hamasen se trouve près de la station de métro Sizihwan (O1) et de l’arrêt de tramway Hamasen.",
+    "best_time_to_visit": "Late afternoon into the evening, when the heat drops and the harbour lights come on. Weekdays are quieter.",
+    "best_time_to_visit_zh": "傍晚到入夜，暑氣消退，港邊燈光亮起。平日人較少。",
+    "best_time_to_visit_fr": "De la fin d’après-midi au soir, quand la chaleur retombe et que les lumières du port s’allument. La semaine est plus calme."
+  },
+  "tags": [
+    "port_city",
+    "warehouse_art",
+    "reclaimed_land",
+    "railway_heritage",
+    "japanese_era_town",
+    "cijin_ferry"
+  ],
+  "metadata": {
+    "source": "Pier-2 Art Center website, Kaohsiung City Government pages and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://pier2.org/",
+      "https://zh.wikipedia.org/wiki/%E9%A7%81%E4%BA%8C%E8%97%9D%E8%A1%93%E7%89%B9%E5%8D%80",
+      "https://zh.wikipedia.org/wiki/%E5%93%88%E7%91%AA%E6%98%9F",
+      "https://zh.wikipedia.org/wiki/%E6%89%93%E7%8B%97%E9%90%B5%E9%81%93%E6%95%85%E4%BA%8B%E9%A4%A8"
+    ],
+    "to_verify": [
+      "Takao Station opening year (1900?) and the Port Station closing and museum years (2008, 2010?)",
+      "Years of the first harbour works (1908–1912?)",
+      "Build decade of the Pier 2 warehouses (1973?) and the fireworks-storage story",
+      "Wude Hall build year (1924?) and whether it is open to visitors",
+      "Light rail station names and MRT exits",
+      "Free entry: outdoor areas yes, some exhibitions charge; free_entry is left out"
+    ]
+  }
+}

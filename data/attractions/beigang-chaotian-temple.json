@@ -1,0 +1,178 @@
+{
+  "id": "beigang-chaotian-temple",
+  "name": {
+    "zh_TW": "北港朝天宮",
+    "en": "Beigang Chaotian Temple",
+    "fr": "Temple Chaotian de Beigang"
+  },
+  "location": {
+    "city_zh": "雲林縣",
+    "city_en": "Yunlin County",
+    "city_fr": "Comté de Yunlin",
+    "district_zh": "北港鎮",
+    "district_en": "Beigang Township",
+    "district_fr": "Bourg de Beigang",
+    "address_zh": "雲林縣北港鎮中山路178號",
+    "address_en": "No. 178, Zhongshan Rd., Beigang Township, Yunlin County",
+    "coordinates": {
+      "lat": 23.5676,
+      "lng": 120.3045
+    }
+  },
+  "category": "temple_shrine",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1694,
+  "heritage_status": "National Historic Monument (國定古蹟)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "A monk brought a Mazu image from Meizhou in 1694 and a shrine rose at this river port; rebuilt in the 1900s by the master builder Chen Yingbin, it became one of the great centres of Mazu worship in Taiwan.",
+    "zh_TW": "1694年僧人樹璧自湄洲奉請媽祖神像來到笨港，在此建廟；1900年代由大木匠師陳應彬主持重建，成為臺灣媽祖信仰的重要中心。",
+    "fr": "Un moine apporta une image de Mazu de Meizhou en 1694 et un sanctuaire s’éleva dans ce port fluvial ; reconstruit dans les années 1900 par le maître charpentier Chen Yingbin, il devint l’un des grands centres du culte de Mazu à Taïwan."
+  },
+  "summary": {
+    "zh_TW": "臺灣最重要的媽祖廟之一。屋頂滿是剪黏人物；每年春天北港滿是遶境隊伍，以及從遠地徒步而來的進香客。",
+    "en": "One of Taiwan's most important temples to Mazu, goddess of the sea. Its roofs are covered in cut-porcelain figures, and every spring the town fills with processions and pilgrims who walk here from far away.",
+    "fr": "L’un des temples de Mazu, déesse de la mer, les plus importants de Taïwan. Ses toits sont couverts de figures en porcelaine découpée, et chaque printemps la ville se remplit de processions et de pèlerins venus à pied de loin."
+  },
+  "historical_narrative": {
+    "zh_TW": "1694年，僧人樹璧自媽祖故鄉福建湄洲奉神像渡臺，落腳在近海河港笨港，廟宇隨港口繁榮而擴建。後來洪水改道，笨港一分為二，北邊的北港保有了這座廟。1908至1912年間由當代大木匠師陳應彬主持重建，並延請名匠裝飾。數百年來，全臺許多媽祖廟自北港分靈，使它成為重要的祖廟。每年春天北港舉行迎媽祖遶境，有藝閣與鞭炮；白沙屯媽祖也從苗栗徒步數日前來進香。",
+    "en": "In 1694 the monk Shubi (樹璧) arrived from Meizhou, Mazu's home island in Fujian, carrying an image of the goddess. He settled at Benkang (笨港), a busy port on a river near the coast, and a temple grew as the port prospered. Floods later shifted the river and split the town; the northern half, Beigang ('north port'), kept the temple. It was rebuilt between 1908 and 1912 under Chen Yingbin (陳應彬), one of the great temple carpenters of the time, and decorated by leading artisans. Over the centuries many Mazu temples across Taiwan took incense from Beigang to found their own, which makes it a mother temple. Every spring the town holds its Mazu procession with floats and firecrackers, and the Baishatun Mazu pilgrimage walks here from Miaoli, several days on foot.",
+    "fr": "En 1694, le moine Shubi (樹璧) arriva de Meizhou, l’île natale de Mazu au Fujian, avec une image de la déesse. Il s’installa à Benkang (笨港), port animé sur une rivière près de la côte, et un temple grandit avec la prospérité du port. Des crues déplacèrent plus tard la rivière et coupèrent la ville en deux ; la moitié nord, Beigang (« port du nord »), garda le temple. Il fut reconstruit entre 1908 et 1912 sous la direction de Chen Yingbin (陳應彬), l’un des grands charpentiers de temples de l’époque, et décoré par des artisans renommés. Au fil des siècles, de nombreux temples de Mazu de Taïwan prirent de l’encens à Beigang pour fonder le leur, ce qui en fait un temple mère. Chaque printemps, la ville tient sa procession de Mazu avec chars et pétards, et le pèlerinage de la Mazu de Baishatun y arrive à pied depuis Miaoli, après plusieurs jours de marche."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1694",
+      "era_category": "Qing Dynasty",
+      "event_zh": "僧人樹璧奉湄洲媽祖神像至笨港建廟。",
+      "event_en": "The monk Shubi brings a Mazu image from Meizhou and founds a temple at Benkang.",
+      "event_fr": "Le moine Shubi apporte une image de Mazu de Meizhou et fonde un temple à Benkang."
+    },
+    {
+      "year_or_era": "18th–19th century",
+      "era_category": "Qing Dynasty",
+      "event_zh": "洪水改道使笨港分為南北兩街，廟宇所在的北港持續發展。",
+      "event_en": "Floods shift the river and split Benkang in two; the northern town, with the temple, keeps growing.",
+      "event_fr": "Des crues déplacent la rivière et coupent Benkang en deux ; la ville du nord, avec le temple, continue de croître."
+    },
+    {
+      "year_or_era": "1908–1912",
+      "era_category": "Japanese Colonial",
+      "event_zh": "陳應彬主持大規模重建。",
+      "event_en": "Chen Yingbin leads a major rebuilding.",
+      "event_fr": "Chen Yingbin dirige une grande reconstruction."
+    },
+    {
+      "year_or_era": "1985",
+      "era_category": "Modern Era",
+      "event_zh": "指定為古蹟（今國定古蹟）。",
+      "event_en": "Designated a historic monument (now a National Historic Monument).",
+      "event_fr": "Classé monument historique (aujourd’hui monument historique national)."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "北港是臺灣媽祖信仰的重鎮之一：全臺許多媽祖廟的香火源自這裡，至今仍有進香客徒步數日而來。",
+    "why_it_matters_en": "Beigang is one of the poles of Taiwan's Mazu worship: many of the island's Mazu temples trace their incense lineage here, and pilgrims still walk for days to reach it.",
+    "architectural_highlights_zh": "三川殿屋頂密布剪黏人物，石雕龍柱，以及陳應彬重建時的木構斗栱；後殿奉祀觀音與媽祖父母。",
+    "architectural_highlights_en": "The front hall's roof crowded with jiannian (cut-porcelain) figures, carved stone dragon pillars and the wooden brackets of Chen Yingbin's rebuilding; rear halls honour Guanyin and Mazu's parents.",
+    "intangible_culture_zh": "農曆三月的北港迎媽祖遶境，有藝閣與鞭炮；以及從苗栗徒步而來的白沙屯媽祖進香。",
+    "intangible_culture_en": "Beigang's Mazu procession in the third lunar month, with costumed floats and firecrackers, and the Baishatun pilgrimage arriving on foot from Miaoli.",
+    "why_it_matters_fr": "Beigang est l’un des pôles du culte de Mazu à Taïwan : beaucoup de temples de Mazu de l’île y font remonter leur lignée d’encens, et des pèlerins marchent encore plusieurs jours pour l’atteindre.",
+    "architectural_highlights_fr": "Le toit de la salle d’entrée couvert de figures en jiannian (porcelaine découpée), les colonnes aux dragons en pierre sculptée et les consoles de bois de la reconstruction de Chen Yingbin ; les salles arrière honorent Guanyin et les parents de Mazu.",
+    "intangible_culture_fr": "La procession de Mazu de Beigang au troisième mois lunaire, avec chars costumés et pétards, et le pèlerinage de Baishatun qui arrive à pied depuis Miaoli."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "A busy, active temple. Enter by the right-hand door and leave by the left, don't step on thresholds and keep clear of people bowing with incense. During processions, stay out of the procession's path.",
+    "etiquette_tips_zh": "香火鼎盛的廟宇。從右側龍門進、左側虎門出，不踩門檻，避開正在持香參拜的人。遶境時請勿擋住隊伍行進。",
+    "etiquette_tips_fr": "Un temple très fréquenté. Entrez par la porte de droite et sortez par celle de gauche, ne marchez pas sur les seuils et écartez-vous des fidèles qui s’inclinent avec de l’encens. Pendant les processions, ne restez pas sur leur passage.",
+    "must_see_spots_en": [
+      "Front hall roof and jiannian figures",
+      "Main Mazu shrine",
+      "Old streets around the temple"
+    ],
+    "must_see_spots_zh": [
+      "三川殿屋頂剪黏",
+      "正殿媽祖神龕",
+      "廟前老街"
+    ],
+    "must_see_spots_fr": [
+      "Toit de la salle d’entrée et figures en jiannian",
+      "Autel principal de Mazu",
+      "Vieilles rues autour du temple"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Front hall roof and jiannian figures",
+          "zh_TW": "三川殿屋頂剪黏",
+          "fr": "Toit de la salle d’entrée et figures en jiannian"
+        },
+        "why": {
+          "en": "The roof ridges are covered with figures made from cut porcelain shards, a Taiwanese temple craft; look for warriors, dragons and opera scenes in bright colours.",
+          "zh_TW": "屋脊上滿是以碎瓷片剪黏而成的人物，這是臺灣廟宇的傳統工藝；找找色彩鮮豔的武將、龍與戲曲場景。",
+          "fr": "Les faîtages sont couverts de figures faites d’éclats de porcelaine, un art des temples taïwanais ; cherchez guerriers, dragons et scènes d’opéra aux couleurs vives."
+        }
+      },
+      {
+        "name": {
+          "en": "Main Mazu shrine",
+          "zh_TW": "正殿媽祖神龕",
+          "fr": "Autel principal de Mazu"
+        },
+        "why": {
+          "en": "Home of the image whose incense lineage many Taiwanese Mazu temples claim; worshippers pass their own incense, amulets and even car keys over the burners.",
+          "zh_TW": "許多臺灣媽祖廟香火的源頭；信眾會把自己的香、平安符甚至車鑰匙在香爐上過爐。",
+          "fr": "La demeure de l’image dont se réclament beaucoup de temples de Mazu de Taïwan ; les fidèles passent leur encens, leurs amulettes et même leurs clés de voiture au-dessus des brûleurs."
+        }
+      },
+      {
+        "name": {
+          "en": "Old streets around the temple",
+          "zh_TW": "廟前老街",
+          "fr": "Vieilles rues autour du temple"
+        },
+        "why": {
+          "en": "The streets in front of the temple sell sesame oil, peanut candy and cakes made for pilgrims to take home; some shops have served them for generations.",
+          "zh_TW": "廟前街道販售麻油、花生糖與讓香客帶回家的糕餅，有些店已傳承好幾代。",
+          "fr": "Les rues devant le temple vendent huile de sésame, nougat de cacahuètes et gâteaux que les pèlerins rapportent chez eux ; certaines boutiques les servent depuis des générations."
+        }
+      }
+    ],
+    "recommended_duration_min": 90,
+    "transportation_en": "From Chiayi (TRA or HSR), take a bus to Beigang, about 40–60 minutes; the temple is a short walk from the Beigang bus station.",
+    "transportation_zh": "從嘉義（臺鐵或高鐵）搭客運至北港，約40至60分鐘；從北港站步行不遠即到。",
+    "transportation_fr": "Depuis Chiayi (TRA ou THSR), prenez un bus pour Beigang (40 à 60 minutes) ; le temple est à quelques minutes à pied de la gare routière de Beigang.",
+    "best_time_to_visit": "Any morning; for crowds and parades, the Mazu festival in the third lunar month (usually April).",
+    "best_time_to_visit_zh": "任何一天上午皆可；想看人潮與遶境，選農曆三月（通常在國曆四月）的媽祖祭典。",
+    "best_time_to_visit_fr": "N’importe quelle matinée ; pour la foule et les défilés, la fête de Mazu au troisième mois lunaire (en général en avril).",
+    "free_entry": true
+  },
+  "tags": [
+    "mazu",
+    "pilgrimage",
+    "folk_religion",
+    "jiannian",
+    "national_monument"
+  ],
+  "metadata": {
+    "source": "Beigang Chaotian Temple official site, Bureau of Cultural Heritage and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/北港朝天宮",
+      "https://www.matsu.org.tw/",
+      "https://nchdb.boch.gov.tw/"
+    ],
+    "to_verify": [
+      "Founding year (1694) and the monk's name (樹璧)",
+      "Years of the Chen Yingbin rebuilding (1908–1912?)",
+      "Designation year and level",
+      "Procession dates (農曆3月19–20?) and the Baishatun pilgrimage route",
+      "Bus companies and times from Chiayi",
+      "Street number and coordinates"
+    ]
+  }
+}

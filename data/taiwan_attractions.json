@@ -3,7 +3,7 @@
     "title": "Taiwan Historical & Cultural Attractions Open Database",
     "title_zh": "臺灣景點歷史沿革與文化旅遊資料庫",
     "version": "1.0.0",
-    "total_count": 8,
+    "total_count": 22,
     "generated_at": "2026-12-07",
     "license": "CC-BY-4.0",
     "repository": "https://github.com/WangWeiCheng-TJ/Taiwan-Guidebook"
@@ -28,6 +28,724 @@
     "natural_cultural_landscape"
   ],
   "attractions": [
+    {
+      "id": "alishan-forest",
+      "name": {
+        "zh_TW": "阿里山國家森林遊樂區",
+        "en": "Alishan National Forest Recreation Area",
+        "fr": "Zone de loisirs de la forêt nationale d’Alishan"
+      },
+      "location": {
+        "city_zh": "嘉義縣",
+        "city_en": "Chiayi County",
+        "city_fr": "Comté de Chiayi",
+        "district_zh": "阿里山鄉",
+        "district_en": "Alishan Township",
+        "district_fr": "Canton d’Alishan",
+        "address_zh": "嘉義縣阿里山鄉中正村59號",
+        "address_en": "No. 59, Zhongzheng Village, Alishan Township, Chiayi County",
+        "coordinates": {
+          "lat": 23.5103,
+          "lng": 120.805
+        }
+      },
+      "category": "natural_cultural_landscape",
+      "eras": [
+        "Prehistoric & Indigenous",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Tsou hunting grounds that Japanese foresters logged from 1912, hauling giant cypress down a mountain railway; the giant-tree trails pass through the trees the loggers left.",
+        "zh_TW": "原為鄒族獵場，1912年起日本人大規模伐木，以登山鐵路將巨大檜木運下山；巨木步道穿行在當年伐木者留下的樹之間。",
+        "fr": "Des terrains de chasse tsou que les forestiers japonais exploitèrent à partir de 1912, descendant les cyprès géants par un chemin de fer de montagne ; les sentiers des arbres géants passent parmi les arbres que les bûcherons ont laissés."
+      },
+      "summary": {
+        "zh_TW": "海拔約2,200公尺的山林，有當年為運木材而建的窄軌登山鐵路。巨木步道、雲海與玉山山脈日出，一年四季吸引遊客。",
+        "en": "A mountain forest at about 2,200 m, reached by a narrow-gauge railway built to haul logs. Giant cypress trails, a sea of clouds and sunrise over the Yushan range draw visitors all year.",
+        "fr": "Une forêt de montagne à environ 2 200 m, desservie par un chemin de fer à voie étroite construit pour transporter le bois. Sentiers de cyprès géants, mer de nuages et lever du soleil sur la chaîne du Yushan attirent les visiteurs toute l’année."
+      },
+      "historical_narrative": {
+        "zh_TW": "外人到來之前，鄒族就在這片山林狩獵。1900年前後，日本調查人員發現大片紅檜與扁柏林，許多樹齡逾千年。殖民政府從嘉義修築窄軌鐵路，以螺旋與之字形路線爬升兩千多公尺，1912年通抵林場，齒輪式的Shay蒸汽機車數十年間不斷把木材運下山，其中大量運往日本供神社與公共建築使用。戰後林務局繼續伐木，直到巨木伐盡，1990年代初全面禁伐天然林。此地後來成為森林遊樂區。樹齡約三千年的紅檜「阿里山神木」於1956年遭雷擊，1997年倒塌。2009年莫拉克颱風重創鐵路，直到2024年才全線恢復通車至阿里山。",
+        "en": "The Tsou people hunted these mountains long before outsiders arrived. Around 1900 Japanese surveyors found vast stands of red cypress and Taiwan hinoki, many over a thousand years old. To reach them the colonial government built a narrow-gauge railway from Chiayi, using spirals and switchbacks to climb more than 2,000 m; it reached the forest in 1912, and geared Shay locomotives hauled logs down for decades. Much of the timber went to Japan for shrines and public buildings. Logging continued under the post-war Forestry Bureau until the trees ran out and natural forest logging was banned in the early 1990s. The area became a forest recreation area. The old Sacred Tree, a red cypress about 3,000 years old, was struck by lightning in 1956 and fell in 1997. Typhoon Morakot in 2009 cut the railway; the full line to Alishan reopened in 2024.",
+        "fr": "Les Tsou chassaient dans ces montagnes bien avant l’arrivée des étrangers. Vers 1900, des prospecteurs japonais y trouvèrent de vastes peuplements de cyprès rouges et de hinoki de Taïwan, souvent plus que millénaires. Pour les atteindre, le gouvernement colonial construisit depuis Chiayi un chemin de fer à voie étroite, qui gravit plus de 2 000 m à l’aide de boucles et de rebroussements ; il atteignit la forêt en 1912, et des locomotives à engrenages Shay descendirent les grumes pendant des décennies. Une grande partie du bois partit au Japon pour des sanctuaires et des bâtiments publics. L’exploitation se poursuivit sous le Bureau des forêts d’après-guerre jusqu’à l’épuisement des arbres et l’interdiction de couper la forêt naturelle au début des années 1990. Le site devint une zone de loisirs forestière. Le vieil Arbre sacré, un cyprès rouge d’environ 3 000 ans, fut frappé par la foudre en 1956 et tomba en 1997. Le typhon Morakot coupa le chemin de fer en 2009 ; la ligne complète jusqu’à Alishan a rouvert en 2024."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Before 1900",
+          "era_category": "Indigenous",
+          "event_zh": "阿里山一帶為鄒族的傳統獵場。",
+          "event_en": "The Alishan mountains are traditional Tsou hunting grounds.",
+          "event_fr": "Les montagnes d’Alishan sont des terrains de chasse traditionnels des Tsou."
+        },
+        {
+          "year_or_era": "1912",
+          "era_category": "Japanese Colonial",
+          "event_zh": "阿里山林業鐵路通抵林場，大規模伐木展開。",
+          "event_en": "The forest railway reaches the logging area and large-scale logging begins.",
+          "event_fr": "Le chemin de fer forestier atteint la zone d’exploitation et la coupe à grande échelle commence."
+        },
+        {
+          "year_or_era": "1997",
+          "era_category": "Modern Era",
+          "event_zh": "1956年遭雷擊的阿里山神木倒塌。",
+          "event_en": "The Sacred Tree, struck by lightning in 1956, falls.",
+          "event_fr": "L’Arbre sacré, frappé par la foudre en 1956, s’effondre."
+        },
+        {
+          "year_or_era": "2009",
+          "era_category": "Modern Era",
+          "event_zh": "莫拉克颱風重創阿里山林業鐵路。",
+          "event_en": "Typhoon Morakot cuts the forest railway.",
+          "event_fr": "Le typhon Morakot coupe le chemin de fer forestier."
+        },
+        {
+          "year_or_era": "2024",
+          "era_category": "Modern Era",
+          "event_zh": "阿里山林業鐵路全線恢復通車。",
+          "event_en": "The forest railway reopens all the way to Alishan.",
+          "event_fr": "Le chemin de fer forestier rouvre jusqu’à Alishan."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "阿里山的森林是在當年為日本帝國砍伐的巨木殘株間重新長出來的；運走巨木的鐵路如今本身也成了文化資產。",
+        "why_it_matters_en": "Alishan's forest grew back around the stumps of giants felled for the Japanese empire; the railway that carried them away is now itself a heritage line.",
+        "architectural_highlights_zh": "以螺旋與之字形路線爬升的窄軌阿里山林業鐵路；保存的Shay蒸汽機車；以及巨木步道旁的殘株，有些從中又長出新樹。",
+        "architectural_highlights_en": "The narrow-gauge Alishan Forest Railway with its spirals and switchbacks; the preserved Shay locomotives; and the stumps on the giant-tree trail, some with new trees growing out of them.",
+        "intangible_culture_zh": "山下特富野、達邦等鄒族部落的文化，包括戰祭（Mayasvi）；以及阿里山高山烏龍茶。",
+        "intangible_culture_en": "Tsou culture in the villages below, such as Tefuye and Dabang, with the Mayasvi war ceremony; and Alishan high-mountain oolong tea.",
+        "why_it_matters_fr": "La forêt d’Alishan a repoussé autour des souches des géants abattus pour l’empire japonais ; le chemin de fer qui les emportait est aujourd’hui lui-même un patrimoine.",
+        "architectural_highlights_fr": "Le chemin de fer forestier d’Alishan à voie étroite, avec ses boucles et ses rebroussements ; les locomotives Shay conservées ; et les souches le long du sentier des arbres géants, dont certaines portent de nouveaux arbres.",
+        "intangible_culture_fr": "La culture tsou des villages en contrebas, comme Tefuye et Dabang, avec la cérémonie guerrière Mayasvi ; et le thé oolong de haute montagne d’Alishan."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Stay on the boardwalks, don't take plants or wood, and carry your rubbish out. Nights are cold even in summer, and trains and rooms sell out in blossom season.",
+        "etiquette_tips_zh": "請走在棧道上，不要帶走植物或木頭，垃圾請自行帶下山。即使夏天夜晚也很冷，花季時火車票與住宿很快售完。",
+        "etiquette_tips_fr": "Restez sur les passerelles, n’emportez ni plantes ni bois et redescendez vos déchets. Les nuits sont froides même en été, et trains et chambres sont complets en saison des fleurs.",
+        "must_see_spots_en": [
+          "Giant Tree Trails",
+          "Three Generations Tree",
+          "Zhushan sunrise and sea of clouds"
+        ],
+        "must_see_spots_zh": [
+          "巨木群棧道",
+          "三代木",
+          "祝山日出與雲海"
+        ],
+        "must_see_spots_fr": [
+          "Sentiers des arbres géants",
+          "Arbre des trois générations",
+          "Lever du soleil et mer de nuages à Zhushan"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Giant Tree Trails",
+              "zh_TW": "巨木群棧道",
+              "fr": "Sentiers des arbres géants"
+            },
+            "why": {
+              "en": "Boardwalks through stands of red cypress over a thousand years old, the trees the loggers left behind; signs give each tree's estimated age.",
+              "zh_TW": "棧道穿過樹齡逾千年的紅檜林，是當年伐木者留下的巨木；每棵樹旁都有估計樹齡的標示。",
+              "fr": "Des passerelles à travers des peuplements de cyprès rouges plus que millénaires, ceux que les bûcherons ont laissés ; des panneaux indiquent l’âge estimé de chaque arbre."
+            }
+          },
+          {
+            "name": {
+              "en": "Three Generations Tree",
+              "zh_TW": "三代木",
+              "fr": "Arbre des trois générations"
+            },
+            "why": {
+              "en": "A stump from which a second tree grew, and from that a third: the clearest picture of how the logged forest has been growing back.",
+              "zh_TW": "一棵枯木上長出第二代，再長出第三代，最能看出伐木後的森林如何重生。",
+              "fr": "Une souche d’où a poussé un deuxième arbre, puis un troisième sur celui-ci : l’image la plus claire de la repousse de la forêt exploitée."
+            }
+          },
+          {
+            "name": {
+              "en": "Zhushan sunrise and sea of clouds",
+              "zh_TW": "祝山日出與雲海",
+              "fr": "Lever du soleil et mer de nuages à Zhushan"
+            },
+            "why": {
+              "en": "An early train on the Zhushan Line takes you to the viewpoint before dawn to watch the sun rise over the Yushan range, often above a sea of clouds.",
+              "zh_TW": "清晨搭祝山線小火車到觀日平台，看太陽從玉山山脈升起，常伴隨雲海。",
+              "fr": "Un train matinal de la ligne de Zhushan vous mène au belvédère avant l’aube pour voir le soleil se lever sur la chaîne du Yushan, souvent au-dessus d’une mer de nuages."
+            }
+          }
+        ],
+        "recommended_duration_min": 300,
+        "transportation_en": "Take the Alishan Forest Railway from Chiayi Station (about 3.5 hours; book ahead), or the Taiwan Tourist Shuttle Alishan Line bus from HSR Chiayi or Chiayi Station (about 2.5 hours).",
+        "transportation_zh": "從嘉義車站搭阿里山林業鐵路（約3.5小時，需提早訂票），或從高鐵嘉義站、嘉義火車站搭台灣好行阿里山線（約2.5小時）。",
+        "transportation_fr": "Prenez le chemin de fer forestier d’Alishan depuis la gare de Chiayi (environ 3 h 30 ; réservez à l’avance), ou le bus Taiwan Tourist Shuttle, ligne d’Alishan, depuis la gare THSR de Chiayi ou la gare de Chiayi (environ 2 h 30).",
+        "best_time_to_visit": "March to April for cherry blossoms (crowded); autumn for clear skies. Bring warm layers in any season: the area lies at about 2,200 m.",
+        "best_time_to_visit_zh": "三到四月櫻花季（人多）；秋天天氣晴朗。任何季節都要帶保暖衣物，這裡海拔約2,200公尺。",
+        "best_time_to_visit_fr": "De mars à avril pour les cerisiers en fleurs (beaucoup de monde) ; l’automne pour un ciel dégagé. Prévoyez des vêtements chauds en toute saison : le site est à environ 2 200 m."
+      },
+      "tags": [
+        "forest_railway",
+        "logging_heritage",
+        "tsou",
+        "red_cypress",
+        "sunrise"
+      ],
+      "metadata": {
+        "source": "Forestry and Nature Conservation Agency, Alishan Forest Railway and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/阿里山國家森林遊樂區",
+          "https://zh.wikipedia.org/wiki/阿里山林業鐵路",
+          "https://recreation.forest.gov.tw/"
+        ],
+        "to_verify": [
+          "Railway reaching the forest in 1912 and the survey years (1899–1900?)",
+          "Year natural forest logging was banned (1991?)",
+          "Sacred Tree: lightning 1956, fall 1997",
+          "Full railway reopening date (July 2024?) and train time from Chiayi",
+          "Tourist Shuttle line numbers and times",
+          "Visitor-centre address and coordinates; entry fee (free_entry is left out)"
+        ]
+      }
+    },
+    {
+      "id": "beigang-chaotian-temple",
+      "name": {
+        "zh_TW": "北港朝天宮",
+        "en": "Beigang Chaotian Temple",
+        "fr": "Temple Chaotian de Beigang"
+      },
+      "location": {
+        "city_zh": "雲林縣",
+        "city_en": "Yunlin County",
+        "city_fr": "Comté de Yunlin",
+        "district_zh": "北港鎮",
+        "district_en": "Beigang Township",
+        "district_fr": "Bourg de Beigang",
+        "address_zh": "雲林縣北港鎮中山路178號",
+        "address_en": "No. 178, Zhongshan Rd., Beigang Township, Yunlin County",
+        "coordinates": {
+          "lat": 23.5676,
+          "lng": 120.3045
+        }
+      },
+      "category": "temple_shrine",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1694,
+      "heritage_status": "National Historic Monument (國定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "A monk brought a Mazu image from Meizhou in 1694 and a shrine rose at this river port; rebuilt in the 1900s by the master builder Chen Yingbin, it became one of the great centres of Mazu worship in Taiwan.",
+        "zh_TW": "1694年僧人樹璧自湄洲奉請媽祖神像來到笨港，在此建廟；1900年代由大木匠師陳應彬主持重建，成為臺灣媽祖信仰的重要中心。",
+        "fr": "Un moine apporta une image de Mazu de Meizhou en 1694 et un sanctuaire s’éleva dans ce port fluvial ; reconstruit dans les années 1900 par le maître charpentier Chen Yingbin, il devint l’un des grands centres du culte de Mazu à Taïwan."
+      },
+      "summary": {
+        "zh_TW": "臺灣最重要的媽祖廟之一。屋頂滿是剪黏人物；每年春天北港滿是遶境隊伍，以及從遠地徒步而來的進香客。",
+        "en": "One of Taiwan's most important temples to Mazu, goddess of the sea. Its roofs are covered in cut-porcelain figures, and every spring the town fills with processions and pilgrims who walk here from far away.",
+        "fr": "L’un des temples de Mazu, déesse de la mer, les plus importants de Taïwan. Ses toits sont couverts de figures en porcelaine découpée, et chaque printemps la ville se remplit de processions et de pèlerins venus à pied de loin."
+      },
+      "historical_narrative": {
+        "zh_TW": "1694年，僧人樹璧自媽祖故鄉福建湄洲奉神像渡臺，落腳在近海河港笨港，廟宇隨港口繁榮而擴建。後來洪水改道，笨港一分為二，北邊的北港保有了這座廟。1908至1912年間由當代大木匠師陳應彬主持重建，並延請名匠裝飾。數百年來，全臺許多媽祖廟自北港分靈，使它成為重要的祖廟。每年春天北港舉行迎媽祖遶境，有藝閣與鞭炮；白沙屯媽祖也從苗栗徒步數日前來進香。",
+        "en": "In 1694 the monk Shubi (樹璧) arrived from Meizhou, Mazu's home island in Fujian, carrying an image of the goddess. He settled at Benkang (笨港), a busy port on a river near the coast, and a temple grew as the port prospered. Floods later shifted the river and split the town; the northern half, Beigang ('north port'), kept the temple. It was rebuilt between 1908 and 1912 under Chen Yingbin (陳應彬), one of the great temple carpenters of the time, and decorated by leading artisans. Over the centuries many Mazu temples across Taiwan took incense from Beigang to found their own, which makes it a mother temple. Every spring the town holds its Mazu procession with floats and firecrackers, and the Baishatun Mazu pilgrimage walks here from Miaoli, several days on foot.",
+        "fr": "En 1694, le moine Shubi (樹璧) arriva de Meizhou, l’île natale de Mazu au Fujian, avec une image de la déesse. Il s’installa à Benkang (笨港), port animé sur une rivière près de la côte, et un temple grandit avec la prospérité du port. Des crues déplacèrent plus tard la rivière et coupèrent la ville en deux ; la moitié nord, Beigang (« port du nord »), garda le temple. Il fut reconstruit entre 1908 et 1912 sous la direction de Chen Yingbin (陳應彬), l’un des grands charpentiers de temples de l’époque, et décoré par des artisans renommés. Au fil des siècles, de nombreux temples de Mazu de Taïwan prirent de l’encens à Beigang pour fonder le leur, ce qui en fait un temple mère. Chaque printemps, la ville tient sa procession de Mazu avec chars et pétards, et le pèlerinage de la Mazu de Baishatun y arrive à pied depuis Miaoli, après plusieurs jours de marche."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1694",
+          "era_category": "Qing Dynasty",
+          "event_zh": "僧人樹璧奉湄洲媽祖神像至笨港建廟。",
+          "event_en": "The monk Shubi brings a Mazu image from Meizhou and founds a temple at Benkang.",
+          "event_fr": "Le moine Shubi apporte une image de Mazu de Meizhou et fonde un temple à Benkang."
+        },
+        {
+          "year_or_era": "18th–19th century",
+          "era_category": "Qing Dynasty",
+          "event_zh": "洪水改道使笨港分為南北兩街，廟宇所在的北港持續發展。",
+          "event_en": "Floods shift the river and split Benkang in two; the northern town, with the temple, keeps growing.",
+          "event_fr": "Des crues déplacent la rivière et coupent Benkang en deux ; la ville du nord, avec le temple, continue de croître."
+        },
+        {
+          "year_or_era": "1908–1912",
+          "era_category": "Japanese Colonial",
+          "event_zh": "陳應彬主持大規模重建。",
+          "event_en": "Chen Yingbin leads a major rebuilding.",
+          "event_fr": "Chen Yingbin dirige une grande reconstruction."
+        },
+        {
+          "year_or_era": "1985",
+          "era_category": "Modern Era",
+          "event_zh": "指定為古蹟（今國定古蹟）。",
+          "event_en": "Designated a historic monument (now a National Historic Monument).",
+          "event_fr": "Classé monument historique (aujourd’hui monument historique national)."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "北港是臺灣媽祖信仰的重鎮之一：全臺許多媽祖廟的香火源自這裡，至今仍有進香客徒步數日而來。",
+        "why_it_matters_en": "Beigang is one of the poles of Taiwan's Mazu worship: many of the island's Mazu temples trace their incense lineage here, and pilgrims still walk for days to reach it.",
+        "architectural_highlights_zh": "三川殿屋頂密布剪黏人物，石雕龍柱，以及陳應彬重建時的木構斗栱；後殿奉祀觀音與媽祖父母。",
+        "architectural_highlights_en": "The front hall's roof crowded with jiannian (cut-porcelain) figures, carved stone dragon pillars and the wooden brackets of Chen Yingbin's rebuilding; rear halls honour Guanyin and Mazu's parents.",
+        "intangible_culture_zh": "農曆三月的北港迎媽祖遶境，有藝閣與鞭炮；以及從苗栗徒步而來的白沙屯媽祖進香。",
+        "intangible_culture_en": "Beigang's Mazu procession in the third lunar month, with costumed floats and firecrackers, and the Baishatun pilgrimage arriving on foot from Miaoli.",
+        "why_it_matters_fr": "Beigang est l’un des pôles du culte de Mazu à Taïwan : beaucoup de temples de Mazu de l’île y font remonter leur lignée d’encens, et des pèlerins marchent encore plusieurs jours pour l’atteindre.",
+        "architectural_highlights_fr": "Le toit de la salle d’entrée couvert de figures en jiannian (porcelaine découpée), les colonnes aux dragons en pierre sculptée et les consoles de bois de la reconstruction de Chen Yingbin ; les salles arrière honorent Guanyin et les parents de Mazu.",
+        "intangible_culture_fr": "La procession de Mazu de Beigang au troisième mois lunaire, avec chars costumés et pétards, et le pèlerinage de Baishatun qui arrive à pied depuis Miaoli."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "A busy, active temple. Enter by the right-hand door and leave by the left, don't step on thresholds and keep clear of people bowing with incense. During processions, stay out of the procession's path.",
+        "etiquette_tips_zh": "香火鼎盛的廟宇。從右側龍門進、左側虎門出，不踩門檻，避開正在持香參拜的人。遶境時請勿擋住隊伍行進。",
+        "etiquette_tips_fr": "Un temple très fréquenté. Entrez par la porte de droite et sortez par celle de gauche, ne marchez pas sur les seuils et écartez-vous des fidèles qui s’inclinent avec de l’encens. Pendant les processions, ne restez pas sur leur passage.",
+        "must_see_spots_en": [
+          "Front hall roof and jiannian figures",
+          "Main Mazu shrine",
+          "Old streets around the temple"
+        ],
+        "must_see_spots_zh": [
+          "三川殿屋頂剪黏",
+          "正殿媽祖神龕",
+          "廟前老街"
+        ],
+        "must_see_spots_fr": [
+          "Toit de la salle d’entrée et figures en jiannian",
+          "Autel principal de Mazu",
+          "Vieilles rues autour du temple"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Front hall roof and jiannian figures",
+              "zh_TW": "三川殿屋頂剪黏",
+              "fr": "Toit de la salle d’entrée et figures en jiannian"
+            },
+            "why": {
+              "en": "The roof ridges are covered with figures made from cut porcelain shards, a Taiwanese temple craft; look for warriors, dragons and opera scenes in bright colours.",
+              "zh_TW": "屋脊上滿是以碎瓷片剪黏而成的人物，這是臺灣廟宇的傳統工藝；找找色彩鮮豔的武將、龍與戲曲場景。",
+              "fr": "Les faîtages sont couverts de figures faites d’éclats de porcelaine, un art des temples taïwanais ; cherchez guerriers, dragons et scènes d’opéra aux couleurs vives."
+            }
+          },
+          {
+            "name": {
+              "en": "Main Mazu shrine",
+              "zh_TW": "正殿媽祖神龕",
+              "fr": "Autel principal de Mazu"
+            },
+            "why": {
+              "en": "Home of the image whose incense lineage many Taiwanese Mazu temples claim; worshippers pass their own incense, amulets and even car keys over the burners.",
+              "zh_TW": "許多臺灣媽祖廟香火的源頭；信眾會把自己的香、平安符甚至車鑰匙在香爐上過爐。",
+              "fr": "La demeure de l’image dont se réclament beaucoup de temples de Mazu de Taïwan ; les fidèles passent leur encens, leurs amulettes et même leurs clés de voiture au-dessus des brûleurs."
+            }
+          },
+          {
+            "name": {
+              "en": "Old streets around the temple",
+              "zh_TW": "廟前老街",
+              "fr": "Vieilles rues autour du temple"
+            },
+            "why": {
+              "en": "The streets in front of the temple sell sesame oil, peanut candy and cakes made for pilgrims to take home; some shops have served them for generations.",
+              "zh_TW": "廟前街道販售麻油、花生糖與讓香客帶回家的糕餅，有些店已傳承好幾代。",
+              "fr": "Les rues devant le temple vendent huile de sésame, nougat de cacahuètes et gâteaux que les pèlerins rapportent chez eux ; certaines boutiques les servent depuis des générations."
+            }
+          }
+        ],
+        "recommended_duration_min": 90,
+        "transportation_en": "From Chiayi (TRA or HSR), take a bus to Beigang, about 40–60 minutes; the temple is a short walk from the Beigang bus station.",
+        "transportation_zh": "從嘉義（臺鐵或高鐵）搭客運至北港，約40至60分鐘；從北港站步行不遠即到。",
+        "transportation_fr": "Depuis Chiayi (TRA ou THSR), prenez un bus pour Beigang (40 à 60 minutes) ; le temple est à quelques minutes à pied de la gare routière de Beigang.",
+        "best_time_to_visit": "Any morning; for crowds and parades, the Mazu festival in the third lunar month (usually April).",
+        "best_time_to_visit_zh": "任何一天上午皆可；想看人潮與遶境，選農曆三月（通常在國曆四月）的媽祖祭典。",
+        "best_time_to_visit_fr": "N’importe quelle matinée ; pour la foule et les défilés, la fête de Mazu au troisième mois lunaire (en général en avril).",
+        "free_entry": true
+      },
+      "tags": [
+        "mazu",
+        "pilgrimage",
+        "folk_religion",
+        "jiannian",
+        "national_monument"
+      ],
+      "metadata": {
+        "source": "Beigang Chaotian Temple official site, Bureau of Cultural Heritage and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/北港朝天宮",
+          "https://www.matsu.org.tw/",
+          "https://nchdb.boch.gov.tw/"
+        ],
+        "to_verify": [
+          "Founding year (1694) and the monk's name (樹璧)",
+          "Years of the Chen Yingbin rebuilding (1908–1912?)",
+          "Designation year and level",
+          "Procession dates (農曆3月19–20?) and the Baishatun pilgrimage route",
+          "Bus companies and times from Chiayi",
+          "Street number and coordinates"
+        ]
+      }
+    },
+    {
+      "id": "beipu-old-street",
+      "name": {
+        "zh_TW": "北埔老街與金廣福公館",
+        "en": "Beipu Old Street & Jinguangfu Hall",
+        "fr": "Vieille rue de Beipu et maison Jinguangfu"
+      },
+      "location": {
+        "city_zh": "新竹縣",
+        "city_en": "Hsinchu County",
+        "city_fr": "Comté de Hsinchu",
+        "district_zh": "北埔鄉",
+        "district_en": "Beipu Township",
+        "district_fr": "Canton de Beipu",
+        "address_zh": "新竹縣北埔鄉中正路6號",
+        "address_en": "No. 6, Zhongzheng Rd., Beipu Township, Hsinchu County",
+        "coordinates": {
+          "lat": 24.6998,
+          "lng": 121.0566
+        }
+      },
+      "category": "historic_street_district",
+      "eras": [
+        "Prehistoric & Indigenous",
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1835,
+      "heritage_status": "National Historic Monument (國定古蹟): Jinguangfu Hall",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "In 1835 Hakka and Hokkien settlers pooled their money in the Jinguangfu company to push farming into hills used by the Saisiyat and Atayal; its fortified office still stands at the head of Beipu's lanes.",
+        "zh_TW": "1835年客家與閩南墾戶合組「金廣福」墾號，武裝進入賽夏族與泰雅族的山區拓墾；當年的墾號公館仍立在北埔老街口。",
+        "fr": "En 1835, des colons hakka et hokkien mirent leurs fonds en commun dans la compagnie Jinguangfu pour étendre les cultures dans les collines des Saisiyat et des Atayal ; son bureau fortifié se dresse toujours à l’entrée des ruelles de Beipu."
+      },
+      "summary": {
+        "zh_TW": "圍繞清代拓墾墾號發展起來的客家山城。彎曲的巷弄裡有墾號公館、大宅院和觀音廟，店家賣擂茶與膨風茶。",
+        "en": "A Hakka hill town that grew around a Qing frontier company. Its winding lanes keep the company's walled office, a large family compound and a Guanyin temple, and its shops sell lei cha and Oriental Beauty tea.",
+        "fr": "Une petite ville hakka des collines, née autour d’une compagnie de défrichement de l’époque Qing. Ses ruelles sinueuses abritent le bureau fortifié de la compagnie, une grande demeure familiale et un temple de Guanyin, et ses boutiques vendent du lei cha et du thé Oriental Beauty."
+      },
+      "historical_narrative": {
+        "zh_TW": "1830年代，竹塹的清朝官府希望開墾並防守城東南的山區。1835年，客家墾首姜秀鑾與閩南商人周邦正在官方支持下合組墾號，名稱中的「廣」代表粵籍客家、「福」代表閩籍，這兩個族群在臺灣其他地方常有械鬥。墾號沿山設隘，以武力進入賽夏族與泰雅族的生活領域，雙方衝突不斷、傷亡慘重。北埔成為墾號的根據地：姜家在公館對面建起宅第天水堂，慈天宮則立在街巷中心。1907年，北埔發生客家人與賽夏族人共同參與的抗日事件。如今北埔是北臺灣保存最完整的客家聚落之一。",
+        "en": "In the 1830s the Qing authorities in Zhuqian (Hsinchu) wanted the hills south-east of the town farmed and defended. In 1835 the Hakka leader Jiang Xiuluan (姜秀鑾) and the Hokkien merchant Zhou Bangzheng (周邦正) set up a joint company with official backing. Its name joins 廣 for Guangdong, the Hakka side, and 福 for Fujian, the Hokkien side, groups that often fought each other elsewhere in Taiwan. The company built a line of guard posts and sent armed men into land used by Saisiyat and Atayal communities, with repeated, deadly clashes. Beipu became its base: the Jiang family built their residence, Tianshui Hall, across from the company office, and Citian Temple rose at the centre of the lanes. In 1907 Beipu was the scene of an uprising against Japanese rule in which Hakka and Saisiyat men took part. Today it is one of the best-kept Hakka towns in northern Taiwan.",
+        "fr": "Dans les années 1830, les autorités Qing de Zhuqian (Hsinchu) voulaient faire cultiver et défendre les collines au sud-est de la ville. En 1835, le chef hakka Jiang Xiuluan (姜秀鑾) et le marchand hokkien Zhou Bangzheng (周邦正) fondèrent une compagnie commune avec l’appui officiel. Son nom réunit 廣 pour le Guangdong, côté hakka, et 福 pour le Fujian, côté hokkien, deux groupes qui s’affrontaient souvent ailleurs à Taïwan. La compagnie bâtit une ligne de postes de garde et envoya des hommes armés sur les terres des communautés saisiyat et atayal, au prix d’affrontements répétés et meurtriers. Beipu devint sa base : la famille Jiang bâtit sa résidence, la maison Tianshui, face au bureau de la compagnie, et le temple Citian s’éleva au centre des ruelles. En 1907, Beipu fut le théâtre d’un soulèvement contre la domination japonaise auquel prirent part des Hakka et des Saisiyat. C’est aujourd’hui l’une des villes hakka les mieux préservées du nord de Taïwan."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Before 1830s",
+          "era_category": "Indigenous",
+          "event_zh": "北埔一帶山區為賽夏族與泰雅族的生活領域。",
+          "event_en": "The hills around Beipu are used by Saisiyat and Atayal communities.",
+          "event_fr": "Les collines autour de Beipu sont le territoire de communautés saisiyat et atayal."
+        },
+        {
+          "year_or_era": "1835",
+          "era_category": "Qing Dynasty",
+          "event_zh": "姜秀鑾與周邦正合組金廣福墾號，建公館並沿山設隘。",
+          "event_en": "Jiang Xiuluan and Zhou Bangzheng found the Jinguangfu company, build its office and a line of guard posts.",
+          "event_fr": "Jiang Xiuluan et Zhou Bangzheng fondent la compagnie Jinguangfu, bâtissent son bureau et une ligne de postes de garde."
+        },
+        {
+          "year_or_era": "1907",
+          "era_category": "Japanese Colonial",
+          "event_zh": "北埔事件：客家人與賽夏族人起事抗日，隨即遭鎮壓。",
+          "event_en": "The Beipu Incident: Hakka and Saisiyat men rise against Japanese rule and are quickly put down.",
+          "event_fr": "L’incident de Beipu : des Hakka et des Saisiyat se soulèvent contre la domination japonaise et sont vite réprimés."
+        },
+        {
+          "year_or_era": "1983",
+          "era_category": "Modern Era",
+          "event_zh": "金廣福公館指定為一級古蹟（今國定古蹟）。",
+          "event_en": "Jinguangfu Hall is designated a first-class historic site (now a National Historic Monument).",
+          "event_fr": "La maison Jinguangfu est classée site historique de première catégorie (aujourd’hui monument historique national)."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "北埔說明了清代邊界如何向內山推進：原本敵對的族群聯手對付共同的對手，原住民因此失去山林。這裡也是仍在生活的客家聚落，保有客語、飲食與茶。",
+        "why_it_matters_en": "Beipu shows how the Qing frontier moved inland: settlers from rival groups combined against a common opponent, and the indigenous peoples lost the hills. It is also a living Hakka town, with its language, food and tea.",
+        "architectural_highlights_zh": "金廣福公館是低矮的合院，牆厚並開有槍眼；巷子對面的天水堂是大型客家宅院，樑柱有精細木雕。狹窄彎曲的巷道是為了防禦而設計。",
+        "architectural_highlights_en": "Jinguangfu Hall is a low walled courtyard office with thick walls and gun ports; across the lane, Tianshui Hall is a large Hakka family compound with carved beams. The narrow, bending lanes were laid out to slow attackers.",
+        "intangible_culture_zh": "客家擂茶，以及東方美人茶：在地稱「膨風茶」，因為當年賣價高得像在吹牛。",
+        "intangible_culture_en": "Hakka lei cha (pounded tea), and Oriental Beauty oolong, called 膨風茶 ('bragging tea') locally because its price once sounded like a boast.",
+        "why_it_matters_fr": "Beipu montre comment la frontière Qing a progressé vers l’intérieur : des colons de groupes rivaux s’unirent contre un adversaire commun, et les peuples autochtones perdirent les collines. C’est aussi une ville hakka bien vivante, avec sa langue, sa cuisine et son thé.",
+        "architectural_highlights_fr": "La maison Jinguangfu est un bureau bas à cour fermée, aux murs épais percés de meurtrières ; de l’autre côté de la ruelle, la maison Tianshui est une grande demeure familiale hakka aux poutres sculptées. Les ruelles étroites et coudées étaient tracées pour ralentir les assaillants.",
+        "intangible_culture_fr": "Le lei cha hakka (thé pilé) et l’oolong Oriental Beauty, appelé ici 膨風茶 (« thé de la vantardise ») parce que son prix ressemblait autrefois à une fanfaronnade."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Jinguangfu Hall and Tianshui Hall are still owned by descendants: look from outside unless a door is marked open. Citian Temple is active; keep your voice down in the hall.",
+        "etiquette_tips_zh": "金廣福公館與天水堂仍屬後代私有，除非標示開放，請在外參觀。慈天宮每天有人參拜，殿內請放低音量。",
+        "etiquette_tips_fr": "La maison Jinguangfu et la maison Tianshui appartiennent toujours aux descendants : regardez de l’extérieur sauf si une porte est indiquée ouverte. Le temple Citian est en activité ; parlez bas dans la salle.",
+        "must_see_spots_en": [
+          "Jinguangfu Hall",
+          "Citian Temple",
+          "Lei cha and Oriental Beauty tea"
+        ],
+        "must_see_spots_zh": [
+          "金廣福公館",
+          "慈天宮",
+          "擂茶與膨風茶"
+        ],
+        "must_see_spots_fr": [
+          "Maison Jinguangfu",
+          "Temple Citian",
+          "Lei cha et thé Oriental Beauty"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Jinguangfu Hall",
+              "zh_TW": "金廣福公館",
+              "fr": "Maison Jinguangfu"
+            },
+            "why": {
+              "en": "The office of the 1835 Hakka–Hokkien frontier company. Its walls and gun ports show that it was a defended base, not a merchant's house.",
+              "zh_TW": "1835年閩客合組墾號的辦公處，厚牆與槍眼說明這裡是防禦據點，而不是商人宅邸。",
+              "fr": "Le bureau de la compagnie de défrichement hakka-hokkien de 1835. Ses murs et ses meurtrières montrent qu’il s’agissait d’une base défendue, non d’une maison de marchand."
+            }
+          },
+          {
+            "name": {
+              "en": "Citian Temple",
+              "zh_TW": "慈天宮",
+              "fr": "Temple Citian"
+            },
+            "why": {
+              "en": "The town's Guanyin temple at the centre of the old lanes; Beipu's streets grew outward from its square, and it is still where the town gathers for festivals.",
+              "zh_TW": "北埔的觀音廟，位於老街中心；街道從廟前廣場向外發展，至今仍是地方節慶的聚集處。",
+              "fr": "Le temple de Guanyin de la ville, au centre des vieilles ruelles ; les rues de Beipu se sont développées autour de son parvis, où l’on se rassemble encore pour les fêtes."
+            }
+          },
+          {
+            "name": {
+              "en": "Lei cha and Oriental Beauty tea",
+              "zh_TW": "擂茶與膨風茶",
+              "fr": "Lei cha et thé Oriental Beauty"
+            },
+            "why": {
+              "en": "Grind sesame, peanuts and tea leaves yourself in a ridged bowl at a lei cha shop, then taste the honey-scented oolong that leafhopper bites help make in Beipu's hills.",
+              "zh_TW": "在擂茶店用擂缽親手磨芝麻、花生與茶葉，再嚐嚐北埔山區因小綠葉蟬叮咬而帶蜜香的膨風茶。",
+              "fr": "Broyez vous-même sésame, cacahuètes et feuilles de thé dans un bol strié chez un marchand de lei cha, puis goûtez l’oolong au parfum de miel que les piqûres de cicadelles aident à produire dans les collines de Beipu."
+            }
+          }
+        ],
+        "recommended_duration_min": 120,
+        "transportation_en": "From Hsinchu HSR Station, take the Taiwan Tourist Shuttle Lion's Head Mountain Line to Beipu, about 40 minutes. Local buses also run from Zhudong.",
+        "transportation_zh": "從高鐵新竹站搭台灣好行獅山線至北埔，約40分鐘。也可從竹東搭客運前往。",
+        "transportation_fr": "Depuis la gare THSR de Hsinchu, prenez la navette Taiwan Tourist Shuttle, ligne du mont Lion’s Head, jusqu’à Beipu (environ 40 minutes). Des bus locaux partent aussi de Zhudong.",
+        "best_time_to_visit": "Weekdays; the lanes are crowded on weekend afternoons.",
+        "best_time_to_visit_zh": "平日前往；週末午後巷弄人潮擁擠。",
+        "best_time_to_visit_fr": "En semaine ; les ruelles sont bondées le week-end après-midi.",
+        "free_entry": true
+      },
+      "tags": [
+        "hakka",
+        "qing_frontier",
+        "saisiyat",
+        "oriental_beauty_tea",
+        "lei_cha"
+      ],
+      "metadata": {
+        "source": "Hsinchu County Government tourism pages, Bureau of Cultural Heritage and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E9%87%91%E5%BB%A3%E7%A6%8F%E5%85%AC%E9%A4%A8",
+          "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%9F%94%E4%BA%8B%E4%BB%B6",
+          "https://nchdb.boch.gov.tw/"
+        ],
+        "to_verify": [
+          "Founding year of the company (1834 or 1835) and the names of the two founders",
+          "Year Jinguangfu Hall was built and its designation (first-class site in 1983?)",
+          "Whether the halls are open to visitors, and when",
+          "Citian Temple's main deity and founding year",
+          "1907 Beipu Incident details (who took part)",
+          "Bus line name and travel time from HSR Hsinchu",
+          "Street number and coordinates"
+        ]
+      }
+    },
+    {
+      "id": "chiayi-hinoki-village",
+      "name": {
+        "zh_TW": "檜意森活村",
+        "en": "Hinoki Village",
+        "fr": "Village Hinoki"
+      },
+      "location": {
+        "city_zh": "嘉義市",
+        "city_en": "Chiayi City",
+        "city_fr": "Chiayi",
+        "district_zh": "東區",
+        "district_en": "East District",
+        "district_fr": "District Est",
+        "address_zh": "嘉義市東區林森東路1號",
+        "address_en": "No. 1, Linsen E. Rd., East Dist., Chiayi City",
+        "coordinates": {
+          "lat": 23.4867,
+          "lng": 120.4565
+        }
+      },
+      "category": "colonial_architecture",
+      "eras": [
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1914,
+      "heritage_status": "Chiayi City Historic Site (市定古蹟) and historic buildings (歷史建築)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Wooden houses built from the 1910s for the officials and workers of the Alishan forestry operation; Chiayi was the base where cypress from the mountain was sawn and shipped.",
+        "zh_TW": "1910年代起為阿里山林業官員與職工興建的木造宿舍；當年嘉義是山上檜木鋸製與轉運的基地。",
+        "fr": "Des maisons de bois bâties à partir des années 1910 pour les fonctionnaires et les ouvriers de l’exploitation forestière d’Alishan ; Chiayi était la base où l’on sciait et expédiait le cyprès de la montagne."
+      },
+      "summary": {
+        "zh_TW": "為嘉義林業職員興建的日治時期木造宿舍群，緊鄰阿里山林業鐵路的北門車站，修復後成為商店、咖啡館與小型展覽空間。",
+        "en": "A quarter of Japanese-era wooden houses built for Chiayi's forestry staff, next to the first station of the Alishan Forest Railway, now restored as shops, cafés and small exhibitions.",
+        "fr": "Un quartier de maisons de bois de l’époque japonaise, bâti pour le personnel forestier de Chiayi à côté de la première gare du chemin de fer forestier d’Alishan, aujourd’hui restauré en boutiques, cafés et petites expositions."
+      },
+      "historical_narrative": {
+        "zh_TW": "1912年阿里山林業鐵路通車後，嘉義成為木材城。紅檜與扁柏從山上運到北門車站，在附近的大型製材所鋸製，再經鐵路與海運送出，其中大量木材運往日本。營林單位在車站旁興建一排排日式宿舍給官員與職工居住，多用山上的檜木建造。1945年後由林務局繼續使用。伐木事業衰退後，宿舍逐漸空置、損壞。市府與林務局將其修復，於2013年以檜意森活村之名開放。其中多棟建築列為文化資產，包括官員聚會的營林俱樂部。",
+        "en": "After the Alishan Forest Railway opened in 1912, Chiayi became a timber town. Logs of red cypress and Taiwan hinoki came down the mountain to Beimen Station, were cut at a large sawmill nearby and sent on by rail and sea, much of the wood going to Japan. The forestry office built rows of houses for its officials and staff beside the station, in Japanese style and largely of hinoki from the mountain. After 1945 the Forestry Bureau kept using them. As logging wound down the houses emptied and decayed. The city and the Forestry Bureau restored them and opened the quarter in 2013 as Hinoki Village. Several buildings are listed, including the Forestry Club where officials met.",
+        "fr": "Après l’ouverture du chemin de fer forestier d’Alishan en 1912, Chiayi devint une ville du bois. Les grumes de cyprès rouge et de hinoki de Taïwan descendaient de la montagne jusqu’à la gare de Beimen, étaient débitées dans une grande scierie voisine puis expédiées par rail et par mer, une grande partie du bois partant pour le Japon. L’administration forestière bâtit près de la gare des rangées de maisons pour ses fonctionnaires et son personnel, de style japonais et en grande partie en hinoki de la montagne. Après 1945, le Bureau des forêts continua de les utiliser. Avec le déclin de l’exploitation, les maisons se vidèrent et se dégradèrent. La ville et le Bureau des forêts les restaurèrent et ouvrirent le quartier en 2013 sous le nom de Hinoki Village. Plusieurs bâtiments sont classés, dont le Club forestier où se réunissaient les fonctionnaires."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1912",
+          "era_category": "Japanese Colonial",
+          "event_zh": "阿里山林業鐵路通車，北門車站啟用。",
+          "event_en": "The Alishan Forest Railway opens, with Beimen Station at the foot of the line.",
+          "event_fr": "Le chemin de fer forestier d’Alishan ouvre, avec la gare de Beimen au pied de la ligne."
+        },
+        {
+          "year_or_era": "1914–1930s",
+          "era_category": "Japanese Colonial",
+          "event_zh": "嘉義製材所運作，車站旁陸續興建林業宿舍。",
+          "event_en": "The Chiayi sawmill runs, and forestry staff houses are built beside the station.",
+          "event_fr": "La scierie de Chiayi fonctionne, et des maisons pour le personnel forestier sont bâties près de la gare."
+        },
+        {
+          "year_or_era": "1945",
+          "era_category": "Modern Era",
+          "event_zh": "宿舍由林務單位接收續用。",
+          "event_en": "The forestry service takes over the houses and keeps using them.",
+          "event_fr": "Le service forestier reprend les maisons et continue de les utiliser."
+        },
+        {
+          "year_or_era": "2013",
+          "era_category": "Modern Era",
+          "event_zh": "修復後以檜意森活村之名開放。",
+          "event_en": "Restored and opened as Hinoki Village.",
+          "event_fr": "Restauré et ouvert sous le nom de Hinoki Village."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "嘉義昔日的繁榮來自木材。檜意森活村是保存最完整的林業宿舍群，就在當年木材運下山的車站旁。",
+        "why_it_matters_en": "Chiayi owes its old prosperity to timber. Hinoki Village is the most complete surviving forestry staff quarter, next to the station where the logs came down.",
+        "architectural_highlights_zh": "架高木地板的平房日式住宅，檜木牆板、拉門、庭院與黑瓦屋頂；營林俱樂部是其中規模最大的一棟。",
+        "architectural_highlights_en": "Single-storey Japanese houses on raised wooden floors, with hinoki boards, sliding doors, gardens and black-tiled roofs; the Forestry Club is the largest of them.",
+        "intangible_culture_zh": "檜木的香氣，以及嘉義的代表小吃火雞肉飯。",
+        "intangible_culture_en": "The smell of hinoki wood, and Chiayi turkey rice (火雞肉飯), the city's signature dish.",
+        "why_it_matters_fr": "Chiayi doit son ancienne prospérité au bois. Hinoki Village est le quartier de personnel forestier le plus complet qui subsiste, à côté de la gare où descendaient les grumes.",
+        "architectural_highlights_fr": "Des maisons japonaises de plain-pied sur planchers surélevés, aux parois de hinoki, portes coulissantes, jardins et toits de tuiles noires ; le Club forestier est la plus grande.",
+        "intangible_culture_fr": "Le parfum du bois de hinoki, et le riz à la dinde de Chiayi (火雞肉飯), plat emblématique de la ville."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Many houses are shops or exhibitions with their own hours; take off your shoes where a raised floor begins, and don't lean on the old paper and wooden screens.",
+        "etiquette_tips_zh": "許多宿舍是商店或展覽空間，各有營業時間；遇到架高木地板請脫鞋，不要倚靠舊紙門與木拉門。",
+        "etiquette_tips_fr": "Beaucoup de maisons sont des boutiques ou des expositions avec leurs propres horaires ; déchaussez-vous là où commence un plancher surélevé, et ne vous appuyez pas sur les anciennes cloisons de papier et de bois.",
+        "must_see_spots_en": [
+          "Forestry Club",
+          "Beimen Station",
+          "Chiayi Sawmill"
+        ],
+        "must_see_spots_zh": [
+          "營林俱樂部",
+          "北門車站",
+          "嘉義製材所"
+        ],
+        "must_see_spots_fr": [
+          "Club forestier",
+          "Gare de Beimen",
+          "Scierie de Chiayi"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Forestry Club",
+              "zh_TW": "營林俱樂部",
+              "fr": "Club forestier"
+            },
+            "why": {
+              "en": "The clubhouse where forestry officials met and dined in the Japanese era, the largest building in the village and a listed historic site.",
+              "zh_TW": "日治時期林業官員聚會用餐的俱樂部，是村內最大的建築，也是古蹟。",
+              "fr": "Le club où les fonctionnaires forestiers se réunissaient et dînaient à l’époque japonaise, le plus grand bâtiment du village et un site historique classé."
+            }
+          },
+          {
+            "name": {
+              "en": "Beimen Station",
+              "zh_TW": "北門車站",
+              "fr": "Gare de Beimen"
+            },
+            "why": {
+              "en": "The small wooden station of the Alishan Forest Railway next door; from 1912 logs and passengers came down from the mountain here.",
+              "zh_TW": "隔壁阿里山林業鐵路的小木造車站；從1912年起，木材與旅客由此下山。",
+              "fr": "La petite gare en bois du chemin de fer forestier d’Alishan, juste à côté ; à partir de 1912, grumes et voyageurs descendaient ici de la montagne."
+            }
+          },
+          {
+            "name": {
+              "en": "Chiayi Sawmill",
+              "zh_TW": "嘉義製材所",
+              "fr": "Scierie de Chiayi"
+            },
+            "why": {
+              "en": "The large sawmill nearby, once among the biggest in Asia, where cypress logs from Alishan were cut; its sheds now hold an exhibition on the timber industry.",
+              "zh_TW": "附近的大型製材所，曾是亞洲規模最大的製材廠之一，阿里山檜木在此鋸製；廠房現為木業展示館。",
+              "fr": "La grande scierie voisine, autrefois parmi les plus grandes d’Asie, où l’on débitait les grumes de cyprès d’Alishan ; ses hangars abritent aujourd’hui une exposition sur l’industrie du bois."
+            }
+          }
+        ],
+        "recommended_duration_min": 90,
+        "transportation_en": "About 20 minutes' walk or a short taxi ride from Chiayi Station (TRA). From HSR Chiayi, take the BRT to Chiayi Station.",
+        "transportation_zh": "從嘉義火車站步行約20分鐘或搭計程車。搭高鐵者可在高鐵嘉義站轉BRT到嘉義火車站。",
+        "transportation_fr": "À environ 20 minutes à pied ou à une courte course de taxi de la gare de Chiayi (TRA). Depuis la gare THSR de Chiayi, prenez le BRT jusqu’à la gare de Chiayi.",
+        "best_time_to_visit": "Daytime on a weekday; most shops close in the early evening.",
+        "best_time_to_visit_zh": "平日白天前往；多數店家傍晚就打烊。",
+        "best_time_to_visit_fr": "En journée, en semaine ; la plupart des boutiques ferment en début de soirée.",
+        "free_entry": true
+      },
+      "tags": [
+        "forestry_heritage",
+        "japanese_architecture",
+        "hinoki",
+        "alishan_railway",
+        "chiayi"
+      ],
+      "metadata": {
+        "source": "Forestry and Nature Conservation Agency, Chiayi City Government and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/檜意森活村",
+          "https://zh.wikipedia.org/wiki/北門車站_(嘉義市)",
+          "https://www.hinokivillage.com.tw/"
+        ],
+        "to_verify": [
+          "Years the houses were built (established_year set to 1914) and the sawmill's opening year",
+          "Which buildings are 市定古蹟 vs 歷史建築, and the Forestry Club's status",
+          "Opening year as Hinoki Village (2013?)",
+          "Beimen Station building date and the 'among the biggest in Asia' sawmill claim",
+          "Walking time from Chiayi Station",
+          "Street number and coordinates"
+        ]
+      }
+    },
     {
       "id": "chihkan-tower",
       "name": {
@@ -807,6 +1525,359 @@
       }
     },
     {
+      "id": "hsinchu-city-god-temple",
+      "name": {
+        "zh_TW": "新竹都城隍廟",
+        "en": "Hsinchu City God Temple",
+        "fr": "Temple du dieu de la Cité de Hsinchu"
+      },
+      "location": {
+        "city_zh": "新竹市",
+        "city_en": "Hsinchu City",
+        "city_fr": "Hsinchu",
+        "district_zh": "北區",
+        "district_en": "North District",
+        "district_fr": "District Nord",
+        "address_zh": "新竹市北區中山路75號",
+        "address_en": "No. 75, Zhongshan Rd., North Dist., Hsinchu City",
+        "coordinates": {
+          "lat": 24.8045,
+          "lng": 120.9658
+        }
+      },
+      "category": "temple_shrine",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1748,
+      "heritage_status": "National Historic Monument (國定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Founded in 1748, when Hsinchu (then Zhuqian) was the seat of the Tamsui subprefecture, the temple was raised in the late Qing to the rank of Du Chenghuang, a city god over a whole province.",
+        "zh_TW": "1748年淡水廳治設於竹塹時創建，清末晉升為「都城隍」，即掌管一省的城隍。",
+        "fr": "Fondé en 1748, quand Hsinchu (alors Zhuqian) était le siège de la sous-préfecture de Tamsui, le temple fut élevé à la fin des Qing au rang de Du Chenghuang, dieu de la Cité d’une province entière."
+      },
+      "summary": {
+        "zh_TW": "奉祀城隍爺的清代廟宇。城隍是陰間的父母官，審判亡魂、守護城池。廟前廣場是新竹最有名的小吃區，以米粉和貢丸湯聞名。",
+        "en": "A Qing-era temple to the City God, the divine magistrate who judges the dead and watches over a town. Its forecourt is Hsinchu's best-known snack street, known for rice noodles and pork-ball soup.",
+        "fr": "Un temple d’époque Qing dédié au dieu de la Cité, le magistrat divin qui juge les morts et veille sur la ville. Son parvis est la rue gourmande la plus connue de Hsinchu, réputée pour ses vermicelles de riz et sa soupe de boulettes de porc."
+      },
+      "historical_narrative": {
+        "zh_TW": "1748年（乾隆十三年），竹塹是清廷治理北臺灣的淡水廳治所在。帝制中國的每個治所都設城隍廟：城隍是陽間官員在陰間的對應，掌管每個人的善惡簿冊、審判亡魂。新竹城隍廟即於該年由官方興建。清末城隍晉升為「都城隍」，地方說法將此與1880年代臺灣建省連在一起。廟前逐漸聚集供香客吃食的攤販，如今廟埕成了有屋頂的小吃區，賣的正是「風城」最有名的米粉和貢丸。",
+        "en": "In 1748 Hsinchu, then called Zhuqian (竹塹), was the seat of the Tamsui subprefecture, which governed northern Taiwan for the Qing. Every seat of government in imperial China had a City God temple: the City God (Chenghuang, 城隍) is the magistrate's counterpart in the world of spirits, keeping the record of each person's deeds and judging the dead. Officials built Hsinchu's that year. In the late Qing the god was promoted to Du Chenghuang (都城隍), the city god of a province; local accounts tie this to the creation of Taiwan Province in the 1880s. Stalls grew up around the temple to feed worshippers, and today a covered food court fills the forecourt, selling the rice noodles and pork balls the windy city is known for.",
+        "fr": "En 1748, Hsinchu, alors appelée Zhuqian (竹塹), était le siège de la sous-préfecture de Tamsui, qui gouvernait le nord de Taïwan pour les Qing. Chaque siège de gouvernement de la Chine impériale avait son temple du dieu de la Cité : le dieu de la Cité (Chenghuang, 城隍) est le pendant du magistrat dans le monde des esprits ; il tient le registre des actes de chacun et juge les morts. Les fonctionnaires bâtirent celui de Hsinchu cette année-là. À la fin des Qing, le dieu fut promu Du Chenghuang (都城隍), dieu de la Cité d’une province ; les récits locaux relient cette promotion à la création de la province de Taïwan dans les années 1880. Des étals s’installèrent autour du temple pour nourrir les fidèles, et aujourd’hui une halle couverte occupe le parvis, où l’on vend les vermicelles de riz et les boulettes de porc qui ont fait la réputation de la « ville du vent »."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1748",
+          "era_category": "Qing Dynasty",
+          "event_zh": "淡水廳同知曾日瑛於竹塹興建城隍廟。",
+          "event_en": "Tamsui subprefect Zeng Riying founds the temple in Zhuqian (Hsinchu).",
+          "event_fr": "Le sous-préfet de Tamsui Zeng Riying fonde le temple à Zhuqian (Hsinchu)."
+        },
+        {
+          "year_or_era": "1880s–1890s",
+          "era_category": "Qing Dynasty",
+          "event_zh": "城隍晉升為「都城隍」（各來源年份不一）。",
+          "event_en": "The god is promoted to Du Chenghuang, city god of a province (sources differ on the year).",
+          "event_fr": "Le dieu est promu Du Chenghuang, dieu de la Cité d’une province (les sources divergent sur l’année)."
+        },
+        {
+          "year_or_era": "1895–1945",
+          "era_category": "Japanese Colonial",
+          "event_zh": "日治時期廟宇持續修建，廟前小吃攤成形。",
+          "event_en": "Under Japanese rule the temple is repaired and enlarged, and the forecourt stalls take shape.",
+          "event_fr": "Sous la domination japonaise, le temple est réparé et agrandi, et les étals du parvis prennent forme."
+        },
+        {
+          "year_or_era": "1985",
+          "era_category": "Modern Era",
+          "event_zh": "指定為古蹟。",
+          "event_en": "Designated a historic monument.",
+          "event_fr": "Classé monument historique."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "城隍廟是清代治理的一環：官員審陽間，城隍審陰間。新竹城隍的位階是全臺最高，至今仍有人來向城隍爺求公道、求平安。",
+        "why_it_matters_en": "City God temples were part of how the Qing state governed: the magistrate judged the living, the god judged the dead. Hsinchu's holds the highest rank of any in Taiwan, and people still come to ask the god for justice or protection.",
+        "architectural_highlights_zh": "閩南式廟宇，燕尾脊與石雕龍柱。正殿懸掛大算盤，提醒眾人城隍爺會計算每個人的善惡；神案旁立著隨侍的七爺八爺。",
+        "architectural_highlights_en": "A southern Fujian temple with swallowtail ridges and carved stone pillars. In the main hall hangs a large abacus, a reminder that the god counts everyone's good and bad deeds; statues of the tall and short generals who serve him stand by the altar.",
+        "intangible_culture_zh": "農曆七月中元前後的城隍爺遶境，城隍巡視城內、收押孤魂。",
+        "intangible_culture_en": "The City God's procession around the middle of the seventh lunar month (Ghost Month), when the god tours the city to round up wandering spirits.",
+        "why_it_matters_fr": "Les temples du dieu de la Cité faisaient partie de l’administration des Qing : le magistrat jugeait les vivants, le dieu jugeait les morts. Celui de Hsinchu a le rang le plus élevé de Taïwan, et l’on vient toujours demander au dieu justice ou protection.",
+        "architectural_highlights_fr": "Un temple de style du Fujian méridional, aux faîtages en queue d’hirondelle et aux colonnes de pierre sculptées. Dans la salle principale pend un grand boulier, qui rappelle que le dieu compte les bonnes et les mauvaises actions de chacun ; les statues des deux généraux, le grand et le petit, qui le servent se dressent près de l’autel.",
+        "intangible_culture_fr": "La procession du dieu de la Cité vers le milieu du septième mois lunaire (le mois des fantômes), quand le dieu parcourt la ville pour rassembler les esprits errants."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "An active temple. Walk in through the right-hand door and out by the left, don't point at the statues and keep food out of the halls; eat in the forecourt.",
+        "etiquette_tips_zh": "廟宇每天有人參拜。從右側龍門進、左側虎門出，不要用手指神像，食物請留在廟埕吃，不要帶進殿內。",
+        "etiquette_tips_fr": "Un temple en activité. Entrez par la porte de droite et sortez par celle de gauche, ne pointez pas les statues du doigt et ne portez pas de nourriture dans les salles ; mangez sur le parvis.",
+        "must_see_spots_en": [
+          "Main hall and the City God's abacus",
+          "The Seventh and Eighth Lords",
+          "Forecourt rice noodles and pork-ball soup"
+        ],
+        "must_see_spots_zh": [
+          "正殿與大算盤",
+          "七爺八爺",
+          "廟口米粉與貢丸湯"
+        ],
+        "must_see_spots_fr": [
+          "La salle principale et le boulier du dieu de la Cité",
+          "Les septième et huitième seigneurs",
+          "Vermicelles de riz et soupe de boulettes de porc du parvis"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Main hall and the City God's abacus",
+              "zh_TW": "正殿與大算盤",
+              "fr": "La salle principale et le boulier du dieu de la Cité"
+            },
+            "why": {
+              "en": "The large abacus in the main hall stands for the god's reckoning of every person's good and bad deeds: the City God is a judge, not a giver of luck.",
+              "zh_TW": "正殿的大算盤象徵城隍爺計算每個人的善惡功過：城隍是審判者，不是求財的神。",
+              "fr": "Le grand boulier de la salle principale symbolise les comptes que le dieu tient des bonnes et mauvaises actions de chacun : le dieu de la Cité est un juge, pas un dispensateur de chance."
+            }
+          },
+          {
+            "name": {
+              "en": "The Seventh and Eighth Lords",
+              "zh_TW": "七爺八爺",
+              "fr": "Les septième et huitième seigneurs"
+            },
+            "why": {
+              "en": "The tall white general and the short black one arrest wandering souls for the City God. In processions they appear as giant walking puppets.",
+              "zh_TW": "高個子的白無常與矮個子的黑無常，替城隍爺緝拿遊魂；遶境時化身為巨大的神將遊行。",
+              "fr": "Le grand général blanc et le petit général noir arrêtent les âmes errantes pour le dieu de la Cité. Dans les processions, ils deviennent d’immenses marionnettes qui défilent."
+            }
+          },
+          {
+            "name": {
+              "en": "Forecourt rice noodles and pork-ball soup",
+              "zh_TW": "廟口米粉與貢丸湯",
+              "fr": "Vermicelles de riz et soupe de boulettes de porc du parvis"
+            },
+            "why": {
+              "en": "Hsinchu's strong autumn wind is good for drying rice noodles, and the city is known for both noodles and pork balls; the stalls in the forecourt serve them side by side.",
+              "zh_TW": "新竹秋冬強勁的九降風適合曬米粉，米粉和貢丸都是新竹名產；廟埕攤位一次吃得到。",
+              "fr": "Le fort vent d’automne de Hsinchu est idéal pour sécher les vermicelles de riz, et la ville est réputée pour ces vermicelles comme pour ses boulettes de porc ; les étals du parvis servent les deux côte à côte."
+            }
+          }
+        ],
+        "recommended_duration_min": 60,
+        "transportation_en": "About 10 minutes' walk from Hsinchu Railway Station (TRA). From the High Speed Rail station, take the TRA Liujia Line to Hsinchu Station.",
+        "transportation_zh": "從新竹火車站步行約10分鐘。搭高鐵者可在六家站轉乘臺鐵六家線到新竹站。",
+        "transportation_fr": "À une dizaine de minutes à pied de la gare de Hsinchu (TRA). Depuis la gare du TGV (THSR), prenez la ligne TRA de Liujia jusqu’à la gare de Hsinchu.",
+        "best_time_to_visit": "Late afternoon into the evening, when the forecourt stalls are busiest.",
+        "best_time_to_visit_zh": "傍晚到晚上，廟口小吃攤最熱鬧。",
+        "best_time_to_visit_fr": "De la fin d’après-midi au soir, quand les étals du parvis sont les plus animés.",
+        "free_entry": true
+      },
+      "tags": [
+        "city_god",
+        "qing_government",
+        "hsinchu_food",
+        "rice_noodles",
+        "folk_religion"
+      ],
+      "metadata": {
+        "source": "Hsinchu City Government tourism pages and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E9%83%BD%E5%9F%8E%E9%9A%8D%E5%BB%9F",
+          "https://nchdb.boch.gov.tw/"
+        ],
+        "to_verify": [
+          "Founder's name (曾日瑛) and the 1748 date",
+          "Year and reason of the promotion to 都城隍, and the claim that it is the highest-ranked city god in Taiwan",
+          "Heritage designation: level (national or municipal) and year (1985?)",
+          "The abacus in the main hall, on site",
+          "Date of the City God procession (農曆7月?)",
+          "Street number and coordinates"
+        ]
+      }
+    },
+    {
+      "id": "hualien-pine-garden",
+      "name": {
+        "zh_TW": "松園別館",
+        "en": "Pine Garden",
+        "fr": "Pine Garden (jardin des Pins)"
+      },
+      "location": {
+        "city_zh": "花蓮縣",
+        "city_en": "Hualien County",
+        "city_fr": "Comté de Hualien",
+        "district_zh": "花蓮市",
+        "district_en": "Hualien City",
+        "district_fr": "Ville de Hualien",
+        "address_zh": "花蓮縣花蓮市松園街65號",
+        "address_en": "No. 65, Songyuan St., Hualien City, Hualien County",
+        "coordinates": {
+          "lat": 23.9787,
+          "lng": 121.6183
+        }
+      },
+      "category": "colonial_architecture",
+      "eras": [
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1942,
+      "heritage_status": "Historic Building (歷史建築)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Built in the early 1940s as a Japanese army office on a pine-covered hill above Hualien harbour, the house passed to the post-war military and was later restored as an arts venue.",
+        "zh_TW": "1940年代初日本陸軍在俯瞰花蓮港的松林小丘上興建的辦公廳舍，戰後由國軍接收，後修復為藝文場館。",
+        "fr": "Bâtie au début des années 1940 comme bureau de l’armée japonaise sur une colline couverte de pins dominant le port de Hualien, la maison passa à l’armée d’après-guerre puis fut restaurée en lieu artistique."
+      },
+      "summary": {
+        "zh_TW": "1940年代初的日本陸軍建築，位於美崙溪出海口上方長滿老松的小丘，俯瞰花蓮港和太平洋。地方流傳特攻隊員曾在這裡喝下出征前的御賜酒；如今是展覽和詩歌活動的場地。",
+        "en": "A Japanese army building from the early 1940s on a hill of old pines above the mouth of the Meilun River, looking over Hualien port and the Pacific. A local story says special-attack pilots drank their last sake here; today it is a venue for exhibitions and poetry.",
+        "fr": "Un bâtiment de l’armée japonaise du début des années 1940, sur une colline plantée de vieux pins au-dessus de l’embouchure de la rivière Meilun, face au port de Hualien et au Pacifique. Selon une histoire locale, des pilotes des unités d’attaque spéciale y auraient bu leur dernier saké ; c’est aujourd’hui un lieu d’expositions et de poésie."
+      },
+      "historical_narrative": {
+        "zh_TW": "1940年代初，日本陸軍在花蓮市街北側的小丘上、琉球松林之間，建造花蓮港陸軍兵事部的辦公廳舍。這裡可以俯瞰港口和海岸。戰後流傳的說法是，特攻隊員出征前曾在此接受天皇御賜的酒；這個故事流傳很廣，但難以找到文獻佐證。1945年後建築由國軍接收，後來閒置。在地居民和文化團體爭取保存，它被登錄為歷史建築，2000年代初起整修開放，成為有展覽、咖啡館和太平洋詩歌節的文化場館。",
+        "en": "In the early 1940s the Japanese army built an office for its Hualien Port military affairs department (花蓮港陸軍兵事部) on a rise north of the town, among Ryukyu pines. The hill overlooked the harbour and the coast. A story told after the war says that pilots of the special-attack (kamikaze) units were given imperial sake here before their last flights; it is widely repeated but hard to document. After 1945 the building passed to the Republic of China military and later stood empty. Residents and cultural groups campaigned to keep it, it was registered as a historic building, and from the early 2000s it was restored and opened as a cultural venue with exhibitions, a café and the Pacific Poetry Festival.",
+        "fr": "Au début des années 1940, l’armée japonaise construisit les bureaux de son département des affaires militaires du port de Hualien (花蓮港陸軍兵事部) sur une hauteur au nord de la ville, parmi des pins des Ryukyu. La colline dominait le port et la côte. Une histoire racontée après la guerre veut que des pilotes des unités d’attaque spéciale (kamikazes) y aient reçu le saké impérial avant leur dernier vol ; elle est souvent répétée, mais difficile à documenter. Après 1945, le bâtiment passa à l’armée de la République de Chine, puis resta vide. Habitants et associations culturelles se mobilisèrent pour le sauver ; il fut inscrit comme bâtiment historique et, à partir du début des années 2000, restauré et ouvert comme lieu culturel, avec des expositions, un café et le Festival de poésie du Pacifique."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1942",
+          "era_category": "Japanese Colonial",
+          "event_zh": "日本陸軍在松林間興建花蓮港陸軍兵事部廳舍。",
+          "event_en": "The Japanese army builds its Hualien Port military affairs office among the pines.",
+          "event_fr": "L’armée japonaise construit les bureaux de son département militaire du port de Hualien parmi les pins."
+        },
+        {
+          "year_or_era": "1944–1945",
+          "era_category": "Japanese Colonial",
+          "event_zh": "特攻隊員御賜酒傳說所指的時期。",
+          "event_en": "Period of the local story about special-attack pilots and imperial sake.",
+          "event_fr": "Période à laquelle se rapporte l’histoire locale des pilotes d’attaque spéciale et du saké impérial."
+        },
+        {
+          "year_or_era": "After 1945",
+          "era_category": "Modern Era",
+          "event_zh": "國軍接收建築，後來閒置。",
+          "event_en": "The ROC military takes over the building; it later stands empty.",
+          "event_fr": "L’armée de la République de Chine reprend le bâtiment, qui reste ensuite vide."
+        },
+        {
+          "year_or_era": "2000s",
+          "era_category": "Modern Era",
+          "event_zh": "登錄為歷史建築，整修後作為文化場館開放。",
+          "event_en": "Registered as a historic building, restored and opened as a cultural venue.",
+          "event_fr": "Inscrit comme bâtiment historique, restauré et ouvert comme lieu culturel."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "花蓮少數留存的日軍建築之一，戰爭歷史與後來的文學活動在這裡交會。從老松和港口景觀，就看得出軍方為什麼選這座小丘。",
+        "why_it_matters_en": "One of the few Japanese military buildings left in Hualien, where the town's war history meets its later literary life. The pines and the view of the port explain why the army chose this hill.",
+        "architectural_highlights_zh": "兩層樓建築，面海一側有拱廊外廊，融合西式與日式元素，四周是老琉球松林。",
+        "architectural_highlights_en": "A two-storey building with arcaded verandas on the seaward side, mixing Western and Japanese elements, set in a grove of old Ryukyu pines.",
+        "intangible_culture_zh": "整修開放後，這裡舉辦太平洋詩歌節和花蓮在地藝術家的展覽。",
+        "intangible_culture_en": "Since its restoration it has hosted the Pacific Poetry Festival (太平洋詩歌節) and exhibitions by Hualien artists.",
+        "why_it_matters_fr": "L’un des rares bâtiments militaires japonais encore debout à Hualien, où l’histoire de la guerre rejoint la vie littéraire qui a suivi. Les pins et la vue sur le port expliquent pourquoi l’armée a choisi cette colline.",
+        "architectural_highlights_fr": "Un bâtiment à deux niveaux, avec des vérandas à arcades côté mer, mêlant éléments occidentaux et japonais, au milieu d’un bosquet de vieux pins des Ryukyu.",
+        "intangible_culture_fr": "Depuis sa restauration, il accueille le Festival de poésie du Pacifique (太平洋詩歌節) et des expositions d’artistes de Hualien."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Rooms are used for exhibitions and a café: keep your voice down, don't climb the trees and don't lean on the old railings.",
+        "etiquette_tips_zh": "室內作為展覽和咖啡館使用：請放低音量，不要攀爬樹木，也不要倚靠老欄杆。",
+        "etiquette_tips_fr": "Les salles servent aux expositions et à un café : parlez à voix basse, ne grimpez pas aux arbres et ne vous appuyez pas sur les vieilles balustrades.",
+        "must_see_spots_en": [
+          "Main building and its verandas",
+          "Old Ryukyu pines",
+          "View over the Meilun River mouth and the Pacific"
+        ],
+        "must_see_spots_zh": [
+          "主建築與外廊",
+          "老琉球松",
+          "美崙溪出海口與太平洋景觀"
+        ],
+        "must_see_spots_fr": [
+          "Le bâtiment principal et ses vérandas",
+          "Les vieux pins des Ryukyu",
+          "Vue sur l’embouchure de la Meilun et le Pacifique"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Main building and its verandas",
+              "zh_TW": "主建築與外廊",
+              "fr": "Le bâtiment principal et ses vérandas"
+            },
+            "why": {
+              "en": "The arcaded verandas face the sea; from the upper floor you can see why the army picked this hill to watch over Hualien port.",
+              "zh_TW": "拱廊外廊面向大海；從二樓望出去，就知道軍方為什麼選這裡監看花蓮港。",
+              "fr": "Les vérandas à arcades font face à la mer ; depuis l’étage, on comprend pourquoi l’armée a choisi cette colline pour surveiller le port de Hualien."
+            }
+          },
+          {
+            "name": {
+              "en": "Old Ryukyu pines",
+              "zh_TW": "老琉球松",
+              "fr": "Les vieux pins des Ryukyu"
+            },
+            "why": {
+              "en": "The pines that give the place its name; the grove shades the whole hill around the building.",
+              "zh_TW": "松園之名的由來；松林遮蔽了建築周圍的整座小丘。",
+              "fr": "Les pins qui donnent son nom au lieu ; le bosquet ombrage toute la colline autour du bâtiment."
+            }
+          },
+          {
+            "name": {
+              "en": "View over the Meilun River mouth and the Pacific",
+              "zh_TW": "美崙溪出海口與太平洋景觀",
+              "fr": "Vue sur l’embouchure de la Meilun et le Pacifique"
+            },
+            "why": {
+              "en": "From the edge of the garden you see where the Meilun River meets the sea and the ships entering Hualien port.",
+              "zh_TW": "從園區邊緣可以看到美崙溪入海口，以及進出花蓮港的船隻。",
+              "fr": "Depuis le bord du jardin, on voit la rivière Meilun se jeter dans la mer et les navires entrer dans le port de Hualien."
+            }
+          }
+        ],
+        "recommended_duration_min": 60,
+        "transportation_en": "About 10 minutes by taxi from Hualien Railway Station, or a 15-minute walk from the downtown area around Zhongshan Road.",
+        "transportation_zh": "從花蓮火車站搭計程車約10分鐘，或從中山路一帶市區步行約15分鐘。",
+        "transportation_fr": "À une dizaine de minutes en taxi de la gare de Hualien, ou à un quart d’heure à pied du centre-ville, autour de la rue Zhongshan.",
+        "best_time_to_visit": "Morning or late afternoon, when the light over the harbour is soft and the garden is cooler.",
+        "best_time_to_visit_zh": "早上或傍晚，港口光線柔和，園區也比較涼爽。",
+        "best_time_to_visit_fr": "Le matin ou en fin d’après-midi, quand la lumière sur le port est douce et le jardin plus frais."
+      },
+      "tags": [
+        "japanese_military",
+        "ryukyu_pines",
+        "hualien_port",
+        "kamikaze_legend",
+        "poetry_festival"
+      ],
+      "metadata": {
+        "source": "Pine Garden website, Hualien County Cultural Affairs Bureau and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E6%9D%BE%E5%9C%92%E5%88%A5%E9%A4%A8",
+          "https://www.pinegarden.com.tw/"
+        ],
+        "to_verify": [
+          "Build year: 1942 or 1943 (established_year is set to 1942)",
+          "Heritage designation and its year (歷史建築?)",
+          "Post-war use: ROC military; also a club for the US military advisory group?",
+          "Number of storeys and the veranda description",
+          "Whether the Pacific Poetry Festival is still held here",
+          "Opening hours and ticket price (not in the draft; add with a source)",
+          "Coordinates and transport times"
+        ]
+      }
+    },
+    {
       "id": "jiufen-gold-mountain",
       "name": {
         "zh_TW": "九份山城與金瓜石礦業遺址",
@@ -1001,6 +2072,565 @@
       }
     },
     {
+      "id": "kaohsiung-pier2-hamasen",
+      "name": {
+        "zh_TW": "駁二藝術特區與哈瑪星",
+        "en": "Pier-2 Art Center & Hamasen",
+        "fr": "Centre d’art Pier-2 et Hamasen"
+      },
+      "location": {
+        "city_zh": "高雄市",
+        "city_en": "Kaohsiung City",
+        "city_fr": "Kaohsiung",
+        "district_zh": "鹽埕區",
+        "district_en": "Yancheng District",
+        "district_fr": "District de Yancheng",
+        "address_zh": "高雄市鹽埕區大勇路1號",
+        "address_en": "No. 1, Dayong Rd., Yancheng Dist., Kaohsiung City",
+        "coordinates": {
+          "lat": 22.6203,
+          "lng": 120.2816
+        }
+      },
+      "category": "industrial_heritage",
+      "eras": [
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Hamasen grew on land filled with harbour spoil when the Japanese built the modern port of Takao in the early 1900s; Pier-2's warehouses served the port until they were turned over to artists in the 2000s.",
+        "zh_TW": "1900年代初日本人興建打狗現代港口，以浚港泥沙填出哈瑪星；駁二倉庫原為港口倉儲，2000年代轉為藝術特區。",
+        "fr": "Hamasen s’est développé sur des terres remblayées avec les déblais du port quand les Japonais bâtirent le port moderne de Takao au début des années 1900 ; les entrepôts de Pier-2 servirent le port avant d’être confiés aux artistes dans les années 2000."
+      },
+      "summary": {
+        "zh_TW": "港邊倉庫改成的藝術特區，旁邊是哈瑪星：日治時期打造高雄（打狗）現代港口時，在填海新生地上建起的街區。舊鐵道調車場、老車站和往旗津的渡輪都在步行範圍內。",
+        "en": "Harbour warehouses turned into an arts district, next to Hamasen, the neighbourhood the Japanese built on reclaimed land when they made Takao (Kaohsiung) a modern port. An old rail yard, a former station and the ferry to Cijin are all within walking distance.",
+        "fr": "Des entrepôts portuaires devenus quartier des arts, à côté de Hamasen, le quartier que les Japonais bâtirent sur des terres gagnées sur la mer en faisant de Takao (Kaohsiung) un port moderne. Une ancienne gare de triage, une ancienne gare et le ferry pour Cijin sont accessibles à pied."
+      },
+      "historical_narrative": {
+        "zh_TW": "20世紀初，日本殖民政府浚深打狗港，把挖出的泥沙填在壽山下的海岸。新生地上鋪了通往碼頭的鐵道，日語稱這些「濱線」為hamasen（浜線），後來成了這一區的臺語地名，寫作「哈瑪星」。哈瑪星成為高雄第一個現代市中心，有車站、官署、商店和住宅。戰後市中心東移，航運型態改變，港邊倉庫逐漸閒置。2000年前後，有人為了在高雄舉辦的國慶煙火尋找存放場地，發現了駁二的空倉庫；藝術家和市府把它們改造成駁二藝術特區，2002年開幕。此後特區擴展到更多倉庫和舊鐵道調車場，舊臨港線鐵道則變成公園和輕軌路線。",
+        "en": "In the early 20th century the Japanese colonial government dredged Takao harbour and used the spoil to fill the shore below Shoushan. Railway lines were laid across the new land to the docks; the Japanese word for these 'beach lines', hamasen (浜線), became the Taiwanese name of the district, written 哈瑪星. Hamasen became Kaohsiung's first modern town centre, with the station, government offices, shops and homes. After the war the city centre moved east, and as shipping changed, the harbour-side warehouses fell out of use. Around 2000, people looking for a place to store fireworks for the National Day celebrations held in Kaohsiung found the empty warehouses at Pier 2; artists and the city turned them into the Pier-2 Art Center, which opened in 2002. The district has since spread over more warehouses and the old rail yard, and the former harbour railway has become a park and the route of the light rail.",
+        "fr": "Au début du XXe siècle, le gouvernement colonial japonais draga le port de Takao et utilisa les déblais pour remblayer le rivage au pied du Shoushan. Des voies ferrées furent posées sur ces nouvelles terres jusqu’aux quais ; le mot japonais désignant ces « lignes de plage », hamasen (浜線), devint le nom taïwanais du quartier, écrit 哈瑪星. Hamasen devint le premier centre-ville moderne de Kaohsiung, avec la gare, des bâtiments administratifs, des commerces et des logements. Après la guerre, le centre se déplaça vers l’est et, avec l’évolution du transport maritime, les entrepôts du port furent délaissés. Vers 2000, des personnes cherchant où stocker les feux d’artifice de la fête nationale célébrée à Kaohsiung découvrirent les entrepôts vides du Pier 2 ; artistes et municipalité en firent le centre d’art Pier-2, ouvert en 2002. Le quartier s’est depuis étendu à d’autres entrepôts et à l’ancienne gare de triage, et l’ancienne voie ferrée du port est devenue un parc et le tracé du tramway."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1900",
+          "era_category": "Japanese Colonial",
+          "event_zh": "打狗停車場啟用，是新鐵道的南端終點，後來成為高雄港站。",
+          "event_en": "Takao Station opens at the southern end of the new railway; it later becomes Kaohsiung Port Station.",
+          "event_fr": "La gare de Takao ouvre à l’extrémité sud de la nouvelle ligne ; elle deviendra la gare du port de Kaohsiung."
+        },
+        {
+          "year_or_era": "1908–1912",
+          "era_category": "Japanese Colonial",
+          "event_zh": "第一期築港工程，浚港的泥沙填出後來的哈瑪星。",
+          "event_en": "First phase of the modern harbour works; dredged spoil fills the shore that becomes Hamasen.",
+          "event_fr": "Première phase des travaux du port moderne ; les déblais du dragage remblaient le rivage qui deviendra Hamasen."
+        },
+        {
+          "year_or_era": "1970s",
+          "era_category": "Modern Era",
+          "event_zh": "駁二倉庫興建，用來存放港口貨物。",
+          "event_en": "The Pier 2 warehouses are built for harbour cargo.",
+          "event_fr": "Construction des entrepôts du Pier 2 pour les marchandises du port."
+        },
+        {
+          "year_or_era": "2002",
+          "era_category": "Modern Era",
+          "event_zh": "閒置倉庫改造為駁二藝術特區開幕。",
+          "event_en": "The empty warehouses open as the Pier-2 Art Center.",
+          "event_fr": "Les entrepôts vides ouvrent sous le nom de centre d’art Pier-2."
+        },
+        {
+          "year_or_era": "2008–2010",
+          "era_category": "Modern Era",
+          "event_zh": "高雄港站停用，之後改為打狗鐵道故事館開放。",
+          "event_en": "Kaohsiung Port Station closes and reopens as the Takao Railway Museum.",
+          "event_fr": "La gare du port de Kaohsiung ferme, puis rouvre comme musée ferroviaire de Takao."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "哈瑪星是現代高雄的起點，駁二則讓人看到港都怎麼重新使用不再需要的倉庫和鐵道調車場。",
+        "why_it_matters_en": "Hamasen is where modern Kaohsiung started, and Pier-2 shows what a port city did with the warehouses and rail yards it no longer needed.",
+        "architectural_highlights_zh": "駁二：樸素的水泥倉庫，大門和裝卸平台都還在，現在是展場、商店和表演空間；舊蓬萊調車場的鐵軌留在草地上。哈瑪星：日治時期的棋盤街道、舊高雄港站，以及1920年代的打狗武德殿。",
+        "architectural_highlights_en": "Pier-2: plain concrete warehouses with large doors and loading bays, now galleries, shops and stages, and the old Penglai rail yard with tracks left in the lawn. Hamasen: the Japanese-era street grid, the former Kaohsiung Port Station and the Takao Wude Hall, a martial arts hall of the 1920s.",
+        "intangible_culture_zh": "港邊生活：從鼓山到旗津的短程渡輪，渡船頭附近的海鮮和刨冰（作者筆記記有渡船頭海之冰）。",
+        "intangible_culture_en": "Harbour life: the short ferry from Gushan to Cijin, seafood and shaved ice near the ferry pier (the owner's notes list 渡船頭海之冰).",
+        "why_it_matters_fr": "Hamasen est le berceau du Kaohsiung moderne, et Pier-2 montre ce qu’une ville portuaire a fait des entrepôts et des gares de triage dont elle n’avait plus besoin.",
+        "architectural_highlights_fr": "Pier-2 : de sobres entrepôts en béton aux grandes portes et quais de chargement, devenus galeries, boutiques et scènes, et l’ancienne gare de triage de Penglai, dont les rails sont restés dans la pelouse. Hamasen : le quadrillage de rues d’époque japonaise, l’ancienne gare du port de Kaohsiung et le Wude Hall de Takao, une salle d’arts martiaux des années 1920.",
+        "intangible_culture_fr": "La vie du port : le court trajet en ferry de Gushan à Cijin, les fruits de mer et la glace pilée près de l’embarcadère (les notes de l’auteur mentionnent 渡船頭海之冰)."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Some exhibitions charge a ticket or forbid photos; check the sign at each door. People live in Hamasen's old houses: keep your voice down in the lanes.",
+        "etiquette_tips_zh": "部分展覽要購票或禁止拍照，進門前看清標示。哈瑪星的老房子仍有人住，巷弄裡請放低音量。",
+        "etiquette_tips_fr": "Certaines expositions sont payantes ou interdisent les photos ; lisez le panneau à chaque porte. Les vieilles maisons de Hamasen sont habitées : parlez à voix basse dans les ruelles.",
+        "must_see_spots_en": [
+          "Pier-2 warehouses and outdoor sculptures",
+          "Takao Railway Museum (former Kaohsiung Port Station)",
+          "Hamasen streets and the Takao Wude Hall",
+          "Gushan Ferry to Cijin"
+        ],
+        "must_see_spots_zh": [
+          "駁二倉庫群與戶外裝置",
+          "打狗鐵道故事館（舊高雄港站）",
+          "哈瑪星街區與打狗武德殿",
+          "鼓山輪渡站往旗津"
+        ],
+        "must_see_spots_fr": [
+          "Les entrepôts de Pier-2 et les sculptures en plein air",
+          "Musée ferroviaire de Takao (ancienne gare du port de Kaohsiung)",
+          "Les rues de Hamasen et le Wude Hall de Takao",
+          "Le ferry de Gushan pour Cijin"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Pier-2 warehouses and outdoor sculptures",
+              "zh_TW": "駁二倉庫群與戶外裝置",
+              "fr": "Les entrepôts de Pier-2 et les sculptures en plein air"
+            },
+            "why": {
+              "en": "Each warehouse is a different gallery, shop or stage and the shows change, so look at what is on. The outdoor works along the harbour are free to see.",
+              "zh_TW": "每座倉庫是不同的展場、商店或舞台，展覽會更換，去之前看看檔期。港邊的戶外裝置免費參觀。",
+              "fr": "Chaque entrepôt abrite une galerie, une boutique ou une scène différente et les expositions changent : regardez le programme. Les œuvres en plein air le long du port sont gratuites."
+            }
+          },
+          {
+            "name": {
+              "en": "Takao Railway Museum (former Kaohsiung Port Station)",
+              "zh_TW": "打狗鐵道故事館（舊高雄港站）",
+              "fr": "Musée ferroviaire de Takao (ancienne gare du port de Kaohsiung)"
+            },
+            "why": {
+              "en": "The old station where the harbour railway began, with its yard and tracks kept around it; it explains how trains built Hamasen.",
+              "zh_TW": "臨港鐵道起點的老車站，周圍的站場和鐵軌都保留下來，說明了鐵道如何造就哈瑪星。",
+              "fr": "L’ancienne gare d’où partait la voie ferrée du port, avec son faisceau de voies conservé autour ; elle explique comment le train a fait naître Hamasen."
+            }
+          },
+          {
+            "name": {
+              "en": "Hamasen streets and the Takao Wude Hall",
+              "zh_TW": "哈瑪星街區與打狗武德殿",
+              "fr": "Les rues de Hamasen et le Wude Hall de Takao"
+            },
+            "why": {
+              "en": "Walk the grid laid out on reclaimed land. The Wude Hall was built for police martial arts training in the 1920s and is open to visitors.",
+              "zh_TW": "走一趟填海新生地上的棋盤街道。武德殿建於1920年代，供警察練武，現在開放參觀。",
+              "fr": "Parcourez le quadrillage tracé sur les terres gagnées sur la mer. Le Wude Hall fut bâti dans les années 1920 pour l’entraînement aux arts martiaux de la police et se visite."
+            }
+          },
+          {
+            "name": {
+              "en": "Gushan Ferry to Cijin",
+              "zh_TW": "鼓山輪渡站往旗津",
+              "fr": "Le ferry de Gushan pour Cijin"
+            },
+            "why": {
+              "en": "A few minutes across the harbour, with locals riding along with their scooters; it gives the best view of the port from the water.",
+              "zh_TW": "幾分鐘就橫渡港口，在地人連機車一起搭；從海上看高雄港，這是最好的角度。",
+              "fr": "Quelques minutes de traversée du port, au milieu des habitants et de leurs scooters ; c’est la meilleure vue du port depuis l’eau."
+            }
+          }
+        ],
+        "recommended_duration_min": 180,
+        "transportation_en": "Kaohsiung MRT Orange Line to Yanchengpu (O2), then a 5-minute walk; or the Circular Light Rail to Pier-2 Dayi or Pier-2 Penglai. Hamasen is by MRT Sizihwan (O1) and the Hamasen light rail stop.",
+        "transportation_zh": "搭高雄捷運橘線到鹽埕埔站（O2），步行約5分鐘；或搭環狀輕軌到駁二大義站、駁二蓬萊站。哈瑪星在捷運西子灣站（O1）和輕軌哈瑪星站旁。",
+        "transportation_fr": "Prenez la ligne orange du métro de Kaohsiung jusqu’à Yanchengpu (O2), puis 5 minutes à pied ; ou le tramway circulaire jusqu’à Pier-2 Dayi ou Pier-2 Penglai. Hamasen se trouve près de la station de métro Sizihwan (O1) et de l’arrêt de tramway Hamasen.",
+        "best_time_to_visit": "Late afternoon into the evening, when the heat drops and the harbour lights come on. Weekdays are quieter.",
+        "best_time_to_visit_zh": "傍晚到入夜，暑氣消退，港邊燈光亮起。平日人較少。",
+        "best_time_to_visit_fr": "De la fin d’après-midi au soir, quand la chaleur retombe et que les lumières du port s’allument. La semaine est plus calme."
+      },
+      "tags": [
+        "port_city",
+        "warehouse_art",
+        "reclaimed_land",
+        "railway_heritage",
+        "japanese_era_town",
+        "cijin_ferry"
+      ],
+      "metadata": {
+        "source": "Pier-2 Art Center website, Kaohsiung City Government pages and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://pier2.org/",
+          "https://zh.wikipedia.org/wiki/%E9%A7%81%E4%BA%8C%E8%97%9D%E8%A1%93%E7%89%B9%E5%8D%80",
+          "https://zh.wikipedia.org/wiki/%E5%93%88%E7%91%AA%E6%98%9F",
+          "https://zh.wikipedia.org/wiki/%E6%89%93%E7%8B%97%E9%90%B5%E9%81%93%E6%95%85%E4%BA%8B%E9%A4%A8"
+        ],
+        "to_verify": [
+          "Takao Station opening year (1900?) and the Port Station closing and museum years (2008, 2010?)",
+          "Years of the first harbour works (1908–1912?)",
+          "Build decade of the Pier 2 warehouses (1973?) and the fireworks-storage story",
+          "Wude Hall build year (1924?) and whether it is open to visitors",
+          "Light rail station names and MRT exits",
+          "Free entry: outdoor areas yes, some exhibitions charge; free_entry is left out"
+        ]
+      }
+    },
+    {
+      "id": "keelung-miaokou-dianji",
+      "name": {
+        "zh_TW": "基隆奠濟宮與廟口夜市",
+        "en": "Dianji Temple & Miaokou Night Market",
+        "fr": "Temple Dianji et marché de nuit de Miaokou"
+      },
+      "location": {
+        "city_zh": "基隆市",
+        "city_en": "Keelung City",
+        "city_fr": "Keelung",
+        "district_zh": "仁愛區",
+        "district_en": "Ren'ai District",
+        "district_fr": "District de Ren'ai",
+        "address_zh": "基隆市仁愛區仁三路27-2號",
+        "address_en": "No. 27-2, Ren 3rd Rd., Ren'ai Dist., Keelung City",
+        "coordinates": {
+          "lat": 25.1284,
+          "lng": 121.7437
+        }
+      },
+      "category": "temple_shrine",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1875,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Zhangzhou settlers built Dianji Temple by Keelung harbour in the 1870s; the food stalls that gathered in its forecourt to feed worshippers and dock workers grew into the Miaokou night market.",
+        "zh_TW": "1870年代漳州移民在基隆港邊興建奠濟宮；廟前為香客和碼頭工人擺設的小吃攤，後來發展成廟口夜市。",
+        "fr": "Des colons de Zhangzhou bâtirent le temple Dianji près du port de Keelung dans les années 1870 ; les étals installés sur son parvis pour nourrir fidèles et dockers devinrent le marché de nuit de Miaokou."
+      },
+      "summary": {
+        "zh_TW": "奉祀開漳聖王的清代廟宇，廟前廣場和周邊街道後來發展成基隆最有名的夜市。在地人至今仍把夜市叫做「廟口」。",
+        "en": "A Qing-era temple to Kaizhang Shengwang, patron god of the settlers from Zhangzhou, whose forecourt and surrounding streets grew into Keelung's best-known night market. Locals still call the market Miaokou, 'the temple mouth'.",
+        "fr": "Un temple d’époque Qing dédié à Kaizhang Shengwang, dieu protecteur des colons venus de Zhangzhou, dont le parvis et les rues voisines sont devenus le marché de nuit le plus connu de Keelung. Les habitants l’appellent toujours Miaokou, « la bouche du temple »."
+      },
+      "historical_narrative": {
+        "zh_TW": "來自福建漳州的移民把開漳聖王信仰帶到臺灣；開漳聖王是唐代將領陳元光，相傳開拓了漳州一帶。基隆的漳州移民在1870年代於港邊建起奠濟宮。廟前聚集了小吃攤，供香客和碼頭工人吃食；日治時期港口擴張，廟前廣場成了熱鬧的市街。廟宇在二戰期間受損，戰後重建。仁三路上的攤位後來經過整頓編號，一排排寫著攤號和菜名的黃色燈籠，成了許多旅客對基隆的印象。",
+        "en": "Settlers from Zhangzhou in Fujian brought to Taiwan the cult of Kaizhang Shengwang (開漳聖王), the Tang-dynasty general Chen Yuanguang, remembered for opening up the Zhangzhou region. In Keelung they built Dianji Temple near the harbour in the 1870s. Food stalls gathered in front of it to feed worshippers and dock workers, and under Japanese rule, as the port grew, the temple square became a busy market street. The temple was damaged in the Second World War and rebuilt afterwards. The stalls along Ren 3rd Road were later organised and numbered, and their rows of yellow lanterns, each with the stall number and its dishes, are now the picture most visitors keep of Keelung.",
+        "fr": "Les colons venus de Zhangzhou, dans le Fujian, apportèrent à Taïwan le culte de Kaizhang Shengwang (開漳聖王), le général Chen Yuanguang de la dynastie Tang, à qui l’on attribue la mise en valeur de la région de Zhangzhou. À Keelung, ils bâtirent le temple Dianji près du port dans les années 1870. Des étals de nourriture s’installèrent devant lui pour nourrir fidèles et dockers, et sous la domination japonaise, avec l’essor du port, le parvis devint une rue commerçante animée. Le temple fut endommagé pendant la Seconde Guerre mondiale et reconstruit ensuite. Les étals de la rue Ren 3 furent plus tard organisés et numérotés ; leurs rangées de lanternes jaunes, portant chacune le numéro de l’étal et ses plats, sont aujourd’hui l’image que la plupart des visiteurs gardent de Keelung."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1870s",
+          "era_category": "Qing Dynasty",
+          "event_zh": "漳州移民在基隆港邊興建奠濟宮（各來源記為1873或1875年）。",
+          "event_en": "Zhangzhou settlers build Dianji Temple near Keelung harbour (sources give 1873 or 1875).",
+          "event_fr": "Des colons de Zhangzhou bâtissent le temple Dianji près du port de Keelung (1873 ou 1875 selon les sources)."
+        },
+        {
+          "year_or_era": "1895–1945",
+          "era_category": "Japanese Colonial",
+          "event_zh": "港口擴張，廟前的小吃攤讓廣場成為市街。",
+          "event_en": "The port grows; food stalls in front of the temple turn the square into a market street.",
+          "event_fr": "Le port s’agrandit ; les étals installés devant le temple transforment le parvis en rue commerçante."
+        },
+        {
+          "year_or_era": "1940s",
+          "era_category": "Japanese Colonial",
+          "event_zh": "廟宇在二戰期間受損，戰後重建。",
+          "event_en": "The temple is damaged during the Second World War and rebuilt after it.",
+          "event_fr": "Le temple est endommagé pendant la Seconde Guerre mondiale, puis reconstruit."
+        },
+        {
+          "year_or_era": "Post-WWII",
+          "era_category": "Modern Era",
+          "event_zh": "仁三路攤位整頓編號，掛上統一的黃色燈籠。",
+          "event_en": "The stalls on Ren 3rd Road are organised, numbered and hung with matching yellow lanterns.",
+          "event_fr": "Les étals de la rue Ren 3 sont organisés, numérotés et ornés de lanternes jaunes identiques."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "廟口夜市說明了許多臺灣夜市的起點：廟前為香客擺的小吃攤。這裡的廟仍在夜市正中央，離攤位幾步路就有人在拜拜。",
+        "why_it_matters_en": "Miaokou shows how many Taiwanese night markets began: as stalls feeding the crowds outside a temple. Here the temple is still in the middle, with people praying a few steps from the food.",
+        "architectural_highlights_zh": "閩南式廟宇，屋脊為翹起的燕尾脊，正面有石雕柱。廟身退在仁三路後方，攤位一路擺到廟門前。",
+        "architectural_highlights_en": "A southern Fujian-style temple with upswept swallowtail roof ridges and carved stone columns at the front. It sits back from Ren 3rd Road, so the stalls run right up to its doors.",
+        "intangible_culture_zh": "漳州移民帶來的開漳聖王信仰，以及港都小吃，例如日治時期傳入的基隆天婦羅（魚漿炸物），和手工打到綿密的泡泡冰。",
+        "intangible_culture_en": "Worship of Kaizhang Shengwang brought by the Zhangzhou settlers, and port-town snacks such as Keelung tempura (fish cake, a Japanese-era borrowing) and pàu-pàu ice, shaved ice whipped by hand until creamy.",
+        "why_it_matters_fr": "Miaokou montre comment ont commencé bien des marchés de nuit taïwanais : par des étals nourrissant la foule devant un temple. Ici, le temple est toujours au centre, et l’on prie à quelques pas des stands.",
+        "architectural_highlights_fr": "Un temple de style du Fujian méridional, aux faîtages relevés en queue d’hirondelle et aux colonnes de pierre sculptées en façade. Il est en retrait de la rue Ren 3, si bien que les étals s’alignent jusqu’à ses portes.",
+        "intangible_culture_fr": "Le culte de Kaizhang Shengwang apporté par les colons de Zhangzhou, et des en-cas de ville portuaire comme le tempura de Keelung (pâte de poisson frite, héritée de l’époque japonaise) et la glace pàu-pàu, de la glace pilée battue à la main jusqu’à devenir crémeuse."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "The temple is in daily use: don't carry food inside, keep to the sides of the hall and photograph worshippers only from a distance. The market is packed in the evening; step out of the flow to eat.",
+        "etiquette_tips_zh": "廟宇每天都有人參拜：不要帶食物進廟，走在殿內兩側，拍攝參拜者請保持距離。晚上夜市很擠，吃東西請站到人潮外。",
+        "etiquette_tips_fr": "Le temple est fréquenté chaque jour : n’y entrez pas avec de la nourriture, restez sur les côtés de la salle et ne photographiez les fidèles que de loin. Le marché est bondé le soir ; écartez-vous du flot pour manger.",
+        "must_see_spots_en": [
+          "Dianji Temple and its altar to Kaizhang Shengwang",
+          "Yellow-lantern stalls on Ren 3rd Road",
+          "Pàu-pàu ice and Keelung tempura"
+        ],
+        "must_see_spots_zh": [
+          "奠濟宮與開漳聖王神龕",
+          "仁三路黃燈籠攤位",
+          "泡泡冰與基隆天婦羅"
+        ],
+        "must_see_spots_fr": [
+          "Le temple Dianji et l’autel de Kaizhang Shengwang",
+          "Les étals aux lanternes jaunes de la rue Ren 3",
+          "Glace pàu-pàu et tempura de Keelung"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Dianji Temple and its altar to Kaizhang Shengwang",
+              "zh_TW": "奠濟宮與開漳聖王神龕",
+              "fr": "Le temple Dianji et l’autel de Kaizhang Shengwang"
+            },
+            "why": {
+              "en": "The temple that gave the market its name. Step out of the crowd to see the main altar to the patron god of the Zhangzhou settlers who built it.",
+              "zh_TW": "夜市名稱的由來。走出人潮，看看主祀的開漳聖王，也就是建廟的漳州移民的守護神。",
+              "fr": "Le temple qui a donné son nom au marché. Sortez de la foule pour voir l’autel principal du dieu protecteur des colons de Zhangzhou qui l’ont bâti."
+            }
+          },
+          {
+            "name": {
+              "en": "Yellow-lantern stalls on Ren 3rd Road",
+              "zh_TW": "仁三路黃燈籠攤位",
+              "fr": "Les étals aux lanternes jaunes de la rue Ren 3"
+            },
+            "why": {
+              "en": "Every stall has a number on its lantern, and locals use it for directions: a stall number is enough to find a shop.",
+              "zh_TW": "每個攤位的燈籠上都有攤號，在地人報攤號就找得到店。",
+              "fr": "Chaque étal porte un numéro sur sa lanterne, et les habitants s’en servent pour s’orienter : un numéro suffit pour trouver une échoppe."
+            }
+          },
+          {
+            "name": {
+              "en": "Pàu-pàu ice and Keelung tempura",
+              "zh_TW": "泡泡冰與基隆天婦羅",
+              "fr": "Glace pàu-pàu et tempura de Keelung"
+            },
+            "why": {
+              "en": "Two snacks tied to Keelung. The owner's notes recommend the peanut pàu-pàu ice at 陳記, stall 41.",
+              "zh_TW": "兩樣基隆代表小吃。作者筆記推薦廟口41號攤陳記的花生泡泡冰。",
+              "fr": "Deux en-cas typiques de Keelung. Les notes de l’auteur recommandent la glace pàu-pàu à la cacahuète chez 陳記, étal 41."
+            }
+          }
+        ],
+        "recommended_duration_min": 90,
+        "transportation_en": "About a 10-minute walk from Keelung Railway Station, where buses from Taipei also stop. Ask for Miàokǒu (廟口).",
+        "transportation_zh": "從基隆火車站步行約10分鐘，臺北來的客運也停在車站附近。問路時說「廟口」即可。",
+        "transportation_fr": "À une dizaine de minutes à pied de la gare de Keelung, où s’arrêtent aussi les cars venant de Taipei. Demandez Miàokǒu (廟口).",
+        "best_time_to_visit": "Evening, when all the stalls are open. Some stalls open by day, but the market is at its liveliest after dark.",
+        "best_time_to_visit_zh": "傍晚以後，攤位都開了。部分攤位白天也營業，但入夜後最熱鬧。",
+        "best_time_to_visit_fr": "Le soir, quand tous les étals sont ouverts. Certains ouvrent dans la journée, mais le marché est le plus animé après la tombée de la nuit.",
+        "free_entry": true
+      },
+      "tags": [
+        "night_market",
+        "kaizhang_shengwang",
+        "zhangzhou_settlers",
+        "keelung_harbour",
+        "street_food"
+      ],
+      "metadata": {
+        "source": "Keelung City Government tourism pages and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E5%A5%A0%E6%BF%9F%E5%AE%AE",
+          "https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E5%BB%9F%E5%8F%A3%E5%A4%9C%E5%B8%82",
+          "https://tour.klcg.gov.tw/"
+        ],
+        "to_verify": [
+          "Founding year: 1873 or 1875 (established_year is set to 1875)",
+          "Street number of the temple (27-2?) and coordinates",
+          "War damage in the 1940s and the post-war rebuilding date",
+          "When the stalls were numbered and given matching lanterns",
+          "Roof ridge and stone-column details, on site",
+          "Walking time from Keelung Station"
+        ]
+      }
+    },
+    {
+      "id": "longteng-broken-bridge",
+      "name": {
+        "zh_TW": "龍騰斷橋與勝興車站",
+        "en": "Longteng Broken Bridge & Shengxing Station",
+        "fr": "Pont brisé de Longteng et gare de Shengxing"
+      },
+      "location": {
+        "city_zh": "苗栗縣",
+        "city_en": "Miaoli County",
+        "city_fr": "Comté de Miaoli",
+        "district_zh": "三義鄉",
+        "district_en": "Sanyi Township",
+        "district_fr": "Canton de Sanyi",
+        "address_zh": "苗栗縣三義鄉龍騰村",
+        "address_en": "Longteng Village, Sanyi Township, Miaoli County",
+        "coordinates": {
+          "lat": 24.3735,
+          "lng": 120.7765
+        }
+      },
+      "category": "industrial_heritage",
+      "eras": [
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1907,
+      "heritage_status": "Miaoli County Historic Site (縣定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Red-brick piers of the Yutengping Bridge, built for the Japanese-era trunk railway and broken by the 1935 Hsinchu–Taichung earthquake; up the old line, Shengxing was the highest station on Taiwan's western railway.",
+        "zh_TW": "日治時期縱貫線的魚藤坪橋，1935年新竹臺中大地震震斷，只留下紅磚橋墩；舊線上的勝興車站曾是西部幹線的最高點。",
+        "fr": "Les piles de brique rouge du pont de Yutengping, bâti pour la ligne ferroviaire principale de l’époque japonaise et brisé par le séisme de Hsinchu-Taichung de 1935 ; plus haut sur l’ancienne ligne, Shengxing était la gare la plus élevée du réseau de l’ouest de Taïwan."
+      },
+      "summary": {
+        "zh_TW": "三義山間日治時期鐵道橋的紅磚斷墩，以及舊山線最高點的木造車站；如今廢棄的鐵軌上有鐵道自行車連接兩地。",
+        "en": "The ruined brick arches of a Japanese-era railway bridge in the Sanyi hills, and the wooden station at the summit of the old mountain line, now joined by rail bikes on the disused track.",
+        "fr": "Les arches de brique en ruine d’un pont ferroviaire de l’époque japonaise dans les collines de Sanyi, et la gare en bois au sommet de l’ancienne ligne de montagne, aujourd’hui reliées par des vélorails sur la voie désaffectée."
+      },
+      "historical_narrative": {
+        "zh_TW": "日本殖民政府於1908年完成西部縱貫鐵路。三義到臺中之間山勢陡峭，工程師開鑿隧道，在勝興設最高點車站，並在魚藤坪溪谷上建起高大的紅磚拱橋。1935年4月21日，臺灣有紀錄以來死傷最慘重的新竹臺中大地震重創當地，拱橋崩落，只剩橋墩矗立。列車改走一旁新建的橋。1999年九二一地震再度損及遺跡。1998年，以長隧道取直的雙軌新線取代舊山線，海拔約402公尺、西部幹線最高點的勝興車站停止營運。舊軌道如今有鐵道自行車行駛，每到春天油桐花開，周邊客家村落湧進許多遊客。",
+        "en": "The Japanese colonial government completed Taiwan's west-coast trunk railway in 1908. Between Sanyi and Taichung it had to cross steep hills, so engineers built tunnels, a summit station at Shengxing and a tall brick-arch viaduct over the Yutengping valley. On 21 April 1935 the Hsinchu–Taichung earthquake, the deadliest recorded in Taiwan, shook the region; the viaduct's arches fell and only the piers were left standing. Trains were moved to a new bridge built beside them. The 1999 Jiji earthquake damaged the ruins again. In 1998 a straighter double-track line through long tunnels replaced the old mountain line, and Shengxing Station, at about 402 m the highest point of the western trunk railway, closed to regular trains. The old track now carries rail bikes, and the area's Hakka villages fill with visitors when the tung trees blossom in spring.",
+        "fr": "Le gouvernement colonial japonais acheva en 1908 la ligne ferroviaire principale de la côte ouest de Taïwan. Entre Sanyi et Taichung, il fallait franchir des collines escarpées : les ingénieurs creusèrent des tunnels, établirent une gare de sommet à Shengxing et bâtirent un haut viaduc à arches de brique au-dessus de la vallée de Yutengping. Le 21 avril 1935, le séisme de Hsinchu-Taichung, le plus meurtrier jamais enregistré à Taïwan, frappa la région ; les arches du viaduc s’effondrèrent et seules les piles restèrent debout. Les trains passèrent sur un nouveau pont construit à côté. Le séisme de Jiji de 1999 endommagea encore les ruines. En 1998, une ligne à double voie plus droite, à travers de longs tunnels, remplaça l’ancienne ligne de montagne, et la gare de Shengxing, à environ 402 m le point culminant de la ligne principale de l’ouest, ferma au trafic régulier. L’ancienne voie accueille désormais des vélorails, et les villages hakka des environs se remplissent de visiteurs quand les arbres à huile fleurissent au printemps."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1905–1908",
+          "era_category": "Japanese Colonial",
+          "event_zh": "興建縱貫線山線，包括魚藤坪紅磚拱橋與勝興站。",
+          "event_en": "The mountain section of the trunk line is built, with the Yutengping brick viaduct and Shengxing Station.",
+          "event_fr": "Construction de la section de montagne de la ligne principale, avec le viaduc de brique de Yutengping et la gare de Shengxing."
+        },
+        {
+          "year_or_era": "1935",
+          "era_category": "Japanese Colonial",
+          "event_zh": "新竹臺中大地震震斷魚藤坪橋，列車改走新橋。",
+          "event_en": "The Hsinchu–Taichung earthquake breaks the Yutengping viaduct; trains move to a new bridge.",
+          "event_fr": "Le séisme de Hsinchu-Taichung brise le viaduc de Yutengping ; les trains passent sur un nouveau pont."
+        },
+        {
+          "year_or_era": "1998",
+          "era_category": "Modern Era",
+          "event_zh": "新山線通車，舊山線與勝興車站停駛。",
+          "event_en": "The new mountain line opens; the old line and Shengxing Station close to regular trains.",
+          "event_fr": "La nouvelle ligne de montagne ouvre ; l’ancienne ligne et la gare de Shengxing ferment au trafic régulier."
+        },
+        {
+          "year_or_era": "1999",
+          "era_category": "Modern Era",
+          "event_zh": "九二一地震使斷橋再度受損。",
+          "event_en": "The Jiji earthquake damages the bridge ruins again.",
+          "event_fr": "Le séisme de Jiji endommage de nouveau les ruines du pont."
+        },
+        {
+          "year_or_era": "2019",
+          "era_category": "Modern Era",
+          "event_zh": "舊山線鐵道自行車開始營運。",
+          "event_en": "Rail bikes begin running on the old mountain line.",
+          "event_fr": "Des vélorails commencent à circuler sur l’ancienne ligne de montagne."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "斷橋同時記錄了殖民政府以鐵道串連全島的企圖，以及不斷改變臺灣的地震。勝興木造車站是少數還能看到舊山線原貌的地方。",
+        "why_it_matters_en": "The ruins record both the colonial push to tie the island together by rail and the earthquakes that keep reshaping Taiwan. Shengxing's wooden station is one of the few places to see the old mountain line as it was.",
+        "architectural_highlights_zh": "斷橋橋墩以紅磚砌成，沒有鋼筋；勝興車站是日治時期的小型木造站房，屋頂鋪瓦，旁邊就是隧道口。",
+        "architectural_highlights_en": "The bridge piers are red brick laid without reinforcing steel; Shengxing Station is a small Japanese-era timber building with a tiled roof, set beside a short tunnel mouth.",
+        "intangible_culture_zh": "三義周邊的客家聚落以木雕聞名；油桐花季時，白花落滿山坡，被稱為「五月雪」。",
+        "intangible_culture_en": "Hakka villages around Sanyi, known for wood carving, and the tung blossom season, when white flowers drop on the hills like snow.",
+        "why_it_matters_fr": "Les ruines témoignent à la fois de l’effort colonial pour relier l’île par le rail et des séismes qui ne cessent de remodeler Taïwan. La gare en bois de Shengxing est l’un des rares endroits où l’on voit l’ancienne ligne de montagne telle qu’elle était.",
+        "architectural_highlights_fr": "Les piles du pont sont en brique rouge, sans armature d’acier ; la gare de Shengxing est un petit bâtiment en bois de l’époque japonaise, au toit de tuiles, à côté de l’entrée d’un court tunnel.",
+        "intangible_culture_fr": "Les villages hakka autour de Sanyi, réputés pour la sculpture sur bois, et la saison des fleurs d’arbre à huile, quand les fleurs blanches tombent sur les collines comme de la neige."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Don't climb the piers or cross the fences around the ruins. If you walk along the old track, keep off it whenever rail bikes are running.",
+        "etiquette_tips_zh": "請勿攀爬橋墩或跨越遺跡圍欄。沿舊鐵道步行時，鐵道自行車行駛期間請勿走上軌道。",
+        "etiquette_tips_fr": "N’escaladez pas les piles et ne franchissez pas les clôtures autour des ruines. Si vous longez l’ancienne voie, n’y marchez pas quand les vélorails circulent.",
+        "must_see_spots_en": [
+          "The broken arches of Yutengping Bridge",
+          "Shengxing Station",
+          "Old mountain line rail bike"
+        ],
+        "must_see_spots_zh": [
+          "魚藤坪斷橋紅磚橋墩",
+          "勝興車站",
+          "舊山線鐵道自行車"
+        ],
+        "must_see_spots_fr": [
+          "Les arches brisées du pont de Yutengping",
+          "Gare de Shengxing",
+          "Vélorail de l’ancienne ligne de montagne"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "The broken arches of Yutengping Bridge",
+              "zh_TW": "魚藤坪斷橋紅磚橋墩",
+              "fr": "Les arches brisées du pont de Yutengping"
+            },
+            "why": {
+              "en": "The red-brick piers broken by the 1935 earthquake still stand in the valley, and the steel bridge that replaced them runs right alongside.",
+              "zh_TW": "1935年地震震斷的紅磚橋墩仍立在溪谷中，取代它的鐵橋就在一旁。",
+              "fr": "Les piles de brique rouge brisées par le séisme de 1935 se dressent toujours dans la vallée, et le pont d’acier qui les a remplacées passe juste à côté."
+            }
+          },
+          {
+            "name": {
+              "en": "Shengxing Station",
+              "zh_TW": "勝興車站",
+              "fr": "Gare de Shengxing"
+            },
+            "why": {
+              "en": "The wooden station at the summit of the old line, about 402 m above sea level, the highest point of the western trunk railway until the line was moved in 1998.",
+              "zh_TW": "舊山線最高點的木造車站，海拔約402公尺，在1998年改線前是西部幹線的最高點。",
+              "fr": "La gare en bois au sommet de l’ancienne ligne, à environ 402 m d’altitude, point culminant de la ligne principale de l’ouest jusqu’au changement de tracé de 1998."
+            }
+          },
+          {
+            "name": {
+              "en": "Old mountain line rail bike",
+              "zh_TW": "舊山線鐵道自行車",
+              "fr": "Vélorail de l’ancienne ligne de montagne"
+            },
+            "why": {
+              "en": "Electric rail bikes run along the disused track between Shengxing and the broken bridge, through tunnels and over bridges; book ahead, as departures sell out.",
+              "zh_TW": "電動鐵道自行車沿廢棄軌道往返勝興與斷橋之間，穿隧道、過鐵橋；班次常客滿，請提早預約。",
+              "fr": "Des vélorails électriques roulent sur la voie désaffectée entre Shengxing et le pont brisé, à travers tunnels et ponts ; réservez à l’avance, les départs affichent souvent complet."
+            }
+          }
+        ],
+        "recommended_duration_min": 180,
+        "transportation_en": "Take a TRA train to Sanyi Station, then a taxi or the Taiwan Tourist Shuttle Old Mountain Line bus to Shengxing (about 15–20 minutes). The broken bridge is a few kilometres south.",
+        "transportation_zh": "搭臺鐵至三義站，轉計程車或台灣好行舊山線至勝興車站（約15至20分鐘）。斷橋在南邊幾公里處。",
+        "transportation_fr": "Prenez un train TRA jusqu’à la gare de Sanyi, puis un taxi ou le bus Taiwan Tourist Shuttle, ligne de l’ancienne montagne, jusqu’à Shengxing (15 à 20 minutes). Le pont brisé se trouve quelques kilomètres plus au sud.",
+        "best_time_to_visit": "April to May for the tung blossoms (busy on weekends); otherwise any clear morning.",
+        "best_time_to_visit_zh": "四到五月油桐花季（週末人多）；其他時候選晴朗的早上。",
+        "best_time_to_visit_fr": "D’avril à mai pour les fleurs d’arbre à huile (beaucoup de monde le week-end) ; sinon, n’importe quelle matinée claire."
+      },
+      "tags": [
+        "railway_heritage",
+        "earthquake",
+        "hakka",
+        "tung_blossom",
+        "rail_bike"
+      ],
+      "metadata": {
+        "source": "Miaoli County Government tourism pages, Taiwan Railway and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/魚藤坪橋",
+          "https://zh.wikipedia.org/wiki/勝興車站",
+          "https://zh.wikipedia.org/wiki/1935年新竹－臺中地震"
+        ],
+        "to_verify": [
+          "Build years of the bridge (1905–1908?) and of Shengxing Station",
+          "Heritage designation of the bridge and the station",
+          "Shengxing altitude (402.326 m?) and the 'highest point' claim",
+          "Rail bike start year (2019?), route and booking",
+          "Bus line name and times from Sanyi",
+          "Address (the bridge has no street number) and coordinates"
+        ]
+      }
+    },
+    {
       "id": "lukang-longshan-temple",
       "name": {
         "zh_TW": "鹿港龍山寺",
@@ -1184,6 +2814,367 @@
           "https://tourism.chcg.gov.tw/AttractionsContent.aspx?id=91&chk=fb6ba20e-68ce-4ef8-80ac-dd3693ecf7d0",
           "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=10",
           "https://city.gvm.com.tw/article/86673"
+        ]
+      }
+    },
+    {
+      "id": "sun-moon-lake-ita-thao",
+      "name": {
+        "zh_TW": "日月潭與伊達邵",
+        "en": "Sun Moon Lake & Ita Thao",
+        "fr": "Lac du Soleil et de la Lune et Ita Thao"
+      },
+      "location": {
+        "city_zh": "南投縣",
+        "city_en": "Nantou County",
+        "city_fr": "Comté de Nantou",
+        "district_zh": "魚池鄉",
+        "district_en": "Yuchi Township",
+        "district_fr": "Canton de Yuchi",
+        "address_zh": "南投縣魚池鄉日月村（伊達邵碼頭）",
+        "address_en": "Ita Thao Pier, Riyue Village, Yuchi Township, Nantou County",
+        "coordinates": {
+          "lat": 23.8508,
+          "lng": 120.9341
+        }
+      },
+      "category": "indigenous_cultural_site",
+      "eras": [
+        "Prehistoric & Indigenous",
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "The lake is the ancestral home of the Thao people, whose sacred Lalu Island shrank when a Japanese hydroelectric dam raised the water in 1934; the Thao were moved to the shore village now called Ita Thao.",
+        "zh_TW": "日月潭是邵族的祖居地。1934年日本人興建水力發電工程抬高水位，邵族聖地拉魯島大幅縮小，族人被遷到今日的伊達邵。",
+        "fr": "Le lac est la terre ancestrale du peuple thao, dont l’île sacrée de Lalu rétrécit quand un barrage hydroélectrique japonais fit monter les eaux en 1934 ; les Thao furent déplacés vers le village de la rive aujourd’hui appelé Ita Thao."
+      },
+      "summary": {
+        "zh_TW": "臺灣中部山區最大的天然湖泊，也是臺灣人數最少的原住民族之一邵族的家園。邵族部落伊達邵位於湖的東南岸。",
+        "en": "Taiwan's largest natural lake, in the central mountains, and the homeland of the Thao, one of the island's smallest indigenous peoples. Their village, Ita Thao, sits on the south-east shore.",
+        "fr": "Le plus grand lac naturel de Taïwan, dans les montagnes du centre, et la terre du peuple thao, l’un des plus petits peuples autochtones de l’île. Leur village, Ita Thao, se trouve sur la rive sud-est."
+      },
+      "historical_narrative": {
+        "zh_TW": "邵族世居日月潭已有數百年。族人傳說祖先追逐一隻白鹿翻山越嶺，發現了魚產豐富的湖泊；湖中央的拉魯島是祖靈居住之地。19世紀漢人移入盆地。1930年代，日本殖民政府開鑿隧道引濁水溪水入湖，並興建水壩與發電廠；1934年完工後湖面上升約20公尺，淹沒邵族的田地與聚落，拉魯島也大半沒入水中。邵族被遷到卜吉社，後稱德化社。戰後日月潭成為臺灣最知名的觀光地之一。1999年九二一地震重創部落。2001年政府正式認定邵族為獨立族群，部落改名為伊達邵。",
+        "en": "The Thao have lived around the lake for centuries. Their tradition tells of hunters who chased a white deer over the mountains and found the lake full of fish, and Lalu Island, in the middle, is where their ancestral spirits live. Han settlers moved into the basin in the 19th century. In the 1930s the Japanese colonial government dug a tunnel to bring water from the Zhuoshui River and built a dam and power station; when it was completed in 1934 the lake rose by about 20 m, drowning Thao fields and villages and most of Lalu Island. The Thao were moved to Barawbaw, later called Dehua Village. After 1945 the lake became one of Taiwan's best-known resorts. The 1999 Jiji earthquake wrecked much of the village. In 2001 the government recognised the Thao as a distinct people, and the village took the name Ita Thao.",
+        "fr": "Les Thao vivent autour du lac depuis des siècles. Leur tradition raconte que des chasseurs, poursuivant un cerf blanc à travers les montagnes, découvrirent le lac riche en poissons ; l’île de Lalu, au milieu, est la demeure des esprits de leurs ancêtres. Des colons han s’installèrent dans le bassin au XIXe siècle. Dans les années 1930, le gouvernement colonial japonais creusa un tunnel pour amener l’eau de la rivière Zhuoshui et bâtit un barrage et une centrale ; à son achèvement en 1934, le lac monta d’environ 20 m, noyant les champs et les villages thao ainsi que la plus grande partie de l’île de Lalu. Les Thao furent déplacés à Barawbaw, plus tard appelé village de Dehua. Après 1945, le lac devint l’un des sites touristiques les plus connus de Taïwan. Le séisme de Jiji de 1999 dévasta une grande partie du village. En 2001, le gouvernement reconnut les Thao comme un peuple distinct, et le village prit le nom d’Ita Thao."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Before 1800s",
+          "era_category": "Indigenous",
+          "event_zh": "邵族世居湖畔，以拉魯島為祖靈聖地。",
+          "event_en": "The Thao live around the lake; Lalu Island is the home of their ancestral spirits.",
+          "event_fr": "Les Thao vivent autour du lac ; l’île de Lalu est la demeure des esprits de leurs ancêtres."
+        },
+        {
+          "year_or_era": "19th century",
+          "era_category": "Qing Dynasty",
+          "event_zh": "漢人移入日月潭盆地。",
+          "event_en": "Han settlers move into the Sun Moon Lake basin.",
+          "event_fr": "Des colons han s’installent dans le bassin du lac."
+        },
+        {
+          "year_or_era": "1934",
+          "era_category": "Japanese Colonial",
+          "event_zh": "水力發電工程完工，湖面上升，邵族聚落被淹並遭遷移。",
+          "event_en": "The hydroelectric project is completed; the lake rises, Thao villages are flooded and their people moved.",
+          "event_fr": "Le projet hydroélectrique est achevé ; le lac monte, les villages thao sont noyés et leurs habitants déplacés."
+        },
+        {
+          "year_or_era": "1999",
+          "era_category": "Modern Era",
+          "event_zh": "九二一地震重創部落；光華島恢復名稱為拉魯島。",
+          "event_en": "The Jiji earthquake wrecks the village; the island's official name is changed back to Lalu.",
+          "event_fr": "Le séisme de Jiji dévaste le village ; l’île reprend officiellement le nom de Lalu."
+        },
+        {
+          "year_or_era": "2001",
+          "era_category": "Modern Era",
+          "event_zh": "邵族獲正式認定為臺灣原住民族，部落改名伊達邵。",
+          "event_en": "The Thao are officially recognised as an indigenous people; the village becomes Ita Thao.",
+          "event_fr": "Les Thao sont officiellement reconnus comme peuple autochtone ; le village devient Ita Thao."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "多數遊客為風景而來；但這座湖也是一個族群的家園，他們因殖民時期的電力工程被迫遷移，之後還得爭取才被正式承認。",
+        "why_it_matters_en": "Most visitors come for the view; the lake is also a living homeland whose people were displaced by a colonial power project and then had to fight to be recognised at all.",
+        "architectural_highlights_zh": "湖邊幾乎沒有老建築留存，地景本身就是見證：抬高的水位、日治時期的發電設施，以及如今只剩一小片樹林、四周圍著浮台的拉魯島。",
+        "architectural_highlights_en": "Little old building survives at the lake. The landscape itself is the monument: the raised waterline, the Japanese-era power works, and Lalu Island, now a small wooded islet ringed by floating platforms.",
+        "intangible_culture_zh": "邵族每戶供奉祖靈籃；農曆八月前後的祖靈祭（過年）由女祭司「先生媽」主持。",
+        "intangible_culture_en": "Each Thao household keeps an ancestral spirit basket, and the community's new-year rites around the eighth lunar month are led by female priests (shinshii).",
+        "why_it_matters_fr": "La plupart des visiteurs viennent pour la vue ; le lac est aussi la terre vivante d’un peuple déplacé par un projet énergétique colonial, qui a ensuite dû se battre pour être simplement reconnu.",
+        "architectural_highlights_fr": "Il reste peu de bâtiments anciens au bord du lac. Le paysage lui-même est le monument : le niveau d’eau relevé, les ouvrages hydroélectriques de l’époque japonaise et l’île de Lalu, aujourd’hui un petit îlot boisé entouré de plateformes flottantes.",
+        "intangible_culture_fr": "Chaque foyer thao garde un panier des esprits ancestraux, et les rites du nouvel an de la communauté, vers le huitième mois lunaire, sont conduits par des prêtresses (shinshii)."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Lalu Island is sacred and closed to visitors; don't try to land on it. In Ita Thao, ask before photographing people or ceremonies, and buy crafts from Thao-run shops where you can.",
+        "etiquette_tips_zh": "拉魯島是聖地，禁止登島。在伊達邵拍攝族人或祭儀前請先詢問，盡量向邵族經營的店家購買工藝品。",
+        "etiquette_tips_fr": "L’île de Lalu est sacrée et fermée aux visiteurs ; n’essayez pas d’y accoster. À Ita Thao, demandez avant de photographier les gens ou les cérémonies, et achetez l’artisanat dans les boutiques tenues par des Thao quand c’est possible.",
+        "must_see_spots_en": [
+          "Lalu Island from the boat",
+          "Ita Thao village",
+          "Lake boat between Shuishe and Ita Thao"
+        ],
+        "must_see_spots_zh": [
+          "從船上看拉魯島",
+          "伊達邵部落",
+          "水社至伊達邵遊湖船"
+        ],
+        "must_see_spots_fr": [
+          "L’île de Lalu depuis le bateau",
+          "Village d’Ita Thao",
+          "Bateau entre Shuishe et Ita Thao"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Lalu Island from the boat",
+              "zh_TW": "從船上看拉魯島",
+              "fr": "L’île de Lalu depuis le bateau"
+            },
+            "why": {
+              "en": "The small island in the lake's centre is the home of the Thao ancestral spirits and is closed to visitors; boats pass close enough to see it.",
+              "zh_TW": "湖中央的小島是邵族祖靈的居所，禁止登島；遊船會從附近經過。",
+              "fr": "La petite île au centre du lac est la demeure des esprits ancestraux thao et reste fermée aux visiteurs ; les bateaux passent assez près pour la voir."
+            }
+          },
+          {
+            "name": {
+              "en": "Ita Thao village",
+              "zh_TW": "伊達邵部落",
+              "fr": "Village d’Ita Thao"
+            },
+            "why": {
+              "en": "The Thao shore village, rebuilt after the 1999 earthquake. Look for Thao-run craft shops and the community's ceremony ground among the tourist streets.",
+              "zh_TW": "九二一後重建的邵族湖畔部落。在觀光街道之間，留意邵族經營的工藝店與部落祭場。",
+              "fr": "Le village thao de la rive, reconstruit après le séisme de 1999. Cherchez, parmi les rues touristiques, les boutiques d’artisanat tenues par des Thao et le terrain de cérémonie de la communauté."
+            }
+          },
+          {
+            "name": {
+              "en": "Lake boat between Shuishe and Ita Thao",
+              "zh_TW": "水社至伊達邵遊湖船",
+              "fr": "Bateau entre Shuishe et Ita Thao"
+            },
+            "why": {
+              "en": "The crossing shows the size of the lake that the 1934 dam created; boats link Shuishe pier, Xuanguang Temple and Ita Thao throughout the day.",
+              "zh_TW": "搭船橫越湖面，感受1934年水壩造成的湖面規模；遊湖船整天往返水社、玄光寺與伊達邵碼頭。",
+              "fr": "La traversée montre l’étendue du lac créé par le barrage de 1934 ; des bateaux relient toute la journée l’embarcadère de Shuishe, le temple Xuanguang et Ita Thao."
+            }
+          }
+        ],
+        "recommended_duration_min": 240,
+        "transportation_en": "From HSR Taichung Station, take the Nantou Bus 6670 (Taiwan Tourist Shuttle Sun Moon Lake Line) to Shuishe, about 1.5 hours, then a lake boat or the round-the-lake bus to Ita Thao.",
+        "transportation_zh": "從高鐵臺中站搭南投客運6670（台灣好行日月潭線）到水社，約1.5小時，再搭遊湖船或環湖公車到伊達邵。",
+        "transportation_fr": "Depuis la gare THSR de Taichung, prenez le bus Nantou 6670 (navette Taiwan Tourist Shuttle, ligne du lac du Soleil et de la Lune) jusqu’à Shuishe (environ 1 h 30), puis un bateau ou le bus du tour du lac jusqu’à Ita Thao.",
+        "best_time_to_visit": "Early morning, when mist lies on the water; weekdays, to avoid weekend crowds.",
+        "best_time_to_visit_zh": "清晨湖面起霧時；選平日避開週末人潮。",
+        "best_time_to_visit_fr": "Tôt le matin, quand la brume couvre l’eau ; en semaine, pour éviter la foule du week-end.",
+        "free_entry": true
+      },
+      "tags": [
+        "thao",
+        "indigenous",
+        "hydroelectric",
+        "lake",
+        "ancestral_spirits"
+      ],
+      "metadata": {
+        "source": "Sun Moon Lake National Scenic Area, Council of Indigenous Peoples and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/日月潭",
+          "https://zh.wikipedia.org/wiki/邵族",
+          "https://www.sunmoonlake.gov.tw/"
+        ],
+        "to_verify": [
+          "Year the dam and power station were completed (1934) and how much the lake rose (about 20 m?)",
+          "Where the Thao were moved (卜吉社 / Barawbaw) and when",
+          "Year Lalu's name was restored (1999?) and the year of recognition (2001)",
+          "Thao new-year rite timing and the term for the priestesses",
+          "Address form for Ita Thao pier and coordinates",
+          "Bus 6670 route and travel time"
+        ]
+      }
+    },
+    {
+      "id": "taichung-miyahara",
+      "name": {
+        "zh_TW": "宮原眼科",
+        "en": "Miyahara",
+        "fr": "Miyahara"
+      },
+      "location": {
+        "city_zh": "臺中市",
+        "city_en": "Taichung City",
+        "city_fr": "Taichung",
+        "district_zh": "中區",
+        "district_en": "Central District",
+        "district_fr": "District Centre",
+        "address_zh": "臺中市中區中山路20號",
+        "address_en": "No. 20, Zhongshan Rd., Central Dist., Taichung City",
+        "coordinates": {
+          "lat": 24.1376,
+          "lng": 120.6834
+        }
+      },
+      "category": "colonial_architecture",
+      "eras": [
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1927,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Built in 1927 as the eye clinic of the Japanese doctor Miyahara Takekuma, the building became a public health office after 1945, fell into ruin after the 1999 earthquake and was restored as a sweet shop in the 2010s.",
+        "zh_TW": "1927年日本醫師宮原武熊開設的眼科醫院，戰後成為衛生院，九二一地震後荒廢，2010年代修復為甜點店。",
+        "fr": "Bâti en 1927 pour la clinique ophtalmologique du médecin japonais Miyahara Takekuma, le bâtiment devint un bureau de santé publique après 1945, tomba en ruine après le séisme de 1999 et fut restauré en confiserie dans les années 2010."
+      },
+      "summary": {
+        "zh_TW": "臺中車站附近的日治時期紅磚眼科診所，修復後成為甜點與冰淇淋店，內部有頂天立地的木櫃。",
+        "en": "A Japanese-era red-brick eye clinic near Taichung Station, restored as a sweet and ice-cream shop with floor-to-ceiling wooden cabinets.",
+        "fr": "Une ancienne clinique ophtalmologique en brique rouge de l’époque japonaise, près de la gare de Taichung, restaurée en boutique de douceurs et de glaces aux armoires de bois du sol au plafond."
+      },
+      "historical_narrative": {
+        "zh_TW": "1927年，日本眼科醫師宮原武熊在臺中車站前的主要街道開設大型紅磚眼科，當時臺中是新規劃的棋盤式城市。1945年日本統治結束，宮原離臺，建築由政府接收作為臺中市衛生院。之後建築閒置，1999年九二一地震與其後的颱風使屋頂坍塌。臺中一家糕餅業者將它修復，保留紅磚外殼，內部以高聳木櫃陳列，於2010年代初開幕，販售鳳梨酥、茶葉與冰淇淋。它的成功帶動同一業者與其他人修復車站周邊更多老建築。",
+        "en": "In 1927 the Japanese ophthalmologist Miyahara Takekuma (宮原武熊) opened a large red-brick clinic on the main street leading from Taichung Station, then the centre of a new grid-plan city. When Japanese rule ended in 1945 he left Taiwan, and the government used the building as the Taichung Health Bureau. Later it stood empty; the 1999 Jiji earthquake and later storms left it roofless. A Taichung cake company restored it, keeping the brick shell and filling the interior with tall wooden cabinets, and opened it in the early 2010s as a shop for pineapple cakes, tea and ice cream. Its success led the same company and others to restore more old buildings around the station.",
+        "fr": "En 1927, l’ophtalmologiste japonais Miyahara Takekuma (宮原武熊) ouvrit une grande clinique en brique rouge sur l’artère principale partant de la gare de Taichung, alors centre d’une ville nouvelle en damier. À la fin de la domination japonaise en 1945, il quitta Taïwan, et le gouvernement fit du bâtiment le bureau de santé de Taichung. Il resta ensuite vide ; le séisme de Jiji de 1999 et des tempêtes ultérieures le laissèrent sans toit. Une pâtisserie de Taichung le restaura, en conservant l’enveloppe de brique et en garnissant l’intérieur de hautes armoires de bois, et l’ouvrit au début des années 2010 comme boutique de gâteaux à l’ananas, de thé et de glaces. Son succès poussa la même entreprise et d’autres à restaurer d’autres bâtiments anciens autour de la gare."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1927",
+          "era_category": "Japanese Colonial",
+          "event_zh": "宮原武熊開設宮原眼科。",
+          "event_en": "Miyahara Takekuma opens his eye clinic.",
+          "event_fr": "Miyahara Takekuma ouvre sa clinique ophtalmologique."
+        },
+        {
+          "year_or_era": "1945",
+          "era_category": "Modern Era",
+          "event_zh": "日本統治結束，建築改為臺中市衛生院。",
+          "event_en": "Japanese rule ends; the building becomes the Taichung Health Bureau.",
+          "event_fr": "Fin de la domination japonaise ; le bâtiment devient le bureau de santé de Taichung."
+        },
+        {
+          "year_or_era": "1999",
+          "era_category": "Modern Era",
+          "event_zh": "九二一地震重創，建築荒廢。",
+          "event_en": "The Jiji earthquake badly damages the empty building.",
+          "event_fr": "Le séisme de Jiji endommage gravement le bâtiment vide."
+        },
+        {
+          "year_or_era": "2010s",
+          "era_category": "Modern Era",
+          "event_zh": "糕餅業者修復後開幕為甜點店。",
+          "event_en": "A cake company restores it and opens it as a sweet shop.",
+          "event_fr": "Une pâtisserie le restaure et l’ouvre comme boutique de douceurs."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "宮原眼科是臺灣活化日治建築的一個例子：不做成博物館，而是保留舊牆、繼續營業的店。它也帶動了臺中車站一帶舊城區的復甦。",
+        "why_it_matters_en": "Miyahara is an example of how Taiwan reuses its Japanese-era buildings: not as museums but as working shops that keep the old walls. It also helped revive the old centre around Taichung Station.",
+        "architectural_highlights_zh": "紅磚立面配拱窗與石材線腳；內部新做的木櫃高至天花板，像一座圖書館，部分舊磚牆刻意裸露。",
+        "architectural_highlights_en": "A red-brick front with arched windows and stone trim; inside, new timber cabinets rise to the ceiling like a library, with parts of the old brickwork left bare.",
+        "intangible_culture_zh": "臺中的伴手禮文化：買給家人同事的鳳梨酥與臺中名產太陽餅。",
+        "intangible_culture_en": "Taichung's gift-cake culture: pineapple cakes and sun cakes (太陽餅, a Taichung speciality) bought for family and colleagues.",
+        "why_it_matters_fr": "Miyahara montre comment Taïwan réutilise ses bâtiments de l’époque japonaise : non comme des musées, mais comme des commerces en activité qui gardent les vieux murs. Il a aussi contribué à ranimer le vieux centre autour de la gare de Taichung.",
+        "architectural_highlights_fr": "Une façade de brique rouge aux fenêtres cintrées et aux encadrements de pierre ; à l’intérieur, de nouvelles armoires de bois montent jusqu’au plafond comme dans une bibliothèque, et une partie de la vieille maçonnerie reste apparente.",
+        "intangible_culture_fr": "La culture des gâteaux-cadeaux de Taichung : gâteaux à l’ananas et sun cakes (太陽餅, spécialité de Taichung) achetés pour la famille et les collègues."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "It is a busy shop: join the queue for ice cream, don't block the aisles for photos and ask before photographing staff.",
+        "etiquette_tips_zh": "這是營業中的店：買冰淇淋請排隊，拍照時不要擋住走道，拍攝店員前請先詢問。",
+        "etiquette_tips_fr": "C’est une boutique très fréquentée : faites la queue pour les glaces, ne bloquez pas les allées pour les photos et demandez avant de photographier le personnel.",
+        "must_see_spots_en": [
+          "Red-brick front on Zhongshan Road",
+          "The tall wooden cabinet hall",
+          "Green River (Lüchuan) walkway"
+        ],
+        "must_see_spots_zh": [
+          "中山路紅磚立面",
+          "挑高木櫃大廳",
+          "綠川水岸步道"
+        ],
+        "must_see_spots_fr": [
+          "Façade de brique rouge de la rue Zhongshan",
+          "La grande salle aux armoires de bois",
+          "Promenade de la rivière Verte (Lüchuan)"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Red-brick front on Zhongshan Road",
+              "zh_TW": "中山路紅磚立面",
+              "fr": "Façade de brique rouge de la rue Zhongshan"
+            },
+            "why": {
+              "en": "The 1927 front survives with its arched windows; stand across the street to see how it matched the station-front streets of Japanese-era Taichung.",
+              "zh_TW": "1927年的紅磚立面與拱窗保存至今；站到對街，看它如何與日治時期站前街道相呼應。",
+              "fr": "La façade de 1927 a survécu avec ses fenêtres cintrées ; placez-vous de l’autre côté de la rue pour voir comment elle s’accordait aux rues de la gare de Taichung à l’époque japonaise."
+            }
+          },
+          {
+            "name": {
+              "en": "The tall wooden cabinet hall",
+              "zh_TW": "挑高木櫃大廳",
+              "fr": "La grande salle aux armoires de bois"
+            },
+            "why": {
+              "en": "The restorers lined the old clinic with floor-to-ceiling cabinets of sweets and tea, so the shop feels like a library; look up at the old brickwork above them.",
+              "zh_TW": "修復者在舊診所內做了頂天立地的木櫃陳列糕點與茶葉，像一座圖書館；抬頭看看上方的舊磚牆。",
+              "fr": "Les restaurateurs ont garni l’ancienne clinique d’armoires du sol au plafond remplies de douceurs et de thé, si bien que la boutique ressemble à une bibliothèque ; levez les yeux vers la vieille maçonnerie au-dessus."
+            }
+          },
+          {
+            "name": {
+              "en": "Green River (Lüchuan) walkway",
+              "zh_TW": "綠川水岸步道",
+              "fr": "Promenade de la rivière Verte (Lüchuan)"
+            },
+            "why": {
+              "en": "The restored stream beside the building belonged to the canals of Japanese-era Taichung's grid plan; its walkway links Miyahara with Taichung Station.",
+              "zh_TW": "建築旁整治後的綠川，是日治時期臺中棋盤式都市計畫的一部分；水岸步道連接宮原眼科與臺中車站。",
+              "fr": "Le cours d’eau restauré à côté du bâtiment faisait partie des canaux du plan en damier de Taichung à l’époque japonaise ; sa promenade relie Miyahara à la gare de Taichung."
+            }
+          }
+        ],
+        "recommended_duration_min": 45,
+        "transportation_en": "About 5 minutes' walk from Taichung Station (TRA). From HSR Taichung, take a TRA train from Xinwuri to Taichung Station (about 10 minutes).",
+        "transportation_zh": "從臺中火車站步行約5分鐘。搭高鐵者可在新烏日站轉臺鐵到臺中站（約10分鐘）。",
+        "transportation_fr": "À environ 5 minutes à pied de la gare de Taichung (TRA). Depuis la gare THSR de Taichung, prenez un train TRA de Xinwuri à la gare de Taichung (environ 10 minutes).",
+        "best_time_to_visit": "Weekday afternoons; the ice-cream queue is long on weekend evenings.",
+        "best_time_to_visit_zh": "平日下午；週末晚上冰淇淋排隊人潮很長。",
+        "best_time_to_visit_fr": "En semaine l’après-midi ; la file pour les glaces est longue le week-end en soirée.",
+        "free_entry": true
+      },
+      "tags": [
+        "japanese_architecture",
+        "adaptive_reuse",
+        "taichung_station",
+        "desserts",
+        "red_brick"
+      ],
+      "metadata": {
+        "source": "Taichung City Government tourism pages and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/宮原眼科",
+          "https://travel.taichung.gov.tw/"
+        ],
+        "to_verify": [
+          "Opening year of the clinic (1927) and the doctor's name",
+          "Post-war use (臺中市衛生院?) and when it was abandoned",
+          "Which storms collapsed the roof (2008 typhoon?)",
+          "Year the shop opened (2012?) and the company (日出)",
+          "Whether the building has any heritage designation (none is set)",
+          "Green River history and the walkway's extent",
+          "Coordinates"
         ]
       }
     },
@@ -1553,6 +3544,591 @@
         "coordinates_note": "Approximate: Duiyue Gate's position (same street). The exact point is not in the sources, and they disagree on the house number (No. 15 vs No. 17, Lane 46).",
         "generated_by": "agy draft, rewritten by Claude from the listed sources; pending owner review",
         "last_updated": "2026-10-11"
+      }
+    },
+    {
+      "id": "taoyuan-daxi-old-street",
+      "name": {
+        "zh_TW": "大溪老街",
+        "en": "Daxi Old Street",
+        "fr": "Vieille rue de Daxi"
+      },
+      "location": {
+        "city_zh": "桃園市",
+        "city_en": "Taoyuan City",
+        "city_fr": "Taoyuan",
+        "district_zh": "大溪區",
+        "district_en": "Daxi District",
+        "district_fr": "District de Daxi",
+        "address_zh": "桃園市大溪區和平路",
+        "address_en": "Heping Rd., Daxi Dist., Taoyuan City",
+        "coordinates": {
+          "lat": 24.8847,
+          "lng": 121.2869
+        }
+      },
+      "category": "historic_street_district",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Daxi was the upriver port of the Dahan River, where camphor and tea were loaded for Bangka and Dadaocheng; under Japanese rule merchants rebuilt their shop fronts with the baroque-style facades that line the street today.",
+        "zh_TW": "大溪曾是大漢溪上游的河港，樟腦與茶葉由此裝船運往艋舺和大稻埕；日治時期商家改建店面，留下今日老街上的巴洛克式立面。",
+        "fr": "Daxi était le port amont de la rivière Dahan, où l’on chargeait camphre et thé vers Bangka et Dadaocheng ; sous la domination japonaise, les marchands reconstruisirent leurs boutiques avec les façades de style baroque qui bordent aujourd’hui la rue."
+      },
+      "summary": {
+        "zh_TW": "大漢溪畔的河港老街，清代商人從這裡把樟腦和茶葉運往下游。日治時期街道改建，店屋換上華麗的巴洛克式立面；大溪至今仍以木藝、豆干和關聖帝君聖誕繞境聞名。",
+        "en": "A river-port street above the Dahan River, where Qing-era merchants shipped camphor and tea downstream. Its shophouses got their ornate baroque-style facades when the street was rebuilt under Japanese rule, and the town is still known for woodwork, dried tofu and the procession for Guan Gong's birthday.",
+        "fr": "Une rue de port fluvial au-dessus de la rivière Dahan, d’où les marchands de l’époque Qing expédiaient camphre et thé vers l’aval. Ses maisons-boutiques ont reçu leurs façades ornées de style baroque lors de la reconstruction de la rue sous la domination japonaise, et la ville reste connue pour son travail du bois, son tofu séché et la procession de l’anniversaire de Guan Gong."
+      },
+      "historical_narrative": {
+        "zh_TW": "大溪舊稱「大嵙崁」，一般認為源自當地原住民的地名。19世紀初，後來成為北臺灣首富的林本源家族曾在此落腳，之後才遷往板橋。船隻把山區的樟腦、茶葉等貨物沿大漢溪運到艋舺和大稻埕，大嵙崁因此成為大漢溪上游最重要的商業市鎮。日治時期，1920年改名為大溪，街道改建拓寬了和平路，店主把店面改建成巴洛克式的灰泥立面，並在山牆上寫上家號或店號。後來河道淤積、公路取代水運，河港貿易沒落，老街也因此大致保留下來。",
+        "en": "Daxi was long called Dakekan (大嵙崁), a name usually traced to the Indigenous people of the area. In the early 19th century the Lin Ben Yuan family (林本源), later the richest family in northern Taiwan, settled here for a time before moving to Banqiao. Boats carried camphor, tea and other goods from the hills down the Dahan River to Bangka (Wanhua) and Dadaocheng, and Dakekan became the main trading town of the upper river. Under Japanese rule the town was renamed Daxi in 1920, and street rebuilding widened Heping Road; owners rebuilt their shop fronts with baroque-style plaster facades carrying their family or shop names. As the river silted up and roads took over, the river trade ended, which left the old streets largely as they were.",
+        "fr": "Daxi s’est longtemps appelée Dakekan (大嵙崁), un nom que l’on fait généralement remonter aux peuples autochtones de la région. Au début du XIXe siècle, la famille Lin Ben Yuan (林本源), plus tard la plus riche du nord de Taïwan, s’y installa un temps avant de partir pour Banqiao. Des bateaux descendaient la rivière Dahan chargés de camphre, de thé et d’autres marchandises des collines jusqu’à Bangka (Wanhua) et Dadaocheng, et Dakekan devint la principale ville marchande du cours supérieur. Sous la domination japonaise, la ville fut rebaptisée Daxi en 1920, et la reconstruction des rues élargit la rue Heping ; les propriétaires refirent leurs devantures avec des façades de plâtre de style baroque portant le nom de leur famille ou de leur commerce. Avec l’envasement de la rivière et l’arrivée des routes, le commerce fluvial cessa, ce qui laissa les vieilles rues en grande partie intactes."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Early 19th century",
+          "era_category": "Qing Dynasty",
+          "event_zh": "林本源家族曾在大嵙崁落腳，大漢溪河運逐漸興盛。",
+          "event_en": "The Lin Ben Yuan family settles in Dakekan for a time; river trade on the Dahan River grows.",
+          "event_fr": "La famille Lin Ben Yuan s’installe un temps à Dakekan ; le commerce sur la rivière Dahan se développe."
+        },
+        {
+          "year_or_era": "Late 19th century",
+          "era_category": "Qing Dynasty",
+          "event_zh": "樟腦與茶葉貿易讓大嵙崁成為大漢溪上游的商業重鎮。",
+          "event_en": "Camphor and tea make Dakekan the main trading town of the upper Dahan River.",
+          "event_fr": "Le camphre et le thé font de Dakekan la principale ville marchande du cours supérieur de la Dahan."
+        },
+        {
+          "year_or_era": "1910s–1920s",
+          "era_category": "Japanese Colonial",
+          "event_zh": "街道改建拓寬和平路，店主改建巴洛克式立面。",
+          "event_en": "Street rebuilding widens Heping Road; shop owners put up baroque-style facades.",
+          "event_fr": "La reconstruction des rues élargit la rue Heping ; les commerçants érigent des façades de style baroque."
+        },
+        {
+          "year_or_era": "1920",
+          "era_category": "Japanese Colonial",
+          "event_zh": "地方制度改正，大嵙崁改名為大溪。",
+          "event_en": "Dakekan is renamed Daxi (大溪) in the local government reform.",
+          "event_fr": "Lors de la réforme de l’administration locale, Dakekan est rebaptisée Daxi (大溪)."
+        },
+        {
+          "year_or_era": "Post-WWII",
+          "era_category": "Modern Era",
+          "event_zh": "河道淤積、公路取代水運，河港貿易結束；老街後來整修，成為觀光街區。",
+          "event_en": "The river silts up and roads replace boats; the river trade ends and the old street is later restored for visitors.",
+          "event_fr": "La rivière s’envase et la route remplace les bateaux ; le commerce fluvial prend fin, et la vieille rue est plus tard restaurée pour les visiteurs."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "臺灣保存最完整的日治時期巴洛克式店屋立面街景之一，小鎮至今仍靠河港時代留下的手藝和小吃維生。",
+        "why_it_matters_en": "One of the best-kept rows of Japanese-era baroque-style shop facades in Taiwan, in a town that still lives from the crafts and food of its river-port days.",
+        "architectural_highlights_zh": "兩層樓的磚造店屋，一樓是亭仔腳騎樓，上方是灰泥立面：柱式、卷草、花卉、動物紋飾，山牆上寫著家號或店號。屋身窄長，從街面一路往河的方向延伸。",
+        "architectural_highlights_en": "Two-storey brick shophouses with arcades (tîng-á-kha, 亭仔腳) at street level and plaster facades above: columns, scrolls, flowers, animals and the family or shop name in the gable. The houses are long and narrow, running back from the street toward the river.",
+        "intangible_culture_zh": "農曆六月廿四的關聖帝君聖誕繞境，由普濟堂和數十個在地社頭共同參與；以及從廟宇雕刻到家具的大溪木藝傳統。",
+        "intangible_culture_en": "The procession for Guan Gong's birthday on the 24th day of the sixth lunar month, run by Puji Hall (普濟堂) and dozens of local troupes, and Daxi's woodworking tradition, from temple carving to furniture.",
+        "why_it_matters_fr": "L’une des rangées de façades commerçantes de style baroque d’époque japonaise les mieux conservées de Taïwan, dans une ville qui vit encore des métiers et des spécialités de son passé de port fluvial.",
+        "architectural_highlights_fr": "Des maisons-boutiques en brique à deux niveaux, avec des arcades (tîng-á-kha, 亭仔腳) au rez-de-chaussée et des façades de plâtre au-dessus : colonnes, volutes, fleurs, animaux et nom de la famille ou du commerce dans le pignon. Les maisons sont longues et étroites et s’étirent de la rue vers la rivière.",
+        "intangible_culture_fr": "La procession de l’anniversaire de Guan Gong, le 24e jour du sixième mois lunaire, menée par le temple Puji (普濟堂) et des dizaines de troupes locales, et la tradition du travail du bois de Daxi, de la sculpture de temple au mobilier."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Many shophouses are still homes or family businesses: don't walk past the shop front uninvited, and ask before photographing people at work.",
+        "etiquette_tips_zh": "許多店屋仍是住家或家族店面：未經邀請不要走進店面後方，拍攝工作中的人之前請先詢問。",
+        "etiquette_tips_fr": "Beaucoup de maisons-boutiques sont encore des logements ou des commerces familiaux : n’allez pas au-delà de la devanture sans y être invité, et demandez avant de photographier quelqu’un au travail.",
+        "must_see_spots_en": [
+          "Baroque-style facades on Heping Road",
+          "Daxi Wood Art Ecomuseum",
+          "Daxi dried tofu",
+          "Daxi Bridge over the Dahan River"
+        ],
+        "must_see_spots_zh": [
+          "和平路巴洛克式立面",
+          "大溪木藝生態博物館",
+          "大溪豆干",
+          "大溪橋與大漢溪"
+        ],
+        "must_see_spots_fr": [
+          "Les façades de style baroque de la rue Heping",
+          "Écomusée de l’art du bois de Daxi",
+          "Le tofu séché de Daxi",
+          "Le pont de Daxi sur la rivière Dahan"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Baroque-style facades on Heping Road",
+              "zh_TW": "和平路巴洛克式立面",
+              "fr": "Les façades de style baroque de la rue Heping"
+            },
+            "why": {
+              "en": "Look up above the arcades: each gable carries the shop or family name and the motifs its owner chose when the street was rebuilt under Japanese rule.",
+              "zh_TW": "抬頭看騎樓上方：每面山牆都有店號或家號，以及日治時期改建時屋主自己挑的紋飾。",
+              "fr": "Levez les yeux au-dessus des arcades : chaque pignon porte le nom du commerce ou de la famille, et les motifs choisis par le propriétaire lors de la reconstruction sous la domination japonaise."
+            }
+          },
+          {
+            "name": {
+              "en": "Daxi Wood Art Ecomuseum",
+              "zh_TW": "大溪木藝生態博物館",
+              "fr": "Écomusée de l’art du bois de Daxi"
+            },
+            "why": {
+              "en": "Restored old buildings around the street that tell how Daxi's woodworkers grew up with the temples and wealthy households of the river-port town.",
+              "zh_TW": "分布在老街周邊的修復老建築，介紹大溪木藝如何隨著河港時代的廟宇與富商人家發展起來。",
+              "fr": "Des bâtiments anciens restaurés autour de la rue, qui racontent comment les artisans du bois de Daxi ont prospéré avec les temples et les riches familles du port fluvial."
+            }
+          },
+          {
+            "name": {
+              "en": "Daxi dried tofu",
+              "zh_TW": "大溪豆干",
+              "fr": "Le tofu séché de Daxi"
+            },
+            "why": {
+              "en": "Daxi's best-known food: firm tofu braised in soy sauce, sold along the street in blocks or as snacks.",
+              "zh_TW": "大溪最有名的食物：以醬油滷製的硬豆干，老街上整塊賣或做成零嘴。",
+              "fr": "La spécialité la plus connue de Daxi : du tofu ferme mijoté dans la sauce soja, vendu dans la rue en blocs ou en en-cas."
+            }
+          },
+          {
+            "name": {
+              "en": "Daxi Bridge over the Dahan River",
+              "zh_TW": "大溪橋與大漢溪",
+              "fr": "Le pont de Daxi sur la rivière Dahan"
+            },
+            "why": {
+              "en": "The bridge below the old town shows the river terrace Daxi stands on, and the river whose boats made the town rich.",
+              "zh_TW": "從老街下方的大溪橋，可以看到大溪所在的河階地形，以及當年讓小鎮致富的大漢溪。",
+              "fr": "Le pont en contrebas de la vieille ville montre la terrasse fluviale sur laquelle Daxi est bâtie, et la rivière dont les bateaux ont fait la richesse de la ville."
+            }
+          }
+        ],
+        "recommended_duration_min": 120,
+        "transportation_en": "There is no railway to Daxi: take a bus from Taoyuan Railway Station or Zhongli to the Daxi bus terminal, then walk about 5 minutes to Heping Road.",
+        "transportation_zh": "大溪沒有鐵路：從桃園火車站或中壢搭公車到大溪站，再步行約5分鐘到和平路。",
+        "transportation_fr": "Il n’y a pas de train pour Daxi : prenez un bus depuis la gare de Taoyuan ou depuis Zhongli jusqu’au terminus de Daxi, puis marchez environ 5 minutes jusqu’à la rue Heping.",
+        "best_time_to_visit": "Weekday mornings are quiet; weekends are crowded. The Guan Gong procession around the 24th day of the sixth lunar month (July or August) fills the town.",
+        "best_time_to_visit_zh": "平日上午較清靜，週末人多。農曆六月廿四前後（約國曆7、8月）的關公繞境期間，全鎮熱鬧滾滾。",
+        "best_time_to_visit_fr": "Les matins de semaine sont calmes ; le week-end, il y a foule. La procession de Guan Gong, autour du 24e jour du sixième mois lunaire (juillet ou août), remplit toute la ville.",
+        "free_entry": true,
+        "always_open": true
+      },
+      "tags": [
+        "river_port",
+        "baroque_facades",
+        "camphor_trade",
+        "lin_ben_yuan",
+        "woodcraft",
+        "guan_gong"
+      ],
+      "metadata": {
+        "source": "Taoyuan City Government tourism and Daxi Wood Art Ecomuseum pages, and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%BA%AA%E8%80%81%E8%A1%97",
+          "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%BA%AA%E5%8D%80",
+          "https://wood.tycg.gov.tw/",
+          "https://travel.tycg.gov.tw/"
+        ],
+        "to_verify": [
+          "Origin of the name Dakekan (which Indigenous people)",
+          "When the Lin Ben Yuan family lived in Daxi (often given as the 1810s to 1840s)",
+          "Years of the Japanese-era street rebuilding on Heping Road",
+          "Bus routes and the terminal name (大溪站 or 大溪總站)",
+          "Daxi Bridge: pedestrian-only? Its build and rebuild years, if added",
+          "Coordinates (a point on Heping Rd.)"
+        ]
+      }
+    },
+    {
+      "id": "wufeng-lin-family-mansion",
+      "name": {
+        "zh_TW": "霧峰林家宅園",
+        "en": "Wufeng Lin Family Mansion and Garden",
+        "fr": "Résidence et jardin de la famille Lin de Wufeng"
+      },
+      "location": {
+        "city_zh": "臺中市",
+        "city_en": "Taichung City",
+        "city_fr": "Taichung",
+        "district_zh": "霧峰區",
+        "district_en": "Wufeng District",
+        "district_fr": "District de Wufeng",
+        "address_zh": "臺中市霧峰區民生路42號",
+        "address_en": "No. 42, Minsheng Rd., Wufeng Dist., Taichung City",
+        "coordinates": {
+          "lat": 24.064,
+          "lng": 120.699
+        }
+      },
+      "category": "traditional_residence",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1858,
+      "heritage_status": "National Historic Monument (國定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "From the 1850s the Lin family of Wufeng rose from frontier farmers to generals and gentry; in the Japanese era Lin Hsien-tang led the campaign for a Taiwanese parliament from these halls and the Lai Garden.",
+        "zh_TW": "霧峰林家自1850年代起由墾戶躍為武將與士紳；日治時期林獻堂在這裡與萊園推動臺灣議會設置請願運動。",
+        "fr": "À partir des années 1850, la famille Lin de Wufeng passa du statut de colons à celui de généraux et de notables ; à l’époque japonaise, Lin Hsien-tang mena depuis ces salles et le jardin Lai la campagne pour un parlement taïwanais."
+      },
+      "summary": {
+        "zh_TW": "臺灣望族霧峰林家的宅第：出過清代武將、地方士紳，以及日治時期臺灣自治運動的領袖林獻堂。合院、戲台花廳與山坡上的園林在九二一地震後重建。",
+        "en": "The home of one of Taiwan's great families: Qing generals, gentry, and Lin Hsien-tang, leader of the Japanese-era campaign for Taiwanese self-rule. The courtyards, an opera hall and a hillside garden were rebuilt after the 1999 earthquake.",
+        "fr": "La demeure de l’une des grandes familles de Taïwan : généraux Qing, notables et Lin Hsien-tang, chef de la campagne pour l’autonomie taïwanaise à l’époque japonaise. Les cours, une salle d’opéra et un jardin à flanc de colline ont été reconstruits après le séisme de 1999."
+      },
+      "historical_narrative": {
+        "zh_TW": "林家於18世紀自漳州渡臺，定居霧峰（舊稱阿罩霧）。1850至1860年代，林文察為清廷募勇，赴大陸與太平軍作戰；其子林朝棟在1884至85年清法戰爭中抗法，並開山經營樟腦。這一房建起下厝，其中的宮保第因林文察的追贈官銜而得名。堂親一房建起頂厝與藏書樓，1893年林文欽為母親闢建萊園。日治時期，林獻堂以家族財力領導臺灣議會設置請願運動（1921–1934）與臺灣文化協會，櫟社詩人常在萊園雅集。林獻堂於1949年赴日，後客死日本。1999年九二一地震震毀宅園大半，歷經十餘年重建，分階段重新開放。",
+        "en": "The Lin family came from Zhangzhou in the 18th century and settled in Wufeng, then called Ataabu (阿罩霧). In the 1850s and 1860s Lin Wencha (林文察) raised troops for the Qing and fought the Taiping rebels on the mainland; his son Lin Chaodong (林朝棟) fought the French in 1884–85 and opened the central mountains for camphor. Their branch built the Lower House, with the residence named Gongbaodi (宮保第) after Lin Wencha's posthumous title. Their cousins built the Upper House, with its library tower, and in 1893 Lin Wenqin (林文欽) laid out the Lai Garden (萊園) for his mother. Under Japanese rule, Lin Hsien-tang (林獻堂) used the family's wealth to lead the Taiwan Parliament Petition Movement (1921–1934) and the Taiwan Cultural Association; poets of the Li Society met in the garden. Lin left for Japan in 1949 and died there. The 1999 Jiji earthquake flattened much of the complex; it was rebuilt over more than a decade and reopened in stages.",
+        "fr": "La famille Lin vint de Zhangzhou au XVIIIe siècle et s’installa à Wufeng, alors appelée Ataabu (阿罩霧). Dans les années 1850 et 1860, Lin Wencha (林文察) leva des troupes pour les Qing et combattit les rebelles Taiping sur le continent ; son fils Lin Chaodong (林朝棟) combattit les Français en 1884-1885 et ouvrit les montagnes du centre au camphre. Leur branche bâtit la Maison basse, dont la résidence Gongbaodi (宮保第) porte le titre posthume de Lin Wencha. Leurs cousins bâtirent la Maison haute et sa tour-bibliothèque, et en 1893 Lin Wenqin (林文欽) aménagea le jardin Lai (萊園) pour sa mère. Sous la domination japonaise, Lin Hsien-tang (林獻堂) mit la fortune familiale au service du mouvement de pétition pour un parlement taïwanais (1921-1934) et de l’Association culturelle de Taïwan ; les poètes de la Société Li se réunissaient dans le jardin. Lin partit pour le Japon en 1949 et y mourut. Le séisme de Jiji de 1999 rasa une grande partie de l’ensemble ; il fut reconstruit pendant plus de dix ans et rouvert par étapes."
+      },
+      "timeline": [
+        {
+          "year_or_era": "18th century",
+          "era_category": "Qing Dynasty",
+          "event_zh": "林家先祖自漳州渡臺，後定居阿罩霧（霧峰）。",
+          "event_en": "The Lin ancestors cross from Zhangzhou and settle in Ataabu (Wufeng).",
+          "event_fr": "Les ancêtres des Lin traversent depuis Zhangzhou et s’installent à Ataabu (Wufeng)."
+        },
+        {
+          "year_or_era": "1858–1860s",
+          "era_category": "Qing Dynasty",
+          "event_zh": "林文察率鄉勇赴大陸作戰，下厝宮保第開始興建。",
+          "event_en": "Lin Wencha leads militia to fight on the mainland; building of Gongbaodi in the Lower House begins.",
+          "event_fr": "Lin Wencha mène une milice combattre sur le continent ; la construction de Gongbaodi, dans la Maison basse, commence."
+        },
+        {
+          "year_or_era": "1893",
+          "era_category": "Qing Dynasty",
+          "event_zh": "林文欽為母親闢建萊園。",
+          "event_en": "Lin Wenqin lays out the Lai Garden for his mother.",
+          "event_fr": "Lin Wenqin aménage le jardin Lai pour sa mère."
+        },
+        {
+          "year_or_era": "1921–1934",
+          "era_category": "Japanese Colonial",
+          "event_zh": "林獻堂領導臺灣議會設置請願運動。",
+          "event_en": "Lin Hsien-tang leads the Taiwan Parliament Petition Movement.",
+          "event_fr": "Lin Hsien-tang mène le mouvement de pétition pour un parlement taïwanais."
+        },
+        {
+          "year_or_era": "1999",
+          "era_category": "Modern Era",
+          "event_zh": "九二一地震震毀宅園大半，其後展開長期重建。",
+          "event_en": "The Jiji earthquake destroys much of the complex; a long rebuilding follows.",
+          "event_fr": "Le séisme de Jiji détruit une grande partie de l’ensemble ; une longue reconstruction suit."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "這座宅園串起一個家族走過的臺灣近代史：清代的邊疆戰事、與日本周旋的士紳，以及第一次有組織的臺灣自治訴求。它也是全臺規模最大的清代宅第之一。",
+        "why_it_matters_en": "The house traces one family through Taiwan's modern history: Qing frontier wars, gentry who dealt with the Japanese, and the first organised call for Taiwanese self-rule. It is one of the largest Qing-era residence complexes on the island.",
+        "architectural_highlights_zh": "宮保第一進接一進的閩南式廳堂與天井；設有戲台的大花廳；以及萊園的山坡亭台與荷花池。",
+        "architectural_highlights_en": "Gongbaodi, a long chain of southern Fujian halls and courtyards; the Grand Flower Hall (大花廳) with its covered opera stage; and the Lai Garden's hillside pavilions and lotus pond.",
+        "intangible_culture_zh": "在萊園雅集的古典詩社「櫟社」，以及1920年代的政治沙龍。",
+        "intangible_culture_en": "The Li Society (櫟社), a classical poetry club that met in the Lai Garden, and the political salons of the 1920s.",
+        "why_it_matters_fr": "La maison suit une famille à travers l’histoire moderne de Taïwan : guerres de frontière des Qing, notables traitant avec les Japonais, et premier appel organisé à l’autonomie taïwanaise. C’est l’un des plus vastes ensembles résidentiels d’époque Qing de l’île.",
+        "architectural_highlights_fr": "Gongbaodi, une longue suite de salles et de cours de style du Fujian méridional ; le Grand Hall fleuri (大花廳) et sa scène d’opéra couverte ; et les pavillons à flanc de colline et l’étang aux lotus du jardin Lai.",
+        "intangible_culture_fr": "La Société Li (櫟社), cercle de poésie classique qui se réunissait au jardin Lai, et les salons politiques des années 1920."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Some halls can be seen only on guided tours at set times; follow the guide and don't touch carved woodwork. The Lai Garden lies inside a school campus, so check its visiting hours.",
+        "etiquette_tips_zh": "部分廳堂只能跟隨定時導覽參觀，請跟著導覽員，勿觸摸木雕。萊園位於學校校園內，請先確認開放時間。",
+        "etiquette_tips_fr": "Certaines salles ne se visitent qu’avec un guide à heures fixes ; suivez le guide et ne touchez pas les boiseries sculptées. Le jardin Lai se trouve dans l’enceinte d’une école : vérifiez ses heures de visite.",
+        "must_see_spots_en": [
+          "Gongbaodi (Lower House)",
+          "Grand Flower Hall opera stage",
+          "Lai Garden"
+        ],
+        "must_see_spots_zh": [
+          "宮保第（下厝）",
+          "大花廳戲台",
+          "萊園"
+        ],
+        "must_see_spots_fr": [
+          "Gongbaodi (Maison basse)",
+          "Scène d’opéra du Grand Hall fleuri",
+          "Jardin Lai"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "Gongbaodi (Lower House)",
+              "zh_TW": "宮保第（下厝）",
+              "fr": "Gongbaodi (Maison basse)"
+            },
+            "why": {
+              "en": "The residence named for Lin Wencha's posthumous title, guardian of the crown prince: a chain of courtyards rebuilt piece by piece after the 1999 earthquake.",
+              "zh_TW": "以林文察追贈的「太子少保」官銜命名的宅第，一進接一進的院落在九二一後逐步重建。",
+              "fr": "La résidence qui porte le titre posthume de Lin Wencha, gardien du prince héritier : une suite de cours reconstruites pièce par pièce après le séisme de 1999."
+            }
+          },
+          {
+            "name": {
+              "en": "Grand Flower Hall opera stage",
+              "zh_TW": "大花廳戲台",
+              "fr": "Scène d’opéra du Grand Hall fleuri"
+            },
+            "why": {
+              "en": "A covered hall with an opera stage where the family entertained guests; it is often described as the only Fuzhou-style opera stage left in Taiwan.",
+              "zh_TW": "林家宴客看戲的有頂大廳，常被稱為全臺僅存的福州式戲台。",
+              "fr": "Une salle couverte avec une scène d’opéra où la famille recevait ses invités ; on la décrit souvent comme la seule scène d’opéra de style de Fuzhou subsistant à Taïwan."
+            }
+          },
+          {
+            "name": {
+              "en": "Lai Garden",
+              "zh_TW": "萊園",
+              "fr": "Jardin Lai"
+            },
+            "why": {
+              "en": "The hillside garden laid out in 1893 for Lin Wenqin's mother, later the meeting place of the Li Society poets and of Lin Hsien-tang's political guests.",
+              "zh_TW": "1893年林文欽為母親闢建的山坡園林，後來是櫟社詩人與林獻堂政治友人聚會的地方。",
+              "fr": "Le jardin à flanc de colline aménagé en 1893 pour la mère de Lin Wenqin, devenu ensuite le lieu de réunion des poètes de la Société Li et des hôtes politiques de Lin Hsien-tang."
+            }
+          }
+        ],
+        "recommended_duration_min": 150,
+        "transportation_en": "From Taichung Station, take a city bus toward Wufeng (about 50 minutes). A taxi from HSR Taichung Station takes about 30 minutes.",
+        "transportation_zh": "從臺中車站搭往霧峰的市區公車，約50分鐘。從高鐵臺中站搭計程車約30分鐘。",
+        "transportation_fr": "Depuis la gare de Taichung, prenez un bus urbain vers Wufeng (environ 50 minutes). En taxi depuis la gare THSR de Taichung, comptez environ 30 minutes.",
+        "best_time_to_visit": "Weekday mornings; check the guided-tour times before you go.",
+        "best_time_to_visit_zh": "平日上午；出發前先確認導覽場次。",
+        "best_time_to_visit_fr": "En semaine, le matin ; vérifiez les horaires des visites guidées avant de partir."
+      },
+      "tags": [
+        "lin_family",
+        "gentry",
+        "home_rule_movement",
+        "lin_hsien_tang",
+        "classical_garden"
+      ],
+      "metadata": {
+        "source": "Wufeng Lin Family Mansion official site, Bureau of Cultural Heritage and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/霧峰林家宅園",
+          "https://zh.wikipedia.org/wiki/林獻堂",
+          "https://nchdb.boch.gov.tw/"
+        ],
+        "to_verify": [
+          "established_year 1858 (start of Gongbaodi?) and the 18th-century arrival",
+          "Lai Garden year (1893) and whether it is inside 明台高中 with limited access",
+          "The 'only Fuzhou-style opera stage in Taiwan' claim",
+          "Reopening dates after the 1999 earthquake, ticket and guided-tour rules",
+          "Address of the visitor entrance and coordinates",
+          "Bus routes and travel times"
+        ]
+      }
+    },
+    {
+      "id": "yilan-lanyang-museum",
+      "name": {
+        "zh_TW": "蘭陽博物館",
+        "en": "Lanyang Museum",
+        "fr": "Musée de Lanyang"
+      },
+      "location": {
+        "city_zh": "宜蘭縣",
+        "city_en": "Yilan County",
+        "city_fr": "Comté de Yilan",
+        "district_zh": "頭城鎮",
+        "district_en": "Toucheng Township",
+        "district_fr": "Canton de Toucheng",
+        "address_zh": "宜蘭縣頭城鎮青雲路三段750號",
+        "address_en": "No. 750, Sec. 3, Qingyun Rd., Toucheng Township, Yilan County",
+        "coordinates": {
+          "lat": 24.8686,
+          "lng": 121.8311
+        }
+      },
+      "category": "memorial_museum",
+      "eras": [
+        "Prehistoric & Indigenous",
+        "Qing Dynasty (1683–1895)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 2010,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "The museum stands on the lagoon of Wushi Harbour, the port through which Han settlers shipped the plain's rice after Wu Sha's crossing in 1796; inside, it tells the story of the Kavalan who lived here first and of the settlers who followed.",
+        "zh_TW": "博物館立在烏石港潟湖旁；1796年吳沙入墾後，漢人移民由這座港口輸出平原的米糧。館內講述最早居住於此的噶瑪蘭族，以及後來的移民。",
+        "fr": "Le musée se dresse sur la lagune du port de Wushi, par où les colons han expédiaient le riz de la plaine après l’arrivée de Wu Sha en 1796 ; il raconte l’histoire des Kavalan, premiers habitants des lieux, et des colons qui suivirent."
+      },
+      "summary": {
+        "zh_TW": "宜蘭的縣立博物館，一座傾斜、外覆石材的建築，立在烏石港的潟湖旁；烏石港正是漢人移民登岸的舊港。展覽從山、平原一路走到海，也介紹最早住在這裡的噶瑪蘭族。",
+        "en": "Yilan's county museum, a tilted stone-clad building rising from the lagoon of Wushi Harbour, the old port where Han settlers landed. Its galleries follow the county from the mountains across the Lanyang Plain to the sea, including the Kavalan people who lived here first.",
+        "fr": "Le musée du comté de Yilan, un bâtiment incliné revêtu de pierre qui s’élève de la lagune du port de Wushi, l’ancien port où débarquèrent les colons han. Ses salles suivent le comté des montagnes à la mer en traversant la plaine de Lanyang, sans oublier les Kavalan, premiers habitants des lieux."
+      },
+      "historical_narrative": {
+        "zh_TW": "早在漢人入墾之前，蘭陽平原是噶瑪蘭族的家園，山區則住著泰雅族。1796年，吳沙率領移民從臺北一側翻山進入平原，建立頭圍，也就是今天的頭城；烏石港成為平原對大陸輸出米糧與貨物的港口。清廷在1812年設噶瑪蘭廳，這個名稱至今在宜蘭隨處可見。烏石港後來淤積，失去貿易功能。由建築師姚仁喜設計的蘭陽博物館，2010年在舊港邊開館。建築外型取自附近北關海岸的單面山：一側緩緩傾斜，另一側陡降。",
+        "en": "Long before Han settlement, the Lanyang Plain was home to the Kavalan (噶瑪蘭) people, with the Atayal in the mountains. In 1796 Wu Sha (吳沙) led settlers over the mountains from the Taipei side and founded Touwei, today's Toucheng, and Wushi Harbour became the plain's port for shipping rice and goods to the mainland. The Qing government set up the Kavalan Subprefecture in 1812, a name that still appears all over Yilan. The harbour later silted up and lost its trade. The county's museum, designed by architect Kris Yao (姚仁喜), opened beside the old harbour in 2010. Its shape follows the cuesta rocks (單面山) of the nearby Beiguan coast: one side slopes gently, the other drops steeply.",
+        "fr": "Bien avant la colonisation han, la plaine de Lanyang était le territoire des Kavalan (噶瑪蘭), les Atayal vivant dans les montagnes. En 1796, Wu Sha (吳沙) mena des colons à travers les montagnes depuis la région de Taipei et fonda Touwei, l’actuelle Toucheng ; le port de Wushi devint le port d’où la plaine expédiait riz et marchandises vers le continent. Le gouvernement Qing créa la sous-préfecture de Kavalan en 1812, un nom que l’on retrouve encore partout à Yilan. Le port s’envasa ensuite et perdit son commerce. Le musée du comté, conçu par l’architecte Kris Yao (姚仁喜), a ouvert à côté de l’ancien port en 2010. Sa forme reprend les cuestas (單面山) de la côte voisine de Beiguan : un côté en pente douce, l’autre abrupt."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Before 1796",
+          "era_category": "Prehistoric & Indigenous",
+          "event_zh": "噶瑪蘭族居住在蘭陽平原，泰雅族居住在周圍山區。",
+          "event_en": "The Kavalan live on the Lanyang Plain and the Atayal in the mountains around it.",
+          "event_fr": "Les Kavalan vivent dans la plaine de Lanyang, les Atayal dans les montagnes qui l’entourent."
+        },
+        {
+          "year_or_era": "1796",
+          "era_category": "Qing Dynasty",
+          "event_zh": "吳沙率眾入墾，建立頭圍（頭城），烏石港成為對外港口。",
+          "event_en": "Wu Sha leads settlers into the plain and founds Touwei (Toucheng); Wushi Harbour becomes its port.",
+          "event_fr": "Wu Sha mène des colons dans la plaine et fonde Touwei (Toucheng) ; le port de Wushi devient son débouché."
+        },
+        {
+          "year_or_era": "1812",
+          "era_category": "Qing Dynasty",
+          "event_zh": "清廷設噶瑪蘭廳。",
+          "event_en": "The Qing government sets up the Kavalan Subprefecture (噶瑪蘭廳).",
+          "event_fr": "Le gouvernement Qing crée la sous-préfecture de Kavalan (噶瑪蘭廳)."
+        },
+        {
+          "year_or_era": "Late 19th century",
+          "era_category": "Qing Dynasty",
+          "event_zh": "烏石港淤積，失去貿易功能。",
+          "event_en": "Wushi Harbour silts up and loses its trade.",
+          "event_fr": "Le port de Wushi s’envase et perd son commerce."
+        },
+        {
+          "year_or_era": "2010",
+          "era_category": "Modern Era",
+          "event_zh": "蘭陽博物館在烏石港舊址旁開館。",
+          "event_en": "The Lanyang Museum opens beside the old harbour.",
+          "event_fr": "Le musée de Lanyang ouvre à côté de l’ancien port."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "在宜蘭四處走之前，先來這裡最快搞懂宜蘭：一座館講完山、平原和海岸，也講清楚各地地名背後的噶瑪蘭族與移民歷史。",
+        "why_it_matters_en": "The quickest way to understand Yilan before travelling around it: one building covers the mountains, plain and coast, and the Kavalan and settler history behind the place names you will see.",
+        "architectural_highlights_zh": "姚仁喜（大元建築）以北關海岸的單面山為原型設計：一側屋頂緩斜，另一側牆面陡降。立面以石材和玻璃不規則拼成，建築立在舊港潟湖的濕地中。",
+        "architectural_highlights_en": "Designed by Kris Yao (Artech Architects) after the cuesta rocks of the Beiguan coast: the roof slopes gently on one side and the wall drops steeply on the other. The facade is clad in stone and glass in an irregular pattern, and the building stands in the wetland of the old harbour lagoon.",
+        "intangible_culture_zh": "噶瑪蘭族文化（包括香蕉絲織布），以及頭城在農曆七月舉行的搶孤。",
+        "intangible_culture_en": "Kavalan culture, including banana-fibre weaving, and the Qianggu (搶孤, 'grappling with ghosts') pole-climbing contest held in Toucheng in the seventh lunar month.",
+        "why_it_matters_fr": "Le moyen le plus rapide de comprendre Yilan avant de la parcourir : un seul bâtiment couvre les montagnes, la plaine et la côte, ainsi que l’histoire kavalan et coloniale derrière les noms de lieux que vous croiserez.",
+        "architectural_highlights_fr": "Conçu par Kris Yao (Artech Architects) d’après les cuestas de la côte de Beiguan : le toit descend en pente douce d’un côté, le mur tombe à pic de l’autre. La façade associe pierre et verre selon un motif irrégulier, et le bâtiment se dresse dans la zone humide de l’ancienne lagune portuaire.",
+        "intangible_culture_fr": "La culture kavalan, dont le tissage de fibre de bananier, et le Qianggu (搶孤, « la lutte avec les fantômes »), concours d’escalade de mâts organisé à Toucheng au septième mois lunaire."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Photo rules differ by gallery; follow the signs. Keep food and drink outside the galleries.",
+        "etiquette_tips_zh": "各展區的拍照規定不同，請依標示。展區內請勿飲食。",
+        "etiquette_tips_fr": "Les règles pour les photos varient selon les salles ; suivez les panneaux. Ne mangez ni ne buvez dans les salles.",
+        "must_see_spots_en": [
+          "The building seen from the lagoon",
+          "Mountain, plain and ocean galleries",
+          "Kavalan culture section",
+          "Wushi Harbour and the view of Turtle Island"
+        ],
+        "must_see_spots_zh": [
+          "從潟湖畔看建築",
+          "山、平原、海洋展區",
+          "噶瑪蘭文化展區",
+          "烏石港與龜山島景觀"
+        ],
+        "must_see_spots_fr": [
+          "Le bâtiment vu depuis la lagune",
+          "Les salles de la montagne, de la plaine et de l’océan",
+          "La section consacrée aux Kavalan",
+          "Le port de Wushi et la vue sur l’île de la Tortue"
+        ],
+        "must_see": [
+          {
+            "name": {
+              "en": "The building seen from the lagoon",
+              "zh_TW": "從潟湖畔看建築",
+              "fr": "Le bâtiment vu depuis la lagune"
+            },
+            "why": {
+              "en": "Walk around the pond before going in: from the side, the museum looks like the tilted cuesta rocks of the Beiguan coast it was modelled on.",
+              "zh_TW": "進館前先繞池塘走一圈：從側面看，博物館就像它所模仿的北關單面山。",
+              "fr": "Faites le tour du bassin avant d’entrer : de profil, le musée ressemble aux cuestas inclinées de la côte de Beiguan qui l’ont inspiré."
+            }
+          },
+          {
+            "name": {
+              "en": "Mountain, plain and ocean galleries",
+              "zh_TW": "山、平原、海洋展區",
+              "fr": "Les salles de la montagne, de la plaine et de l’océan"
+            },
+            "why": {
+              "en": "The exhibition follows Yilan from the mountains down to the plain and the sea, the way its rivers run. Start at the top.",
+              "zh_TW": "展覽順著宜蘭的河流走向，從山到平原再到海。從最上層開始看。",
+              "fr": "L’exposition suit Yilan des montagnes à la plaine puis à la mer, comme ses rivières. Commencez par le haut."
+            }
+          },
+          {
+            "name": {
+              "en": "Kavalan culture section",
+              "zh_TW": "噶瑪蘭文化展區",
+              "fr": "La section consacrée aux Kavalan"
+            },
+            "why": {
+              "en": "Shows the plain's first people and their banana-fibre weaving, and explains the names Kavalan and Lanyang you will keep seeing in Yilan.",
+              "zh_TW": "介紹平原最早的住民和香蕉絲織布，也說明在宜蘭到處看得到的「噶瑪蘭」「蘭陽」這些名稱。",
+              "fr": "Présente les premiers habitants de la plaine et leur tissage de fibre de bananier, et explique les noms Kavalan et Lanyang que vous verrez partout à Yilan."
+            }
+          },
+          {
+            "name": {
+              "en": "Wushi Harbour and the view of Turtle Island",
+              "zh_TW": "烏石港與龜山島景觀",
+              "fr": "Le port de Wushi et la vue sur l’île de la Tortue"
+            },
+            "why": {
+              "en": "The coast by the museum looks out to Turtle Island (龜山島); boats for the island and for whale watching leave from the harbour.",
+              "zh_TW": "博物館旁的海岸可以眺望龜山島；登島和賞鯨的船都從烏石港出發。",
+              "fr": "La côte près du musée fait face à l’île de la Tortue (龜山島) ; les bateaux pour l’île et pour l’observation des baleines partent du port."
+            }
+          }
+        ],
+        "recommended_duration_min": 120,
+        "transportation_en": "From Taipei, take a bus to Toucheng or a train to Toucheng Station, then walk about 20 minutes or take a short taxi ride to the museum by Wushi Harbour.",
+        "transportation_zh": "從臺北搭客運到頭城，或搭火車到頭城站，再步行約20分鐘或搭計程車到烏石港旁的博物館。",
+        "transportation_fr": "Depuis Taipei, prenez un car pour Toucheng ou un train jusqu’à la gare de Toucheng, puis marchez une vingtaine de minutes ou prenez un taxi jusqu’au musée, près du port de Wushi.",
+        "best_time_to_visit": "A clear day, to see Turtle Island from the harbour. Check the closing day before you go.",
+        "best_time_to_visit_zh": "選天氣晴朗的日子，才看得到龜山島。出發前先確認休館日。",
+        "best_time_to_visit_fr": "Un jour de beau temps, pour voir l’île de la Tortue depuis le port. Vérifiez le jour de fermeture avant d’y aller."
+      },
+      "tags": [
+        "kavalan",
+        "lanyang_plain",
+        "wushi_harbour",
+        "contemporary_architecture",
+        "turtle_island",
+        "wu_sha"
+      ],
+      "metadata": {
+        "source": "Lanyang Museum website and Wikipedia (not yet checked)",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-07",
+        "sources": [
+          "https://www.lym.gov.tw/",
+          "https://zh.wikipedia.org/wiki/%E8%98%AD%E9%99%BD%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "https://zh.wikipedia.org/wiki/%E7%83%8F%E7%9F%B3%E6%B8%AF"
+        ],
+        "to_verify": [
+          "Opening date (2010?) and the architect's firm name",
+          "Whether visitors start at the top floor",
+          "When Wushi Harbour silted up",
+          "Opening hours, closing day and ticket price (not in the draft; add with a source)",
+          "Walking time from Toucheng Station, and coordinates",
+          "appeal: set to heritage (a history museum on the old harbour) though the building dates from 2010; switch to pure if the badge reads wrong"
+        ]
       }
     }
   ]

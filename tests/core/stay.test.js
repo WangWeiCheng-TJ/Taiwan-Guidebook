@@ -12,7 +12,8 @@ import { places, tainanStation } from '../fixtures.js';
 const tainan = { id: 'a', name: '範例旅店', address: '臺南市中西區範例路1號', phone: '06-221-0000', city: '' };
 const taipei = { id: 'b', name: '測試飯店', address: '100台北市中正區測試路2號', phone: '', city: '' };
 const newTaipei = { id: 'c', name: '樣本民宿', address: '新北市淡水區樣本街3號', phone: '', city: '' };
-const nowhere = { id: 'd', name: '某某旅館', address: '花蓮縣花蓮市某路4號', phone: '', city: '' };
+/** In a city with no guidebook places (Taitung, as of Wave C) */
+const nowhere = { id: 'd', name: '某某旅館', address: '臺東縣臺東市某路4號', phone: '', city: '' };
 /** Taipei Main Station */
 const taipeiGps = { lat: 25.0478, lng: 121.517, source: 'gps', label: 'your location' };
 const pick = city => ({ ...cityCenter(places, city), source: 'pick', label: city, city });
@@ -120,7 +121,7 @@ test('stayNear: by the nearest guidebook place in each stay\'s city', () => {
   assert.equal(stayNear([tainan, taipei], taipeiGps, places), taipei);
   assert.equal(stayNear([tainan, taipei, newTaipei], taipeiGps, places), taipei);
   assert.equal(stayNear([nowhere], tainanStation, places), null, 'no known city');
-  assert.equal(stayNear([{ ...nowhere, city: 'Hualien' }], tainanStation, places), null, 'a city with no guidebook places');
+  assert.equal(stayNear([{ ...nowhere, city: 'Taitung County' }], tainanStation, places), null, 'a city with no guidebook places');
   assert.equal(stayNear([], tainanStation, places), null);
   const second = { ...tainan, id: 'a2' };
   assert.equal(stayNear([tainan, second], tainanStation, places), second, 'a tie: the later saved');

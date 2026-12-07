@@ -1,0 +1,177 @@
+{
+  "id": "chiayi-hinoki-village",
+  "name": {
+    "zh_TW": "檜意森活村",
+    "en": "Hinoki Village",
+    "fr": "Village Hinoki"
+  },
+  "location": {
+    "city_zh": "嘉義市",
+    "city_en": "Chiayi City",
+    "city_fr": "Chiayi",
+    "district_zh": "東區",
+    "district_en": "East District",
+    "district_fr": "District Est",
+    "address_zh": "嘉義市東區林森東路1號",
+    "address_en": "No. 1, Linsen E. Rd., East Dist., Chiayi City",
+    "coordinates": {
+      "lat": 23.4867,
+      "lng": 120.4565
+    }
+  },
+  "category": "colonial_architecture",
+  "eras": [
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1914,
+  "heritage_status": "Chiayi City Historic Site (市定古蹟) and historic buildings (歷史建築)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Wooden houses built from the 1910s for the officials and workers of the Alishan forestry operation; Chiayi was the base where cypress from the mountain was sawn and shipped.",
+    "zh_TW": "1910年代起為阿里山林業官員與職工興建的木造宿舍；當年嘉義是山上檜木鋸製與轉運的基地。",
+    "fr": "Des maisons de bois bâties à partir des années 1910 pour les fonctionnaires et les ouvriers de l’exploitation forestière d’Alishan ; Chiayi était la base où l’on sciait et expédiait le cyprès de la montagne."
+  },
+  "summary": {
+    "zh_TW": "為嘉義林業職員興建的日治時期木造宿舍群，緊鄰阿里山林業鐵路的北門車站，修復後成為商店、咖啡館與小型展覽空間。",
+    "en": "A quarter of Japanese-era wooden houses built for Chiayi's forestry staff, next to the first station of the Alishan Forest Railway, now restored as shops, cafés and small exhibitions.",
+    "fr": "Un quartier de maisons de bois de l’époque japonaise, bâti pour le personnel forestier de Chiayi à côté de la première gare du chemin de fer forestier d’Alishan, aujourd’hui restauré en boutiques, cafés et petites expositions."
+  },
+  "historical_narrative": {
+    "zh_TW": "1912年阿里山林業鐵路通車後，嘉義成為木材城。紅檜與扁柏從山上運到北門車站，在附近的大型製材所鋸製，再經鐵路與海運送出，其中大量木材運往日本。營林單位在車站旁興建一排排日式宿舍給官員與職工居住，多用山上的檜木建造。1945年後由林務局繼續使用。伐木事業衰退後，宿舍逐漸空置、損壞。市府與林務局將其修復，於2013年以檜意森活村之名開放。其中多棟建築列為文化資產，包括官員聚會的營林俱樂部。",
+    "en": "After the Alishan Forest Railway opened in 1912, Chiayi became a timber town. Logs of red cypress and Taiwan hinoki came down the mountain to Beimen Station, were cut at a large sawmill nearby and sent on by rail and sea, much of the wood going to Japan. The forestry office built rows of houses for its officials and staff beside the station, in Japanese style and largely of hinoki from the mountain. After 1945 the Forestry Bureau kept using them. As logging wound down the houses emptied and decayed. The city and the Forestry Bureau restored them and opened the quarter in 2013 as Hinoki Village. Several buildings are listed, including the Forestry Club where officials met.",
+    "fr": "Après l’ouverture du chemin de fer forestier d’Alishan en 1912, Chiayi devint une ville du bois. Les grumes de cyprès rouge et de hinoki de Taïwan descendaient de la montagne jusqu’à la gare de Beimen, étaient débitées dans une grande scierie voisine puis expédiées par rail et par mer, une grande partie du bois partant pour le Japon. L’administration forestière bâtit près de la gare des rangées de maisons pour ses fonctionnaires et son personnel, de style japonais et en grande partie en hinoki de la montagne. Après 1945, le Bureau des forêts continua de les utiliser. Avec le déclin de l’exploitation, les maisons se vidèrent et se dégradèrent. La ville et le Bureau des forêts les restaurèrent et ouvrirent le quartier en 2013 sous le nom de Hinoki Village. Plusieurs bâtiments sont classés, dont le Club forestier où se réunissaient les fonctionnaires."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1912",
+      "era_category": "Japanese Colonial",
+      "event_zh": "阿里山林業鐵路通車，北門車站啟用。",
+      "event_en": "The Alishan Forest Railway opens, with Beimen Station at the foot of the line.",
+      "event_fr": "Le chemin de fer forestier d’Alishan ouvre, avec la gare de Beimen au pied de la ligne."
+    },
+    {
+      "year_or_era": "1914–1930s",
+      "era_category": "Japanese Colonial",
+      "event_zh": "嘉義製材所運作，車站旁陸續興建林業宿舍。",
+      "event_en": "The Chiayi sawmill runs, and forestry staff houses are built beside the station.",
+      "event_fr": "La scierie de Chiayi fonctionne, et des maisons pour le personnel forestier sont bâties près de la gare."
+    },
+    {
+      "year_or_era": "1945",
+      "era_category": "Modern Era",
+      "event_zh": "宿舍由林務單位接收續用。",
+      "event_en": "The forestry service takes over the houses and keeps using them.",
+      "event_fr": "Le service forestier reprend les maisons et continue de les utiliser."
+    },
+    {
+      "year_or_era": "2013",
+      "era_category": "Modern Era",
+      "event_zh": "修復後以檜意森活村之名開放。",
+      "event_en": "Restored and opened as Hinoki Village.",
+      "event_fr": "Restauré et ouvert sous le nom de Hinoki Village."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "嘉義昔日的繁榮來自木材。檜意森活村是保存最完整的林業宿舍群，就在當年木材運下山的車站旁。",
+    "why_it_matters_en": "Chiayi owes its old prosperity to timber. Hinoki Village is the most complete surviving forestry staff quarter, next to the station where the logs came down.",
+    "architectural_highlights_zh": "架高木地板的平房日式住宅，檜木牆板、拉門、庭院與黑瓦屋頂；營林俱樂部是其中規模最大的一棟。",
+    "architectural_highlights_en": "Single-storey Japanese houses on raised wooden floors, with hinoki boards, sliding doors, gardens and black-tiled roofs; the Forestry Club is the largest of them.",
+    "intangible_culture_zh": "檜木的香氣，以及嘉義的代表小吃火雞肉飯。",
+    "intangible_culture_en": "The smell of hinoki wood, and Chiayi turkey rice (火雞肉飯), the city's signature dish.",
+    "why_it_matters_fr": "Chiayi doit son ancienne prospérité au bois. Hinoki Village est le quartier de personnel forestier le plus complet qui subsiste, à côté de la gare où descendaient les grumes.",
+    "architectural_highlights_fr": "Des maisons japonaises de plain-pied sur planchers surélevés, aux parois de hinoki, portes coulissantes, jardins et toits de tuiles noires ; le Club forestier est la plus grande.",
+    "intangible_culture_fr": "Le parfum du bois de hinoki, et le riz à la dinde de Chiayi (火雞肉飯), plat emblématique de la ville."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Many houses are shops or exhibitions with their own hours; take off your shoes where a raised floor begins, and don't lean on the old paper and wooden screens.",
+    "etiquette_tips_zh": "許多宿舍是商店或展覽空間，各有營業時間；遇到架高木地板請脫鞋，不要倚靠舊紙門與木拉門。",
+    "etiquette_tips_fr": "Beaucoup de maisons sont des boutiques ou des expositions avec leurs propres horaires ; déchaussez-vous là où commence un plancher surélevé, et ne vous appuyez pas sur les anciennes cloisons de papier et de bois.",
+    "must_see_spots_en": [
+      "Forestry Club",
+      "Beimen Station",
+      "Chiayi Sawmill"
+    ],
+    "must_see_spots_zh": [
+      "營林俱樂部",
+      "北門車站",
+      "嘉義製材所"
+    ],
+    "must_see_spots_fr": [
+      "Club forestier",
+      "Gare de Beimen",
+      "Scierie de Chiayi"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Forestry Club",
+          "zh_TW": "營林俱樂部",
+          "fr": "Club forestier"
+        },
+        "why": {
+          "en": "The clubhouse where forestry officials met and dined in the Japanese era, the largest building in the village and a listed historic site.",
+          "zh_TW": "日治時期林業官員聚會用餐的俱樂部，是村內最大的建築，也是古蹟。",
+          "fr": "Le club où les fonctionnaires forestiers se réunissaient et dînaient à l’époque japonaise, le plus grand bâtiment du village et un site historique classé."
+        }
+      },
+      {
+        "name": {
+          "en": "Beimen Station",
+          "zh_TW": "北門車站",
+          "fr": "Gare de Beimen"
+        },
+        "why": {
+          "en": "The small wooden station of the Alishan Forest Railway next door; from 1912 logs and passengers came down from the mountain here.",
+          "zh_TW": "隔壁阿里山林業鐵路的小木造車站；從1912年起，木材與旅客由此下山。",
+          "fr": "La petite gare en bois du chemin de fer forestier d’Alishan, juste à côté ; à partir de 1912, grumes et voyageurs descendaient ici de la montagne."
+        }
+      },
+      {
+        "name": {
+          "en": "Chiayi Sawmill",
+          "zh_TW": "嘉義製材所",
+          "fr": "Scierie de Chiayi"
+        },
+        "why": {
+          "en": "The large sawmill nearby, once among the biggest in Asia, where cypress logs from Alishan were cut; its sheds now hold an exhibition on the timber industry.",
+          "zh_TW": "附近的大型製材所，曾是亞洲規模最大的製材廠之一，阿里山檜木在此鋸製；廠房現為木業展示館。",
+          "fr": "La grande scierie voisine, autrefois parmi les plus grandes d’Asie, où l’on débitait les grumes de cyprès d’Alishan ; ses hangars abritent aujourd’hui une exposition sur l’industrie du bois."
+        }
+      }
+    ],
+    "recommended_duration_min": 90,
+    "transportation_en": "About 20 minutes' walk or a short taxi ride from Chiayi Station (TRA). From HSR Chiayi, take the BRT to Chiayi Station.",
+    "transportation_zh": "從嘉義火車站步行約20分鐘或搭計程車。搭高鐵者可在高鐵嘉義站轉BRT到嘉義火車站。",
+    "transportation_fr": "À environ 20 minutes à pied ou à une courte course de taxi de la gare de Chiayi (TRA). Depuis la gare THSR de Chiayi, prenez le BRT jusqu’à la gare de Chiayi.",
+    "best_time_to_visit": "Daytime on a weekday; most shops close in the early evening.",
+    "best_time_to_visit_zh": "平日白天前往；多數店家傍晚就打烊。",
+    "best_time_to_visit_fr": "En journée, en semaine ; la plupart des boutiques ferment en début de soirée.",
+    "free_entry": true
+  },
+  "tags": [
+    "forestry_heritage",
+    "japanese_architecture",
+    "hinoki",
+    "alishan_railway",
+    "chiayi"
+  ],
+  "metadata": {
+    "source": "Forestry and Nature Conservation Agency, Chiayi City Government and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/檜意森活村",
+      "https://zh.wikipedia.org/wiki/北門車站_(嘉義市)",
+      "https://www.hinokivillage.com.tw/"
+    ],
+    "to_verify": [
+      "Years the houses were built (established_year set to 1914) and the sawmill's opening year",
+      "Which buildings are 市定古蹟 vs 歷史建築, and the Forestry Club's status",
+      "Opening year as Hinoki Village (2013?)",
+      "Beimen Station building date and the 'among the biggest in Asia' sawmill claim",
+      "Walking time from Chiayi Station",
+      "Street number and coordinates"
+    ]
+  }
+}

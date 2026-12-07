@@ -1,0 +1,177 @@
+{
+  "id": "hsinchu-city-god-temple",
+  "name": {
+    "zh_TW": "新竹都城隍廟",
+    "en": "Hsinchu City God Temple",
+    "fr": "Temple du dieu de la Cité de Hsinchu"
+  },
+  "location": {
+    "city_zh": "新竹市",
+    "city_en": "Hsinchu City",
+    "city_fr": "Hsinchu",
+    "district_zh": "北區",
+    "district_en": "North District",
+    "district_fr": "District Nord",
+    "address_zh": "新竹市北區中山路75號",
+    "address_en": "No. 75, Zhongshan Rd., North Dist., Hsinchu City",
+    "coordinates": {
+      "lat": 24.8045,
+      "lng": 120.9658
+    }
+  },
+  "category": "temple_shrine",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1748,
+  "heritage_status": "National Historic Monument (國定古蹟)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Founded in 1748, when Hsinchu (then Zhuqian) was the seat of the Tamsui subprefecture, the temple was raised in the late Qing to the rank of Du Chenghuang, a city god over a whole province.",
+    "zh_TW": "1748年淡水廳治設於竹塹時創建，清末晉升為「都城隍」，即掌管一省的城隍。",
+    "fr": "Fondé en 1748, quand Hsinchu (alors Zhuqian) était le siège de la sous-préfecture de Tamsui, le temple fut élevé à la fin des Qing au rang de Du Chenghuang, dieu de la Cité d’une province entière."
+  },
+  "summary": {
+    "zh_TW": "奉祀城隍爺的清代廟宇。城隍是陰間的父母官，審判亡魂、守護城池。廟前廣場是新竹最有名的小吃區，以米粉和貢丸湯聞名。",
+    "en": "A Qing-era temple to the City God, the divine magistrate who judges the dead and watches over a town. Its forecourt is Hsinchu's best-known snack street, known for rice noodles and pork-ball soup.",
+    "fr": "Un temple d’époque Qing dédié au dieu de la Cité, le magistrat divin qui juge les morts et veille sur la ville. Son parvis est la rue gourmande la plus connue de Hsinchu, réputée pour ses vermicelles de riz et sa soupe de boulettes de porc."
+  },
+  "historical_narrative": {
+    "zh_TW": "1748年（乾隆十三年），竹塹是清廷治理北臺灣的淡水廳治所在。帝制中國的每個治所都設城隍廟：城隍是陽間官員在陰間的對應，掌管每個人的善惡簿冊、審判亡魂。新竹城隍廟即於該年由官方興建。清末城隍晉升為「都城隍」，地方說法將此與1880年代臺灣建省連在一起。廟前逐漸聚集供香客吃食的攤販，如今廟埕成了有屋頂的小吃區，賣的正是「風城」最有名的米粉和貢丸。",
+    "en": "In 1748 Hsinchu, then called Zhuqian (竹塹), was the seat of the Tamsui subprefecture, which governed northern Taiwan for the Qing. Every seat of government in imperial China had a City God temple: the City God (Chenghuang, 城隍) is the magistrate's counterpart in the world of spirits, keeping the record of each person's deeds and judging the dead. Officials built Hsinchu's that year. In the late Qing the god was promoted to Du Chenghuang (都城隍), the city god of a province; local accounts tie this to the creation of Taiwan Province in the 1880s. Stalls grew up around the temple to feed worshippers, and today a covered food court fills the forecourt, selling the rice noodles and pork balls the windy city is known for.",
+    "fr": "En 1748, Hsinchu, alors appelée Zhuqian (竹塹), était le siège de la sous-préfecture de Tamsui, qui gouvernait le nord de Taïwan pour les Qing. Chaque siège de gouvernement de la Chine impériale avait son temple du dieu de la Cité : le dieu de la Cité (Chenghuang, 城隍) est le pendant du magistrat dans le monde des esprits ; il tient le registre des actes de chacun et juge les morts. Les fonctionnaires bâtirent celui de Hsinchu cette année-là. À la fin des Qing, le dieu fut promu Du Chenghuang (都城隍), dieu de la Cité d’une province ; les récits locaux relient cette promotion à la création de la province de Taïwan dans les années 1880. Des étals s’installèrent autour du temple pour nourrir les fidèles, et aujourd’hui une halle couverte occupe le parvis, où l’on vend les vermicelles de riz et les boulettes de porc qui ont fait la réputation de la « ville du vent »."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1748",
+      "era_category": "Qing Dynasty",
+      "event_zh": "淡水廳同知曾日瑛於竹塹興建城隍廟。",
+      "event_en": "Tamsui subprefect Zeng Riying founds the temple in Zhuqian (Hsinchu).",
+      "event_fr": "Le sous-préfet de Tamsui Zeng Riying fonde le temple à Zhuqian (Hsinchu)."
+    },
+    {
+      "year_or_era": "1880s–1890s",
+      "era_category": "Qing Dynasty",
+      "event_zh": "城隍晉升為「都城隍」（各來源年份不一）。",
+      "event_en": "The god is promoted to Du Chenghuang, city god of a province (sources differ on the year).",
+      "event_fr": "Le dieu est promu Du Chenghuang, dieu de la Cité d’une province (les sources divergent sur l’année)."
+    },
+    {
+      "year_or_era": "1895–1945",
+      "era_category": "Japanese Colonial",
+      "event_zh": "日治時期廟宇持續修建，廟前小吃攤成形。",
+      "event_en": "Under Japanese rule the temple is repaired and enlarged, and the forecourt stalls take shape.",
+      "event_fr": "Sous la domination japonaise, le temple est réparé et agrandi, et les étals du parvis prennent forme."
+    },
+    {
+      "year_or_era": "1985",
+      "era_category": "Modern Era",
+      "event_zh": "指定為古蹟。",
+      "event_en": "Designated a historic monument.",
+      "event_fr": "Classé monument historique."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "城隍廟是清代治理的一環：官員審陽間，城隍審陰間。新竹城隍的位階是全臺最高，至今仍有人來向城隍爺求公道、求平安。",
+    "why_it_matters_en": "City God temples were part of how the Qing state governed: the magistrate judged the living, the god judged the dead. Hsinchu's holds the highest rank of any in Taiwan, and people still come to ask the god for justice or protection.",
+    "architectural_highlights_zh": "閩南式廟宇，燕尾脊與石雕龍柱。正殿懸掛大算盤，提醒眾人城隍爺會計算每個人的善惡；神案旁立著隨侍的七爺八爺。",
+    "architectural_highlights_en": "A southern Fujian temple with swallowtail ridges and carved stone pillars. In the main hall hangs a large abacus, a reminder that the god counts everyone's good and bad deeds; statues of the tall and short generals who serve him stand by the altar.",
+    "intangible_culture_zh": "農曆七月中元前後的城隍爺遶境，城隍巡視城內、收押孤魂。",
+    "intangible_culture_en": "The City God's procession around the middle of the seventh lunar month (Ghost Month), when the god tours the city to round up wandering spirits.",
+    "why_it_matters_fr": "Les temples du dieu de la Cité faisaient partie de l’administration des Qing : le magistrat jugeait les vivants, le dieu jugeait les morts. Celui de Hsinchu a le rang le plus élevé de Taïwan, et l’on vient toujours demander au dieu justice ou protection.",
+    "architectural_highlights_fr": "Un temple de style du Fujian méridional, aux faîtages en queue d’hirondelle et aux colonnes de pierre sculptées. Dans la salle principale pend un grand boulier, qui rappelle que le dieu compte les bonnes et les mauvaises actions de chacun ; les statues des deux généraux, le grand et le petit, qui le servent se dressent près de l’autel.",
+    "intangible_culture_fr": "La procession du dieu de la Cité vers le milieu du septième mois lunaire (le mois des fantômes), quand le dieu parcourt la ville pour rassembler les esprits errants."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "An active temple. Walk in through the right-hand door and out by the left, don't point at the statues and keep food out of the halls; eat in the forecourt.",
+    "etiquette_tips_zh": "廟宇每天有人參拜。從右側龍門進、左側虎門出，不要用手指神像，食物請留在廟埕吃，不要帶進殿內。",
+    "etiquette_tips_fr": "Un temple en activité. Entrez par la porte de droite et sortez par celle de gauche, ne pointez pas les statues du doigt et ne portez pas de nourriture dans les salles ; mangez sur le parvis.",
+    "must_see_spots_en": [
+      "Main hall and the City God's abacus",
+      "The Seventh and Eighth Lords",
+      "Forecourt rice noodles and pork-ball soup"
+    ],
+    "must_see_spots_zh": [
+      "正殿與大算盤",
+      "七爺八爺",
+      "廟口米粉與貢丸湯"
+    ],
+    "must_see_spots_fr": [
+      "La salle principale et le boulier du dieu de la Cité",
+      "Les septième et huitième seigneurs",
+      "Vermicelles de riz et soupe de boulettes de porc du parvis"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Main hall and the City God's abacus",
+          "zh_TW": "正殿與大算盤",
+          "fr": "La salle principale et le boulier du dieu de la Cité"
+        },
+        "why": {
+          "en": "The large abacus in the main hall stands for the god's reckoning of every person's good and bad deeds: the City God is a judge, not a giver of luck.",
+          "zh_TW": "正殿的大算盤象徵城隍爺計算每個人的善惡功過：城隍是審判者，不是求財的神。",
+          "fr": "Le grand boulier de la salle principale symbolise les comptes que le dieu tient des bonnes et mauvaises actions de chacun : le dieu de la Cité est un juge, pas un dispensateur de chance."
+        }
+      },
+      {
+        "name": {
+          "en": "The Seventh and Eighth Lords",
+          "zh_TW": "七爺八爺",
+          "fr": "Les septième et huitième seigneurs"
+        },
+        "why": {
+          "en": "The tall white general and the short black one arrest wandering souls for the City God. In processions they appear as giant walking puppets.",
+          "zh_TW": "高個子的白無常與矮個子的黑無常，替城隍爺緝拿遊魂；遶境時化身為巨大的神將遊行。",
+          "fr": "Le grand général blanc et le petit général noir arrêtent les âmes errantes pour le dieu de la Cité. Dans les processions, ils deviennent d’immenses marionnettes qui défilent."
+        }
+      },
+      {
+        "name": {
+          "en": "Forecourt rice noodles and pork-ball soup",
+          "zh_TW": "廟口米粉與貢丸湯",
+          "fr": "Vermicelles de riz et soupe de boulettes de porc du parvis"
+        },
+        "why": {
+          "en": "Hsinchu's strong autumn wind is good for drying rice noodles, and the city is known for both noodles and pork balls; the stalls in the forecourt serve them side by side.",
+          "zh_TW": "新竹秋冬強勁的九降風適合曬米粉，米粉和貢丸都是新竹名產；廟埕攤位一次吃得到。",
+          "fr": "Le fort vent d’automne de Hsinchu est idéal pour sécher les vermicelles de riz, et la ville est réputée pour ces vermicelles comme pour ses boulettes de porc ; les étals du parvis servent les deux côte à côte."
+        }
+      }
+    ],
+    "recommended_duration_min": 60,
+    "transportation_en": "About 10 minutes' walk from Hsinchu Railway Station (TRA). From the High Speed Rail station, take the TRA Liujia Line to Hsinchu Station.",
+    "transportation_zh": "從新竹火車站步行約10分鐘。搭高鐵者可在六家站轉乘臺鐵六家線到新竹站。",
+    "transportation_fr": "À une dizaine de minutes à pied de la gare de Hsinchu (TRA). Depuis la gare du TGV (THSR), prenez la ligne TRA de Liujia jusqu’à la gare de Hsinchu.",
+    "best_time_to_visit": "Late afternoon into the evening, when the forecourt stalls are busiest.",
+    "best_time_to_visit_zh": "傍晚到晚上，廟口小吃攤最熱鬧。",
+    "best_time_to_visit_fr": "De la fin d’après-midi au soir, quand les étals du parvis sont les plus animés.",
+    "free_entry": true
+  },
+  "tags": [
+    "city_god",
+    "qing_government",
+    "hsinchu_food",
+    "rice_noodles",
+    "folk_religion"
+  ],
+  "metadata": {
+    "source": "Hsinchu City Government tourism pages and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E9%83%BD%E5%9F%8E%E9%9A%8D%E5%BB%9F",
+      "https://nchdb.boch.gov.tw/"
+    ],
+    "to_verify": [
+      "Founder's name (曾日瑛) and the 1748 date",
+      "Year and reason of the promotion to 都城隍, and the claim that it is the highest-ranked city god in Taiwan",
+      "Heritage designation: level (national or municipal) and year (1985?)",
+      "The abacus in the main hall, on site",
+      "Date of the City God procession (農曆7月?)",
+      "Street number and coordinates"
+    ]
+  }
+}

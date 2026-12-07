@@ -6,7 +6,7 @@ The one place that tracks status: what is built, what is next, what waits for th
 
 Built (on `main`; live at https://taiwan-guidebook.vercel.app and https://wangweicheng-tj.github.io/Taiwan-Guidebook/app/, both redeployed on every push to `main`, see Infra):
 
-- Attraction drafts for Keelung, Taoyuan, Kaohsiung, Yilan and Hualien in [drafts/](drafts/README.md), not published: they wait for the owner's review (see Needs the owner).
+- Wave C places (unreviewed, marked "pending owner review"): the five drafts for Keelung, Taoyuan, Kaohsiung, Yilan and Hualien moved into `data/attractions/`, plus one place each for Hsinchu City, Hsinchu County, Miaoli, Nantou, Yunlin, Chiayi City and Chiayi County and two for Taichung. Checklist in [drafts/README.md](drafts/README.md). Still missing: Pingtung, Taitung and the outlying islands (Penghu, Kinmen, Matsu, Green Island, Orchid Island).
 - Knowledge topics and recommended apps: six topics in `data/topics/` (folk religion and temples, Wenchang / Kuixing, temple architecture, layered history in architecture, ordering street food, tea and drinks) and 10 apps in `data/apps.json`, in English, 繁中 and French. The topics are marked as Claude drafts whose sources are not yet checked.
 - Numbers and prices helper (`#/phrases/numbers`): type up to six digits, see the number in large Chinese with zhuyin, hear it, show it big; read as a plain number, NT$ (塊), people, items or digit by digit, with 兩 before 百/千/萬 and measure words.
 - Food picks: search (shop, dish, city, kind, in every language) and kind filter chips; a theme switch (auto, light, dark) in the top bar.
@@ -65,7 +65,7 @@ From a research pass over how other travel apps work (ranked by value, fit and r
 - **Review the two places marked "pending owner review"**: `duiyue-gate`, `tainan-coral-stone-house`. Once reviewed, the marker can be dropped from `metadata.generated_by`.
   - 兌悅門: the heritage question is resolved. The Ministry of Culture announced on 2023-01-11 that six gate and wall sites were merged into the national monument, renamed 臺灣府城城門及城垣殘蹟 (per a Tainan City Cultural Affairs Bureau report, added to the place's sources). The note in [notes/tainan.md](notes/tainan.md) already says so.
   - 硓𥑮石芳宅: still open are the build year (1926 or the 1930s), the house number (15 or 17) and the coordinates, which are approximated from 兌悅門. See [notes/tainan.md](notes/tainan.md).
-- **Review the five attraction drafts** in [drafts/](drafts/README.md) (基隆廟口・奠濟宮, 大溪老街, 駁二・哈瑪星, 蘭陽博物館, 松園別館): written by Claude from general knowledge, sources not yet opened; each lists its doubtful claims in `metadata.to_verify`. A reviewed draft moves to `data/attractions/`, which also lets that city get a `data/food/` file.
+- **Review the 14 Wave C places** listed in [drafts/README.md](drafts/README.md) (基隆廟口・奠濟宮, 大溪老街, 駁二・哈瑪星, 蘭陽博物館, 松園別館, 新竹都城隍廟, 北埔老街・金廣福, 龍騰斷橋・勝興車站, 霧峰林家, 宮原眼科, 日月潭・伊達邵, 北港朝天宮, 檜意森活村, 阿里山): in `data/attractions/` but written by Claude from general knowledge, sources not yet opened; each lists its doubtful claims in `metadata.to_verify`. Delete the stale copies in `docs/drafts/attractions/`.
 - **Numbers helper usage**: confirm the Taiwanese usage it encodes (塊 vs 元, 兩 before 百/千/萬, how a 1 is read in bus and room numbers) and add a "please write it down" phrase with zhuyin.
 - **Most-used phrase list** (8 phrases, `"top": true` in `data/phrases.json`).
 - City items to decide: see [notes/tainan.md](notes/tainan.md), [notes/taipei.md](notes/taipei.md), [notes/changhua.md](notes/changhua.md).

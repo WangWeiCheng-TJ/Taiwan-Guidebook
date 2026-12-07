@@ -1,0 +1,183 @@
+{
+  "id": "alishan-forest",
+  "name": {
+    "zh_TW": "阿里山國家森林遊樂區",
+    "en": "Alishan National Forest Recreation Area",
+    "fr": "Zone de loisirs de la forêt nationale d’Alishan"
+  },
+  "location": {
+    "city_zh": "嘉義縣",
+    "city_en": "Chiayi County",
+    "city_fr": "Comté de Chiayi",
+    "district_zh": "阿里山鄉",
+    "district_en": "Alishan Township",
+    "district_fr": "Canton d’Alishan",
+    "address_zh": "嘉義縣阿里山鄉中正村59號",
+    "address_en": "No. 59, Zhongzheng Village, Alishan Township, Chiayi County",
+    "coordinates": {
+      "lat": 23.5103,
+      "lng": 120.805
+    }
+  },
+  "category": "natural_cultural_landscape",
+  "eras": [
+    "Prehistoric & Indigenous",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Tsou hunting grounds that Japanese foresters logged from 1912, hauling giant cypress down a mountain railway; the giant-tree trails pass through the trees the loggers left.",
+    "zh_TW": "原為鄒族獵場，1912年起日本人大規模伐木，以登山鐵路將巨大檜木運下山；巨木步道穿行在當年伐木者留下的樹之間。",
+    "fr": "Des terrains de chasse tsou que les forestiers japonais exploitèrent à partir de 1912, descendant les cyprès géants par un chemin de fer de montagne ; les sentiers des arbres géants passent parmi les arbres que les bûcherons ont laissés."
+  },
+  "summary": {
+    "zh_TW": "海拔約2,200公尺的山林，有當年為運木材而建的窄軌登山鐵路。巨木步道、雲海與玉山山脈日出，一年四季吸引遊客。",
+    "en": "A mountain forest at about 2,200 m, reached by a narrow-gauge railway built to haul logs. Giant cypress trails, a sea of clouds and sunrise over the Yushan range draw visitors all year.",
+    "fr": "Une forêt de montagne à environ 2 200 m, desservie par un chemin de fer à voie étroite construit pour transporter le bois. Sentiers de cyprès géants, mer de nuages et lever du soleil sur la chaîne du Yushan attirent les visiteurs toute l’année."
+  },
+  "historical_narrative": {
+    "zh_TW": "外人到來之前，鄒族就在這片山林狩獵。1900年前後，日本調查人員發現大片紅檜與扁柏林，許多樹齡逾千年。殖民政府從嘉義修築窄軌鐵路，以螺旋與之字形路線爬升兩千多公尺，1912年通抵林場，齒輪式的Shay蒸汽機車數十年間不斷把木材運下山，其中大量運往日本供神社與公共建築使用。戰後林務局繼續伐木，直到巨木伐盡，1990年代初全面禁伐天然林。此地後來成為森林遊樂區。樹齡約三千年的紅檜「阿里山神木」於1956年遭雷擊，1997年倒塌。2009年莫拉克颱風重創鐵路，直到2024年才全線恢復通車至阿里山。",
+    "en": "The Tsou people hunted these mountains long before outsiders arrived. Around 1900 Japanese surveyors found vast stands of red cypress and Taiwan hinoki, many over a thousand years old. To reach them the colonial government built a narrow-gauge railway from Chiayi, using spirals and switchbacks to climb more than 2,000 m; it reached the forest in 1912, and geared Shay locomotives hauled logs down for decades. Much of the timber went to Japan for shrines and public buildings. Logging continued under the post-war Forestry Bureau until the trees ran out and natural forest logging was banned in the early 1990s. The area became a forest recreation area. The old Sacred Tree, a red cypress about 3,000 years old, was struck by lightning in 1956 and fell in 1997. Typhoon Morakot in 2009 cut the railway; the full line to Alishan reopened in 2024.",
+    "fr": "Les Tsou chassaient dans ces montagnes bien avant l’arrivée des étrangers. Vers 1900, des prospecteurs japonais y trouvèrent de vastes peuplements de cyprès rouges et de hinoki de Taïwan, souvent plus que millénaires. Pour les atteindre, le gouvernement colonial construisit depuis Chiayi un chemin de fer à voie étroite, qui gravit plus de 2 000 m à l’aide de boucles et de rebroussements ; il atteignit la forêt en 1912, et des locomotives à engrenages Shay descendirent les grumes pendant des décennies. Une grande partie du bois partit au Japon pour des sanctuaires et des bâtiments publics. L’exploitation se poursuivit sous le Bureau des forêts d’après-guerre jusqu’à l’épuisement des arbres et l’interdiction de couper la forêt naturelle au début des années 1990. Le site devint une zone de loisirs forestière. Le vieil Arbre sacré, un cyprès rouge d’environ 3 000 ans, fut frappé par la foudre en 1956 et tomba en 1997. Le typhon Morakot coupa le chemin de fer en 2009 ; la ligne complète jusqu’à Alishan a rouvert en 2024."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Before 1900",
+      "era_category": "Indigenous",
+      "event_zh": "阿里山一帶為鄒族的傳統獵場。",
+      "event_en": "The Alishan mountains are traditional Tsou hunting grounds.",
+      "event_fr": "Les montagnes d’Alishan sont des terrains de chasse traditionnels des Tsou."
+    },
+    {
+      "year_or_era": "1912",
+      "era_category": "Japanese Colonial",
+      "event_zh": "阿里山林業鐵路通抵林場，大規模伐木展開。",
+      "event_en": "The forest railway reaches the logging area and large-scale logging begins.",
+      "event_fr": "Le chemin de fer forestier atteint la zone d’exploitation et la coupe à grande échelle commence."
+    },
+    {
+      "year_or_era": "1997",
+      "era_category": "Modern Era",
+      "event_zh": "1956年遭雷擊的阿里山神木倒塌。",
+      "event_en": "The Sacred Tree, struck by lightning in 1956, falls.",
+      "event_fr": "L’Arbre sacré, frappé par la foudre en 1956, s’effondre."
+    },
+    {
+      "year_or_era": "2009",
+      "era_category": "Modern Era",
+      "event_zh": "莫拉克颱風重創阿里山林業鐵路。",
+      "event_en": "Typhoon Morakot cuts the forest railway.",
+      "event_fr": "Le typhon Morakot coupe le chemin de fer forestier."
+    },
+    {
+      "year_or_era": "2024",
+      "era_category": "Modern Era",
+      "event_zh": "阿里山林業鐵路全線恢復通車。",
+      "event_en": "The forest railway reopens all the way to Alishan.",
+      "event_fr": "Le chemin de fer forestier rouvre jusqu’à Alishan."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "阿里山的森林是在當年為日本帝國砍伐的巨木殘株間重新長出來的；運走巨木的鐵路如今本身也成了文化資產。",
+    "why_it_matters_en": "Alishan's forest grew back around the stumps of giants felled for the Japanese empire; the railway that carried them away is now itself a heritage line.",
+    "architectural_highlights_zh": "以螺旋與之字形路線爬升的窄軌阿里山林業鐵路；保存的Shay蒸汽機車；以及巨木步道旁的殘株，有些從中又長出新樹。",
+    "architectural_highlights_en": "The narrow-gauge Alishan Forest Railway with its spirals and switchbacks; the preserved Shay locomotives; and the stumps on the giant-tree trail, some with new trees growing out of them.",
+    "intangible_culture_zh": "山下特富野、達邦等鄒族部落的文化，包括戰祭（Mayasvi）；以及阿里山高山烏龍茶。",
+    "intangible_culture_en": "Tsou culture in the villages below, such as Tefuye and Dabang, with the Mayasvi war ceremony; and Alishan high-mountain oolong tea.",
+    "why_it_matters_fr": "La forêt d’Alishan a repoussé autour des souches des géants abattus pour l’empire japonais ; le chemin de fer qui les emportait est aujourd’hui lui-même un patrimoine.",
+    "architectural_highlights_fr": "Le chemin de fer forestier d’Alishan à voie étroite, avec ses boucles et ses rebroussements ; les locomotives Shay conservées ; et les souches le long du sentier des arbres géants, dont certaines portent de nouveaux arbres.",
+    "intangible_culture_fr": "La culture tsou des villages en contrebas, comme Tefuye et Dabang, avec la cérémonie guerrière Mayasvi ; et le thé oolong de haute montagne d’Alishan."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Stay on the boardwalks, don't take plants or wood, and carry your rubbish out. Nights are cold even in summer, and trains and rooms sell out in blossom season.",
+    "etiquette_tips_zh": "請走在棧道上，不要帶走植物或木頭，垃圾請自行帶下山。即使夏天夜晚也很冷，花季時火車票與住宿很快售完。",
+    "etiquette_tips_fr": "Restez sur les passerelles, n’emportez ni plantes ni bois et redescendez vos déchets. Les nuits sont froides même en été, et trains et chambres sont complets en saison des fleurs.",
+    "must_see_spots_en": [
+      "Giant Tree Trails",
+      "Three Generations Tree",
+      "Zhushan sunrise and sea of clouds"
+    ],
+    "must_see_spots_zh": [
+      "巨木群棧道",
+      "三代木",
+      "祝山日出與雲海"
+    ],
+    "must_see_spots_fr": [
+      "Sentiers des arbres géants",
+      "Arbre des trois générations",
+      "Lever du soleil et mer de nuages à Zhushan"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "Giant Tree Trails",
+          "zh_TW": "巨木群棧道",
+          "fr": "Sentiers des arbres géants"
+        },
+        "why": {
+          "en": "Boardwalks through stands of red cypress over a thousand years old, the trees the loggers left behind; signs give each tree's estimated age.",
+          "zh_TW": "棧道穿過樹齡逾千年的紅檜林，是當年伐木者留下的巨木；每棵樹旁都有估計樹齡的標示。",
+          "fr": "Des passerelles à travers des peuplements de cyprès rouges plus que millénaires, ceux que les bûcherons ont laissés ; des panneaux indiquent l’âge estimé de chaque arbre."
+        }
+      },
+      {
+        "name": {
+          "en": "Three Generations Tree",
+          "zh_TW": "三代木",
+          "fr": "Arbre des trois générations"
+        },
+        "why": {
+          "en": "A stump from which a second tree grew, and from that a third: the clearest picture of how the logged forest has been growing back.",
+          "zh_TW": "一棵枯木上長出第二代，再長出第三代，最能看出伐木後的森林如何重生。",
+          "fr": "Une souche d’où a poussé un deuxième arbre, puis un troisième sur celui-ci : l’image la plus claire de la repousse de la forêt exploitée."
+        }
+      },
+      {
+        "name": {
+          "en": "Zhushan sunrise and sea of clouds",
+          "zh_TW": "祝山日出與雲海",
+          "fr": "Lever du soleil et mer de nuages à Zhushan"
+        },
+        "why": {
+          "en": "An early train on the Zhushan Line takes you to the viewpoint before dawn to watch the sun rise over the Yushan range, often above a sea of clouds.",
+          "zh_TW": "清晨搭祝山線小火車到觀日平台，看太陽從玉山山脈升起，常伴隨雲海。",
+          "fr": "Un train matinal de la ligne de Zhushan vous mène au belvédère avant l’aube pour voir le soleil se lever sur la chaîne du Yushan, souvent au-dessus d’une mer de nuages."
+        }
+      }
+    ],
+    "recommended_duration_min": 300,
+    "transportation_en": "Take the Alishan Forest Railway from Chiayi Station (about 3.5 hours; book ahead), or the Taiwan Tourist Shuttle Alishan Line bus from HSR Chiayi or Chiayi Station (about 2.5 hours).",
+    "transportation_zh": "從嘉義車站搭阿里山林業鐵路（約3.5小時，需提早訂票），或從高鐵嘉義站、嘉義火車站搭台灣好行阿里山線（約2.5小時）。",
+    "transportation_fr": "Prenez le chemin de fer forestier d’Alishan depuis la gare de Chiayi (environ 3 h 30 ; réservez à l’avance), ou le bus Taiwan Tourist Shuttle, ligne d’Alishan, depuis la gare THSR de Chiayi ou la gare de Chiayi (environ 2 h 30).",
+    "best_time_to_visit": "March to April for cherry blossoms (crowded); autumn for clear skies. Bring warm layers in any season: the area lies at about 2,200 m.",
+    "best_time_to_visit_zh": "三到四月櫻花季（人多）；秋天天氣晴朗。任何季節都要帶保暖衣物，這裡海拔約2,200公尺。",
+    "best_time_to_visit_fr": "De mars à avril pour les cerisiers en fleurs (beaucoup de monde) ; l’automne pour un ciel dégagé. Prévoyez des vêtements chauds en toute saison : le site est à environ 2 200 m."
+  },
+  "tags": [
+    "forest_railway",
+    "logging_heritage",
+    "tsou",
+    "red_cypress",
+    "sunrise"
+  ],
+  "metadata": {
+    "source": "Forestry and Nature Conservation Agency, Alishan Forest Railway and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/阿里山國家森林遊樂區",
+      "https://zh.wikipedia.org/wiki/阿里山林業鐵路",
+      "https://recreation.forest.gov.tw/"
+    ],
+    "to_verify": [
+      "Railway reaching the forest in 1912 and the survey years (1899–1900?)",
+      "Year natural forest logging was banned (1991?)",
+      "Sacred Tree: lightning 1956, fall 1997",
+      "Full railway reopening date (July 2024?) and train time from Chiayi",
+      "Tourist Shuttle line numbers and times",
+      "Visitor-centre address and coordinates; entry fee (free_entry is left out)"
+    ]
+  }
+}

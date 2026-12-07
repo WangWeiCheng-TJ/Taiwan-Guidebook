@@ -1,0 +1,183 @@
+{
+  "id": "longteng-broken-bridge",
+  "name": {
+    "zh_TW": "龍騰斷橋與勝興車站",
+    "en": "Longteng Broken Bridge & Shengxing Station",
+    "fr": "Pont brisé de Longteng et gare de Shengxing"
+  },
+  "location": {
+    "city_zh": "苗栗縣",
+    "city_en": "Miaoli County",
+    "city_fr": "Comté de Miaoli",
+    "district_zh": "三義鄉",
+    "district_en": "Sanyi Township",
+    "district_fr": "Canton de Sanyi",
+    "address_zh": "苗栗縣三義鄉龍騰村",
+    "address_en": "Longteng Village, Sanyi Township, Miaoli County",
+    "coordinates": {
+      "lat": 24.3735,
+      "lng": 120.7765
+    }
+  },
+  "category": "industrial_heritage",
+  "eras": [
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1907,
+  "heritage_status": "Miaoli County Historic Site (縣定古蹟)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Red-brick piers of the Yutengping Bridge, built for the Japanese-era trunk railway and broken by the 1935 Hsinchu–Taichung earthquake; up the old line, Shengxing was the highest station on Taiwan's western railway.",
+    "zh_TW": "日治時期縱貫線的魚藤坪橋，1935年新竹臺中大地震震斷，只留下紅磚橋墩；舊線上的勝興車站曾是西部幹線的最高點。",
+    "fr": "Les piles de brique rouge du pont de Yutengping, bâti pour la ligne ferroviaire principale de l’époque japonaise et brisé par le séisme de Hsinchu-Taichung de 1935 ; plus haut sur l’ancienne ligne, Shengxing était la gare la plus élevée du réseau de l’ouest de Taïwan."
+  },
+  "summary": {
+    "zh_TW": "三義山間日治時期鐵道橋的紅磚斷墩，以及舊山線最高點的木造車站；如今廢棄的鐵軌上有鐵道自行車連接兩地。",
+    "en": "The ruined brick arches of a Japanese-era railway bridge in the Sanyi hills, and the wooden station at the summit of the old mountain line, now joined by rail bikes on the disused track.",
+    "fr": "Les arches de brique en ruine d’un pont ferroviaire de l’époque japonaise dans les collines de Sanyi, et la gare en bois au sommet de l’ancienne ligne de montagne, aujourd’hui reliées par des vélorails sur la voie désaffectée."
+  },
+  "historical_narrative": {
+    "zh_TW": "日本殖民政府於1908年完成西部縱貫鐵路。三義到臺中之間山勢陡峭，工程師開鑿隧道，在勝興設最高點車站，並在魚藤坪溪谷上建起高大的紅磚拱橋。1935年4月21日，臺灣有紀錄以來死傷最慘重的新竹臺中大地震重創當地，拱橋崩落，只剩橋墩矗立。列車改走一旁新建的橋。1999年九二一地震再度損及遺跡。1998年，以長隧道取直的雙軌新線取代舊山線，海拔約402公尺、西部幹線最高點的勝興車站停止營運。舊軌道如今有鐵道自行車行駛，每到春天油桐花開，周邊客家村落湧進許多遊客。",
+    "en": "The Japanese colonial government completed Taiwan's west-coast trunk railway in 1908. Between Sanyi and Taichung it had to cross steep hills, so engineers built tunnels, a summit station at Shengxing and a tall brick-arch viaduct over the Yutengping valley. On 21 April 1935 the Hsinchu–Taichung earthquake, the deadliest recorded in Taiwan, shook the region; the viaduct's arches fell and only the piers were left standing. Trains were moved to a new bridge built beside them. The 1999 Jiji earthquake damaged the ruins again. In 1998 a straighter double-track line through long tunnels replaced the old mountain line, and Shengxing Station, at about 402 m the highest point of the western trunk railway, closed to regular trains. The old track now carries rail bikes, and the area's Hakka villages fill with visitors when the tung trees blossom in spring.",
+    "fr": "Le gouvernement colonial japonais acheva en 1908 la ligne ferroviaire principale de la côte ouest de Taïwan. Entre Sanyi et Taichung, il fallait franchir des collines escarpées : les ingénieurs creusèrent des tunnels, établirent une gare de sommet à Shengxing et bâtirent un haut viaduc à arches de brique au-dessus de la vallée de Yutengping. Le 21 avril 1935, le séisme de Hsinchu-Taichung, le plus meurtrier jamais enregistré à Taïwan, frappa la région ; les arches du viaduc s’effondrèrent et seules les piles restèrent debout. Les trains passèrent sur un nouveau pont construit à côté. Le séisme de Jiji de 1999 endommagea encore les ruines. En 1998, une ligne à double voie plus droite, à travers de longs tunnels, remplaça l’ancienne ligne de montagne, et la gare de Shengxing, à environ 402 m le point culminant de la ligne principale de l’ouest, ferma au trafic régulier. L’ancienne voie accueille désormais des vélorails, et les villages hakka des environs se remplissent de visiteurs quand les arbres à huile fleurissent au printemps."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1905–1908",
+      "era_category": "Japanese Colonial",
+      "event_zh": "興建縱貫線山線，包括魚藤坪紅磚拱橋與勝興站。",
+      "event_en": "The mountain section of the trunk line is built, with the Yutengping brick viaduct and Shengxing Station.",
+      "event_fr": "Construction de la section de montagne de la ligne principale, avec le viaduc de brique de Yutengping et la gare de Shengxing."
+    },
+    {
+      "year_or_era": "1935",
+      "era_category": "Japanese Colonial",
+      "event_zh": "新竹臺中大地震震斷魚藤坪橋，列車改走新橋。",
+      "event_en": "The Hsinchu–Taichung earthquake breaks the Yutengping viaduct; trains move to a new bridge.",
+      "event_fr": "Le séisme de Hsinchu-Taichung brise le viaduc de Yutengping ; les trains passent sur un nouveau pont."
+    },
+    {
+      "year_or_era": "1998",
+      "era_category": "Modern Era",
+      "event_zh": "新山線通車，舊山線與勝興車站停駛。",
+      "event_en": "The new mountain line opens; the old line and Shengxing Station close to regular trains.",
+      "event_fr": "La nouvelle ligne de montagne ouvre ; l’ancienne ligne et la gare de Shengxing ferment au trafic régulier."
+    },
+    {
+      "year_or_era": "1999",
+      "era_category": "Modern Era",
+      "event_zh": "九二一地震使斷橋再度受損。",
+      "event_en": "The Jiji earthquake damages the bridge ruins again.",
+      "event_fr": "Le séisme de Jiji endommage de nouveau les ruines du pont."
+    },
+    {
+      "year_or_era": "2019",
+      "era_category": "Modern Era",
+      "event_zh": "舊山線鐵道自行車開始營運。",
+      "event_en": "Rail bikes begin running on the old mountain line.",
+      "event_fr": "Des vélorails commencent à circuler sur l’ancienne ligne de montagne."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "斷橋同時記錄了殖民政府以鐵道串連全島的企圖，以及不斷改變臺灣的地震。勝興木造車站是少數還能看到舊山線原貌的地方。",
+    "why_it_matters_en": "The ruins record both the colonial push to tie the island together by rail and the earthquakes that keep reshaping Taiwan. Shengxing's wooden station is one of the few places to see the old mountain line as it was.",
+    "architectural_highlights_zh": "斷橋橋墩以紅磚砌成，沒有鋼筋；勝興車站是日治時期的小型木造站房，屋頂鋪瓦，旁邊就是隧道口。",
+    "architectural_highlights_en": "The bridge piers are red brick laid without reinforcing steel; Shengxing Station is a small Japanese-era timber building with a tiled roof, set beside a short tunnel mouth.",
+    "intangible_culture_zh": "三義周邊的客家聚落以木雕聞名；油桐花季時，白花落滿山坡，被稱為「五月雪」。",
+    "intangible_culture_en": "Hakka villages around Sanyi, known for wood carving, and the tung blossom season, when white flowers drop on the hills like snow.",
+    "why_it_matters_fr": "Les ruines témoignent à la fois de l’effort colonial pour relier l’île par le rail et des séismes qui ne cessent de remodeler Taïwan. La gare en bois de Shengxing est l’un des rares endroits où l’on voit l’ancienne ligne de montagne telle qu’elle était.",
+    "architectural_highlights_fr": "Les piles du pont sont en brique rouge, sans armature d’acier ; la gare de Shengxing est un petit bâtiment en bois de l’époque japonaise, au toit de tuiles, à côté de l’entrée d’un court tunnel.",
+    "intangible_culture_fr": "Les villages hakka autour de Sanyi, réputés pour la sculpture sur bois, et la saison des fleurs d’arbre à huile, quand les fleurs blanches tombent sur les collines comme de la neige."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Don't climb the piers or cross the fences around the ruins. If you walk along the old track, keep off it whenever rail bikes are running.",
+    "etiquette_tips_zh": "請勿攀爬橋墩或跨越遺跡圍欄。沿舊鐵道步行時，鐵道自行車行駛期間請勿走上軌道。",
+    "etiquette_tips_fr": "N’escaladez pas les piles et ne franchissez pas les clôtures autour des ruines. Si vous longez l’ancienne voie, n’y marchez pas quand les vélorails circulent.",
+    "must_see_spots_en": [
+      "The broken arches of Yutengping Bridge",
+      "Shengxing Station",
+      "Old mountain line rail bike"
+    ],
+    "must_see_spots_zh": [
+      "魚藤坪斷橋紅磚橋墩",
+      "勝興車站",
+      "舊山線鐵道自行車"
+    ],
+    "must_see_spots_fr": [
+      "Les arches brisées du pont de Yutengping",
+      "Gare de Shengxing",
+      "Vélorail de l’ancienne ligne de montagne"
+    ],
+    "must_see": [
+      {
+        "name": {
+          "en": "The broken arches of Yutengping Bridge",
+          "zh_TW": "魚藤坪斷橋紅磚橋墩",
+          "fr": "Les arches brisées du pont de Yutengping"
+        },
+        "why": {
+          "en": "The red-brick piers broken by the 1935 earthquake still stand in the valley, and the steel bridge that replaced them runs right alongside.",
+          "zh_TW": "1935年地震震斷的紅磚橋墩仍立在溪谷中，取代它的鐵橋就在一旁。",
+          "fr": "Les piles de brique rouge brisées par le séisme de 1935 se dressent toujours dans la vallée, et le pont d’acier qui les a remplacées passe juste à côté."
+        }
+      },
+      {
+        "name": {
+          "en": "Shengxing Station",
+          "zh_TW": "勝興車站",
+          "fr": "Gare de Shengxing"
+        },
+        "why": {
+          "en": "The wooden station at the summit of the old line, about 402 m above sea level, the highest point of the western trunk railway until the line was moved in 1998.",
+          "zh_TW": "舊山線最高點的木造車站，海拔約402公尺，在1998年改線前是西部幹線的最高點。",
+          "fr": "La gare en bois au sommet de l’ancienne ligne, à environ 402 m d’altitude, point culminant de la ligne principale de l’ouest jusqu’au changement de tracé de 1998."
+        }
+      },
+      {
+        "name": {
+          "en": "Old mountain line rail bike",
+          "zh_TW": "舊山線鐵道自行車",
+          "fr": "Vélorail de l’ancienne ligne de montagne"
+        },
+        "why": {
+          "en": "Electric rail bikes run along the disused track between Shengxing and the broken bridge, through tunnels and over bridges; book ahead, as departures sell out.",
+          "zh_TW": "電動鐵道自行車沿廢棄軌道往返勝興與斷橋之間，穿隧道、過鐵橋；班次常客滿，請提早預約。",
+          "fr": "Des vélorails électriques roulent sur la voie désaffectée entre Shengxing et le pont brisé, à travers tunnels et ponts ; réservez à l’avance, les départs affichent souvent complet."
+        }
+      }
+    ],
+    "recommended_duration_min": 180,
+    "transportation_en": "Take a TRA train to Sanyi Station, then a taxi or the Taiwan Tourist Shuttle Old Mountain Line bus to Shengxing (about 15–20 minutes). The broken bridge is a few kilometres south.",
+    "transportation_zh": "搭臺鐵至三義站，轉計程車或台灣好行舊山線至勝興車站（約15至20分鐘）。斷橋在南邊幾公里處。",
+    "transportation_fr": "Prenez un train TRA jusqu’à la gare de Sanyi, puis un taxi ou le bus Taiwan Tourist Shuttle, ligne de l’ancienne montagne, jusqu’à Shengxing (15 à 20 minutes). Le pont brisé se trouve quelques kilomètres plus au sud.",
+    "best_time_to_visit": "April to May for the tung blossoms (busy on weekends); otherwise any clear morning.",
+    "best_time_to_visit_zh": "四到五月油桐花季（週末人多）；其他時候選晴朗的早上。",
+    "best_time_to_visit_fr": "D’avril à mai pour les fleurs d’arbre à huile (beaucoup de monde le week-end) ; sinon, n’importe quelle matinée claire."
+  },
+  "tags": [
+    "railway_heritage",
+    "earthquake",
+    "hakka",
+    "tung_blossom",
+    "rail_bike"
+  ],
+  "metadata": {
+    "source": "Miaoli County Government tourism pages, Taiwan Railway and Wikipedia (not yet checked)",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-07",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/魚藤坪橋",
+      "https://zh.wikipedia.org/wiki/勝興車站",
+      "https://zh.wikipedia.org/wiki/1935年新竹－臺中地震"
+    ],
+    "to_verify": [
+      "Build years of the bridge (1905–1908?) and of Shengxing Station",
+      "Heritage designation of the bridge and the station",
+      "Shengxing altitude (402.326 m?) and the 'highest point' claim",
+      "Rail bike start year (2019?), route and booking",
+      "Bus line name and times from Sanyi",
+      "Address (the bridge has no street number) and coordinates"
+    ]
+  }
+}
