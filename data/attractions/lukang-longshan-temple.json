@@ -183,5 +183,12 @@
       "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=10",
       "https://city.gvm.com.tw/article/86673"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Main_Gate_of_the_Lukang_Longshan_Temple.jpg/1280px-Main_Gate_of_the_Lukang_Longshan_Temple.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_Gate_of_the_Lukang_Longshan_Temple.jpg",
+    "author": "Allervous",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

@@ -30,7 +30,7 @@
  * @property {PlaceMetadata} [metadata]   not shown in the app
  *
  * @typedef {Object} PlacePhoto   A freely licensed photo from Wikimedia Commons (cross-origin: never precached)
- * @property {string} src          https://upload.wikimedia.org/... thumbnail, about 800px wide
+ * @property {string} src          https://upload.wikimedia.org/... thumbnail (1280px, a size Commons serves) or the file itself
  * @property {string} page         https://commons.wikimedia.org/wiki/File:... (the file's page, linked in the credit)
  * @property {string} author       plain text
  * @property {string} license      e.g. "CC BY-SA 4.0"

@@ -173,5 +173,12 @@
       "Road length round the island (about 37 km?)",
       "Whether a visitor fee or registration applies"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Orchid_Island_%28Lanyu%29_%2836621072651%29.jpg/1280px-Orchid_Island_%28Lanyu%29_%2836621072651%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Orchid_Island_(Lanyu)_(36621072651).jpg",
+    "author": "白士 李",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
   }
 }

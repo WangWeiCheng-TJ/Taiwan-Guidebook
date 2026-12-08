@@ -172,5 +172,12 @@
       "Coordinates and travel time from Magong",
       "Whether an entry fee is charged"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Erkan_Erhing_Temple_20260923.jpg/1280px-Erkan_Erhing_Temple_20260923.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Erkan_Erhing_Temple_20260923.jpg",
+    "author": "S8321414",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

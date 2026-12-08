@@ -179,5 +179,12 @@
       "Tourist Shuttle line numbers and times",
       "Visitor-centre address and coordinates; entry fee (free_entry is left out)"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Train_in_Alishan_National_Forest_Recreation_Area_20150201.jpg/1280px-Train_in_Alishan_National_Forest_Recreation_Area_20150201.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Train_in_Alishan_National_Forest_Recreation_Area_20150201.jpg",
+    "author": "Suicasmo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

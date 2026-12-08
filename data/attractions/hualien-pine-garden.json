@@ -172,5 +172,12 @@
       "Opening hours and ticket price (not in the draft; add with a source)",
       "Coordinates and transport times"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Pine_Garden%2C_corridor%2C_Hualien_City%2C_Hualien_County_%28Taiwan%29.jpg/1280px-Pine_Garden%2C_corridor%2C_Hualien_City%2C_Hualien_County_%28Taiwan%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pine_Garden,_corridor,_Hualien_City,_Hualien_County_(Taiwan).jpg",
+    "author": "Mk2010",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

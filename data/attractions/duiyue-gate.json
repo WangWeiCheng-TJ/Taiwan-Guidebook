@@ -189,5 +189,12 @@
     ],
     "generated_by": "agy draft, rewritten by Claude from the listed sources; pending owner review",
     "last_updated": "2026-10-11"
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%E5%85%8C%E6%82%85%E9%96%80_%28%E8%87%BA%E5%8D%97%29.JPG/1280px-%E5%85%8C%E6%82%85%E9%96%80_%28%E8%87%BA%E5%8D%97%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%85%8C%E6%82%85%E9%96%80_(%E8%87%BA%E5%8D%97).JPG",
+    "author": "Pbdragonwang",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
   }
 }

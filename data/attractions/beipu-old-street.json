@@ -176,5 +176,12 @@
       "Bus line name and travel time from HSR Hsinchu",
       "Street number and coordinates"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/%E5%8C%97%E5%9F%94%E6%85%88%E5%A4%A9%E5%AE%AE_alpinetrout1984.jpg/1280px-%E5%8C%97%E5%9F%94%E6%85%88%E5%A4%A9%E5%AE%AE_alpinetrout1984.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%9F%94%E6%85%88%E5%A4%A9%E5%AE%AE_alpinetrout1984.jpg",
+    "author": "Alpinetrout1984",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

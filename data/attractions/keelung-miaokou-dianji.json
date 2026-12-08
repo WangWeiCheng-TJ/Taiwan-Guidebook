@@ -173,5 +173,12 @@
       "Roof ridge and stone-column details, on site",
       "Walking time from Keelung Station"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Dianji_Temple%2C_Keelung_20140107.jpg/1280px-Dianji_Temple%2C_Keelung_20140107.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dianji_Temple,_Keelung_20140107.jpg",
+    "author": "MiNe",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
   }
 }

@@ -173,5 +173,12 @@
       "Name and status of the folk song centre (恆春民謠館)",
       "Kenting Express travel time"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Hengchun_South_Gate.jpg/1280px-Hengchun_South_Gate.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hengchun_South_Gate.jpg",
+    "author": "Felix Filnkoessl",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
   }
 }

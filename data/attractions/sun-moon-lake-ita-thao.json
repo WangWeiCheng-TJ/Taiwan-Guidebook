@@ -181,5 +181,12 @@
       "Address form for Ita Thao pier and coordinates",
       "Bus 6670 route and travel time"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/View_of_Ita_Thao_from_a_ferry_on_Sun_Moon_Lake_20150719.jpg/1280px-View_of_Ita_Thao_from_a_ferry_on_Sun_Moon_Lake_20150719.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Ita_Thao_from_a_ferry_on_Sun_Moon_Lake_20150719.jpg",
+    "author": "ironypoisoning",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
   }
 }

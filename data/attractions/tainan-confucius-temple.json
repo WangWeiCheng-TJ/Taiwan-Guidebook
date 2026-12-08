@@ -189,5 +189,12 @@
       "https://www.taiwan.net.tw/m1.aspx?id=9638&sNo=0001016",
       "https://www.taiwantrip.com.tw/Frontend/Route/Select_p?RouteID=R0117"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Tainan_Taiwan_Confucius-Temple-01.jpg/1280px-Tainan_Taiwan_Confucius-Temple-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tainan_Taiwan_Confucius-Temple-01.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

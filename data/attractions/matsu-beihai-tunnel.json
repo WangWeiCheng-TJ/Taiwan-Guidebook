@@ -171,5 +171,12 @@
       "Iron Fort distance and its history",
       "Whether entry is free"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/%E5%8D%97%E7%AB%BF%E5%8C%97%E6%B5%B7%E5%9D%91%E9%81%93_-_Nangan_Beihai_Tunnel_-_2014.04_-_panoramio.jpg/1280px-%E5%8D%97%E7%AB%BF%E5%8C%97%E6%B5%B7%E5%9D%91%E9%81%93_-_Nangan_Beihai_Tunnel_-_2014.04_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E7%AB%BF%E5%8C%97%E6%B5%B7%E5%9D%91%E9%81%93_-_Nangan_Beihai_Tunnel_-_2014.04_-_panoramio.jpg",
+    "author": "rheins",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/"
   }
 }

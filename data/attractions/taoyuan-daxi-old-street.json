@@ -198,5 +198,12 @@
       "Daxi Bridge: pedestrian-only? Its build and rebuild years, if added",
       "Coordinates (a point on Heping Rd.)"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Daxi_Old_Street_02.jpg/1280px-Daxi_Old_Street_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Daxi_Old_Street_02.jpg",
+    "author": "Dquai",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

@@ -195,5 +195,12 @@
       "Light rail station names and MRT exits",
       "Free entry: outdoor areas yes, some exhibitions charge; free_entry is left out"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Pier-2_Art_Center.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pier-2_Art_Center.jpg",
+    "author": "Anav Rin",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
   }
 }

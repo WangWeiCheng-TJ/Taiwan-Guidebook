@@ -168,5 +168,12 @@
       "Coordinates of the boulevard midpoint and distance from the station",
       "Whether a fee or entry control applies during the festival"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Mr._Brown_Avenue%2C_Chishang.jpg/1280px-Mr._Brown_Avenue%2C_Chishang.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mr._Brown_Avenue,_Chishang.jpg",
+    "author": "lumoplank",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   }
 }

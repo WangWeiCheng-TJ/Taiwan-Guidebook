@@ -172,5 +172,12 @@
       "Exact address and coordinates of Deyue Tower",
       "Opening hours and whether entry is free"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Kinmen_-_Shuitou_-_DSCF9395.JPG/1280px-Kinmen_-_Shuitou_-_DSCF9395.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Kinmen_-_Shuitou_-_DSCF9395.JPG",
+    "author": "Vmenkov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
   }
 }

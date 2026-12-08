@@ -180,5 +180,12 @@
       "https://news.pts.org.tw/article/567217",
       "https://supertaste.tvbs.com.tw/travel/313760"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Dadaocheng%2C_Taipei_-_Dadaocheng5109.jpg/1280px-Dadaocheng%2C_Taipei_-_Dadaocheng5109.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dadaocheng,_Taipei_-_Dadaocheng5109.jpg",
+    "author": "lumoplank",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   }
 }

@@ -170,5 +170,12 @@
       "Opening hours, and closures for maintenance or high tide",
       "Whether entry is free"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/%E7%BF%9F%E5%B1%B1%E5%9D%91%E9%81%93%E5%8F%A3_-_Entrance_of_Zhaishan_Tunnel_-_2014.09_-_panoramio.jpg/1280px-%E7%BF%9F%E5%B1%B1%E5%9D%91%E9%81%93%E5%8F%A3_-_Entrance_of_Zhaishan_Tunnel_-_2014.09_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%BF%9F%E5%B1%B1%E5%9D%91%E9%81%93%E5%8F%A3_-_Entrance_of_Zhaishan_Tunnel_-_2014.09_-_panoramio.jpg",
+    "author": "rheins",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/"
   }
 }

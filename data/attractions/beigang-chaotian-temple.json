@@ -174,5 +174,12 @@
       "Bus companies and times from Chiayi",
       "Street number and coordinates"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Beigang_Chaotian_Temple-02.2024-09-18.jpg/1280px-Beigang_Chaotian_Temple-02.2024-09-18.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beigang_Chaotian_Temple-02.2024-09-18.jpg",
+    "author": "阿道",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

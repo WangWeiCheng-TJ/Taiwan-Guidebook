@@ -173,5 +173,12 @@
       "Walking time from Chiayi Station",
       "Street number and coordinates"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Hinoki_Village%2C_Chiayi_City_20130505.jpg/1280px-Hinoki_Village%2C_Chiayi_City_20130505.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hinoki_Village,_Chiayi_City_20130505.jpg",
+    "author": "Mk2010",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
   }
 }

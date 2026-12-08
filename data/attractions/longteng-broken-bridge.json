@@ -179,5 +179,12 @@
       "Bus line name and times from Sanyi",
       "Address (the bridge has no street number) and coordinates"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Yutengping_Bridge_%28Longteng_Bridge%29_Sanyi%2C_Miaoli_County%2C_%28Taiwan%29.jpg/1280px-Yutengping_Bridge_%28Longteng_Bridge%29_Sanyi%2C_Miaoli_County%2C_%28Taiwan%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yutengping_Bridge_(Longteng_Bridge)_Sanyi,_Miaoli_County,_(Taiwan).jpg",
+    "author": "Mk2010",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

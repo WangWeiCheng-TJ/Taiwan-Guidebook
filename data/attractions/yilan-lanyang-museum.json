@@ -195,5 +195,12 @@
       "Walking time from Toucheng Station, and coordinates",
       "appeal: set to heritage (a history museum on the old harbour) though the building dates from 2010; switch to pure if the badge reads wrong"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Lanyang_Museum_during_a_sunny_afternoon.jpg/1280px-Lanyang_Museum_during_a_sunny_afternoon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lanyang_Museum_during_a_sunny_afternoon.jpg",
+    "author": "周秉宇 (PCC) / Ping-yu Chou",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
   }
 }

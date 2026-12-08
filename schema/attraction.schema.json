@@ -427,6 +427,44 @@
         "type": "string"
       }
     },
+    "photo": {
+      "type": "object",
+      "description": "A freely licensed Wikimedia Commons photo, shown online only with its credit line",
+      "required": [
+        "src",
+        "page",
+        "author",
+        "license",
+        "license_url"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "src": {
+          "type": "string",
+          "pattern": "^https://upload\\.wikimedia\\.org/wikipedia/commons/",
+          "description": "The image file or a Commons thumbnail of it"
+        },
+        "page": {
+          "type": "string",
+          "pattern": "^https://commons\\.wikimedia\\.org/wiki/File:",
+          "description": "The file's Commons page, where author and license were checked"
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Plain text, as credited on the Commons page"
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1,
+          "description": "e.g. CC BY-SA 4.0, CC0, Public domain"
+        },
+        "license_url": {
+          "type": "string",
+          "pattern": "^https://"
+        }
+      }
+    },
     "metadata": {
       "type": "object",
       "properties": {

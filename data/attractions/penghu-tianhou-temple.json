@@ -174,5 +174,12 @@
       "Flight and ferry times",
       "Coordinates"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Mazu_Temple_%28Magong%29.jpg/1280px-Mazu_Temple_%28Magong%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mazu_Temple_(Magong).jpg",
+    "author": "Jgfhhgf942zo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }
