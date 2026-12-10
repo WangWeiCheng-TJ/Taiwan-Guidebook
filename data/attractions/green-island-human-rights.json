@@ -1,0 +1,204 @@
+{
+  "id": "green-island-human-rights",
+  "name": {
+    "zh_TW": "綠島與白色恐怖綠島紀念園區",
+    "en": "Green Island & White Terror Memorial Park",
+    "fr": "Île Verte et parc mémorial de la Terreur blanche"
+  },
+  "location": {
+    "city_zh": "臺東縣",
+    "city_en": "Taitung County",
+    "city_fr": "Comté de Taitung",
+    "district_zh": "綠島鄉",
+    "district_en": "Lüdao Township",
+    "district_fr": "Canton de Lüdao",
+    "address_zh": "臺東縣綠島鄉公館村將軍岩",
+    "address_en": "Jiangjunyan, Gongguan Village, Lüdao Township, Taitung County",
+    "coordinates": {
+      "lat": 22.6745,
+      "lng": 121.495
+    }
+  },
+  "category": "memorial_museum",
+  "eras": [
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1951,
+  "heritage_status": "Run by the National Human Rights Museum (國家人權博物館)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "From 1951 to 1987 the island held thousands of political prisoners of the martial-law era, first at the New Life Correction Center and later at the Oasis Villa prison; the site now remembers the victims of the White Terror.",
+    "zh_TW": "1951至1987年間，綠島先後設有新生訓導處與綠洲山莊，關押數以千計的戒嚴時期政治犯；今為紀念白色恐怖受難者的園區。",
+    "fr": "De 1951 à 1987, l’île a détenu des milliers de prisonniers politiques de la loi martiale, d’abord au centre de rééducation « Vie nouvelle », puis à la prison de la villa Oasis ; le site honore aujourd’hui les victimes de la Terreur blanche."
+  },
+  "summary": {
+    "zh_TW": "臺東外海的火山小島，以潛水和罕見的海底溫泉聞名，也是戒嚴時期關押政治犯之地；白色恐怖綠島紀念園區保存了牢房、營舍與紀念碑。",
+    "en": "A small volcanic island off Taitung, known for diving and a rare seawater hot spring, and for its prison camps for political prisoners under martial law; the White Terror Memorial Park keeps the cells, barracks and a monument to those held there.",
+    "fr": "Une petite île volcanique au large de Taitung, connue pour la plongée et une rare source chaude d’eau de mer, et pour ses camps de prisonniers politiques sous la loi martiale ; le parc mémorial de la Terreur blanche conserve les cellules, les baraquements et un monument à ceux qui y furent détenus."
+  },
+  "historical_narrative": {
+    "zh_TW": "戒嚴時期(1949–1987)，國民政府以涉共或主張臺獨等罪名逮捕數以萬計的人，史稱白色恐怖。1951年5月17日，第一批大規模政治犯被送到當時稱為「火燒島」的綠島新生訓導處，在此勞動並接受思想改造。新生訓導處於1965年結束。1972年高牆環繞的綠洲山莊啟用，關押政治犯，包括作家柏楊，以及1979年美麗島事件後的民主運動人士。監獄於解嚴的1987年關閉。1999年人權紀念碑揭幕，2002年成立紀念園區，2018年起由國家人權博物館經營。",
+    "en": "Under martial law (1949–87) the Nationalist government arrested many thousands of people accused of communism or of supporting Taiwanese independence, a period known as the White Terror. On 17 May 1951 the first large group of political prisoners arrived on Green Island, then called Burning Island (火燒島), at the New Life Correction Center (新生訓導處), where they did forced labour and political re-education. The camp closed in 1965. In 1972 the high-walled Oasis Villa prison opened for political prisoners, among them the writer Bo Yang and, after the 1979 Kaohsiung Incident, leaders of the democracy movement. The prison closed in 1987, the year martial law ended. A Human Rights Monument was unveiled in 1999, the site became a memorial park in 2002, and since 2018 it has been run by the National Human Rights Museum.",
+    "fr": "Sous la loi martiale (1949–1987), le gouvernement nationaliste arrêta des milliers de personnes accusées de communisme ou de soutien à l’indépendance de Taïwan, une période appelée la Terreur blanche. Le 17 mai 1951, le premier grand groupe de prisonniers politiques arriva sur l’île Verte, alors appelée île Brûlée (火燒島), au centre de rééducation « Vie nouvelle » (新生訓導處), où ils effectuaient travaux forcés et rééducation politique. Le camp ferma en 1965. En 1972 ouvrit la prison à hauts murs de la villa Oasis, destinée aux prisonniers politiques, parmi lesquels l’écrivain Bo Yang et, après l’incident de Kaohsiung en 1979, des dirigeants du mouvement démocratique. La prison ferma en 1987, l’année de la levée de la loi martiale. Un monument des droits de l’homme fut inauguré en 1999, le site devint un parc mémorial en 2002, et depuis 2018 il est géré par le Musée national des droits de l’homme."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1951",
+      "era_category": "Modern Era",
+      "event_zh": "5月17日首批政治犯抵達綠島新生訓導處。",
+      "event_en": "On 17 May the first political prisoners reach the New Life Correction Center.",
+      "event_fr": "Le 17 mai, les premiers prisonniers politiques arrivent au centre « Vie nouvelle »."
+    },
+    {
+      "year_or_era": "1965",
+      "era_category": "Modern Era",
+      "event_zh": "新生訓導處結束。",
+      "event_en": "The New Life Correction Center closes.",
+      "event_fr": "Fermeture du centre « Vie nouvelle »."
+    },
+    {
+      "year_or_era": "1972",
+      "era_category": "Modern Era",
+      "event_zh": "綠洲山莊啟用，關押政治犯。",
+      "event_en": "The Oasis Villa prison opens for political prisoners.",
+      "event_fr": "Ouverture de la prison de la villa Oasis pour les prisonniers politiques."
+    },
+    {
+      "year_or_era": "1987",
+      "era_category": "Modern Era",
+      "event_zh": "解嚴，綠洲山莊關閉。",
+      "event_en": "Martial law ends and the Oasis Villa closes.",
+      "event_fr": "Levée de la loi martiale et fermeture de la villa Oasis."
+    },
+    {
+      "year_or_era": "1999",
+      "era_category": "Modern Era",
+      "event_zh": "人權紀念碑揭幕。",
+      "event_en": "The Human Rights Monument is unveiled.",
+      "event_fr": "Inauguration du monument des droits de l’homme."
+    },
+    {
+      "year_or_era": "2018",
+      "era_category": "Modern Era",
+      "event_zh": "國家人權博物館成立，接管園區。",
+      "event_en": "The National Human Rights Museum is founded and takes over the park.",
+      "event_fr": "Création du Musée national des droits de l’homme, qui reprend le parc."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "這裡是戒嚴時期政治迫害最重要的實體記憶，來此參觀有助理解臺灣民主得來不易。",
+    "why_it_matters_en": "It is the main physical memory of political persecution under martial law, and a visit helps explain how hard-won Taiwan's democracy is.",
+    "why_it_matters_fr": "C’est la principale trace matérielle de la persécution politique sous la loi martiale, et la visite aide à comprendre combien la démocratie taïwanaise a été durement conquise.",
+    "architectural_highlights_zh": "重建的新生訓導處營舍，以及高牆環繞、牢房成排的混凝土監獄綠洲山莊；人權紀念碑嵌於面海的山坡。",
+    "architectural_highlights_en": "Reconstructed barracks of the New Life Correction Center and the Oasis Villa, a walled concrete prison with long rows of cells; the Human Rights Monument is set into a slope facing the sea.",
+    "architectural_highlights_fr": "Les baraquements reconstruits du centre « Vie nouvelle » et la villa Oasis, une prison de béton ceinte de murs aux longues rangées de cellules ; le monument des droits de l’homme est encastré dans une pente face à la mer.",
+    "intangible_culture_zh": "許多受難前輩回到這裡擔任導覽與見證者，他們的口述、書信與獄中創作都在展覽中呈現。",
+    "intangible_culture_en": "Former prisoners have returned as guides and witnesses; their testimonies, letters and prison art are shown in the exhibitions.",
+    "intangible_culture_fr": "D’anciens prisonniers sont revenus comme guides et témoins ; leurs témoignages, leurs lettres et leurs œuvres de prison sont présentés dans les expositions."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "This is a place of memory: be respectful in the cells and at the monument, and keep your voice low. Some exhibits contain distressing testimony. Ferries are often cancelled in bad weather, so leave a spare day in your plans.",
+    "etiquette_tips_zh": "這是記憶的場所：在牢房與紀念碑前請保持尊重、放低音量。部分展覽內容沉重。天候不佳時船班常停駛，行程請預留一天彈性。",
+    "etiquette_tips_fr": "C’est un lieu de mémoire : soyez respectueux dans les cellules et devant le monument, et parlez bas. Certaines expositions contiennent des témoignages éprouvants. Les ferries sont souvent annulés par mauvais temps : prévoyez une journée de marge.",
+    "must_see_spots_en": [
+      "Oasis Villa prison",
+      "New Life Correction Center",
+      "Human Rights Monument",
+      "Zhaori Hot Spring"
+    ],
+    "must_see_spots_zh": [
+      "綠洲山莊",
+      "新生訓導處",
+      "人權紀念碑",
+      "朝日溫泉"
+    ],
+    "must_see_spots_fr": [
+      "La prison de la villa Oasis",
+      "Centre de rééducation « Vie nouvelle »",
+      "Monument des droits de l’homme",
+      "Source chaude de Zhaori"
+    ],
+    "recommended_duration_min": 180,
+    "transportation_en": "Take a ferry from Fugang Harbour in Taitung (about 50 minutes) or a small plane from Taitung Airport; on the island, rent a scooter or e-bike and ride about 15 minutes north-east from Nanliao Harbour to the park.",
+    "transportation_zh": "從臺東富岡漁港搭船(約50分鐘)或從臺東機場搭小飛機前往；上島後租機車或電動自行車，從南寮漁港往東北騎約15分鐘即達園區。",
+    "transportation_fr": "Prenez un ferry depuis le port de Fugang, à Taitung (environ 50 minutes), ou un petit avion depuis l’aéroport de Taitung ; sur l’île, louez un scooter ou un vélo électrique et roulez environ 15 minutes vers le nord-est depuis le port de Nanliao jusqu’au parc.",
+    "best_time_to_visit": "April to October, when the sea is calmer; in the winter monsoon ferries often stop. Visit the park in the morning before the midday heat.",
+    "best_time_to_visit_zh": "4月至10月海象較穩定；冬季東北季風期間船班常停駛。上午參觀園區，避開正午炎熱。",
+    "best_time_to_visit_fr": "D’avril à octobre, quand la mer est plus calme ; pendant la mousson d’hiver, les ferries s’arrêtent souvent. Visitez le parc le matin, avant la chaleur de midi.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Oasis Villa prison",
+          "zh_TW": "綠洲山莊",
+          "fr": "La prison de la villa Oasis"
+        },
+        "why": {
+          "en": "The walled prison used from 1972 to 1987 for political prisoners. You can walk the cell blocks, see how small the cells were and read the names and stories of those held there.",
+          "zh_TW": "1972至1987年關押政治犯的高牆監獄，可走進牢房區，看見狹小的囚室，閱讀受難者的姓名與故事。",
+          "fr": "La prison à hauts murs utilisée de 1972 à 1987 pour les prisonniers politiques. On parcourt les blocs de cellules, on mesure leur exiguïté et on lit les noms et les histoires de ceux qui y furent enfermés."
+        }
+      },
+      {
+        "name": {
+          "en": "New Life Correction Center",
+          "zh_TW": "新生訓導處",
+          "fr": "Centre de rééducation « Vie nouvelle »"
+        },
+        "why": {
+          "en": "The camp of 1951–65, where prisoners lived in barracks, did forced labour, built walls from coral stone and sat through political classes. Reconstructed barracks and exhibits show daily life there.",
+          "zh_TW": "1951至1965年的營區，受難者住營舍、做勞役，用珊瑚礁石砌牆並接受思想教育；重建的營舍與展覽呈現當年生活。",
+          "fr": "Le camp de 1951–1965, où les prisonniers vivaient en baraquements, effectuaient des travaux forcés, bâtissaient des murs en pierre de corail et subissaient des cours politiques. Baraquements reconstruits et expositions montrent leur quotidien."
+        }
+      },
+      {
+        "name": {
+          "en": "Human Rights Monument",
+          "zh_TW": "人權紀念碑",
+          "fr": "Monument des droits de l’homme"
+        },
+        "why": {
+          "en": "Set into the hillside and inscribed with the names of political prisoners, it carries Bo Yang's words: 'In that era, how many mothers wept through long nights for their children imprisoned on this island.'",
+          "zh_TW": "嵌於山坡、刻有政治受難者姓名的紀念碑，碑文為柏楊所題：「在那個時代，有多少母親，為她們被囚禁在這個島上的孩子，長夜哭泣。」",
+          "fr": "Encastré dans la colline et gravé des noms de prisonniers politiques, il porte les mots de Bo Yang : « En ce temps-là, combien de mères ont pleuré de longues nuits pour leurs enfants emprisonnés sur cette île. »"
+        }
+      },
+      {
+        "name": {
+          "en": "Zhaori Hot Spring",
+          "zh_TW": "朝日溫泉",
+          "fr": "Source chaude de Zhaori"
+        },
+        "why": {
+          "en": "On the island's south-east coast, one of only a few seawater hot springs in the world, heated by volcanic rock beneath the reef. Soak in the open-air pools at sunrise or under the stars.",
+          "zh_TW": "位於島嶼東南岸，是世界上少數的海水溫泉之一，由礁岩下的火山熱源加熱；可在日出或星空下泡露天池。",
+          "fr": "Sur la côte sud-est de l’île, l’une des rares sources chaudes d’eau de mer au monde, chauffée par la roche volcanique sous le récif. Baignez-vous dans les bassins en plein air au lever du soleil ou sous les étoiles."
+        }
+      }
+    ]
+  },
+  "tags": [
+    "white_terror",
+    "human_rights",
+    "martial_law",
+    "outlying_island",
+    "memorial"
+  ],
+  "metadata": {
+    "source": "Wikipedia, CNA news on the 2018 handover and travel listings (place name, managing body, 17 May 1951 checked); other details from general knowledge, not yet checked",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Green_Island_White_Terror_Memorial_Park",
+      "https://www.cna.com.tw/news/firstnews/201805160040.aspx",
+      "https://www.nhrm.gov.tw/"
+    ],
+    "to_verify": [
+      "House number of the park address (將軍岩20號?)",
+      "Oasis Villa years (1972–1987) and which prisoners were held there",
+      "Exact wording of Bo Yang's inscription",
+      "Opening hours and whether entry is free",
+      "Ferry time and Nanliao–park ride time",
+      "Coordinates (approximate, from memory)"
+    ]
+  }
+}

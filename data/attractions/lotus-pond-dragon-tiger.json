@@ -1,0 +1,190 @@
+{
+  "id": "lotus-pond-dragon-tiger",
+  "name": {
+    "zh_TW": "蓮池潭與龍虎塔",
+    "en": "Lotus Pond & Dragon and Tiger Pagodas",
+    "fr": "Étang aux Lotus et pagodes du Dragon et du Tigre"
+  },
+  "location": {
+    "city_zh": "高雄市",
+    "city_en": "Kaohsiung City",
+    "city_fr": "Kaohsiung",
+    "district_zh": "左營區",
+    "district_en": "Zuoying District",
+    "district_fr": "District de Zuoying",
+    "address_zh": "高雄市左營區蓮潭路9號",
+    "address_en": "No. 9, Liantan Rd., Zuoying Dist., Kaohsiung City",
+    "coordinates": {
+      "lat": 22.6826,
+      "lng": 120.2955
+    }
+  },
+  "category": "temple_shrine",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1976,
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Lotus Pond lay beside the Confucian temple of the Qing county town of Fengshan, today's Zuoying, whose 1826 stone gates still stand nearby; the pagodas were built in 1976 by the neighbouring Ciji Temple.",
+    "zh_TW": "蓮池潭原位於清代鳳山縣舊城(今左營)的孔廟旁，附近仍保存1826年興建的石造城門；龍虎塔則由一旁的慈濟宮於1976年興建。",
+    "fr": "L’étang aux Lotus bordait le temple confucéen de Fengshan, chef-lieu de district sous les Qing (l’actuel Zuoying), dont les portes de pierre de 1826 se dressent encore tout près ; les pagodes ont été construites en 1976 par le temple Ciji voisin."
+  },
+  "summary": {
+    "zh_TW": "高雄左營的湖泊，湖畔環繞色彩繽紛的廟宇與寶塔；在龍虎塔從龍口進、虎口出，象徵化凶為吉。",
+    "en": "A lake in Kaohsiung's Zuoying district ringed by colourful temples and pagodas; at the Dragon and Tiger Pagodas you walk in through the dragon's mouth and out through the tiger's to turn bad luck into good.",
+    "fr": "Un lac du district de Zuoying, à Kaohsiung, entouré de temples et de pagodes colorés ; aux pagodes du Dragon et du Tigre, on entre par la gueule du dragon et l’on sort par celle du tigre pour changer la malchance en bonne fortune."
+  },
+  "historical_narrative": {
+    "zh_TW": "左營是清代臺灣最早設立的三縣之一鳳山縣的縣治，1826年興建的石造城牆部分保存至今，列為國定古蹟。蓮池潭位於縣學孔廟旁，因潭中遍植蓮花而得名。二十世紀湖畔陸續興建許多廟宇。主祀醫神保生大帝的慈濟宮，相傳依神明透過乩童的指示，於1976年興建龍虎塔。兩座七層塔矗立水中，以九曲橋相連，據說邪靈只能直行，曲橋可阻擋其進入。附近的春秋閣建於1953年，奉祀關聖帝君。",
+    "en": "Zuoying was the seat of Fengshan County, one of the first three counties of Qing Taiwan; its stone city wall of 1826 partly survives as a National Historic Monument. Lotus Pond lay beside the county Confucian temple, and the lotus flowers that grew in it gave it its name. In the 20th century many temples were built along the shore. Ciji Temple, dedicated to Baosheng Dadi, the god of medicine, built the Dragon and Tiger Pagodas in 1976 after, the story goes, the god told his followers through a spirit medium to do so. The two seven-storey towers stand in the water and are reached by a zigzag bridge, meant to stop evil spirits, which can only travel in straight lines. Nearby, the Spring and Autumn Pavilions of 1953 honour Guan Yu.",
+    "fr": "Zuoying était le chef-lieu du district de Fengshan, l’un des trois premiers districts de Taïwan sous les Qing ; son enceinte de pierre de 1826 subsiste en partie comme monument historique national. L’étang aux Lotus bordait le temple confucéen du district, et les lotus qui y poussaient lui ont donné son nom. Au XXe siècle, de nombreux temples furent bâtis sur ses rives. Le temple Ciji, dédié à Baosheng Dadi, dieu de la médecine, construisit les pagodes du Dragon et du Tigre en 1976, après que, selon la tradition, le dieu en eut donné l’ordre à ses fidèles par la voix d’un médium. Les deux tours de sept étages se dressent dans l’eau et sont reliées à la rive par un pont en zigzag, censé arrêter les mauvais esprits, qui ne peuvent avancer qu’en ligne droite. Tout près, les pavillons du Printemps et de l’Automne, de 1953, honorent Guan Yu."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Late 17th century",
+      "era_category": "Qing Dynasty",
+      "event_zh": "鳳山縣設立，縣治於今左營，縣學孔廟旁有蓮池潭。",
+      "event_en": "Fengshan County is created with its seat at Zuoying; Lotus Pond lies beside its Confucian temple.",
+      "event_fr": "Création du district de Fengshan, avec Zuoying pour chef-lieu ; l’étang aux Lotus borde son temple confucéen."
+    },
+    {
+      "year_or_era": "1826",
+      "era_category": "Qing Dynasty",
+      "event_zh": "鳳山縣舊城改築為石造城牆。",
+      "event_en": "Fengshan's old town is rebuilt with stone walls and gates.",
+      "event_fr": "L’ancienne ville de Fengshan est reconstruite avec des murs et des portes de pierre."
+    },
+    {
+      "year_or_era": "1953",
+      "era_category": "Modern Era",
+      "event_zh": "春秋閣興建，奉祀關聖帝君。",
+      "event_en": "The Spring and Autumn Pavilions are built in honour of Guan Yu.",
+      "event_fr": "Construction des pavillons du Printemps et de l’Automne en l’honneur de Guan Yu."
+    },
+    {
+      "year_or_era": "1976",
+      "era_category": "Modern Era",
+      "event_zh": "慈濟宮興建的龍虎塔落成。",
+      "event_en": "Ciji Temple's Dragon and Tiger Pagodas are completed.",
+      "event_fr": "Achèvement des pagodes du Dragon et du Tigre du temple Ciji."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "這裡展現臺灣民間信仰最具戲劇性的一面，道教、佛教與儒家建築環繞同一座湖，又位於南臺灣最古老的縣城。",
+    "why_it_matters_en": "It shows Taiwanese folk religion at its most theatrical, with Taoist, Buddhist and Confucian buildings around one lake, in the oldest county town of southern Taiwan.",
+    "why_it_matters_fr": "Il montre la religion populaire taïwanaise sous son jour le plus théâtral, avec des édifices taoïstes, bouddhistes et confucéens autour d’un même lac, dans le plus ancien chef-lieu du sud de Taïwan.",
+    "architectural_highlights_zh": "兩座七層寶塔覆以琉璃瓦，由巨大的龍口與虎口進出；塔內壁畫描繪二十四孝等勸善故事。",
+    "architectural_highlights_en": "Twin seven-storey pagodas with glazed tiles, entered through the open mouths of a huge dragon and tiger; inside, painted walls tell moral tales such as the 24 Examples of Filial Piety.",
+    "architectural_highlights_fr": "Deux pagodes jumelles de sept étages couvertes de tuiles vernissées, où l’on entre par les gueules ouvertes d’un immense dragon et d’un tigre ; à l’intérieur, des fresques racontent des récits moraux comme les Vingt-quatre exemples de piété filiale.",
+    "intangible_culture_zh": "每年秋天的左營萬年季，湖畔有廟會遶境與火獅表演。",
+    "intangible_culture_en": "Each autumn the Zuoying Wannian Folk Festival brings temple processions and fire-lion performances to the lake.",
+    "intangible_culture_fr": "Chaque automne, la fête populaire Wannian de Zuoying amène processions de temples et danses du lion de feu au bord du lac."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Go in through the dragon's mouth and out through the tiger's, never the other way round. The stairs inside are narrow and steep. The pagodas were closed for renovation from 2023: check whether you can go inside before you visit.",
+    "etiquette_tips_zh": "請從龍口進、虎口出，切勿反向。塔內樓梯狹窄陡峭。龍虎塔自2023年起封塔整修，前往前請確認是否已開放入內。",
+    "etiquette_tips_fr": "Entrez par la gueule du dragon et sortez par celle du tigre, jamais l’inverse. Les escaliers intérieurs sont étroits et raides. Les pagodes ont été fermées pour rénovation à partir de 2023 : vérifiez avant de venir si l’on peut y entrer.",
+    "must_see_spots_en": [
+      "Dragon and Tiger Pagodas",
+      "Spring and Autumn Pavilions",
+      "Statue of Xuantian Shangdi",
+      "Old City of Fengshan"
+    ],
+    "must_see_spots_zh": [
+      "龍虎塔",
+      "春秋閣",
+      "北極亭玄天上帝像",
+      "鳳山縣舊城"
+    ],
+    "must_see_spots_fr": [
+      "Pagodes du Dragon et du Tigre",
+      "Pavillons du Printemps et de l’Automne",
+      "Statue de Xuantian Shangdi",
+      "Ancienne ville de Fengshan"
+    ],
+    "recommended_duration_min": 90,
+    "transportation_en": "Take a TRA train to Zuoying (Jiucheng) Station and walk about 10 minutes; from Kaohsiung MRT Ecological District Station it is about 15 minutes on foot or by YouBike.",
+    "transportation_zh": "搭臺鐵至左營(舊城)站步行約10分鐘；或從高雄捷運生態園區站步行或騎YouBike約15分鐘。",
+    "transportation_fr": "Prenez le train TRA jusqu’à la gare de Zuoying (Jiucheng) puis marchez environ 10 minutes ; depuis la station de métro Ecological District, comptez environ 15 minutes à pied ou en YouBike.",
+    "best_time_to_visit": "Late afternoon, for warm light on the lake and sunset behind the pagodas; avoid the midday heat in summer.",
+    "best_time_to_visit_zh": "傍晚前往，湖面光線溫暖，夕陽落在塔後；夏天避開正午炎熱。",
+    "best_time_to_visit_fr": "En fin d’après-midi, pour la lumière chaude sur le lac et le coucher du soleil derrière les pagodes ; évitez la chaleur de midi en été.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Dragon and Tiger Pagodas",
+          "zh_TW": "龍虎塔",
+          "fr": "Pagodes du Dragon et du Tigre"
+        },
+        "why": {
+          "en": "Walk in through the dragon's mouth and out through the tiger's to change bad luck into good. Inside, painted walls tell moral tales, and the upper floors look out over the lake and the zigzag bridge.",
+          "zh_TW": "從龍口進、虎口出，象徵去霉運、迎好運；塔內壁畫描繪勸善故事，登上高層可眺望蓮池潭與九曲橋。",
+          "fr": "Entrez par la gueule du dragon et sortez par celle du tigre pour changer la malchance en chance. À l’intérieur, des fresques racontent des récits moraux, et les étages supérieurs donnent sur le lac et le pont en zigzag."
+        }
+      },
+      {
+        "name": {
+          "en": "Spring and Autumn Pavilions",
+          "zh_TW": "春秋閣",
+          "fr": "Pavillons du Printemps et de l’Automne"
+        },
+        "why": {
+          "en": "Two pavilions built in 1953 in honour of Guan Yu, linked to the shore by a long walkway. In front stands a statue of Guanyin riding a dragon, after a legend that she appeared above the clouds on one.",
+          "zh_TW": "1953年為奉祀關聖帝君而建的兩座閣樓，以長廊與岸相連；前方有觀音騎龍像，傳說觀音曾乘龍現身雲端。",
+          "fr": "Deux pavillons bâtis en 1953 en l’honneur de Guan Yu, reliés à la rive par une longue passerelle. Devant se dresse une statue de Guanyin chevauchant un dragon, d’après la légende où elle serait apparue ainsi au-dessus des nuages."
+        }
+      },
+      {
+        "name": {
+          "en": "Statue of Xuantian Shangdi",
+          "zh_TW": "北極亭玄天上帝像",
+          "fr": "Statue de Xuantian Shangdi"
+        },
+        "why": {
+          "en": "A huge statue of the Taoist Emperor of the North stands over the water at the lake's northern end, holding his sword; it is said to be one of the tallest statues of this god in Asia.",
+          "zh_TW": "蓮池潭北側水上的巨大玄天上帝神像，手持寶劍，據稱是亞洲最高的玄天上帝像之一。",
+          "fr": "Une immense statue de l’empereur taoïste du Nord, l’épée à la main, domine l’eau à l’extrémité nord du lac ; ce serait l’une des plus hautes statues de ce dieu en Asie."
+        }
+      },
+      {
+        "name": {
+          "en": "Old City of Fengshan",
+          "zh_TW": "鳳山縣舊城",
+          "fr": "Ancienne ville de Fengshan"
+        },
+        "why": {
+          "en": "A few minutes away, the stone north gate and walls of the Qing county town, built in 1826, are among the best preserved in Taiwan and are a National Historic Monument; carved door gods guard the gate.",
+          "zh_TW": "步行數分鐘可達1826年建造的鳳山縣舊城北門與城牆，是臺灣保存最完整的清代城垣之一，列為國定古蹟，城門兩側有門神浮雕。",
+          "fr": "À quelques minutes, la porte nord et les murs de pierre du chef-lieu Qing, bâtis en 1826, comptent parmi les mieux conservés de Taïwan et sont classés monument historique national ; des dieux gardiens sculptés protègent la porte."
+        }
+      }
+    ]
+  },
+  "tags": [
+    "temple",
+    "pagodas",
+    "folk_religion",
+    "lake",
+    "zuoying"
+  ],
+  "metadata": {
+    "source": "Taiwan Tourism Administration page and news (address, 1976 date and renovation checked); other details from general knowledge, not yet checked",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=2149&sno=0001121",
+      "https://newtalk.tw/news/view/2024-01-05/903833",
+      "https://zh.wikipedia.org/wiki/龍虎塔"
+    ],
+    "to_verify": [
+      "Whether the 2023 renovation is finished and the pagodas are open",
+      "Murals inside (二十四孝 in the dragon pagoda?)",
+      "Spring and Autumn Pavilions 1953",
+      "Xuantian Shangdi statue 'one of the tallest in Asia'",
+      "Station and walking times",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}

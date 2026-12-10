@@ -1,0 +1,184 @@
+{
+  "id": "yilan-ncfta",
+  "name": {
+    "zh_TW": "國立傳統藝術中心宜蘭傳藝園區",
+    "en": "National Center for Traditional Arts (Yilan)",
+    "fr": "Centre national des arts traditionnels (Yilan)"
+  },
+  "location": {
+    "city_zh": "宜蘭縣",
+    "city_en": "Yilan County",
+    "city_fr": "Comté de Yilan",
+    "district_zh": "五結鄉",
+    "district_en": "Wujie Township",
+    "district_fr": "Canton de Wujie",
+    "address_zh": "宜蘭縣五結鄉五濱路二段201號",
+    "address_en": "No. 201, Sec. 2, Wubin Rd., Wujie Township, Yilan County",
+    "coordinates": {
+      "lat": 24.6862,
+      "lng": 121.8247
+    }
+  },
+  "category": "historic_street_district",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 2002,
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Yilan is the birthplace of Taiwanese opera (gezaixi), which grew out of local folk songs in the early 20th century; this park on the Dongshan River keeps it and other traditional crafts and performing arts alive.",
+    "zh_TW": "宜蘭是歌仔戲的發源地，二十世紀初由本地民謠小調發展而成；這座冬山河畔的園區保存並傳承歌仔戲與各項傳統工藝和表演藝術。",
+    "fr": "Yilan est le berceau de l’opéra taïwanais (gezaixi), né des chansons populaires locales au début du XXe siècle ; ce parc au bord de la rivière Dongshan fait vivre cet art et d’autres artisanats et arts de la scène traditionnels."
+  },
+  "summary": {
+    "zh_TW": "羅東附近的河畔園區，有仿清代街景的工藝街坊、傳統建築，每天上演歌仔戲、布袋戲與民俗音樂。",
+    "en": "A riverside park near Luodong with a Qing-style street of craft workshops, historic-style buildings and daily performances of Taiwanese opera, puppetry and folk music.",
+    "fr": "Un parc au bord de la rivière, près de Luodong, avec une rue d’ateliers d’artisans de style Qing, des bâtiments de style ancien et des représentations quotidiennes d’opéra taïwanais, de marionnettes et de musique populaire."
+  },
+  "historical_narrative": {
+    "zh_TW": "清代漢人移民把閩南民謠小調帶到蘭陽平原。二十世紀初，宜蘭一帶的農民在節慶時以這些曲調搬演故事，稱為「本地歌仔」，後發展為歌仔戲，日治時期傳遍全臺，成為以臺語演唱、臺灣自己的戲曲。為保存傳統藝術，政府成立國立傳統藝術中心，宜蘭園區在冬山河畔開園。園內有仿清代街屋的民藝街坊，工藝師在此製作玻璃、木雕、刺繡、捏麵與童玩；有重建的舉人宅第等傳統建築；也有上演歌仔戲、布袋戲與雜技的舞台。",
+    "en": "Han settlers brought the folk tunes of southern Fujian to the Lanyang plain in the Qing era. In the early 20th century farmers around Yilan began to act out stories to these tunes at festivals, a form known as 'local gezaixi' (本地歌仔), which grew into Taiwanese opera and spread across the island in the Japanese era, becoming Taiwan's own opera form, sung in Taiwanese. To preserve such arts the government set up the National Center for Traditional Arts, whose Yilan park opened on the banks of the Dongshan River. It has a Folk Arts Street of shops in Qing style where artisans make glass, wood carvings, embroidery, sugar figures and toys; a reconstructed scholar's house and other traditional buildings; and stages where opera, glove-puppet shows and acrobatics are performed.",
+    "fr": "Sous les Qing, les colons han apportèrent les airs populaires du sud du Fujian dans la plaine de Lanyang. Au début du XXe siècle, les paysans des environs de Yilan se mirent à jouer des histoires sur ces airs lors des fêtes, une forme appelée « gezaixi local » (本地歌仔), devenue l’opéra taïwanais, qui se répandit dans toute l’île à l’époque japonaise et devint l’opéra propre à Taïwan, chanté en taïwanais. Pour préserver ces arts, le gouvernement créa le Centre national des arts traditionnels, dont le parc de Yilan ouvrit sur les rives de la rivière Dongshan. On y trouve une rue des arts populaires aux boutiques de style Qing où des artisans travaillent le verre, sculptent le bois, brodent et façonnent figurines en sucre et jouets ; une maison de lettré reconstruite et d’autres bâtiments traditionnels ; et des scènes où se jouent opéra, marionnettes à gaine et acrobaties."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Qing era",
+      "era_category": "Qing Dynasty",
+      "event_zh": "漢人移民將閩南民謠帶入蘭陽平原。",
+      "event_en": "Han settlers bring southern Fujian folk tunes to the Lanyang plain.",
+      "event_fr": "Les colons han apportent les airs populaires du sud du Fujian dans la plaine de Lanyang."
+    },
+    {
+      "year_or_era": "Early 20th century",
+      "era_category": "Japanese Colonial Era",
+      "event_zh": "宜蘭「本地歌仔」發展為歌仔戲，傳遍全臺。",
+      "event_en": "Yilan's 'local gezaixi' grows into Taiwanese opera and spreads island-wide.",
+      "event_fr": "Le « gezaixi local » de Yilan devient l’opéra taïwanais et se répand dans toute l’île."
+    },
+    {
+      "year_or_era": "2002",
+      "era_category": "Modern Era",
+      "event_zh": "國立傳統藝術中心宜蘭園區開園。",
+      "event_en": "The National Center for Traditional Arts park in Yilan opens.",
+      "event_fr": "Ouverture du parc du Centre national des arts traditionnels à Yilan."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "這裡是少數每天都能一次看到臺灣傳統表演藝術與工藝的地方，而且就在歌仔戲的發源地。",
+    "why_it_matters_en": "It is one of the few places where Taiwan's traditional performing arts and crafts can be seen every day in one place, in the county where Taiwanese opera was born.",
+    "why_it_matters_fr": "C’est l’un des rares endroits où l’on peut voir chaque jour, en un même lieu, les arts de la scène et l’artisanat traditionnels de Taïwan, dans le comté même où est né l’opéra taïwanais.",
+    "architectural_highlights_zh": "民藝街坊仿清代臺灣街屋，有紅磚亭仔腳與木造店面；園區另有重建的傳統宅第與廟宇建築，環繞河畔的水池配置。",
+    "architectural_highlights_en": "The Folk Arts Street copies a Qing-era Taiwanese street with red-brick arcades and wooden shopfronts; the park also has a reconstructed traditional mansion and temple buildings set around ponds by the river.",
+    "architectural_highlights_fr": "La rue des arts populaires reproduit une rue taïwanaise de l’époque Qing, avec arcades de brique rouge et devantures en bois ; le parc compte aussi une demeure traditionnelle reconstruite et des bâtiments de temple disposés autour de bassins au bord de la rivière.",
+    "intangible_culture_zh": "歌仔戲、布袋戲、舞獅，以及捏麵、木雕、紙燈籠等工藝，部分可參加體驗課程。",
+    "intangible_culture_en": "Taiwanese opera, glove puppetry (布袋戲), lion dance and crafts such as sugar-figure making, wood carving and paper lanterns, several taught in hands-on workshops.",
+    "intangible_culture_fr": "Opéra taïwanais, marionnettes à gaine (布袋戲), danse du lion et artisanats comme les figurines en sucre, la sculpture sur bois et les lanternes en papier, dont plusieurs s’apprennent en atelier."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Check the day's performance schedule at the entrance and arrive early for good seats. Ask before photographing artisans at work, and don't use flash during shows. An entry ticket is needed and some workshops cost extra.",
+    "etiquette_tips_zh": "入園時先查看當日演出時刻，提早入座。拍攝工藝師工作前請先詢問，演出時勿使用閃光燈。入園需購票，部分體驗課程另外收費。",
+    "etiquette_tips_fr": "Consultez le programme des spectacles du jour à l’entrée et arrivez tôt pour être bien placé. Demandez avant de photographier les artisans au travail, et pas de flash pendant les spectacles. L’entrée est payante et certains ateliers coûtent en supplément.",
+    "must_see_spots_en": [
+      "Folk Arts Street",
+      "Taiwanese opera performance",
+      "Scholar's mansion",
+      "Dongshan River banks"
+    ],
+    "must_see_spots_zh": [
+      "民藝街坊",
+      "歌仔戲演出",
+      "舉人宅第",
+      "冬山河畔"
+    ],
+    "must_see_spots_fr": [
+      "Rue des arts populaires",
+      "Spectacle d’opéra taïwanais",
+      "Demeure du lettré",
+      "Les berges de la rivière Dongshan"
+    ],
+    "recommended_duration_min": 180,
+    "transportation_en": "Take a train to Luodong Station, then a bus or the Taiwan Tourist Shuttle to the centre, about 30 minutes; from Taipei, buses also run to Luodong.",
+    "transportation_zh": "搭火車至羅東站，轉乘公車或台灣好行至傳藝園區，約30分鐘；從臺北也可搭客運到羅東。",
+    "transportation_fr": "Prenez le train jusqu’à la gare de Luodong, puis un bus ou la navette Taiwan Tourist Shuttle jusqu’au centre, environ 30 minutes ; depuis Taipei, des cars desservent aussi Luodong.",
+    "best_time_to_visit": "A weekday, arriving mid-morning to catch the first performances; avoid typhoon days, as much of it is outdoors.",
+    "best_time_to_visit_zh": "平日上午稍晚抵達，可趕上第一場演出；颱風天不宜，園區大多為戶外空間。",
+    "best_time_to_visit_fr": "Un jour de semaine, en arrivant en milieu de matinée pour les premiers spectacles ; évitez les jours de typhon, car le parc est en grande partie en plein air.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Folk Arts Street",
+          "zh_TW": "民藝街坊",
+          "fr": "Rue des arts populaires"
+        },
+        "why": {
+          "en": "A long street of Qing-style shops where craftspeople work in the open: glass, wood carving, embroidery and traditional sweets and toys. You can watch them work and buy straight from the makers.",
+          "zh_TW": "仿清代街景的長街，工藝師傅在店內現場製作玻璃、木雕、刺繡與傳統糖果玩具，可觀賞並直接向師傅購買。",
+          "fr": "Une longue rue de boutiques de style Qing où les artisans travaillent à la vue de tous : verre, sculpture sur bois, broderie, confiseries et jouets traditionnels. On peut les regarder et acheter directement aux fabricants."
+        }
+      },
+      {
+        "name": {
+          "en": "Taiwanese opera performance",
+          "zh_TW": "歌仔戲演出",
+          "fr": "Spectacle d’opéra taïwanais"
+        },
+        "why": {
+          "en": "Gezaixi was born in Yilan, so a performance here, with sung dialogue in Taiwanese, bright costumes and stylised gestures, means seeing the art in its home county. Shows are short and suit newcomers.",
+          "zh_TW": "歌仔戲發源於宜蘭，在此觀賞以臺語唱念、服飾華麗、身段講究的演出，等於在發源地看戲；演出精簡，適合初次觀賞。",
+          "fr": "Le gezaixi est né à Yilan : y voir un spectacle, avec ses dialogues chantés en taïwanais, ses costumes éclatants et ses gestes stylisés, c’est voir cet art sur sa terre natale. Les spectacles sont courts et conviennent aux néophytes."
+        }
+      },
+      {
+        "name": {
+          "en": "Scholar's mansion",
+          "zh_TW": "舉人宅第",
+          "fr": "Demeure du lettré"
+        },
+        "why": {
+          "en": "A reconstruction of a 19th-century Yilan scholar-official's house, with a front courtyard, ancestral hall and carved woodwork, which shows how the family of a successful examination candidate lived.",
+          "zh_TW": "重建的十九世紀宜蘭舉人宅第，有前埕、正廳與精緻木雕，呈現科舉功名家族的生活樣貌。",
+          "fr": "Une reconstitution de la maison d’un lettré-fonctionnaire de Yilan au XIXe siècle, avec cour d’entrée, hall des ancêtres et boiseries sculptées, qui montre comment vivait la famille d’un lauréat des examens impériaux."
+        }
+      },
+      {
+        "name": {
+          "en": "Dongshan River banks",
+          "zh_TW": "冬山河畔",
+          "fr": "Les berges de la rivière Dongshan"
+        },
+        "why": {
+          "en": "The park lies on the Dongshan River, one of Taiwan's first rivers restored for leisure; walk along the bank at dusk, when the water reflects the old-style rooftops.",
+          "zh_TW": "園區緊鄰冬山河，這條河是臺灣最早整治為休閒親水空間的河川之一；黃昏沿河岸散步，水面倒映仿古屋頂。",
+          "fr": "Le parc borde la rivière Dongshan, l’une des premières rivières de Taïwan aménagées pour les loisirs ; promenez-vous sur la berge au crépuscule, quand l’eau reflète les toits de style ancien."
+        }
+      }
+    ]
+  },
+  "tags": [
+    "taiwanese_opera",
+    "crafts",
+    "folk_arts",
+    "yilan",
+    "performing_arts"
+  ],
+  "metadata": {
+    "source": "Travel guides (address checked); opening year and history from general knowledge, not yet checked",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://www.ncfta.gov.tw/",
+      "https://travel.yam.com/place/29642",
+      "https://zh.wikipedia.org/wiki/國立傳統藝術中心"
+    ],
+    "to_verify": [
+      "Opening year of the Yilan park (2002)",
+      "Origin of gezaixi in Yilan (員山結頭份?) and dating",
+      "Name and status of the scholar's mansion (黃舉人宅?)",
+      "Ticket price and opening hours",
+      "Bus route from Luodong",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}

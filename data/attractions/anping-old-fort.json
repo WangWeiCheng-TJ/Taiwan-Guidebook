@@ -1,0 +1,207 @@
+{
+  "id": "anping-old-fort",
+  "name": {
+    "zh_TW": "安平古堡(熱蘭遮城)",
+    "en": "Anping Old Fort (Fort Zeelandia)",
+    "fr": "Vieux fort d’Anping (fort Zeelandia)"
+  },
+  "location": {
+    "city_zh": "臺南市",
+    "city_en": "Tainan City",
+    "city_fr": "Tainan",
+    "district_zh": "安平區",
+    "district_en": "Anping District",
+    "district_fr": "District d’Anping",
+    "address_zh": "臺南市安平區國勝路82號",
+    "address_en": "No. 82, Guosheng Rd., Anping Dist., Tainan City",
+    "coordinates": {
+      "lat": 23.0015,
+      "lng": 120.1606
+    }
+  },
+  "category": "historical_fortress",
+  "eras": [
+    "Dutch & Spanish Era (1624–1662)",
+    "Kingdom of Tungning (1661–1683)",
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1624,
+  "heritage_status": "National Historic Monument (國定古蹟)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Fort Zeelandia, begun by the Dutch East India Company in 1624, was the seat of Dutch rule in Taiwan until Koxinga took it in 1662; most of what stands on top dates from the Japanese era and later, while the brick south wall of the outer fort is original.",
+    "zh_TW": "熱蘭遮城由荷蘭東印度公司於1624年動工，是荷蘭統治臺灣的中心，1662年鄭成功攻下；城上建築多為日治時期以後所建，外城南壁的紅磚牆才是荷蘭時期遺構。",
+    "fr": "Le fort Zeelandia, commencé par la Compagnie néerlandaise des Indes orientales en 1624, fut le siège du pouvoir hollandais à Taïwan jusqu’à sa prise par Koxinga en 1662 ; l’essentiel de ce qui se dresse au sommet date de l’époque japonaise ou d’après, mais le mur sud en brique de la ville extérieure est d’origine."
+  },
+  "summary": {
+    "zh_TW": "1624年起荷蘭東印度公司在臺灣的總部熱蘭遮城遺址，1662年鄭成功攻下此城，結束荷蘭統治；日治時期的平台與瞭望塔下方，仍留有被榕樹根盤繞的17世紀紅磚城牆。",
+    "en": "The site of Fort Zeelandia, the Dutch East India Company's headquarters in Taiwan from 1624, whose fall to Koxinga in 1662 ended Dutch rule; a 17th-century brick wall gripped by banyan roots survives below a Japanese-era terrace and lookout tower.",
+    "fr": "Le site du fort Zeelandia, quartier général de la Compagnie néerlandaise des Indes orientales à Taïwan à partir de 1624, dont la chute face à Koxinga en 1662 mit fin à la domination hollandaise ; un mur de brique du XVIIe siècle enserré de racines de banians subsiste sous une terrasse et une tour de guet de l’époque japonaise."
+  },
+  "historical_narrative": {
+    "zh_TW": "1624年荷蘭東印度公司被明朝逐出澎湖，轉往今臺南外海名為「大員」的沙洲建城，1627年定名熱蘭遮城，約1634年完工，有方形內城與城牆環繞的外城。荷蘭人在此經營鹿皮、蔗糖與生絲貿易，並統治西部平原。1661年鄭成功登陸，圍城九個月，荷蘭長官揆一於1662年初投降。鄭氏家族入住此城，民間稱為「王城」。清代城堡逐漸荒廢，1870年代部分城磚被拆去興建億載金城。1930年日本人剷平內城，在其上築平台並興建西式海關宿舍，後經改建成為今日帶瞭望塔的樣貌。",
+    "en": "In 1624 the Dutch East India Company (VOC), forced out of the Penghu islands by the Ming, moved to a sandbar called Tayouan off the coast of today's Tainan and began a fort, named Zeelandia in 1627 and finished around 1634, with a square inner fort and a walled outer town. From here the Dutch ran the trade in deer skins, sugar and silk and governed the western plains. In 1661 the Ming loyalist Zheng Chenggong (Koxinga) landed and besieged the fort for nine months; Governor Frederick Coyett surrendered in early 1662. The Zheng family lived in the fort, which locals called the King's Castle (王城). Under the Qing it decayed, and in the 1870s some of its bricks were reused to build the Eternal Golden Castle. In 1930 the Japanese levelled the inner fort and built a terrace with a Western-style house for customs officials on top, which was later remodelled with the lookout tower seen today.",
+    "fr": "En 1624, la Compagnie néerlandaise des Indes orientales (VOC), chassée des îles Penghu par les Ming, s’installa sur un banc de sable appelé Tayouan, au large de l’actuelle Tainan, et y commença un fort, baptisé Zeelandia en 1627 et achevé vers 1634, avec un fort intérieur carré et une ville extérieure fortifiée. De là, les Hollandais dirigeaient le commerce des peaux de cerf, du sucre et de la soie et gouvernaient les plaines de l’ouest. En 1661, le loyaliste Ming Zheng Chenggong (Koxinga) débarqua et assiégea le fort pendant neuf mois ; le gouverneur Frederick Coyett capitula au début de 1662. La famille Zheng s’installa dans le fort, que les habitants appelèrent le château du Roi (王城). Sous les Qing, il se délabra, et dans les années 1870 une partie de ses briques servit à bâtir le fort Eternal Golden Castle. En 1930, les Japonais rasèrent le fort intérieur et bâtirent au-dessus une terrasse portant une maison de style occidental pour les douaniers, remaniée plus tard avec la tour de guet que l’on voit aujourd’hui."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1624",
+      "era_category": "Dutch Formosa",
+      "event_zh": "荷蘭東印度公司在大員沙洲開始築城。",
+      "event_en": "The Dutch East India Company begins building a fort on the Tayouan sandbar.",
+      "event_fr": "La Compagnie néerlandaise des Indes orientales commence un fort sur le banc de sable de Tayouan."
+    },
+    {
+      "year_or_era": "c. 1634",
+      "era_category": "Dutch Formosa",
+      "event_zh": "熱蘭遮城大致完工。",
+      "event_en": "Fort Zeelandia is largely complete.",
+      "event_fr": "Le fort Zeelandia est en grande partie achevé."
+    },
+    {
+      "year_or_era": "1662",
+      "era_category": "Kingdom of Tungning",
+      "event_zh": "鄭成功圍城九個月後，荷蘭長官揆一投降。",
+      "event_en": "After a nine-month siege, Governor Coyett surrenders to Koxinga.",
+      "event_fr": "Après un siège de neuf mois, le gouverneur Coyett capitule devant Koxinga."
+    },
+    {
+      "year_or_era": "1870s",
+      "era_category": "Qing Dynasty",
+      "event_zh": "部分城磚被拆用於興建億載金城。",
+      "event_en": "Some of the fort's bricks are reused to build the Eternal Golden Castle.",
+      "event_fr": "Une partie des briques du fort sert à bâtir l’Eternal Golden Castle."
+    },
+    {
+      "year_or_era": "1930",
+      "era_category": "Japanese Colonial Era",
+      "event_zh": "日本人剷平內城，興建平台與海關宿舍。",
+      "event_en": "The Japanese level the inner fort and build a terrace and customs officers' house.",
+      "event_fr": "Les Japonais rasent le fort intérieur et bâtissent une terrasse et une maison pour les douaniers."
+    },
+    {
+      "year_or_era": "1983",
+      "era_category": "Modern Era",
+      "event_zh": "指定為一級古蹟(今國定古蹟)。",
+      "event_en": "Designated a first-grade historic site, now a National Historic Monument.",
+      "event_fr": "Classé site historique de première catégorie, aujourd’hui monument historique national."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "臺灣在此進入世界文字記載的歷史：荷蘭人在此留下的檔案是研究17世紀臺灣的主要史料，鄭成功的勝利則開啟此後兩百多年的漢人政權統治。",
+    "why_it_matters_en": "This is where Taiwan entered written world history: the Dutch records kept here are a main source for 17th-century Taiwan, and Koxinga's victory began more than two centuries of Chinese rule.",
+    "why_it_matters_fr": "C’est ici que Taïwan est entrée dans l’histoire écrite du monde : les archives hollandaises tenues ici sont une source majeure sur la Taïwan du XVIIe siècle, et la victoire de Koxinga a ouvert plus de deux siècles de domination chinoise.",
+    "architectural_highlights_zh": "現存的外城南壁以荷蘭時期紅磚砌成，相傳以糖水、糯米汁與蚵殼灰調製灰漿黏合，如今被榕樹根盤繞；內城基座則埋在日治時期的平台下方。",
+    "architectural_highlights_en": "The surviving south wall of the outer fort is built of Dutch-era bricks, traditionally said to be bonded with a mortar of sugar, glutinous rice and shell lime, and is now held by banyan roots; the base of the inner fort lies under the Japanese-era terrace.",
+    "architectural_highlights_fr": "Le mur sud subsistant de la ville extérieure est fait de briques de l’époque hollandaise, liées, dit-on, par un mortier de sucre, de riz gluant et de chaux de coquillages, et aujourd’hui tenues par les racines de banians ; la base du fort intérieur se trouve sous la terrasse de l’époque japonaise.",
+    "intangible_culture_zh": "安平民宅門楣上至今仍可見避邪的劍獅，這項習俗常被認為與明鄭時期的軍隊有關。",
+    "intangible_culture_en": "Houses in Anping still carry sword-lion (劍獅) plaques over their doors to ward off evil, a custom often linked to the Zheng-era soldiers.",
+    "intangible_culture_fr": "Les maisons d’Anping portent encore au-dessus de leur porte des plaques de lion à l’épée (劍獅) contre le mauvais sort, une coutume souvent associée aux soldats de l’époque Zheng."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Don't climb on the old walls or the banyan roots. There's little shade on the terrace, so bring water in summer. The exhibition rooms are small: let groups pass.",
+    "etiquette_tips_zh": "請勿攀爬古城牆與榕樹根。平台少有遮蔭，夏天請帶水。展示室空間不大，遇到團體請禮讓。",
+    "etiquette_tips_fr": "Ne grimpez pas sur les vieux murs ni sur les racines de banians. La terrasse offre peu d’ombre : prenez de l’eau en été. Les salles d’exposition sont petites : laissez passer les groupes.",
+    "must_see_spots_en": [
+      "South wall of the outer fort",
+      "Lookout tower",
+      "Exhibition rooms on Fort Zeelandia",
+      "Koxinga statue and cannons"
+    ],
+    "must_see_spots_zh": [
+      "外城南壁遺跡",
+      "瞭望塔",
+      "熱蘭遮城展示室",
+      "鄭成功像與古砲"
+    ],
+    "must_see_spots_fr": [
+      "Mur sud de la ville extérieure",
+      "Tour de guet",
+      "Salles d’exposition sur le fort Zeelandia",
+      "Statue de Koxinga et canons"
+    ],
+    "recommended_duration_min": 60,
+    "transportation_en": "From Tainan Railway Station take a city bus towards Anping (routes 2 or 88, the Taiwan Tourist Shuttle) to Anping Old Fort, about 30 minutes; it is a short walk from Anping Old Street.",
+    "transportation_zh": "從臺南火車站搭往安平的市區公車(2路或台灣好行88)至「安平古堡」站，約30分鐘；距安平老街步行即可到達。",
+    "transportation_fr": "Depuis la gare de Tainan, prenez un bus urbain vers Anping (lignes 2 ou 88, la navette Taiwan Tourist Shuttle) jusqu’à Anping Old Fort, environ 30 minutes ; c’est à deux pas de la vieille rue d’Anping.",
+    "best_time_to_visit": "Late afternoon, then walk on to Anping Old Street or the coast for sunset; avoid midday in summer.",
+    "best_time_to_visit_zh": "傍晚前往，之後步行到安平老街或海邊看夕陽；夏天避開正午。",
+    "best_time_to_visit_fr": "En fin d’après-midi, puis poursuivez à pied vers la vieille rue d’Anping ou la côte pour le coucher du soleil ; évitez la mi-journée en été.",
+    "must_see": [
+      {
+        "name": {
+          "en": "South wall of the outer fort",
+          "zh_TW": "外城南壁遺跡",
+          "fr": "Mur sud de la ville extérieure"
+        },
+        "why": {
+          "en": "This stretch of red brick wall is the main surviving piece of 17th-century Fort Zeelandia, nearly 400 years old. Banyan roots have grown into and over the bricks and now hold parts of the wall together.",
+          "zh_TW": "這段紅磚牆是熱蘭遮城現存最主要的17世紀遺構，已近400年，老榕樹根盤繞包覆磚牆，反而撐住了部分牆體。",
+          "fr": "Ce pan de mur en brique rouge est le principal vestige du fort Zeelandia du XVIIe siècle, vieux de près de 400 ans. Les racines de banians ont poussé dans et sur les briques, et tiennent aujourd’hui des parties du mur."
+        }
+      },
+      {
+        "name": {
+          "en": "Lookout tower",
+          "zh_TW": "瞭望塔",
+          "fr": "Tour de guet"
+        },
+        "why": {
+          "en": "Climb the white tower for a view over Anping's rooftops towards the old harbour and the sea. The tower is not Dutch: it belongs to the building put up on the levelled inner fort in the Japanese era and changed later.",
+          "zh_TW": "登上白色瞭望塔可俯瞰安平屋頂、舊港與海；塔並非荷蘭時期所建，而屬於日治時期在剷平的內城上興建、後經改建的建築。",
+          "fr": "Montez dans la tour blanche pour voir les toits d’Anping jusqu’au vieux port et à la mer. La tour n’est pas hollandaise : elle appartient au bâtiment élevé sur le fort intérieur rasé à l’époque japonaise, puis remanié."
+        }
+      },
+      {
+        "name": {
+          "en": "Exhibition rooms on Fort Zeelandia",
+          "zh_TW": "熱蘭遮城展示室",
+          "fr": "Salles d’exposition sur le fort Zeelandia"
+        },
+        "why": {
+          "en": "Rooms near the terrace show models of the 17th-century fort and town, Dutch maps and finds from excavations, which help you picture how large the original fort was.",
+          "zh_TW": "平台旁的展示室有17世紀城堡與市鎮模型、荷蘭古地圖與考古出土文物，幫助想像原本城堡的規模。",
+          "fr": "Des salles près de la terrasse présentent des maquettes du fort et de la ville du XVIIe siècle, des cartes hollandaises et des objets de fouilles, qui aident à imaginer la taille du fort d’origine."
+        }
+      },
+      {
+        "name": {
+          "en": "Koxinga statue and cannons",
+          "zh_TW": "鄭成功像與古砲",
+          "fr": "Statue de Koxinga et canons"
+        },
+        "why": {
+          "en": "A statue of Zheng Chenggong stands in the grounds and old cannons line the terrace. They recall the siege of 1661–62 that ended Dutch rule and began the Zheng family's Kingdom of Tungning.",
+          "zh_TW": "園區立有鄭成功像，平台邊排列古砲，紀念1661至1662年終結荷蘭統治、開啟明鄭時代的圍城之戰。",
+          "fr": "Une statue de Zheng Chenggong se dresse dans l’enceinte et de vieux canons bordent la terrasse. Ils rappellent le siège de 1661–1662 qui mit fin à la domination hollandaise et ouvrit le royaume de Tungning des Zheng."
+        }
+      }
+    ]
+  },
+  "tags": [
+    "dutch_formosa",
+    "fortress",
+    "koxinga",
+    "national_monument",
+    "anping"
+  ],
+  "metadata": {
+    "source": "Taiwan Tourism Administration page (address, coordinates, 1624 checked); other history from general knowledge, not yet checked",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=147&sNo=0001119",
+      "https://zh.wikipedia.org/wiki/熱蘭遮城",
+      "https://travel.yam.com/article/83137"
+    ],
+    "to_verify": [
+      "Name and current state of the exhibition rooms (熱蘭遮城博物館?)",
+      "When the lookout tower took its present form (post-war remodelling?)",
+      "Mortar recipe (sugar, glutinous rice, shell lime): traditional claim",
+      "1983 first-grade designation",
+      "Bus routes 2 and 88"
+    ]
+  }
+}

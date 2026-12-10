@@ -1,0 +1,205 @@
+{
+  "id": "taroko-gorge",
+  "name": {
+    "zh_TW": "太魯閣峽谷與七星潭",
+    "en": "Taroko Gorge & Qixingtan Coast",
+    "fr": "Gorges de Taroko et côte de Qixingtan"
+  },
+  "location": {
+    "city_zh": "花蓮縣",
+    "city_en": "Hualien County",
+    "city_fr": "Comté de Hualien",
+    "district_zh": "秀林鄉",
+    "district_en": "Xiulin Township",
+    "district_fr": "Canton de Xiulin",
+    "address_zh": "花蓮縣秀林鄉富世村富世291號(太魯閣國家公園遊客中心)",
+    "address_en": "No. 291, Fushi, Fushi Village, Xiulin Township, Hualien County (Taroko National Park Visitor Center)",
+    "coordinates": {
+      "lat": 24.1588,
+      "lng": 121.6219
+    }
+  },
+  "category": "natural_cultural_landscape",
+  "eras": [
+    "Prehistoric & Indigenous",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1986,
+  "heritage_status": "Taroko National Park (太魯閣國家公園), established 1986",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "The gorge is the homeland of the Truku people, who fought the Japanese colonial army in the Truku War of 1914; the road through it, the Central Cross-Island Highway, was cut largely by hand by retired soldiers in 1956–60, at the cost of over 200 lives.",
+    "zh_TW": "峽谷是太魯閣族的家園，1914年曾與日本殖民軍爆發太魯閣戰役；穿越峽谷的中橫公路由退除役官兵於1956至1960年間以人力為主開鑿，二百餘人殉職。",
+    "fr": "Les gorges sont la terre des Truku, qui combattirent l’armée coloniale japonaise lors de la guerre de Truku en 1914 ; la route qui les traverse, la Central Cross-Island Highway, fut creusée en grande partie à la main par des soldats démobilisés en 1956–1960, au prix de plus de 200 vies."
+  },
+  "summary": {
+    "zh_TW": "立霧溪切穿大理石形成數百公尺高的峭壁，沿崖有步道，岩壁上有祠廟；附近海岸的七星潭是面向太平洋的弧形礫石灘。2024年地震重創峽谷，許多步道仍未開放。",
+    "en": "A marble gorge where the Liwu River has cut cliffs hundreds of metres high, with trails along its walls and shrines on its ledges; on the coast nearby, Qixingtan is a crescent pebble beach facing the Pacific. The 2024 earthquake badly damaged the gorge and many trails remain closed.",
+    "fr": "Des gorges de marbre où la rivière Liwu a creusé des falaises hautes de centaines de mètres, avec des sentiers à flanc de paroi et des sanctuaires sur les corniches ; sur la côte voisine, Qixingtan est une plage de galets en croissant face au Pacifique. Le séisme de 2024 a gravement endommagé les gorges et de nombreux sentiers restent fermés."
+  },
+  "historical_narrative": {
+    "zh_TW": "太魯閣族數百年前自中央山脈西側翻山遷來，在立霧溪沿岸台地建立部落。1914年日本殖民政府動員數千名軍警發動太魯閣戰役，戰後許多部落被迫遷往平地。1956至1960年中華民國以退除役官兵為主力、多靠人力開鑿穿越峽谷的中橫公路，212人殉職，長春祠即為紀念他們而建。1986年太魯閣國家公園成立，2004年太魯閣族正名為獨立的原住民族。2024年4月3日規模7.2的地震在峽谷引發大規模崩塌；遊客中心與部分步道已重新開放，但其他步道與部分公路仍封閉或僅白天通行。往南不遠、靠近花蓮市的七星潭，則是群山入海處的弧形礫石海岸。",
+    "en": "The Truku (Taroko) people crossed the mountains from the west several centuries ago and built villages on the terraces along the Liwu River. In 1914 the Japanese colonial government sent thousands of soldiers and police against them in the Truku War, after which many villages were moved down to the plain. From 1956 to 1960 the Republic of China built the Central Cross-Island Highway through the gorge, largely by hand, with retired soldiers; 212 workers died, and the Eternal Spring Shrine was built in their memory. Taroko National Park was founded in 1986, and the Truku were recognised as a distinct indigenous people in 2004. On 3 April 2024 a magnitude 7.2 earthquake set off huge landslides in the gorge; the visitor centre and some trails have reopened, but others, and parts of the highway, remain closed or open only by day. Qixingtan, a short drive south near Hualien city, is a curving pebble shore where the mountains meet the sea.",
+    "fr": "Les Truku (Taroko) franchirent les montagnes depuis l’ouest il y a plusieurs siècles et bâtirent des villages sur les terrasses de la rivière Liwu. En 1914, le gouvernement colonial japonais lança contre eux des milliers de soldats et de policiers lors de la guerre de Truku, après laquelle de nombreux villages furent déplacés vers la plaine. De 1956 à 1960, la République de Chine construisit à travers les gorges la Central Cross-Island Highway, en grande partie à la main, avec des soldats démobilisés ; 212 ouvriers y perdirent la vie, et le sanctuaire de l’Éternel Printemps fut bâti à leur mémoire. Le parc national de Taroko fut créé en 1986, et les Truku furent reconnus comme peuple autochtone distinct en 2004. Le 3 avril 2024, un séisme de magnitude 7,2 provoqua d’énormes glissements de terrain dans les gorges ; le centre d’accueil et certains sentiers ont rouvert, mais d’autres, ainsi que des tronçons de la route, restent fermés ou ouverts de jour seulement. Qixingtan, à peu de distance au sud près de la ville de Hualien, est un rivage de galets incurvé où la montagne rencontre la mer."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Centuries ago",
+      "era_category": "Indigenous",
+      "event_zh": "太魯閣族自中央山脈西側遷入立霧溪流域。",
+      "event_en": "The Truku move into the Liwu River valley from west of the Central Range.",
+      "event_fr": "Les Truku s’installent dans la vallée de la Liwu depuis l’ouest de la chaîne centrale."
+    },
+    {
+      "year_or_era": "1914",
+      "era_category": "Japanese Colonial Era",
+      "event_zh": "太魯閣戰役，部落其後被迫遷移。",
+      "event_en": "The Truku War; villages are later forced to move.",
+      "event_fr": "La guerre de Truku ; les villages sont ensuite contraints de se déplacer."
+    },
+    {
+      "year_or_era": "1956–1960",
+      "era_category": "Modern Era",
+      "event_zh": "中橫公路開鑿，212人殉職。",
+      "event_en": "The Central Cross-Island Highway is built; 212 workers die.",
+      "event_fr": "Construction de la Central Cross-Island Highway ; 212 ouvriers meurent."
+    },
+    {
+      "year_or_era": "1986",
+      "era_category": "Modern Era",
+      "event_zh": "太魯閣國家公園成立。",
+      "event_en": "Taroko National Park is established.",
+      "event_fr": "Création du parc national de Taroko."
+    },
+    {
+      "year_or_era": "2004",
+      "era_category": "Modern Era",
+      "event_zh": "太魯閣族正名為臺灣原住民族之一。",
+      "event_en": "The Truku are officially recognised as one of Taiwan's indigenous peoples.",
+      "event_fr": "Les Truku sont officiellement reconnus comme l’un des peuples autochtones de Taïwan."
+    },
+    {
+      "year_or_era": "2024",
+      "era_category": "Modern Era",
+      "event_zh": "4月3日花蓮大地震重創峽谷步道與公路。",
+      "event_en": "The 3 April Hualien earthquake badly damages the gorge's trails and road.",
+      "event_fr": "Le séisme de Hualien du 3 avril endommage gravement les sentiers et la route des gorges."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "這裡是臺灣最知名的自然景觀，原住民族歷史、殖民征服與戰後建設在同一條溪谷交會。",
+    "why_it_matters_en": "It is Taiwan's best-known natural landscape, and a place where indigenous history, colonial conquest and post-war nation-building meet along one river.",
+    "why_it_matters_fr": "C’est le paysage naturel le plus connu de Taïwan, et un lieu où se croisent, le long d’une même rivière, l’histoire autochtone, la conquête coloniale et la construction nationale d’après-guerre.",
+    "architectural_highlights_zh": "立霧溪切割出的大理石峭壁與燕子口等峽谷窄處；人文地標有瀑布上方的長春祠、開鑿隧道的公路與步道上的吊橋。",
+    "architectural_highlights_en": "Marble cliffs and narrows carved by the Liwu River, such as Swallow Grotto; man-made landmarks include the Eternal Spring Shrine above a waterfall, the tunnelled highway and suspension bridges along the trails.",
+    "architectural_highlights_fr": "Falaises de marbre et défilés creusés par la Liwu, comme la grotte des Hirondelles ; parmi les ouvrages humains, le sanctuaire de l’Éternel Printemps au-dessus d’une cascade, la route en tunnels et les ponts suspendus des sentiers.",
+    "intangible_culture_zh": "太魯閣族的織布、已不再施行的紋面傳統記憶，以及部落舉行的感恩祭(Mgay Bari)。",
+    "intangible_culture_en": "Truku weaving, the memory of facial tattooing (no longer practised) and the Mgay Bari thanksgiving festival held in Truku villages.",
+    "intangible_culture_fr": "Le tissage truku, le souvenir des tatouages faciaux (qui ne se pratiquent plus) et la fête d’action de grâce Mgay Bari célébrée dans les villages truku."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Check Taroko National Park's website on the day for which roads and trails are open; rockfall is a real risk, so wear a helmet where required and don't stop under cliffs. Some trails need permits booked ahead. At Qixingtan, don't swim: the beach drops steeply and the waves are dangerous.",
+    "etiquette_tips_zh": "出發當天請查太魯閣國家公園官網，確認哪些道路與步道開放；落石風險真實存在，規定處請戴安全帽，不要在崖下停留。部分步道需事先申請入園。七星潭請勿下水：海灘陡降、浪大危險。",
+    "etiquette_tips_fr": "Consultez le jour même le site du parc national de Taroko pour savoir quelles routes et quels sentiers sont ouverts ; le risque de chutes de pierres est réel : portez un casque là où c’est exigé et ne vous arrêtez pas sous les falaises. Certains sentiers demandent un permis à réserver à l’avance. À Qixingtan, ne vous baignez pas : la plage plonge brusquement et les vagues sont dangereuses.",
+    "must_see_spots_en": [
+      "Taroko Visitor Center and terrace trail",
+      "Swallow Grotto",
+      "Eternal Spring Shrine",
+      "Qixingtan Beach"
+    ],
+    "must_see_spots_zh": [
+      "太魯閣遊客中心與台地步道",
+      "燕子口",
+      "長春祠",
+      "七星潭"
+    ],
+    "must_see_spots_fr": [
+      "Centre d’accueil de Taroko et sentier du plateau",
+      "La grotte des Hirondelles",
+      "Sanctuaire de l’Éternel Printemps",
+      "Plage de Qixingtan"
+    ],
+    "recommended_duration_min": 360,
+    "transportation_en": "Take a train to Hualien or Xincheng (Taroko) Station, then bus 310 or 310A to the Taroko Visitor Center; Qixingtan is about 20 minutes by taxi from Hualien Station, and some 310 buses stop there too.",
+    "transportation_zh": "搭火車至花蓮站或新城(太魯閣)站，轉乘310或310A公車至太魯閣遊客中心；七星潭距花蓮站搭計程車約20分鐘，部分310班次也有停靠。",
+    "transportation_fr": "Prenez le train jusqu’à Hualien ou Xincheng (Taroko), puis le bus 310 ou 310A jusqu’au centre d’accueil de Taroko ; Qixingtan est à environ 20 minutes en taxi de la gare de Hualien, et certains bus 310 y passent aussi.",
+    "best_time_to_visit": "Spring and autumn mornings; avoid typhoon season and heavy rain, when roads close for rockfall. Go to Qixingtan at dawn for the sunrise.",
+    "best_time_to_visit_zh": "春秋兩季的早晨；避開颱風季與豪雨，道路常因落石封閉。清晨到七星潭看日出。",
+    "best_time_to_visit_fr": "Les matins de printemps et d’automne ; évitez la saison des typhons et les fortes pluies, quand les routes ferment pour chutes de pierres. Allez à Qixingtan à l’aube pour le lever du soleil.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Taroko Visitor Center and terrace trail",
+          "zh_TW": "太魯閣遊客中心與台地步道",
+          "fr": "Centre d’accueil de Taroko et sentier du plateau"
+        },
+        "why": {
+          "en": "The first stop at the mouth of the gorge, with exhibitions on the geology and the Truku people, up-to-date trail information and a short terrace walk looking into the gorge. It reopened after the 2024 earthquake.",
+          "zh_TW": "峽谷口的第一站，有地質與太魯閣族展示、最新步道資訊，以及可眺望峽谷的短程台地步道，2024年震後已重新開放。",
+          "fr": "Première étape à l’entrée des gorges, avec des expositions sur la géologie et les Truku, des informations à jour sur les sentiers et une courte promenade sur le plateau avec vue sur les gorges. Il a rouvert après le séisme de 2024."
+        }
+      },
+      {
+        "name": {
+          "en": "Swallow Grotto",
+          "zh_TW": "燕子口",
+          "fr": "La grotte des Hirondelles"
+        },
+        "why": {
+          "en": "Here the gorge is so narrow that the cliffs almost meet overhead, and swifts once nested in the holes in the marble walls. Check whether this section is open: it was hit hard by rockfall in 2024.",
+          "zh_TW": "此處峽谷極窄，兩岸峭壁幾乎相接，昔日雨燕在大理石壁的孔洞築巢；2024年落石嚴重，請先確認是否開放。",
+          "fr": "Ici, les gorges sont si étroites que les falaises se rejoignent presque au-dessus de la tête, et des martinets nichaient autrefois dans les trous des parois de marbre. Vérifiez si ce tronçon est ouvert : il a été durement touché par les chutes de pierres en 2024."
+        }
+      },
+      {
+        "name": {
+          "en": "Eternal Spring Shrine",
+          "zh_TW": "長春祠",
+          "fr": "Sanctuaire de l’Éternel Printemps"
+        },
+        "why": {
+          "en": "A shrine built over a waterfall in memory of the 212 workers who died building the Central Cross-Island Highway. It was damaged in the 2024 earthquake; view it from the roadside lookout when access is allowed.",
+          "zh_TW": "為紀念興建中橫公路殉職的212人而建，祠前有瀑布流瀉；2024年地震受損，開放時可在路旁觀景點眺望。",
+          "fr": "Un sanctuaire bâti au-dessus d’une cascade en mémoire des 212 ouvriers morts en construisant la Central Cross-Island Highway. Endommagé par le séisme de 2024, il se contemple depuis le belvédère au bord de la route quand l’accès est autorisé."
+        }
+      },
+      {
+        "name": {
+          "en": "Qixingtan Beach",
+          "zh_TW": "七星潭",
+          "fr": "Plage de Qixingtan"
+        },
+        "why": {
+          "en": "A long crescent of grey and white pebbles north of Hualien city, with the Central Range rising behind. People come for sunrise over the Pacific and to stack stones, not to swim: the shore drops off steeply.",
+          "zh_TW": "花蓮市北邊的弧形礫石海灣，背倚中央山脈；適合看太平洋日出、疊石頭，但海灘陡降、浪大，請勿下水。",
+          "fr": "Un long croissant de galets gris et blancs au nord de la ville de Hualien, adossé à la chaîne centrale. On y vient pour le lever du soleil sur le Pacifique et pour empiler des galets, pas pour se baigner : le rivage plonge brusquement."
+        }
+      }
+    ]
+  },
+  "tags": [
+    "gorge",
+    "national_park",
+    "truku",
+    "hiking",
+    "coast"
+  ],
+  "metadata": {
+    "source": "News on post-earthquake reopening and travel features (visitor-centre address, buses, Qixingtan checked); history from general knowledge, not yet checked",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://www.taroko.gov.tw/",
+      "https://smiletaiwan.cw.com.tw/article/6875",
+      "https://smiletaiwan.cw.com.tw/article/8397",
+      "https://www.taiwan.net.tw/m1.aspx?id=9488&sno=0001124"
+    ],
+    "to_verify": [
+      "Which trails and sections are open now (Swallow Grotto, Eternal Spring Shrine, Shakadang)",
+      "Highway death toll (212) and years",
+      "Truku recognition date (2004) and Mgay Bari",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}

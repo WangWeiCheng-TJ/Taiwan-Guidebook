@@ -1,0 +1,175 @@
+{
+  "id": "yehliu-geopark",
+  "name": {
+    "zh_TW": "野柳地質公園",
+    "en": "Yehliu Geopark",
+    "fr": "Géoparc de Yehliu"
+  },
+  "location": {
+    "city_zh": "新北市",
+    "city_en": "New Taipei City",
+    "city_fr": "Nouveau Taipei",
+    "district_zh": "萬里區",
+    "district_en": "Wanli District",
+    "district_fr": "District de Wanli",
+    "address_zh": "新北市萬里區港東路167-1號",
+    "address_en": "No. 167-1, Gangdong Rd., Wanli Dist., New Taipei City",
+    "coordinates": {
+      "lat": 25.2063,
+      "lng": 121.6905
+    }
+  },
+  "category": "natural_cultural_landscape",
+  "eras": [
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "appeal": "pure",
+  "summary": {
+    "zh_TW": "北海岸一處狹長的岬角，海浪與風把砂岩雕成蕈狀岩、燭台石與著名的女王頭；女王頭形似女王側影，頸部逐年變細。",
+    "en": "A narrow cape on the north coast where waves and wind have carved sandstone into mushroom rocks, candle rocks and the famous Queen's Head, a rock shaped like a queen's profile whose neck grows thinner every year.",
+    "fr": "Un cap étroit de la côte nord où les vagues et le vent ont sculpté le grès en rochers champignons, rochers chandelles et la célèbre Tête de la Reine, un rocher au profil de reine dont le cou s’amincit chaque année."
+  },
+  "historical_narrative": {
+    "zh_TW": "岬角由數百萬年前沉積於海底的砂岩構成，後因造就臺灣山脈的板塊擠壓而抬升。岩層軟硬不一、侵蝕速度不同：富含石灰質的堅硬頂部保護下方較軟的岩石，形成蕈狀岩；交錯的節理則侵蝕出蜂窩岩與薑石。1960年代起野柳成為觀光景點。1964年當地漁民林添禎為救落海學生而溺斃，岬角上立有他的銅像。最著名的女王頭頸部已細到地質學家預期終將斷裂，園方定期測量其尺寸。",
+    "en": "The cape is made of sandstone laid down on the sea floor millions of years ago and pushed up by the plate collision that also raised Taiwan's mountains. Its layers wear away at different speeds: harder, lime-rich caps protect the softer rock below, leaving mushroom-shaped pillars, while crossing cracks wear into honeycomb and 'ginger rock' patterns. The cape became a tourist site in the 1960s. In 1964 a local fisherman, Lin Tian-zhen, drowned trying to save a student who had fallen into the sea; a bronze statue of him stands on the cape. The Queen's Head, the most famous rock, has thinned so much at the neck that geologists expect it to break one day, and its size is measured regularly.",
+    "fr": "Le cap est fait de grès déposé au fond de la mer il y a des millions d’années, puis soulevé par la collision de plaques qui a aussi dressé les montagnes de Taïwan. Ses couches s’usent à des vitesses différentes : des chapeaux plus durs, riches en calcaire, protègent la roche tendre en dessous et laissent des colonnes en forme de champignon, tandis que des fissures croisées s’érodent en motifs alvéolés et en « rochers gingembre ». Le cap est devenu un site touristique dans les années 1960. En 1964, un pêcheur du lieu, Lin Tian-zhen, se noya en tentant de sauver un étudiant tombé à la mer ; une statue de bronze le rappelle sur le cap. La Tête de la Reine, le rocher le plus célèbre, s’est tant amincie au cou que les géologues s’attendent à ce qu’elle se brise un jour, et ses dimensions sont mesurées régulièrement."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Millions of years ago",
+      "era_category": "Geological",
+      "event_zh": "砂岩於海底沉積，後隨造山運動抬升。",
+      "event_en": "Sandstone is laid down on the sea floor, later raised by mountain building.",
+      "event_fr": "Le grès se dépose au fond de la mer, puis est soulevé par l’orogenèse."
+    },
+    {
+      "year_or_era": "1964",
+      "era_category": "Modern Era",
+      "event_zh": "漁民林添禎為救落海學生殉難。",
+      "event_en": "Fisherman Lin Tian-zhen dies saving a student who fell into the sea.",
+      "event_fr": "Le pêcheur Lin Tian-zhen meurt en sauvant un étudiant tombé à la mer."
+    },
+    {
+      "year_or_era": "Today",
+      "era_category": "Modern Era",
+      "event_zh": "女王頭頸部持續變細，園方定期監測。",
+      "event_en": "The Queen's Head keeps thinning at the neck and is monitored regularly.",
+      "event_fr": "Le cou de la Tête de la Reine continue de s’amincir et fait l’objet d’un suivi régulier."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "在野柳走一小時，就能看懂海水如何雕塑岩石；女王頭數十年來都是明信片上的國民地標。",
+    "why_it_matters_en": "Yehliu is one of the few places where an hour's walk shows how the sea shapes rock, and the Queen's Head has been a national icon on postcards for decades.",
+    "why_it_matters_fr": "Yehliu est l’un des rares endroits où une heure de marche montre comment la mer façonne la roche, et la Tête de la Reine est depuis des décennies une icône nationale des cartes postales.",
+    "architectural_highlights_zh": "頂部堅硬的蕈狀岩、頂端有圓形結核的燭台石、被節理切割的薑石，以及崖壁上的蜂窩岩。",
+    "architectural_highlights_en": "Mushroom rocks with lime-hardened caps, candle rocks with a round concretion at the tip, ginger rocks cut by joints and honeycomb weathering on the cliff faces.",
+    "architectural_highlights_fr": "Rochers champignons à chapeau durci par le calcaire, rochers chandelles coiffés d’une concrétion ronde, rochers gingembre découpés par les fissures et alvéoles d’érosion sur les falaises.",
+    "intangible_culture_zh": "為救陌生人而犧牲的漁民林添禎，他的故事常被講給來訪的學生聽，作為勇氣的典範。",
+    "intangible_culture_en": "The story of Lin Tian-zhen, the fisherman who died saving a stranger, is told to school groups as a lesson in courage.",
+    "intangible_culture_fr": "L’histoire de Lin Tian-zhen, le pêcheur mort pour sauver un inconnu, est racontée aux groupes scolaires comme une leçon de courage."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Stay inside the red lines painted on the rock: beyond them waves and slippery surfaces are dangerous. Don't touch, climb or sit on the formations, especially the Queen's Head. There is little shade, so bring a hat and water.",
+    "etiquette_tips_zh": "請待在岩面紅線以內，線外浪大且濕滑危險。不要觸摸、攀爬或坐在奇岩上，尤其是女王頭。園區少有遮蔭，請帶帽子與飲水。",
+    "etiquette_tips_fr": "Restez à l’intérieur des lignes rouges peintes sur la roche : au-delà, les vagues et les surfaces glissantes sont dangereuses. Ne touchez pas les formations, n’y grimpez pas et ne vous y asseyez pas, surtout sur la Tête de la Reine. Il y a peu d’ombre : prenez un chapeau et de l’eau.",
+    "must_see_spots_en": [
+      "Queen's Head",
+      "Mushroom and candle rocks",
+      "Fairy's Shoe and ginger rocks",
+      "Lin Tian-zhen statue"
+    ],
+    "must_see_spots_zh": [
+      "女王頭",
+      "蕈狀岩與燭台石",
+      "仙女鞋與薑石",
+      "林添禎塑像"
+    ],
+    "must_see_spots_fr": [
+      "La Tête de la Reine",
+      "Rochers champignons et rochers chandelles",
+      "La Chaussure de la fée et les rochers gingembre",
+      "Statue de Lin Tian-zhen"
+    ],
+    "recommended_duration_min": 120,
+    "transportation_en": "From Taipei Main Station, take a Kuo-Kuang bus towards Jinshan (route 1815) to the Yehliu stop, about 1.5 hours, then walk 10 minutes; from Keelung, local buses run along the north coast.",
+    "transportation_zh": "從臺北車站搭國光客運往金山方向(1815)至「野柳」站，約1.5小時，再步行10分鐘；從基隆也有沿北海岸的公車。",
+    "transportation_fr": "Depuis la gare principale de Taipei, prenez un bus Kuo-Kuang vers Jinshan (ligne 1815) jusqu’à l’arrêt Yehliu, environ 1 h 30, puis 10 minutes à pied ; depuis Keelung, des bus locaux longent la côte nord.",
+    "best_time_to_visit": "Weekday mornings around opening time, before the tour buses, or late afternoon for softer light; autumn and winter are cooler but windier.",
+    "best_time_to_visit_zh": "平日早上開園時段，趕在遊覽車之前，或傍晚光線柔和時；秋冬較涼但風大。",
+    "best_time_to_visit_fr": "En semaine, à l’ouverture le matin, avant les cars, ou en fin d’après-midi pour une lumière plus douce ; l’automne et l’hiver sont plus frais mais plus venteux.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Queen's Head",
+          "zh_TW": "女王頭",
+          "fr": "La Tête de la Reine"
+        },
+        "why": {
+          "en": "A mushroom rock whose profile looks like a queen with a tall hairstyle, often compared to Nefertiti. Its 'neck' thins by erosion every year and may one day break, so there is usually a queue for a photo.",
+          "zh_TW": "外形像梳著高髮髻的女王側影，常被比作埃及娜芙蒂蒂王后；頸部每年因侵蝕變細，未來可能斷裂，拍照常需排隊。",
+          "fr": "Un rocher champignon dont le profil évoque une reine à haute coiffure, souvent comparée à Néfertiti. Son « cou » s’amincit chaque année sous l’érosion et pourrait un jour se briser ; il faut généralement faire la queue pour la photo."
+        }
+      },
+      {
+        "name": {
+          "en": "Mushroom and candle rocks",
+          "zh_TW": "蕈狀岩與燭台石",
+          "fr": "Rochers champignons et rochers chandelles"
+        },
+        "why": {
+          "en": "Dozens of mushroom rocks stand in the first zone, each at a different stage of erosion. The candle rocks further on carry a hard round concretion on top, like a flame, ringed by eroded rock.",
+          "zh_TW": "第一區有數十座蕈狀岩，各處於不同侵蝕階段；稍遠的燭台石頂端有一顆堅硬的圓形結核，像燭火，周圍環繞侵蝕的岩盤。",
+          "fr": "Des dizaines de rochers champignons se dressent dans la première zone, chacun à un stade d’érosion différent. Plus loin, les rochers chandelles portent une dure concrétion ronde, comme une flamme, cernée de roche érodée."
+        }
+      },
+      {
+        "name": {
+          "en": "Fairy's Shoe and ginger rocks",
+          "zh_TW": "仙女鞋與薑石",
+          "fr": "La Chaussure de la fée et les rochers gingembre"
+        },
+        "why": {
+          "en": "The Fairy's Shoe is a rock shaped like an old-fashioned embroidered slipper. The ginger rocks nearby are lumpy blocks that look like ginger roots, formed where the sandstone was cut by crossing cracks.",
+          "zh_TW": "仙女鞋形似古代繡花鞋；附近的薑石凹凸不平，像一塊塊生薑，是砂岩受交錯節理切割而成。",
+          "fr": "La Chaussure de la fée a la forme d’une ancienne pantoufle brodée. Tout près, les rochers gingembre sont des blocs bosselés qui ressemblent à des racines de gingembre, formés là où des fissures croisées ont découpé le grès."
+        }
+      },
+      {
+        "name": {
+          "en": "Lin Tian-zhen statue",
+          "zh_TW": "林添禎塑像",
+          "fr": "Statue de Lin Tian-zhen"
+        },
+        "why": {
+          "en": "A bronze statue on the cape remembers the local fisherman who jumped into the sea in 1964 to save a student swept off the rocks, and drowned. It is also a reminder of why the red safety lines matter.",
+          "zh_TW": "紀念1964年跳海救落海學生而溺斃的當地漁民林添禎，也提醒遊客遵守安全紅線。",
+          "fr": "Une statue de bronze sur le cap rappelle le pêcheur qui sauta à la mer en 1964 pour sauver un étudiant emporté depuis les rochers, et se noya. Elle rappelle aussi pourquoi les lignes rouges comptent."
+        }
+      }
+    ]
+  },
+  "tags": [
+    "geology",
+    "coast",
+    "rock_formations",
+    "north_coast"
+  ],
+  "metadata": {
+    "source": "Travel guides and news (address checked); geology and history from general knowledge, not yet checked",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://www.ylgeopark.org.tw/",
+      "https://www.northguan-nsa.gov.tw/",
+      "https://smiletaiwan.cw.com.tw/article/4319"
+    ],
+    "to_verify": [
+      "Age of the sandstone (Daliao formation?)",
+      "Lin Tian-zhen 1964 details",
+      "Bus route 1815 and travel time",
+      "Ticket and opening hours",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}

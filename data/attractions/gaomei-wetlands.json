@@ -1,0 +1,186 @@
+{
+  "id": "gaomei-wetlands",
+  "name": {
+    "zh_TW": "高美濕地",
+    "en": "Gaomei Wetlands",
+    "fr": "Zones humides de Gaomei"
+  },
+  "location": {
+    "city_zh": "臺中市",
+    "city_en": "Taichung City",
+    "city_fr": "Taichung",
+    "district_zh": "清水區",
+    "district_en": "Qingshui District",
+    "district_fr": "District de Qingshui",
+    "address_zh": "臺中市清水區美堤街",
+    "address_en": "Meiti St., Qingshui Dist., Taichung City",
+    "coordinates": {
+      "lat": 24.3121,
+      "lng": 120.5497
+    }
+  },
+  "category": "natural_cultural_landscape",
+  "eras": [
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "heritage_status": "Gaomei Wildlife Refuge (高美野生動物保護區)",
+  "appeal": "pure",
+  "summary": {
+    "zh_TW": "位於臺中海岸大甲溪出海口的潮間帶濕地，木棧道深入泥灘，兩旁是螃蟹與莞草，遠方是一排風車；夕陽時濕潤的灘地倒映整片天空。",
+    "en": "A tidal wetland at the mouth of the Dajia River on Taichung's coast, where a boardwalk leads out over the mud flats among crabs and sedge, with a row of wind turbines behind; at sunset the wet sand mirrors the sky.",
+    "fr": "Une zone humide littorale à l’embouchure de la rivière Dajia, sur la côte de Taichung, où un ponton s’avance sur les vasières parmi les crabes et les scirpes, devant une rangée d’éoliennes ; au coucher du soleil, le sable mouillé reflète le ciel."
+  },
+  "historical_narrative": {
+    "zh_TW": "日治時期高美是熱門的海水浴場。1970年代南邊興建臺中港，改變了海流，泥沙堆積，沙灘逐漸變成泥灘，植物與鳥類隨之進駐。這片位於大甲溪出海口南側、約1,500公頃的濕地，擁有全臺最大的雲林莞草族群、大量招潮蟹與過境水鳥，並公告為野生動物保護區。由在地社區志工巡守的木棧道，讓遊客能走入灘地而不踩踏破壞。紅白相間的高美燈塔與海堤上的風車構成天際線。",
+    "en": "In the Japanese era Gaomei had a popular sea-bathing beach. The building of Taichung Port to the south in the 1970s changed the currents; sand and silt built up, the beach turned into mud flats, and plants and birds moved in. The wetland, some 1,500 hectares on the south side of the Dajia River mouth, now has Taiwan's largest stand of Yunlin sedge (雲林莞草), many fiddler crabs and migrating shorebirds, and was declared a wildlife refuge. A boardwalk, patrolled by volunteers from the local community, lets visitors walk out onto the flats without trampling them. The red-and-white Gaomei Lighthouse and the wind turbines on the seawall make the skyline.",
+    "fr": "À l’époque japonaise, Gaomei possédait une plage de baignade très fréquentée. La construction du port de Taichung, au sud, dans les années 1970, modifia les courants ; sable et limon s’accumulèrent, la plage devint vasière, et plantes et oiseaux s’y installèrent. La zone humide, quelque 1 500 hectares au sud de l’embouchure de la Dajia, abrite aujourd’hui le plus grand peuplement de scirpe de Yunlin (雲林莞草) de Taïwan, une multitude de crabes violonistes et des limicoles migrateurs, et a été déclarée réserve de faune. Un ponton, surveillé par des bénévoles de la communauté locale, permet de s’avancer sur les vasières sans les piétiner. Le phare rouge et blanc de Gaomei et les éoliennes sur la digue dessinent l’horizon."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Japanese era",
+      "era_category": "Japanese Colonial Era",
+      "event_zh": "高美海水浴場是中部熱門的戲水勝地。",
+      "event_en": "Gaomei's sea-bathing beach is a popular resort in central Taiwan.",
+      "event_fr": "La plage de baignade de Gaomei est une station prisée du centre de Taïwan."
+    },
+    {
+      "year_or_era": "1970s",
+      "era_category": "Modern Era",
+      "event_zh": "臺中港興建後泥沙淤積，沙灘轉變為濕地。",
+      "event_en": "After Taichung Port is built, silt builds up and the beach becomes a wetland.",
+      "event_fr": "Après la construction du port de Taichung, le limon s’accumule et la plage devient une zone humide."
+    },
+    {
+      "year_or_era": "2004",
+      "era_category": "Modern Era",
+      "event_zh": "公告為高美野生動物保護區。",
+      "event_en": "The area is declared the Gaomei Wildlife Refuge.",
+      "event_fr": "Le site est déclaré réserve de faune de Gaomei."
+    },
+    {
+      "year_or_era": "2010s",
+      "era_category": "Modern Era",
+      "event_zh": "木棧道啟用，在地社區組成巡守隊管理。",
+      "event_en": "The boardwalk opens, managed by a local community patrol.",
+      "event_fr": "Ouverture du ponton, géré par une patrouille de la communauté locale."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "高美說明海岸如何在一代人之間改變：因港口而消失的沙灘變成生態豐富的濕地，如今由在地社區守護。",
+    "why_it_matters_en": "It shows how a coast can change within one lifetime: a beach lost to a port became a rich wetland, and the local community now looks after it.",
+    "why_it_matters_fr": "Il montre comment une côte peut changer en une seule vie : une plage perdue à cause d’un port est devenue une riche zone humide, aujourd’hui protégée par la communauté locale.",
+    "architectural_highlights_zh": "長數百公尺的木棧道延伸至灘地；紅白條紋的高美燈塔與沿海堤排列的風車構成畫面。",
+    "architectural_highlights_en": "A wooden boardwalk several hundred metres long runs out onto the flats; the striped Gaomei Lighthouse and a line of wind turbines along the seawall frame the view.",
+    "architectural_highlights_fr": "Un ponton en bois de plusieurs centaines de mètres s’avance sur les vasières ; le phare rayé de Gaomei et une rangée d’éoliennes le long de la digue encadrent la vue.",
+    "intangible_culture_zh": "高美愛鄉協會的志工巡守木棧道，並向遊客解說濕地的螃蟹、植物與鳥類。",
+    "intangible_culture_en": "Volunteers from the Gaomei community association patrol the boardwalk and explain the wetland's crabs, plants and birds to visitors.",
+    "intangible_culture_fr": "Des bénévoles de l’association communautaire de Gaomei patrouillent sur le ponton et expliquent aux visiteurs les crabes, les plantes et les oiseaux de la zone humide."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Stay on the boardwalk: the flats are protected, and the mud and the tide can be dangerous. Don't catch crabs or pick plants. The boardwalk opens and closes with the tide, so check the tide table before you go; the wind is strong in winter.",
+    "etiquette_tips_zh": "請留在木棧道上：灘地受保護，泥灘與潮水也可能有危險。不要抓螃蟹或採植物。木棧道依潮汐開放與關閉，出發前請查潮汐表；冬季風很大。",
+    "etiquette_tips_fr": "Restez sur le ponton : les vasières sont protégées, et la boue comme la marée peuvent être dangereuses. N’attrapez pas les crabes et ne cueillez pas les plantes. Le ponton ouvre et ferme selon la marée : consultez l’horaire des marées avant de partir ; le vent est fort en hiver.",
+    "must_see_spots_en": [
+      "Boardwalk over the mud flats",
+      "Sunset reflections",
+      "Yunlin sedge and wetland wildlife",
+      "Gaomei Lighthouse and wind turbines"
+    ],
+    "must_see_spots_zh": [
+      "木棧道",
+      "夕陽倒影",
+      "雲林莞草與濕地生態",
+      "高美燈塔與風車"
+    ],
+    "must_see_spots_fr": [
+      "Ponton sur les vasières",
+      "Reflets du coucher de soleil",
+      "Le scirpe de Yunlin et la faune des zones humides",
+      "Phare de Gaomei et éoliennes"
+    ],
+    "recommended_duration_min": 120,
+    "transportation_en": "Take a TRA coastal-line train to Qingshui Station, then a Taichung city bus to Gaomei Wetlands, about 30 minutes; check the route and last return bus at the station.",
+    "transportation_zh": "搭臺鐵海線至清水站，轉乘臺中市公車至高美濕地，約30分鐘；路線與末班回程車請於車站確認。",
+    "transportation_fr": "Prenez un train TRA de la ligne côtière jusqu’à Qingshui, puis un bus urbain de Taichung jusqu’à Gaomei Wetlands, environ 30 minutes ; vérifiez la ligne et le dernier bus retour à la gare.",
+    "best_time_to_visit": "Arrive about 90 minutes before sunset on a day when low tide falls in the late afternoon; summer and autumn are less windy.",
+    "best_time_to_visit_zh": "選擇傍晚退潮的日子，在日落前約90分鐘抵達；夏秋兩季風較小。",
+    "best_time_to_visit_fr": "Arrivez environ 90 minutes avant le coucher du soleil un jour où la marée basse tombe en fin d’après-midi ; l’été et l’automne sont moins venteux.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Boardwalk over the mud flats",
+          "zh_TW": "木棧道",
+          "fr": "Ponton sur les vasières"
+        },
+        "why": {
+          "en": "The boardwalk takes you out among the sedge and crab holes without stepping on the mud. At low tide you can watch fiddler crabs waving their one big claw; when the tide comes in the boardwalk may close.",
+          "zh_TW": "木棧道讓人深入莞草與蟹洞之間而不踩踏泥灘；退潮時可看招潮蟹揮舞大螯，漲潮時棧道可能封閉。",
+          "fr": "Le ponton vous emmène parmi les scirpes et les trous de crabes sans marcher dans la boue. À marée basse, on voit les crabes violonistes agiter leur unique grande pince ; à marée montante, le ponton peut fermer."
+        }
+      },
+      {
+        "name": {
+          "en": "Sunset reflections",
+          "zh_TW": "夕陽倒影",
+          "fr": "Reflets du coucher de soleil"
+        },
+        "why": {
+          "en": "On calm evenings a thin film of water on the flats mirrors the sky and the turbines, which is why Gaomei is one of Taiwan's most photographed places at sunset.",
+          "zh_TW": "風平浪靜的傍晚，灘地上薄薄的水面倒映天空與風車，是臺灣最熱門的夕陽拍攝地之一。",
+          "fr": "Les soirs calmes, une fine pellicule d’eau sur les vasières reflète le ciel et les éoliennes : c’est pourquoi Gaomei est l’un des lieux les plus photographiés de Taïwan au coucher du soleil."
+        }
+      },
+      {
+        "name": {
+          "en": "Yunlin sedge and wetland wildlife",
+          "zh_TW": "雲林莞草與濕地生態",
+          "fr": "Le scirpe de Yunlin et la faune des zones humides"
+        },
+        "why": {
+          "en": "Gaomei has the largest patch of Yunlin sedge in Taiwan, a grass-like plant that traps silt and shelters crabs, mudskippers and wading birds; the birds are most numerous in autumn and winter.",
+          "zh_TW": "高美擁有全臺最大片的雲林莞草，能攔積泥沙、庇護螃蟹、彈塗魚與水鳥；秋冬候鳥最多。",
+          "fr": "Gaomei possède la plus grande étendue de scirpe de Yunlin de Taïwan, une plante herbacée qui retient le limon et abrite crabes, périophtalmes et échassiers ; les oiseaux sont les plus nombreux en automne et en hiver."
+        }
+      },
+      {
+        "name": {
+          "en": "Gaomei Lighthouse and wind turbines",
+          "zh_TW": "高美燈塔與風車",
+          "fr": "Phare de Gaomei et éoliennes"
+        },
+        "why": {
+          "en": "The red-and-white striped lighthouse stands by the seawall and a row of tall wind turbines runs along the coast, a striking contrast with the wild flats in front of them.",
+          "zh_TW": "紅白相間的高美燈塔立於海堤旁，一排高大的風力發電機沿海岸排列，與眼前的濕地形成鮮明對比。",
+          "fr": "Le phare rayé rouge et blanc se dresse près de la digue et une rangée de hautes éoliennes longe la côte, en contraste saisissant avec les vasières sauvages devant elles."
+        }
+      }
+    ]
+  },
+  "tags": [
+    "wetland",
+    "sunset",
+    "birdwatching",
+    "coast",
+    "wind_turbines"
+  ],
+  "metadata": {
+    "source": "Taiwan Tourism Administration page, PTS news and Taichung agriculture bureau (street, area, boardwalk patrol checked); dates from general knowledge, not yet checked",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=r117&sno=0001112",
+      "https://news.pts.org.tw/article/394974",
+      "https://www.agriculture.taichung.gov.tw/media/211063/381315472371.pdf"
+    ],
+    "to_verify": [
+      "Refuge designation year (2004)",
+      "House number on Meiti St. (699?)",
+      "Japanese-era bathing beach dates",
+      "Boardwalk opening year",
+      "Bus route from Qingshui (178?)",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}

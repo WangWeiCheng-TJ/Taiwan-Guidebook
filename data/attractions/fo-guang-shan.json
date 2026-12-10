@@ -1,0 +1,196 @@
+{
+  "id": "fo-guang-shan",
+  "name": {
+    "zh_TW": "佛光山佛陀紀念館",
+    "en": "Fo Guang Shan Buddha Museum",
+    "fr": "Musée du Bouddha de Fo Guang Shan"
+  },
+  "location": {
+    "city_zh": "高雄市",
+    "city_en": "Kaohsiung City",
+    "city_fr": "Kaohsiung",
+    "district_zh": "大樹區",
+    "district_en": "Dashu District",
+    "district_fr": "District de Dashu",
+    "address_zh": "高雄市大樹區統嶺路1號",
+    "address_en": "No. 1, Tongling Rd., Dashu Dist., Kaohsiung City",
+    "coordinates": {
+      "lat": 22.7556,
+      "lng": 120.4423
+    }
+  },
+  "category": "temple_shrine",
+  "eras": [
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 2011,
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Fo Guang Shan monastery was founded in 1967 by Master Hsing Yun, who promoted a 'Humanistic Buddhism' for everyday life; the Buddha Museum beside it opened in 2011 to house a tooth relic of the Buddha received in 1998.",
+    "zh_TW": "佛光山由星雲大師於1967年開山，推動走入日常生活的「人間佛教」；一旁的佛陀紀念館於2011年落成，供奉1998年迎回的佛牙舍利。",
+    "fr": "Le monastère de Fo Guang Shan a été fondé en 1967 par le maître Hsing Yun, promoteur d’un « bouddhisme humaniste » tourné vers la vie quotidienne ; le musée du Bouddha voisin a ouvert en 2011 pour abriter une relique dentaire du Bouddha reçue en 1998."
+  },
+  "summary": {
+    "zh_TW": "臺灣最大的佛教道場之一，位於高雄東側丘陵：佛陀紀念館的八塔大道通往巨大的銅鑄坐佛，旁邊的佛光山寺也歡迎訪客參觀殿堂、享用素齋。",
+    "en": "One of Taiwan's largest Buddhist centres, in the hills east of Kaohsiung: the Buddha Museum's avenue of eight pagodas leads to a huge seated bronze Buddha, and the monastery next door welcomes visitors to its halls and vegetarian meals.",
+    "fr": "L’un des plus grands centres bouddhistes de Taïwan, dans les collines à l’est de Kaohsiung : l’allée des huit pagodes du musée du Bouddha mène à un immense Bouddha assis en bronze, et le monastère voisin accueille les visiteurs dans ses halls et pour des repas végétariens."
+  },
+  "historical_narrative": {
+    "zh_TW": "星雲大師(1927–2023)於1949年以年輕僧人身分從江蘇來到臺灣。1967年他在大樹購得一片竹林山坡創建佛光山，發展為臺灣最大的佛教教團之一，在世界各地設有寺院、大學與慈善事業。他提倡的人間佛教主張把修行帶入日常生活、教育與文化，而非遁世。1998年藏傳佛教的貢噶多傑仁波切將守護數十年的佛牙舍利贈予佛光山；為供奉佛牙，佛光山興建佛陀紀念館，歷時九年，於2011年12月落成。星雲大師於2023年2月圓寂。",
+    "en": "Master Hsing Yun (1927–2023) came to Taiwan from Jiangsu in 1949 as a young monk. In 1967 he bought a bamboo-covered hillside in Dashu and founded Fo Guang Shan, which grew into one of the largest Buddhist orders in Taiwan, with temples, universities and charities around the world. His Humanistic Buddhism brought practice into daily life, education and culture rather than retreat from the world. In 1998 a Tibetan lama, Kunga Dorje Rinpoche, gave Fo Guang Shan a tooth relic of the Buddha that he had kept for decades. To house it the order built the Buddha Museum, which opened in December 2011 after nine years of work. Hsing Yun died in February 2023.",
+    "fr": "Le maître Hsing Yun (1927–2023) arriva à Taïwan depuis le Jiangsu en 1949, jeune moine. En 1967, il acheta une colline couverte de bambous à Dashu et fonda Fo Guang Shan, devenu l’un des plus grands ordres bouddhistes de Taïwan, avec temples, universités et œuvres caritatives dans le monde entier. Son bouddhisme humaniste faisait entrer la pratique dans la vie quotidienne, l’éducation et la culture plutôt que dans le retrait du monde. En 1998, un lama tibétain, Kunga Dorje Rinpoché, offrit à Fo Guang Shan une relique dentaire du Bouddha qu’il conservait depuis des décennies. Pour l’abriter, l’ordre construisit le musée du Bouddha, ouvert en décembre 2011 après neuf ans de travaux. Hsing Yun est mort en février 2023."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1949",
+      "era_category": "Modern Era",
+      "event_zh": "星雲大師自江蘇來臺。",
+      "event_en": "Hsing Yun arrives in Taiwan from Jiangsu.",
+      "event_fr": "Hsing Yun arrive à Taïwan depuis le Jiangsu."
+    },
+    {
+      "year_or_era": "1967",
+      "era_category": "Modern Era",
+      "event_zh": "星雲大師於大樹創建佛光山。",
+      "event_en": "Hsing Yun founds Fo Guang Shan in Dashu.",
+      "event_fr": "Hsing Yun fonde Fo Guang Shan à Dashu."
+    },
+    {
+      "year_or_era": "1998",
+      "era_category": "Modern Era",
+      "event_zh": "貢噶多傑仁波切贈予佛牙舍利。",
+      "event_en": "Kunga Dorje Rinpoche gives the Buddha's tooth relic.",
+      "event_fr": "Kunga Dorje Rinpoché offre la relique dentaire du Bouddha."
+    },
+    {
+      "year_or_era": "2011",
+      "era_category": "Modern Era",
+      "event_zh": "佛陀紀念館落成開館。",
+      "event_en": "The Buddha Museum opens.",
+      "event_fr": "Ouverture du musée du Bouddha."
+    },
+    {
+      "year_or_era": "2023",
+      "era_category": "Modern Era",
+      "event_zh": "星雲大師圓寂。",
+      "event_en": "Master Hsing Yun dies.",
+      "event_fr": "Mort du maître Hsing Yun."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "佛光山是當代臺灣佛教的主要力量之一，深刻影響1949年後臺灣的慈善與宗教生活，也展現佛教如何融入現代都市社會。",
+    "why_it_matters_en": "Fo Guang Shan is one of the main forces of modern Taiwanese Buddhism, which shaped the island's charities and religious life after 1949, and it shows how Buddhism adapted to a modern, urban society.",
+    "why_it_matters_fr": "Fo Guang Shan est l’une des principales forces du bouddhisme taïwanais moderne, qui a façonné la vie religieuse et caritative de l’île après 1949, et il montre comment le bouddhisme s’est adapté à une société moderne et urbaine.",
+    "architectural_highlights_zh": "佛館沿中軸線配置：前殿、八塔大道、供奉佛牙的覆缽式本館，以及後方連基座高108公尺的佛光大佛。",
+    "architectural_highlights_en": "The museum is laid out on one axis: the Front Hall, the avenue of Eight Pagodas, the Main Hall with its stupa-shaped dome where the relic is kept, and the Fo Guang Big Buddha behind, 108 m high with its base.",
+    "architectural_highlights_fr": "Le musée s’organise sur un axe : le hall d’entrée, l’allée des Huit Pagodes, le hall principal au dôme en forme de stupa qui abrite la relique, et derrière, le Grand Bouddha de Fo Guang, haut de 108 m avec son socle.",
+    "intangible_culture_zh": "誦經法會、滴水坊的素食，以及農曆新年在園區舉辦的平安燈與花藝展。",
+    "intangible_culture_en": "Chanting services, vegetarian meals at the Water Drop Teahouse (滴水坊) and the lantern and flower festival held on the grounds at Lunar New Year.",
+    "intangible_culture_fr": "Offices chantés, repas végétariens à la maison de thé Water Drop (滴水坊) et fête des lanternes et des fleurs organisée sur le site au Nouvel An lunaire."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Dress modestly, with shoulders and knees covered; speak quietly in the halls and don't point your feet at statues. No meat, alcohol or smoking on the grounds. Follow the signs on where photos are allowed.",
+    "etiquette_tips_zh": "請穿著端莊，遮住肩膀與膝蓋；殿堂內輕聲細語，不要以腳朝向佛像。園區禁止葷食、飲酒與吸菸。拍照請依告示。",
+    "etiquette_tips_fr": "Habillez-vous sobrement, épaules et genoux couverts ; parlez bas dans les halls et ne pointez pas vos pieds vers les statues. Ni viande, ni alcool, ni tabac sur le site. Suivez les panneaux sur les photos autorisées.",
+    "must_see_spots_en": [
+      "Fo Guang Big Buddha",
+      "Avenue of the Eight Pagodas",
+      "Main Hall and the tooth relic",
+      "Fo Guang Shan monastery"
+    ],
+    "must_see_spots_zh": [
+      "佛光大佛",
+      "八塔大道",
+      "本館與佛牙舍利",
+      "佛光山寺"
+    ],
+    "must_see_spots_fr": [
+      "Grand Bouddha de Fo Guang",
+      "Allée des Huit Pagodes",
+      "Hall principal et relique dentaire",
+      "Monastère de Fo Guang Shan"
+    ],
+    "recommended_duration_min": 180,
+    "transportation_en": "From Zuoying Station (High Speed Rail and Kaohsiung MRT), take a direct bus to the Buddha Museum, about 40 minutes; check the current route numbers at the station.",
+    "transportation_zh": "從左營站(高鐵、高雄捷運)搭直達公車至佛陀紀念館，約40分鐘；路線編號請於車站確認。",
+    "transportation_fr": "Depuis la gare de Zuoying (TGV et métro de Kaohsiung), prenez un bus direct jusqu’au musée du Bouddha, environ 40 minutes ; vérifiez les numéros de ligne actuels à la gare.",
+    "best_time_to_visit": "Weekday mornings; in the hot season go early, as the avenue has little shade. At Lunar New Year the grounds are decorated with lanterns but crowded.",
+    "best_time_to_visit_zh": "平日早上；炎熱季節請早點去，大道少有遮蔭。農曆新年園區張燈結綵，但人潮眾多。",
+    "best_time_to_visit_fr": "En semaine, le matin ; à la saison chaude, venez tôt, car l’allée offre peu d’ombre. Au Nouvel An lunaire, le site est décoré de lanternes mais bondé.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Fo Guang Big Buddha",
+          "zh_TW": "佛光大佛",
+          "fr": "Grand Bouddha de Fo Guang"
+        },
+        "why": {
+          "en": "A seated bronze Buddha at the end of the axis that, with its base, stands 108 m high, among the tallest seated bronze Buddhas in the world. The number 108 echoes the 108 afflictions of Buddhist teaching.",
+          "zh_TW": "位於中軸線底端的銅鑄坐佛，連基座高108公尺，是世界最高的銅坐佛之一；108象徵佛教所說的108種煩惱。",
+          "fr": "Un Bouddha assis en bronze au bout de l’axe, haut de 108 m avec son socle, parmi les plus hauts Bouddhas assis en bronze du monde. Le nombre 108 renvoie aux 108 afflictions de l’enseignement bouddhiste."
+        }
+      },
+      {
+        "name": {
+          "en": "Avenue of the Eight Pagodas",
+          "zh_TW": "八塔大道",
+          "fr": "Allée des Huit Pagodes"
+        },
+        "why": {
+          "en": "Eight seven-storey pagodas line the long avenue to the Main Hall, each named after a part of Buddhist practice; some house exhibitions, shops or rest areas, and the view back down the avenue is the classic photo.",
+          "zh_TW": "通往本館的大道兩側立著八座七層寶塔，各以一種修行法門命名，內有展覽、商店與休息區；回望大道是經典拍照角度。",
+          "fr": "Huit pagodes de sept étages bordent la longue allée menant au hall principal, chacune nommée d’après un aspect de la pratique bouddhiste ; certaines abritent expositions, boutiques ou espaces de repos, et la vue en arrière sur l’allée est la photo classique."
+        }
+      },
+      {
+        "name": {
+          "en": "Main Hall and the tooth relic",
+          "zh_TW": "本館與佛牙舍利",
+          "fr": "Hall principal et relique dentaire"
+        },
+        "why": {
+          "en": "The Main Hall keeps the Buddha's tooth relic in a shrine, along with exhibition halls on the life of the Buddha and Buddhist festivals. The relic, received in 1998, is the reason the museum was built.",
+          "zh_TW": "本館設有供奉佛牙舍利的殿堂，另有佛陀生平與佛教節慶的展廳；1998年迎回的佛牙正是興建佛館的緣起。",
+          "fr": "Le hall principal conserve la relique dentaire du Bouddha dans un sanctuaire, avec des salles d’exposition sur la vie du Bouddha et les fêtes bouddhistes. La relique, reçue en 1998, est la raison d’être du musée."
+        }
+      },
+      {
+        "name": {
+          "en": "Fo Guang Shan monastery",
+          "zh_TW": "佛光山寺",
+          "fr": "Monastère de Fo Guang Shan"
+        },
+        "why": {
+          "en": "A short walk away, the original monastery has the Great Buddha Land, a tall standing Amitabha ringed by hundreds of smaller Buddha statues, as well as halls and gardens where visitors can share a vegetarian meal.",
+          "zh_TW": "步行可達的佛光山寺有大佛城，高大的接引大佛周圍環繞數百尊小佛像，另有殿堂與庭園，訪客可在此用素齋。",
+          "fr": "À quelques pas, le monastère d’origine possède la Terre du Grand Bouddha, un grand Amitabha debout entouré de centaines de petites statues, ainsi que des halls et des jardins où les visiteurs peuvent partager un repas végétarien."
+        }
+      }
+    ]
+  },
+  "tags": [
+    "buddhism",
+    "monastery",
+    "big_buddha",
+    "hsing_yun",
+    "relic"
+  ],
+  "metadata": {
+    "source": "Kaohsiung cultural affairs listing and news features (address and 2011 completion checked); other details from general knowledge, not yet checked",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://www.hccc.gov.tw/zh-tw/Activity/Detail/11729",
+      "https://smiletaiwan.cw.com.tw/article/3349",
+      "https://zh.wikipedia.org/wiki/佛陀紀念館"
+    ],
+    "to_verify": [
+      "Name of the lama and the 1998 relic story",
+      "Big Buddha height (108 m with base)",
+      "Where the relic is kept in the Main Hall (玉佛殿?)",
+      "Free entry (not set as free_entry until checked)",
+      "Bus routes from Zuoying (E02 / 8501?)",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}

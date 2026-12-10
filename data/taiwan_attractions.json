@@ -3,8 +3,8 @@
     "title": "Taiwan Historical & Cultural Attractions Open Database",
     "title_zh": "臺灣景點歷史沿革與文化旅遊資料庫",
     "version": "1.0.0",
-    "total_count": 32,
-    "generated_at": "2026-12-08",
+    "total_count": 46,
+    "generated_at": "2026-12-11",
     "license": "CC-BY-4.0",
     "repository": "https://github.com/WangWeiCheng-TJ/Taiwan-Guidebook"
   },
@@ -216,6 +216,213 @@
         "author": "Suicasmo",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "anping-old-fort",
+      "name": {
+        "zh_TW": "安平古堡(熱蘭遮城)",
+        "en": "Anping Old Fort (Fort Zeelandia)",
+        "fr": "Vieux fort d’Anping (fort Zeelandia)"
+      },
+      "location": {
+        "city_zh": "臺南市",
+        "city_en": "Tainan City",
+        "city_fr": "Tainan",
+        "district_zh": "安平區",
+        "district_en": "Anping District",
+        "district_fr": "District d’Anping",
+        "address_zh": "臺南市安平區國勝路82號",
+        "address_en": "No. 82, Guosheng Rd., Anping Dist., Tainan City",
+        "coordinates": {
+          "lat": 23.0015,
+          "lng": 120.1606
+        }
+      },
+      "category": "historical_fortress",
+      "eras": [
+        "Dutch & Spanish Era (1624–1662)",
+        "Kingdom of Tungning (1661–1683)",
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1624,
+      "heritage_status": "National Historic Monument (國定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Fort Zeelandia, begun by the Dutch East India Company in 1624, was the seat of Dutch rule in Taiwan until Koxinga took it in 1662; most of what stands on top dates from the Japanese era and later, while the brick south wall of the outer fort is original.",
+        "zh_TW": "熱蘭遮城由荷蘭東印度公司於1624年動工，是荷蘭統治臺灣的中心，1662年鄭成功攻下；城上建築多為日治時期以後所建，外城南壁的紅磚牆才是荷蘭時期遺構。",
+        "fr": "Le fort Zeelandia, commencé par la Compagnie néerlandaise des Indes orientales en 1624, fut le siège du pouvoir hollandais à Taïwan jusqu’à sa prise par Koxinga en 1662 ; l’essentiel de ce qui se dresse au sommet date de l’époque japonaise ou d’après, mais le mur sud en brique de la ville extérieure est d’origine."
+      },
+      "summary": {
+        "zh_TW": "1624年起荷蘭東印度公司在臺灣的總部熱蘭遮城遺址，1662年鄭成功攻下此城，結束荷蘭統治；日治時期的平台與瞭望塔下方，仍留有被榕樹根盤繞的17世紀紅磚城牆。",
+        "en": "The site of Fort Zeelandia, the Dutch East India Company's headquarters in Taiwan from 1624, whose fall to Koxinga in 1662 ended Dutch rule; a 17th-century brick wall gripped by banyan roots survives below a Japanese-era terrace and lookout tower.",
+        "fr": "Le site du fort Zeelandia, quartier général de la Compagnie néerlandaise des Indes orientales à Taïwan à partir de 1624, dont la chute face à Koxinga en 1662 mit fin à la domination hollandaise ; un mur de brique du XVIIe siècle enserré de racines de banians subsiste sous une terrasse et une tour de guet de l’époque japonaise."
+      },
+      "historical_narrative": {
+        "zh_TW": "1624年荷蘭東印度公司被明朝逐出澎湖，轉往今臺南外海名為「大員」的沙洲建城，1627年定名熱蘭遮城，約1634年完工，有方形內城與城牆環繞的外城。荷蘭人在此經營鹿皮、蔗糖與生絲貿易，並統治西部平原。1661年鄭成功登陸，圍城九個月，荷蘭長官揆一於1662年初投降。鄭氏家族入住此城，民間稱為「王城」。清代城堡逐漸荒廢，1870年代部分城磚被拆去興建億載金城。1930年日本人剷平內城，在其上築平台並興建西式海關宿舍，後經改建成為今日帶瞭望塔的樣貌。",
+        "en": "In 1624 the Dutch East India Company (VOC), forced out of the Penghu islands by the Ming, moved to a sandbar called Tayouan off the coast of today's Tainan and began a fort, named Zeelandia in 1627 and finished around 1634, with a square inner fort and a walled outer town. From here the Dutch ran the trade in deer skins, sugar and silk and governed the western plains. In 1661 the Ming loyalist Zheng Chenggong (Koxinga) landed and besieged the fort for nine months; Governor Frederick Coyett surrendered in early 1662. The Zheng family lived in the fort, which locals called the King's Castle (王城). Under the Qing it decayed, and in the 1870s some of its bricks were reused to build the Eternal Golden Castle. In 1930 the Japanese levelled the inner fort and built a terrace with a Western-style house for customs officials on top, which was later remodelled with the lookout tower seen today.",
+        "fr": "En 1624, la Compagnie néerlandaise des Indes orientales (VOC), chassée des îles Penghu par les Ming, s’installa sur un banc de sable appelé Tayouan, au large de l’actuelle Tainan, et y commença un fort, baptisé Zeelandia en 1627 et achevé vers 1634, avec un fort intérieur carré et une ville extérieure fortifiée. De là, les Hollandais dirigeaient le commerce des peaux de cerf, du sucre et de la soie et gouvernaient les plaines de l’ouest. En 1661, le loyaliste Ming Zheng Chenggong (Koxinga) débarqua et assiégea le fort pendant neuf mois ; le gouverneur Frederick Coyett capitula au début de 1662. La famille Zheng s’installa dans le fort, que les habitants appelèrent le château du Roi (王城). Sous les Qing, il se délabra, et dans les années 1870 une partie de ses briques servit à bâtir le fort Eternal Golden Castle. En 1930, les Japonais rasèrent le fort intérieur et bâtirent au-dessus une terrasse portant une maison de style occidental pour les douaniers, remaniée plus tard avec la tour de guet que l’on voit aujourd’hui."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1624",
+          "era_category": "Dutch Formosa",
+          "event_zh": "荷蘭東印度公司在大員沙洲開始築城。",
+          "event_en": "The Dutch East India Company begins building a fort on the Tayouan sandbar.",
+          "event_fr": "La Compagnie néerlandaise des Indes orientales commence un fort sur le banc de sable de Tayouan."
+        },
+        {
+          "year_or_era": "c. 1634",
+          "era_category": "Dutch Formosa",
+          "event_zh": "熱蘭遮城大致完工。",
+          "event_en": "Fort Zeelandia is largely complete.",
+          "event_fr": "Le fort Zeelandia est en grande partie achevé."
+        },
+        {
+          "year_or_era": "1662",
+          "era_category": "Kingdom of Tungning",
+          "event_zh": "鄭成功圍城九個月後，荷蘭長官揆一投降。",
+          "event_en": "After a nine-month siege, Governor Coyett surrenders to Koxinga.",
+          "event_fr": "Après un siège de neuf mois, le gouverneur Coyett capitule devant Koxinga."
+        },
+        {
+          "year_or_era": "1870s",
+          "era_category": "Qing Dynasty",
+          "event_zh": "部分城磚被拆用於興建億載金城。",
+          "event_en": "Some of the fort's bricks are reused to build the Eternal Golden Castle.",
+          "event_fr": "Une partie des briques du fort sert à bâtir l’Eternal Golden Castle."
+        },
+        {
+          "year_or_era": "1930",
+          "era_category": "Japanese Colonial Era",
+          "event_zh": "日本人剷平內城，興建平台與海關宿舍。",
+          "event_en": "The Japanese level the inner fort and build a terrace and customs officers' house.",
+          "event_fr": "Les Japonais rasent le fort intérieur et bâtissent une terrasse et une maison pour les douaniers."
+        },
+        {
+          "year_or_era": "1983",
+          "era_category": "Modern Era",
+          "event_zh": "指定為一級古蹟(今國定古蹟)。",
+          "event_en": "Designated a first-grade historic site, now a National Historic Monument.",
+          "event_fr": "Classé site historique de première catégorie, aujourd’hui monument historique national."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "臺灣在此進入世界文字記載的歷史：荷蘭人在此留下的檔案是研究17世紀臺灣的主要史料，鄭成功的勝利則開啟此後兩百多年的漢人政權統治。",
+        "why_it_matters_en": "This is where Taiwan entered written world history: the Dutch records kept here are a main source for 17th-century Taiwan, and Koxinga's victory began more than two centuries of Chinese rule.",
+        "why_it_matters_fr": "C’est ici que Taïwan est entrée dans l’histoire écrite du monde : les archives hollandaises tenues ici sont une source majeure sur la Taïwan du XVIIe siècle, et la victoire de Koxinga a ouvert plus de deux siècles de domination chinoise.",
+        "architectural_highlights_zh": "現存的外城南壁以荷蘭時期紅磚砌成，相傳以糖水、糯米汁與蚵殼灰調製灰漿黏合，如今被榕樹根盤繞；內城基座則埋在日治時期的平台下方。",
+        "architectural_highlights_en": "The surviving south wall of the outer fort is built of Dutch-era bricks, traditionally said to be bonded with a mortar of sugar, glutinous rice and shell lime, and is now held by banyan roots; the base of the inner fort lies under the Japanese-era terrace.",
+        "architectural_highlights_fr": "Le mur sud subsistant de la ville extérieure est fait de briques de l’époque hollandaise, liées, dit-on, par un mortier de sucre, de riz gluant et de chaux de coquillages, et aujourd’hui tenues par les racines de banians ; la base du fort intérieur se trouve sous la terrasse de l’époque japonaise.",
+        "intangible_culture_zh": "安平民宅門楣上至今仍可見避邪的劍獅，這項習俗常被認為與明鄭時期的軍隊有關。",
+        "intangible_culture_en": "Houses in Anping still carry sword-lion (劍獅) plaques over their doors to ward off evil, a custom often linked to the Zheng-era soldiers.",
+        "intangible_culture_fr": "Les maisons d’Anping portent encore au-dessus de leur porte des plaques de lion à l’épée (劍獅) contre le mauvais sort, une coutume souvent associée aux soldats de l’époque Zheng."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Don't climb on the old walls or the banyan roots. There's little shade on the terrace, so bring water in summer. The exhibition rooms are small: let groups pass.",
+        "etiquette_tips_zh": "請勿攀爬古城牆與榕樹根。平台少有遮蔭，夏天請帶水。展示室空間不大，遇到團體請禮讓。",
+        "etiquette_tips_fr": "Ne grimpez pas sur les vieux murs ni sur les racines de banians. La terrasse offre peu d’ombre : prenez de l’eau en été. Les salles d’exposition sont petites : laissez passer les groupes.",
+        "must_see_spots_en": [
+          "South wall of the outer fort",
+          "Lookout tower",
+          "Exhibition rooms on Fort Zeelandia",
+          "Koxinga statue and cannons"
+        ],
+        "must_see_spots_zh": [
+          "外城南壁遺跡",
+          "瞭望塔",
+          "熱蘭遮城展示室",
+          "鄭成功像與古砲"
+        ],
+        "must_see_spots_fr": [
+          "Mur sud de la ville extérieure",
+          "Tour de guet",
+          "Salles d’exposition sur le fort Zeelandia",
+          "Statue de Koxinga et canons"
+        ],
+        "recommended_duration_min": 60,
+        "transportation_en": "From Tainan Railway Station take a city bus towards Anping (routes 2 or 88, the Taiwan Tourist Shuttle) to Anping Old Fort, about 30 minutes; it is a short walk from Anping Old Street.",
+        "transportation_zh": "從臺南火車站搭往安平的市區公車(2路或台灣好行88)至「安平古堡」站，約30分鐘；距安平老街步行即可到達。",
+        "transportation_fr": "Depuis la gare de Tainan, prenez un bus urbain vers Anping (lignes 2 ou 88, la navette Taiwan Tourist Shuttle) jusqu’à Anping Old Fort, environ 30 minutes ; c’est à deux pas de la vieille rue d’Anping.",
+        "best_time_to_visit": "Late afternoon, then walk on to Anping Old Street or the coast for sunset; avoid midday in summer.",
+        "best_time_to_visit_zh": "傍晚前往，之後步行到安平老街或海邊看夕陽；夏天避開正午。",
+        "best_time_to_visit_fr": "En fin d’après-midi, puis poursuivez à pied vers la vieille rue d’Anping ou la côte pour le coucher du soleil ; évitez la mi-journée en été.",
+        "must_see": [
+          {
+            "name": {
+              "en": "South wall of the outer fort",
+              "zh_TW": "外城南壁遺跡",
+              "fr": "Mur sud de la ville extérieure"
+            },
+            "why": {
+              "en": "This stretch of red brick wall is the main surviving piece of 17th-century Fort Zeelandia, nearly 400 years old. Banyan roots have grown into and over the bricks and now hold parts of the wall together.",
+              "zh_TW": "這段紅磚牆是熱蘭遮城現存最主要的17世紀遺構，已近400年，老榕樹根盤繞包覆磚牆，反而撐住了部分牆體。",
+              "fr": "Ce pan de mur en brique rouge est le principal vestige du fort Zeelandia du XVIIe siècle, vieux de près de 400 ans. Les racines de banians ont poussé dans et sur les briques, et tiennent aujourd’hui des parties du mur."
+            }
+          },
+          {
+            "name": {
+              "en": "Lookout tower",
+              "zh_TW": "瞭望塔",
+              "fr": "Tour de guet"
+            },
+            "why": {
+              "en": "Climb the white tower for a view over Anping's rooftops towards the old harbour and the sea. The tower is not Dutch: it belongs to the building put up on the levelled inner fort in the Japanese era and changed later.",
+              "zh_TW": "登上白色瞭望塔可俯瞰安平屋頂、舊港與海；塔並非荷蘭時期所建，而屬於日治時期在剷平的內城上興建、後經改建的建築。",
+              "fr": "Montez dans la tour blanche pour voir les toits d’Anping jusqu’au vieux port et à la mer. La tour n’est pas hollandaise : elle appartient au bâtiment élevé sur le fort intérieur rasé à l’époque japonaise, puis remanié."
+            }
+          },
+          {
+            "name": {
+              "en": "Exhibition rooms on Fort Zeelandia",
+              "zh_TW": "熱蘭遮城展示室",
+              "fr": "Salles d’exposition sur le fort Zeelandia"
+            },
+            "why": {
+              "en": "Rooms near the terrace show models of the 17th-century fort and town, Dutch maps and finds from excavations, which help you picture how large the original fort was.",
+              "zh_TW": "平台旁的展示室有17世紀城堡與市鎮模型、荷蘭古地圖與考古出土文物，幫助想像原本城堡的規模。",
+              "fr": "Des salles près de la terrasse présentent des maquettes du fort et de la ville du XVIIe siècle, des cartes hollandaises et des objets de fouilles, qui aident à imaginer la taille du fort d’origine."
+            }
+          },
+          {
+            "name": {
+              "en": "Koxinga statue and cannons",
+              "zh_TW": "鄭成功像與古砲",
+              "fr": "Statue de Koxinga et canons"
+            },
+            "why": {
+              "en": "A statue of Zheng Chenggong stands in the grounds and old cannons line the terrace. They recall the siege of 1661–62 that ended Dutch rule and began the Zheng family's Kingdom of Tungning.",
+              "zh_TW": "園區立有鄭成功像，平台邊排列古砲，紀念1661至1662年終結荷蘭統治、開啟明鄭時代的圍城之戰。",
+              "fr": "Une statue de Zheng Chenggong se dresse dans l’enceinte et de vieux canons bordent la terrasse. Ils rappellent le siège de 1661–1662 qui mit fin à la domination hollandaise et ouvrit le royaume de Tungning des Zheng."
+            }
+          }
+        ]
+      },
+      "tags": [
+        "dutch_formosa",
+        "fortress",
+        "koxinga",
+        "national_monument",
+        "anping"
+      ],
+      "metadata": {
+        "source": "Taiwan Tourism Administration page (address, coordinates, 1624 checked); other history from general knowledge, not yet checked",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://www.taiwan.net.tw/m1.aspx?id=147&sNo=0001119",
+          "https://zh.wikipedia.org/wiki/熱蘭遮城",
+          "https://travel.yam.com/article/83137"
+        ],
+        "to_verify": [
+          "Name and current state of the exhibition rooms (熱蘭遮城博物館?)",
+          "When the lookout tower took its present form (post-war remodelling?)",
+          "Mortar recipe (sugar, glutinous rice, shell lime): traditional claim",
+          "1983 first-grade designation",
+          "Bus routes 2 and 88"
+        ]
       }
     },
     {
@@ -588,6 +795,204 @@
         "author": "Alpinetrout1984",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "beitou-hot-spring-museum",
+      "name": {
+        "zh_TW": "北投溫泉博物館與地熱谷",
+        "en": "Beitou Hot Spring Museum & Thermal Valley",
+        "fr": "Musée des sources chaudes de Beitou et vallée thermale"
+      },
+      "location": {
+        "city_zh": "臺北市",
+        "city_en": "Taipei City",
+        "city_fr": "Taipei",
+        "district_zh": "北投區",
+        "district_en": "Beitou District",
+        "district_fr": "District de Beitou",
+        "address_zh": "臺北市北投區中山路2號",
+        "address_en": "No. 2, Zhongshan Rd., Beitou Dist., Taipei City",
+        "coordinates": {
+          "lat": 25.1366,
+          "lng": 121.5068
+        }
+      },
+      "category": "colonial_architecture",
+      "eras": [
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1913,
+      "heritage_status": "Municipal Historic Monument (市定古蹟)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Built in 1913 by the Japanese colonial government as the Beitou public bathhouse; it fell into ruin after the war, was rediscovered by local schoolchildren and teachers in 1994 and reopened as a museum in 1998.",
+        "zh_TW": "1913年日本殖民政府興建的北投公共浴場，戰後逐漸荒廢，1994年由北投國小師生重新發現並推動保存，1998年以博物館重新開放。",
+        "fr": "Construit en 1913 par le gouvernement colonial japonais comme bain public de Beitou ; tombé en ruine après la guerre, il fut redécouvert par des écoliers et leurs enseignants en 1994 et rouvrit comme musée en 1998."
+      },
+      "summary": {
+        "zh_TW": "北投公園內的日治時期磚木浴場，現為免費參觀的溫泉博物館；沿溪往上走幾分鐘就是冒著白煙的地熱谷，是北投許多溫泉的源頭。",
+        "en": "A Japanese-era bathhouse of brick and timber in Beitou Park, now a free museum about the hot-spring town; a short walk upstream is Thermal Valley, a steaming green pool that feeds many of Beitou's springs.",
+        "fr": "Un bain public de l’époque japonaise en brique et bois, dans le parc de Beitou, devenu un musée gratuit consacré à la ville thermale ; à quelques minutes en amont, la vallée thermale est un bassin vert et fumant qui alimente nombre de sources de Beitou."
+      },
+      "historical_narrative": {
+        "zh_TW": "北投的硫磺溫泉早為凱達格蘭族與清代採硫者所知。1896年，日本領臺次年，平田源吾在此開設第一家溫泉旅館「天狗庵」，北投成為軍人與官員的休養地。1913年殖民政府在北投公園內興建公共浴場，規模號稱當時東亞最大。戰後建築幾經轉用而荒廢。1994年北投國小師生進行鄉土教學時，在圍籬後發現這棟建築並發起保存運動，1997年指定為古蹟，1998年以博物館開放。上游的地熱谷是一座酸性溫泉湖，水溫可達近100°C；下游北投溪中則沉積出北投石，是唯一以臺灣地名命名的礦物。",
+        "en": "Beitou's sulphur springs were known to the Ketagalan people and to Qing sulphur miners. In 1896, a year after Japan took Taiwan, the businessman Hirata Gengo opened the first hot-spring inn here, and the area became a resort for soldiers and officials. In 1913 the colonial government built the public bathhouse in Beitou Park, then one of the largest in East Asia. After 1945 the building served various uses and decayed. In 1994 teachers and pupils of Beitou Elementary School, exploring local history, found it behind a fence and campaigned to save it; it was designated a historic site in 1997 and opened as a museum in 1998. Upstream, Thermal Valley (地熱谷) is a crater pool of acidic water at up to about 100 °C. Below it, in Beitou Stream, forms hokutolite, the only mineral named after a place in Taiwan.",
+        "fr": "Les sources sulfureuses de Beitou étaient connues des Ketagalan et des mineurs de soufre de l’époque Qing. En 1896, un an après la prise de Taïwan par le Japon, l’homme d’affaires Hirata Gengo y ouvrit la première auberge thermale, et le lieu devint une station de repos pour militaires et fonctionnaires. En 1913, le gouvernement colonial construisit le bain public dans le parc de Beitou, alors l’un des plus grands d’Asie orientale. Après 1945, le bâtiment changea plusieurs fois d’usage et se dégrada. En 1994, des enseignants et des élèves de l’école primaire de Beitou, partis explorer l’histoire locale, le découvrirent derrière une clôture et firent campagne pour le sauver ; il fut classé site historique en 1997 et ouvrit comme musée en 1998. En amont, la vallée thermale (地熱谷) est un bassin de cratère aux eaux acides pouvant atteindre près de 100 °C. En aval, dans le ruisseau de Beitou, se forme la hokutolite, seul minéral portant le nom d’un lieu de Taïwan."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1896",
+          "era_category": "Japanese Colonial Era",
+          "event_zh": "平田源吾開設北投第一家溫泉旅館「天狗庵」。",
+          "event_en": "Hirata Gengo opens Beitou's first hot-spring inn, Tenguan.",
+          "event_fr": "Hirata Gengo ouvre Tenguan, la première auberge thermale de Beitou."
+        },
+        {
+          "year_or_era": "1913",
+          "era_category": "Japanese Colonial Era",
+          "event_zh": "北投公共浴場落成。",
+          "event_en": "The Beitou public bathhouse is completed.",
+          "event_fr": "Achèvement du bain public de Beitou."
+        },
+        {
+          "year_or_era": "1994",
+          "era_category": "Modern Era",
+          "event_zh": "北投國小師生發現荒廢的浴場並發起保存運動。",
+          "event_en": "Beitou Elementary School teachers and pupils find the derelict bathhouse and campaign to save it.",
+          "event_fr": "Des enseignants et élèves de l’école primaire de Beitou découvrent le bain abandonné et font campagne pour le sauver."
+        },
+        {
+          "year_or_era": "1997",
+          "era_category": "Modern Era",
+          "event_zh": "指定為古蹟。",
+          "event_en": "The building is designated a historic site.",
+          "event_fr": "Le bâtiment est classé site historique."
+        },
+        {
+          "year_or_era": "1998",
+          "era_category": "Modern Era",
+          "event_zh": "北投溫泉博物館開館。",
+          "event_en": "The Beitou Hot Spring Museum opens.",
+          "event_fr": "Ouverture du musée des sources chaudes de Beitou."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "這裡說明日本人如何把泡湯文化帶到臺灣、將北投打造成溫泉鄉，也見證1990年代地方居民在古蹟保存尚不普及時，成功搶救一棟殖民時期建築。",
+        "why_it_matters_en": "It shows how the Japanese brought their bathing culture to Taiwan and turned Beitou into a resort, and how a local campaign in the 1990s saved a colonial building at a time when few such sites were protected.",
+        "why_it_matters_fr": "Il montre comment les Japonais ont apporté leur culture du bain à Taïwan et fait de Beitou une station thermale, et comment une mobilisation locale des années 1990 a sauvé un bâtiment colonial à une époque où peu de sites étaient protégés.",
+        "architectural_highlights_zh": "兩層樓建築，下層紅磚、上層木造，融合英國鄉間別墅與日式風格；一樓大浴池四周為羅馬式拱廊與彩繪玻璃，二樓為寬敞的榻榻米大廣間。",
+        "architectural_highlights_en": "A two-storey building, brick below and half-timbered above in a mix of English country-house and Japanese styles; the ground-floor main bath is ringed by Roman-style arches with stained-glass windows, and upstairs is a large tatami hall.",
+        "architectural_highlights_fr": "Un bâtiment de deux niveaux, en brique en bas et à colombages en haut, mêlant style de maison de campagne anglaise et style japonais ; au rez-de-chaussée, le grand bassin est entouré d’arcades à la romaine et de vitraux, et l’étage abrite une vaste salle en tatamis.",
+        "intangible_culture_zh": "日式公共泡湯文化延續於隔壁的千禧湯，每年秋天舉辦北投溫泉季。",
+        "intangible_culture_en": "Japanese-style communal bathing lives on at the public Millennium Hot Spring next door, and the Beitou Hot Spring Festival is held each autumn.",
+        "intangible_culture_fr": "La tradition japonaise du bain collectif se perpétue aux bains publics Millennium voisins, et le festival des sources chaudes de Beitou a lieu chaque automne."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Take off your shoes at the entrance and put them in the lockers; the tatami hall is for sitting, not lying down. Thermal Valley's water is close to boiling and acidic: stay behind the railings and never touch it. Both are closed on Mondays.",
+        "etiquette_tips_zh": "入館請脫鞋並放入鞋櫃；榻榻米大廣間可坐不可躺。地熱谷水溫接近沸點且具酸性，請待在欄杆後，切勿觸碰。兩處週一皆休館。",
+        "etiquette_tips_fr": "Retirez vos chaussures à l’entrée et rangez-les dans les casiers ; dans la salle en tatamis, on s’assoit sans s’allonger. L’eau de la vallée thermale est presque bouillante et acide : restez derrière les rambardes et n’y touchez jamais. Les deux sites ferment le lundi.",
+        "must_see_spots_en": [
+          "Ground-floor Roman-style bath",
+          "Upstairs tatami hall",
+          "Hokutolite",
+          "Thermal Valley"
+        ],
+        "must_see_spots_zh": [
+          "一樓羅馬式大浴池",
+          "二樓榻榻米大廣間",
+          "北投石",
+          "地熱谷"
+        ],
+        "must_see_spots_fr": [
+          "Grand bassin à la romaine du rez-de-chaussée",
+          "Grande salle en tatamis à l’étage",
+          "La hokutolite",
+          "La vallée thermale"
+        ],
+        "recommended_duration_min": 90,
+        "transportation_en": "Taipei Metro Red Line to Beitou, change to the branch line for Xinbeitou Station, then walk about 5 minutes through Beitou Park; Thermal Valley is another 10 minutes uphill along Zhongshan Road.",
+        "transportation_zh": "搭臺北捷運淡水信義線至北投站，轉乘新北投支線至新北投站，穿過北投公園步行約5分鐘；地熱谷再沿中山路上行約10分鐘。",
+        "transportation_fr": "Ligne rouge du métro de Taipei jusqu’à Beitou, puis la ligne secondaire jusqu’à Xinbeitou, et 5 minutes à pied à travers le parc de Beitou ; la vallée thermale est à 10 minutes de plus en montant par la rue Zhongshan.",
+        "best_time_to_visit": "A weekday morning, or a cool winter afternoon when the steam over Thermal Valley is thickest; finish with a soak in one of Beitou's baths.",
+        "best_time_to_visit_zh": "平日早上，或涼爽的冬日午後，地熱谷的蒸氣最濃；最後可到北投的溫泉泡湯。",
+        "best_time_to_visit_fr": "Un matin de semaine, ou un après-midi frais d’hiver, quand la vapeur au-dessus de la vallée thermale est la plus dense ; terminez par un bain dans l’une des sources de Beitou.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Ground-floor Roman-style bath",
+              "zh_TW": "一樓羅馬式大浴池",
+              "fr": "Grand bassin à la romaine du rez-de-chaussée"
+            },
+            "why": {
+              "en": "The large bath on the ground floor is ringed by arched colonnades, with stained-glass windows showing Japanese motifs. It was the heart of the 1913 bathhouse, and you can still see the steps down into the pool.",
+              "zh_TW": "一樓大浴池四周為羅馬式拱廊，彩繪玻璃窗帶有日式圖案，是1913年浴場的核心，仍可看到入池的階梯。",
+              "fr": "Le grand bassin du rez-de-chaussée est entouré de colonnades en arc et de vitraux aux motifs japonais. C’était le cœur du bain de 1913, et l’on voit encore les marches qui descendent dans le bassin."
+            }
+          },
+          {
+            "name": {
+              "en": "Upstairs tatami hall",
+              "zh_TW": "二樓榻榻米大廣間",
+              "fr": "Grande salle en tatamis à l’étage"
+            },
+            "why": {
+              "en": "After bathing, guests rested in this large tatami room, drank tea and watched performances. Today you can sit on the mats and look out over Beitou Park from the wooden veranda.",
+              "zh_TW": "泡湯後客人在此休憩、喝茶、看表演；今日可坐在榻榻米上，從木造迴廊眺望北投公園。",
+              "fr": "Après le bain, les clients se reposaient dans cette grande salle, buvaient du thé et assistaient à des spectacles. Aujourd’hui, on peut s’asseoir sur les tatamis et regarder le parc de Beitou depuis la véranda en bois."
+            }
+          },
+          {
+            "name": {
+              "en": "Hokutolite",
+              "zh_TW": "北投石",
+              "fr": "La hokutolite"
+            },
+            "why": {
+              "en": "Hokutolite is the only mineral named after a place in Taiwan. It builds up very slowly from the acidic spring water in Beitou Stream; the museum shows a sample, and the stream bed where it forms is protected.",
+              "zh_TW": "北投石是唯一以臺灣地名命名的礦物，由酸性溫泉水在北投溪中極緩慢地沉積而成；館內有標本，產地溪床受到保護。",
+              "fr": "La hokutolite est le seul minéral portant le nom d’un lieu de Taïwan. Elle se dépose très lentement à partir de l’eau acide des sources dans le ruisseau de Beitou ; le musée en expose un échantillon, et le lit du ruisseau où elle se forme est protégé."
+            }
+          },
+          {
+            "name": {
+              "en": "Thermal Valley",
+              "zh_TW": "地熱谷",
+              "fr": "La vallée thermale"
+            },
+            "why": {
+              "en": "A ten-minute walk upstream, a sulphur-green pool steams in a hollow among the trees, close to boiling. In the Japanese era it was called Hell Valley; it is the source of the acidic 'green sulphur' water used by many of Beitou's baths.",
+              "zh_TW": "沿溪往上走約十分鐘，林間凹地中的青磺泉池冒著白煙，水溫接近沸點；日治時期稱「地獄谷」，是北投許多溫泉的源頭。",
+              "fr": "À dix minutes en amont, un bassin vert soufre fume dans un creux boisé, presque à ébullition. À l’époque japonaise, on l’appelait la vallée de l’Enfer ; c’est la source de l’eau acide « soufre vert » utilisée par nombre de bains de Beitou."
+            }
+          }
+        ],
+        "free_entry": true
+      },
+      "tags": [
+        "hot_spring",
+        "japanese_era",
+        "bathhouse",
+        "beitou",
+        "geothermal"
+      ],
+      "metadata": {
+        "source": "Taipei education office leaflet and news features (address, hours, free entry, 1913/1998 dates checked); other details from general knowledge",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://tpomec.tp.edu.tw/archive/file/5YyX5oqV5rqr5rOJ5Y2a54mp6aSo5u835z188.pdf",
+          "https://hotspringmuseum.gov.taipei/",
+          "https://supertaste.tvbs.com.tw/travel/311995"
+        ],
+        "to_verify": [
+          "Heritage grade (市定古蹟) and year of designation (1997)",
+          "'One of the largest in East Asia' claim",
+          "Hirata Gengo and Tenguan (1896)",
+          "Thermal Valley opening days and water temperature",
+          "Coordinates (from memory, not from a source)"
+        ]
       }
     },
     {
@@ -1552,6 +1957,202 @@
       }
     },
     {
+      "id": "fo-guang-shan",
+      "name": {
+        "zh_TW": "佛光山佛陀紀念館",
+        "en": "Fo Guang Shan Buddha Museum",
+        "fr": "Musée du Bouddha de Fo Guang Shan"
+      },
+      "location": {
+        "city_zh": "高雄市",
+        "city_en": "Kaohsiung City",
+        "city_fr": "Kaohsiung",
+        "district_zh": "大樹區",
+        "district_en": "Dashu District",
+        "district_fr": "District de Dashu",
+        "address_zh": "高雄市大樹區統嶺路1號",
+        "address_en": "No. 1, Tongling Rd., Dashu Dist., Kaohsiung City",
+        "coordinates": {
+          "lat": 22.7556,
+          "lng": 120.4423
+        }
+      },
+      "category": "temple_shrine",
+      "eras": [
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 2011,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Fo Guang Shan monastery was founded in 1967 by Master Hsing Yun, who promoted a 'Humanistic Buddhism' for everyday life; the Buddha Museum beside it opened in 2011 to house a tooth relic of the Buddha received in 1998.",
+        "zh_TW": "佛光山由星雲大師於1967年開山，推動走入日常生活的「人間佛教」；一旁的佛陀紀念館於2011年落成，供奉1998年迎回的佛牙舍利。",
+        "fr": "Le monastère de Fo Guang Shan a été fondé en 1967 par le maître Hsing Yun, promoteur d’un « bouddhisme humaniste » tourné vers la vie quotidienne ; le musée du Bouddha voisin a ouvert en 2011 pour abriter une relique dentaire du Bouddha reçue en 1998."
+      },
+      "summary": {
+        "zh_TW": "臺灣最大的佛教道場之一，位於高雄東側丘陵：佛陀紀念館的八塔大道通往巨大的銅鑄坐佛，旁邊的佛光山寺也歡迎訪客參觀殿堂、享用素齋。",
+        "en": "One of Taiwan's largest Buddhist centres, in the hills east of Kaohsiung: the Buddha Museum's avenue of eight pagodas leads to a huge seated bronze Buddha, and the monastery next door welcomes visitors to its halls and vegetarian meals.",
+        "fr": "L’un des plus grands centres bouddhistes de Taïwan, dans les collines à l’est de Kaohsiung : l’allée des huit pagodes du musée du Bouddha mène à un immense Bouddha assis en bronze, et le monastère voisin accueille les visiteurs dans ses halls et pour des repas végétariens."
+      },
+      "historical_narrative": {
+        "zh_TW": "星雲大師(1927–2023)於1949年以年輕僧人身分從江蘇來到臺灣。1967年他在大樹購得一片竹林山坡創建佛光山，發展為臺灣最大的佛教教團之一，在世界各地設有寺院、大學與慈善事業。他提倡的人間佛教主張把修行帶入日常生活、教育與文化，而非遁世。1998年藏傳佛教的貢噶多傑仁波切將守護數十年的佛牙舍利贈予佛光山；為供奉佛牙，佛光山興建佛陀紀念館，歷時九年，於2011年12月落成。星雲大師於2023年2月圓寂。",
+        "en": "Master Hsing Yun (1927–2023) came to Taiwan from Jiangsu in 1949 as a young monk. In 1967 he bought a bamboo-covered hillside in Dashu and founded Fo Guang Shan, which grew into one of the largest Buddhist orders in Taiwan, with temples, universities and charities around the world. His Humanistic Buddhism brought practice into daily life, education and culture rather than retreat from the world. In 1998 a Tibetan lama, Kunga Dorje Rinpoche, gave Fo Guang Shan a tooth relic of the Buddha that he had kept for decades. To house it the order built the Buddha Museum, which opened in December 2011 after nine years of work. Hsing Yun died in February 2023.",
+        "fr": "Le maître Hsing Yun (1927–2023) arriva à Taïwan depuis le Jiangsu en 1949, jeune moine. En 1967, il acheta une colline couverte de bambous à Dashu et fonda Fo Guang Shan, devenu l’un des plus grands ordres bouddhistes de Taïwan, avec temples, universités et œuvres caritatives dans le monde entier. Son bouddhisme humaniste faisait entrer la pratique dans la vie quotidienne, l’éducation et la culture plutôt que dans le retrait du monde. En 1998, un lama tibétain, Kunga Dorje Rinpoché, offrit à Fo Guang Shan une relique dentaire du Bouddha qu’il conservait depuis des décennies. Pour l’abriter, l’ordre construisit le musée du Bouddha, ouvert en décembre 2011 après neuf ans de travaux. Hsing Yun est mort en février 2023."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1949",
+          "era_category": "Modern Era",
+          "event_zh": "星雲大師自江蘇來臺。",
+          "event_en": "Hsing Yun arrives in Taiwan from Jiangsu.",
+          "event_fr": "Hsing Yun arrive à Taïwan depuis le Jiangsu."
+        },
+        {
+          "year_or_era": "1967",
+          "era_category": "Modern Era",
+          "event_zh": "星雲大師於大樹創建佛光山。",
+          "event_en": "Hsing Yun founds Fo Guang Shan in Dashu.",
+          "event_fr": "Hsing Yun fonde Fo Guang Shan à Dashu."
+        },
+        {
+          "year_or_era": "1998",
+          "era_category": "Modern Era",
+          "event_zh": "貢噶多傑仁波切贈予佛牙舍利。",
+          "event_en": "Kunga Dorje Rinpoche gives the Buddha's tooth relic.",
+          "event_fr": "Kunga Dorje Rinpoché offre la relique dentaire du Bouddha."
+        },
+        {
+          "year_or_era": "2011",
+          "era_category": "Modern Era",
+          "event_zh": "佛陀紀念館落成開館。",
+          "event_en": "The Buddha Museum opens.",
+          "event_fr": "Ouverture du musée du Bouddha."
+        },
+        {
+          "year_or_era": "2023",
+          "era_category": "Modern Era",
+          "event_zh": "星雲大師圓寂。",
+          "event_en": "Master Hsing Yun dies.",
+          "event_fr": "Mort du maître Hsing Yun."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "佛光山是當代臺灣佛教的主要力量之一，深刻影響1949年後臺灣的慈善與宗教生活，也展現佛教如何融入現代都市社會。",
+        "why_it_matters_en": "Fo Guang Shan is one of the main forces of modern Taiwanese Buddhism, which shaped the island's charities and religious life after 1949, and it shows how Buddhism adapted to a modern, urban society.",
+        "why_it_matters_fr": "Fo Guang Shan est l’une des principales forces du bouddhisme taïwanais moderne, qui a façonné la vie religieuse et caritative de l’île après 1949, et il montre comment le bouddhisme s’est adapté à une société moderne et urbaine.",
+        "architectural_highlights_zh": "佛館沿中軸線配置：前殿、八塔大道、供奉佛牙的覆缽式本館，以及後方連基座高108公尺的佛光大佛。",
+        "architectural_highlights_en": "The museum is laid out on one axis: the Front Hall, the avenue of Eight Pagodas, the Main Hall with its stupa-shaped dome where the relic is kept, and the Fo Guang Big Buddha behind, 108 m high with its base.",
+        "architectural_highlights_fr": "Le musée s’organise sur un axe : le hall d’entrée, l’allée des Huit Pagodes, le hall principal au dôme en forme de stupa qui abrite la relique, et derrière, le Grand Bouddha de Fo Guang, haut de 108 m avec son socle.",
+        "intangible_culture_zh": "誦經法會、滴水坊的素食，以及農曆新年在園區舉辦的平安燈與花藝展。",
+        "intangible_culture_en": "Chanting services, vegetarian meals at the Water Drop Teahouse (滴水坊) and the lantern and flower festival held on the grounds at Lunar New Year.",
+        "intangible_culture_fr": "Offices chantés, repas végétariens à la maison de thé Water Drop (滴水坊) et fête des lanternes et des fleurs organisée sur le site au Nouvel An lunaire."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Dress modestly, with shoulders and knees covered; speak quietly in the halls and don't point your feet at statues. No meat, alcohol or smoking on the grounds. Follow the signs on where photos are allowed.",
+        "etiquette_tips_zh": "請穿著端莊，遮住肩膀與膝蓋；殿堂內輕聲細語，不要以腳朝向佛像。園區禁止葷食、飲酒與吸菸。拍照請依告示。",
+        "etiquette_tips_fr": "Habillez-vous sobrement, épaules et genoux couverts ; parlez bas dans les halls et ne pointez pas vos pieds vers les statues. Ni viande, ni alcool, ni tabac sur le site. Suivez les panneaux sur les photos autorisées.",
+        "must_see_spots_en": [
+          "Fo Guang Big Buddha",
+          "Avenue of the Eight Pagodas",
+          "Main Hall and the tooth relic",
+          "Fo Guang Shan monastery"
+        ],
+        "must_see_spots_zh": [
+          "佛光大佛",
+          "八塔大道",
+          "本館與佛牙舍利",
+          "佛光山寺"
+        ],
+        "must_see_spots_fr": [
+          "Grand Bouddha de Fo Guang",
+          "Allée des Huit Pagodes",
+          "Hall principal et relique dentaire",
+          "Monastère de Fo Guang Shan"
+        ],
+        "recommended_duration_min": 180,
+        "transportation_en": "From Zuoying Station (High Speed Rail and Kaohsiung MRT), take a direct bus to the Buddha Museum, about 40 minutes; check the current route numbers at the station.",
+        "transportation_zh": "從左營站(高鐵、高雄捷運)搭直達公車至佛陀紀念館，約40分鐘；路線編號請於車站確認。",
+        "transportation_fr": "Depuis la gare de Zuoying (TGV et métro de Kaohsiung), prenez un bus direct jusqu’au musée du Bouddha, environ 40 minutes ; vérifiez les numéros de ligne actuels à la gare.",
+        "best_time_to_visit": "Weekday mornings; in the hot season go early, as the avenue has little shade. At Lunar New Year the grounds are decorated with lanterns but crowded.",
+        "best_time_to_visit_zh": "平日早上；炎熱季節請早點去，大道少有遮蔭。農曆新年園區張燈結綵，但人潮眾多。",
+        "best_time_to_visit_fr": "En semaine, le matin ; à la saison chaude, venez tôt, car l’allée offre peu d’ombre. Au Nouvel An lunaire, le site est décoré de lanternes mais bondé.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Fo Guang Big Buddha",
+              "zh_TW": "佛光大佛",
+              "fr": "Grand Bouddha de Fo Guang"
+            },
+            "why": {
+              "en": "A seated bronze Buddha at the end of the axis that, with its base, stands 108 m high, among the tallest seated bronze Buddhas in the world. The number 108 echoes the 108 afflictions of Buddhist teaching.",
+              "zh_TW": "位於中軸線底端的銅鑄坐佛，連基座高108公尺，是世界最高的銅坐佛之一；108象徵佛教所說的108種煩惱。",
+              "fr": "Un Bouddha assis en bronze au bout de l’axe, haut de 108 m avec son socle, parmi les plus hauts Bouddhas assis en bronze du monde. Le nombre 108 renvoie aux 108 afflictions de l’enseignement bouddhiste."
+            }
+          },
+          {
+            "name": {
+              "en": "Avenue of the Eight Pagodas",
+              "zh_TW": "八塔大道",
+              "fr": "Allée des Huit Pagodes"
+            },
+            "why": {
+              "en": "Eight seven-storey pagodas line the long avenue to the Main Hall, each named after a part of Buddhist practice; some house exhibitions, shops or rest areas, and the view back down the avenue is the classic photo.",
+              "zh_TW": "通往本館的大道兩側立著八座七層寶塔，各以一種修行法門命名，內有展覽、商店與休息區；回望大道是經典拍照角度。",
+              "fr": "Huit pagodes de sept étages bordent la longue allée menant au hall principal, chacune nommée d’après un aspect de la pratique bouddhiste ; certaines abritent expositions, boutiques ou espaces de repos, et la vue en arrière sur l’allée est la photo classique."
+            }
+          },
+          {
+            "name": {
+              "en": "Main Hall and the tooth relic",
+              "zh_TW": "本館與佛牙舍利",
+              "fr": "Hall principal et relique dentaire"
+            },
+            "why": {
+              "en": "The Main Hall keeps the Buddha's tooth relic in a shrine, along with exhibition halls on the life of the Buddha and Buddhist festivals. The relic, received in 1998, is the reason the museum was built.",
+              "zh_TW": "本館設有供奉佛牙舍利的殿堂，另有佛陀生平與佛教節慶的展廳；1998年迎回的佛牙正是興建佛館的緣起。",
+              "fr": "Le hall principal conserve la relique dentaire du Bouddha dans un sanctuaire, avec des salles d’exposition sur la vie du Bouddha et les fêtes bouddhistes. La relique, reçue en 1998, est la raison d’être du musée."
+            }
+          },
+          {
+            "name": {
+              "en": "Fo Guang Shan monastery",
+              "zh_TW": "佛光山寺",
+              "fr": "Monastère de Fo Guang Shan"
+            },
+            "why": {
+              "en": "A short walk away, the original monastery has the Great Buddha Land, a tall standing Amitabha ringed by hundreds of smaller Buddha statues, as well as halls and gardens where visitors can share a vegetarian meal.",
+              "zh_TW": "步行可達的佛光山寺有大佛城，高大的接引大佛周圍環繞數百尊小佛像，另有殿堂與庭園，訪客可在此用素齋。",
+              "fr": "À quelques pas, le monastère d’origine possède la Terre du Grand Bouddha, un grand Amitabha debout entouré de centaines de petites statues, ainsi que des halls et des jardins où les visiteurs peuvent partager un repas végétarien."
+            }
+          }
+        ]
+      },
+      "tags": [
+        "buddhism",
+        "monastery",
+        "big_buddha",
+        "hsing_yun",
+        "relic"
+      ],
+      "metadata": {
+        "source": "Kaohsiung cultural affairs listing and news features (address and 2011 completion checked); other details from general knowledge, not yet checked",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://www.hccc.gov.tw/zh-tw/Activity/Detail/11729",
+          "https://smiletaiwan.cw.com.tw/article/3349",
+          "https://zh.wikipedia.org/wiki/佛陀紀念館"
+        ],
+        "to_verify": [
+          "Name of the lama and the 1998 relic story",
+          "Big Buddha height (108 m with base)",
+          "Where the relic is kept in the Main Hall (玉佛殿?)",
+          "Free entry (not set as free_entry until checked)",
+          "Bus routes from Zuoying (E02 / 8501?)",
+          "Coordinates (from memory, not from a source)"
+        ]
+      }
+    },
+    {
       "id": "fort-san-domingo",
       "name": {
         "zh_TW": "淡水紅毛城",
@@ -1757,6 +2358,396 @@
         "author": "lienyuan lee",
         "license": "CC BY 3.0",
         "license_url": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    },
+    {
+      "id": "gaomei-wetlands",
+      "name": {
+        "zh_TW": "高美濕地",
+        "en": "Gaomei Wetlands",
+        "fr": "Zones humides de Gaomei"
+      },
+      "location": {
+        "city_zh": "臺中市",
+        "city_en": "Taichung City",
+        "city_fr": "Taichung",
+        "district_zh": "清水區",
+        "district_en": "Qingshui District",
+        "district_fr": "District de Qingshui",
+        "address_zh": "臺中市清水區美堤街",
+        "address_en": "Meiti St., Qingshui Dist., Taichung City",
+        "coordinates": {
+          "lat": 24.3121,
+          "lng": 120.5497
+        }
+      },
+      "category": "natural_cultural_landscape",
+      "eras": [
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "heritage_status": "Gaomei Wildlife Refuge (高美野生動物保護區)",
+      "appeal": "pure",
+      "summary": {
+        "zh_TW": "位於臺中海岸大甲溪出海口的潮間帶濕地，木棧道深入泥灘，兩旁是螃蟹與莞草，遠方是一排風車；夕陽時濕潤的灘地倒映整片天空。",
+        "en": "A tidal wetland at the mouth of the Dajia River on Taichung's coast, where a boardwalk leads out over the mud flats among crabs and sedge, with a row of wind turbines behind; at sunset the wet sand mirrors the sky.",
+        "fr": "Une zone humide littorale à l’embouchure de la rivière Dajia, sur la côte de Taichung, où un ponton s’avance sur les vasières parmi les crabes et les scirpes, devant une rangée d’éoliennes ; au coucher du soleil, le sable mouillé reflète le ciel."
+      },
+      "historical_narrative": {
+        "zh_TW": "日治時期高美是熱門的海水浴場。1970年代南邊興建臺中港，改變了海流，泥沙堆積，沙灘逐漸變成泥灘，植物與鳥類隨之進駐。這片位於大甲溪出海口南側、約1,500公頃的濕地，擁有全臺最大的雲林莞草族群、大量招潮蟹與過境水鳥，並公告為野生動物保護區。由在地社區志工巡守的木棧道，讓遊客能走入灘地而不踩踏破壞。紅白相間的高美燈塔與海堤上的風車構成天際線。",
+        "en": "In the Japanese era Gaomei had a popular sea-bathing beach. The building of Taichung Port to the south in the 1970s changed the currents; sand and silt built up, the beach turned into mud flats, and plants and birds moved in. The wetland, some 1,500 hectares on the south side of the Dajia River mouth, now has Taiwan's largest stand of Yunlin sedge (雲林莞草), many fiddler crabs and migrating shorebirds, and was declared a wildlife refuge. A boardwalk, patrolled by volunteers from the local community, lets visitors walk out onto the flats without trampling them. The red-and-white Gaomei Lighthouse and the wind turbines on the seawall make the skyline.",
+        "fr": "À l’époque japonaise, Gaomei possédait une plage de baignade très fréquentée. La construction du port de Taichung, au sud, dans les années 1970, modifia les courants ; sable et limon s’accumulèrent, la plage devint vasière, et plantes et oiseaux s’y installèrent. La zone humide, quelque 1 500 hectares au sud de l’embouchure de la Dajia, abrite aujourd’hui le plus grand peuplement de scirpe de Yunlin (雲林莞草) de Taïwan, une multitude de crabes violonistes et des limicoles migrateurs, et a été déclarée réserve de faune. Un ponton, surveillé par des bénévoles de la communauté locale, permet de s’avancer sur les vasières sans les piétiner. Le phare rouge et blanc de Gaomei et les éoliennes sur la digue dessinent l’horizon."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Japanese era",
+          "era_category": "Japanese Colonial Era",
+          "event_zh": "高美海水浴場是中部熱門的戲水勝地。",
+          "event_en": "Gaomei's sea-bathing beach is a popular resort in central Taiwan.",
+          "event_fr": "La plage de baignade de Gaomei est une station prisée du centre de Taïwan."
+        },
+        {
+          "year_or_era": "1970s",
+          "era_category": "Modern Era",
+          "event_zh": "臺中港興建後泥沙淤積，沙灘轉變為濕地。",
+          "event_en": "After Taichung Port is built, silt builds up and the beach becomes a wetland.",
+          "event_fr": "Après la construction du port de Taichung, le limon s’accumule et la plage devient une zone humide."
+        },
+        {
+          "year_or_era": "2004",
+          "era_category": "Modern Era",
+          "event_zh": "公告為高美野生動物保護區。",
+          "event_en": "The area is declared the Gaomei Wildlife Refuge.",
+          "event_fr": "Le site est déclaré réserve de faune de Gaomei."
+        },
+        {
+          "year_or_era": "2010s",
+          "era_category": "Modern Era",
+          "event_zh": "木棧道啟用，在地社區組成巡守隊管理。",
+          "event_en": "The boardwalk opens, managed by a local community patrol.",
+          "event_fr": "Ouverture du ponton, géré par une patrouille de la communauté locale."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "高美說明海岸如何在一代人之間改變：因港口而消失的沙灘變成生態豐富的濕地，如今由在地社區守護。",
+        "why_it_matters_en": "It shows how a coast can change within one lifetime: a beach lost to a port became a rich wetland, and the local community now looks after it.",
+        "why_it_matters_fr": "Il montre comment une côte peut changer en une seule vie : une plage perdue à cause d’un port est devenue une riche zone humide, aujourd’hui protégée par la communauté locale.",
+        "architectural_highlights_zh": "長數百公尺的木棧道延伸至灘地；紅白條紋的高美燈塔與沿海堤排列的風車構成畫面。",
+        "architectural_highlights_en": "A wooden boardwalk several hundred metres long runs out onto the flats; the striped Gaomei Lighthouse and a line of wind turbines along the seawall frame the view.",
+        "architectural_highlights_fr": "Un ponton en bois de plusieurs centaines de mètres s’avance sur les vasières ; le phare rayé de Gaomei et une rangée d’éoliennes le long de la digue encadrent la vue.",
+        "intangible_culture_zh": "高美愛鄉協會的志工巡守木棧道，並向遊客解說濕地的螃蟹、植物與鳥類。",
+        "intangible_culture_en": "Volunteers from the Gaomei community association patrol the boardwalk and explain the wetland's crabs, plants and birds to visitors.",
+        "intangible_culture_fr": "Des bénévoles de l’association communautaire de Gaomei patrouillent sur le ponton et expliquent aux visiteurs les crabes, les plantes et les oiseaux de la zone humide."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Stay on the boardwalk: the flats are protected, and the mud and the tide can be dangerous. Don't catch crabs or pick plants. The boardwalk opens and closes with the tide, so check the tide table before you go; the wind is strong in winter.",
+        "etiquette_tips_zh": "請留在木棧道上：灘地受保護，泥灘與潮水也可能有危險。不要抓螃蟹或採植物。木棧道依潮汐開放與關閉，出發前請查潮汐表；冬季風很大。",
+        "etiquette_tips_fr": "Restez sur le ponton : les vasières sont protégées, et la boue comme la marée peuvent être dangereuses. N’attrapez pas les crabes et ne cueillez pas les plantes. Le ponton ouvre et ferme selon la marée : consultez l’horaire des marées avant de partir ; le vent est fort en hiver.",
+        "must_see_spots_en": [
+          "Boardwalk over the mud flats",
+          "Sunset reflections",
+          "Yunlin sedge and wetland wildlife",
+          "Gaomei Lighthouse and wind turbines"
+        ],
+        "must_see_spots_zh": [
+          "木棧道",
+          "夕陽倒影",
+          "雲林莞草與濕地生態",
+          "高美燈塔與風車"
+        ],
+        "must_see_spots_fr": [
+          "Ponton sur les vasières",
+          "Reflets du coucher de soleil",
+          "Le scirpe de Yunlin et la faune des zones humides",
+          "Phare de Gaomei et éoliennes"
+        ],
+        "recommended_duration_min": 120,
+        "transportation_en": "Take a TRA coastal-line train to Qingshui Station, then a Taichung city bus to Gaomei Wetlands, about 30 minutes; check the route and last return bus at the station.",
+        "transportation_zh": "搭臺鐵海線至清水站，轉乘臺中市公車至高美濕地，約30分鐘；路線與末班回程車請於車站確認。",
+        "transportation_fr": "Prenez un train TRA de la ligne côtière jusqu’à Qingshui, puis un bus urbain de Taichung jusqu’à Gaomei Wetlands, environ 30 minutes ; vérifiez la ligne et le dernier bus retour à la gare.",
+        "best_time_to_visit": "Arrive about 90 minutes before sunset on a day when low tide falls in the late afternoon; summer and autumn are less windy.",
+        "best_time_to_visit_zh": "選擇傍晚退潮的日子，在日落前約90分鐘抵達；夏秋兩季風較小。",
+        "best_time_to_visit_fr": "Arrivez environ 90 minutes avant le coucher du soleil un jour où la marée basse tombe en fin d’après-midi ; l’été et l’automne sont moins venteux.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Boardwalk over the mud flats",
+              "zh_TW": "木棧道",
+              "fr": "Ponton sur les vasières"
+            },
+            "why": {
+              "en": "The boardwalk takes you out among the sedge and crab holes without stepping on the mud. At low tide you can watch fiddler crabs waving their one big claw; when the tide comes in the boardwalk may close.",
+              "zh_TW": "木棧道讓人深入莞草與蟹洞之間而不踩踏泥灘；退潮時可看招潮蟹揮舞大螯，漲潮時棧道可能封閉。",
+              "fr": "Le ponton vous emmène parmi les scirpes et les trous de crabes sans marcher dans la boue. À marée basse, on voit les crabes violonistes agiter leur unique grande pince ; à marée montante, le ponton peut fermer."
+            }
+          },
+          {
+            "name": {
+              "en": "Sunset reflections",
+              "zh_TW": "夕陽倒影",
+              "fr": "Reflets du coucher de soleil"
+            },
+            "why": {
+              "en": "On calm evenings a thin film of water on the flats mirrors the sky and the turbines, which is why Gaomei is one of Taiwan's most photographed places at sunset.",
+              "zh_TW": "風平浪靜的傍晚，灘地上薄薄的水面倒映天空與風車，是臺灣最熱門的夕陽拍攝地之一。",
+              "fr": "Les soirs calmes, une fine pellicule d’eau sur les vasières reflète le ciel et les éoliennes : c’est pourquoi Gaomei est l’un des lieux les plus photographiés de Taïwan au coucher du soleil."
+            }
+          },
+          {
+            "name": {
+              "en": "Yunlin sedge and wetland wildlife",
+              "zh_TW": "雲林莞草與濕地生態",
+              "fr": "Le scirpe de Yunlin et la faune des zones humides"
+            },
+            "why": {
+              "en": "Gaomei has the largest patch of Yunlin sedge in Taiwan, a grass-like plant that traps silt and shelters crabs, mudskippers and wading birds; the birds are most numerous in autumn and winter.",
+              "zh_TW": "高美擁有全臺最大片的雲林莞草，能攔積泥沙、庇護螃蟹、彈塗魚與水鳥；秋冬候鳥最多。",
+              "fr": "Gaomei possède la plus grande étendue de scirpe de Yunlin de Taïwan, une plante herbacée qui retient le limon et abrite crabes, périophtalmes et échassiers ; les oiseaux sont les plus nombreux en automne et en hiver."
+            }
+          },
+          {
+            "name": {
+              "en": "Gaomei Lighthouse and wind turbines",
+              "zh_TW": "高美燈塔與風車",
+              "fr": "Phare de Gaomei et éoliennes"
+            },
+            "why": {
+              "en": "The red-and-white striped lighthouse stands by the seawall and a row of tall wind turbines runs along the coast, a striking contrast with the wild flats in front of them.",
+              "zh_TW": "紅白相間的高美燈塔立於海堤旁，一排高大的風力發電機沿海岸排列，與眼前的濕地形成鮮明對比。",
+              "fr": "Le phare rayé rouge et blanc se dresse près de la digue et une rangée de hautes éoliennes longe la côte, en contraste saisissant avec les vasières sauvages devant elles."
+            }
+          }
+        ]
+      },
+      "tags": [
+        "wetland",
+        "sunset",
+        "birdwatching",
+        "coast",
+        "wind_turbines"
+      ],
+      "metadata": {
+        "source": "Taiwan Tourism Administration page, PTS news and Taichung agriculture bureau (street, area, boardwalk patrol checked); dates from general knowledge, not yet checked",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://www.taiwan.net.tw/m1.aspx?id=r117&sno=0001112",
+          "https://news.pts.org.tw/article/394974",
+          "https://www.agriculture.taichung.gov.tw/media/211063/381315472371.pdf"
+        ],
+        "to_verify": [
+          "Refuge designation year (2004)",
+          "House number on Meiti St. (699?)",
+          "Japanese-era bathing beach dates",
+          "Boardwalk opening year",
+          "Bus route from Qingshui (178?)",
+          "Coordinates (from memory, not from a source)"
+        ]
+      }
+    },
+    {
+      "id": "green-island-human-rights",
+      "name": {
+        "zh_TW": "綠島與白色恐怖綠島紀念園區",
+        "en": "Green Island & White Terror Memorial Park",
+        "fr": "Île Verte et parc mémorial de la Terreur blanche"
+      },
+      "location": {
+        "city_zh": "臺東縣",
+        "city_en": "Taitung County",
+        "city_fr": "Comté de Taitung",
+        "district_zh": "綠島鄉",
+        "district_en": "Lüdao Township",
+        "district_fr": "Canton de Lüdao",
+        "address_zh": "臺東縣綠島鄉公館村將軍岩",
+        "address_en": "Jiangjunyan, Gongguan Village, Lüdao Township, Taitung County",
+        "coordinates": {
+          "lat": 22.6745,
+          "lng": 121.495
+        }
+      },
+      "category": "memorial_museum",
+      "eras": [
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1951,
+      "heritage_status": "Run by the National Human Rights Museum (國家人權博物館)",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "From 1951 to 1987 the island held thousands of political prisoners of the martial-law era, first at the New Life Correction Center and later at the Oasis Villa prison; the site now remembers the victims of the White Terror.",
+        "zh_TW": "1951至1987年間，綠島先後設有新生訓導處與綠洲山莊，關押數以千計的戒嚴時期政治犯；今為紀念白色恐怖受難者的園區。",
+        "fr": "De 1951 à 1987, l’île a détenu des milliers de prisonniers politiques de la loi martiale, d’abord au centre de rééducation « Vie nouvelle », puis à la prison de la villa Oasis ; le site honore aujourd’hui les victimes de la Terreur blanche."
+      },
+      "summary": {
+        "zh_TW": "臺東外海的火山小島，以潛水和罕見的海底溫泉聞名，也是戒嚴時期關押政治犯之地；白色恐怖綠島紀念園區保存了牢房、營舍與紀念碑。",
+        "en": "A small volcanic island off Taitung, known for diving and a rare seawater hot spring, and for its prison camps for political prisoners under martial law; the White Terror Memorial Park keeps the cells, barracks and a monument to those held there.",
+        "fr": "Une petite île volcanique au large de Taitung, connue pour la plongée et une rare source chaude d’eau de mer, et pour ses camps de prisonniers politiques sous la loi martiale ; le parc mémorial de la Terreur blanche conserve les cellules, les baraquements et un monument à ceux qui y furent détenus."
+      },
+      "historical_narrative": {
+        "zh_TW": "戒嚴時期(1949–1987)，國民政府以涉共或主張臺獨等罪名逮捕數以萬計的人，史稱白色恐怖。1951年5月17日，第一批大規模政治犯被送到當時稱為「火燒島」的綠島新生訓導處，在此勞動並接受思想改造。新生訓導處於1965年結束。1972年高牆環繞的綠洲山莊啟用，關押政治犯，包括作家柏楊，以及1979年美麗島事件後的民主運動人士。監獄於解嚴的1987年關閉。1999年人權紀念碑揭幕，2002年成立紀念園區，2018年起由國家人權博物館經營。",
+        "en": "Under martial law (1949–87) the Nationalist government arrested many thousands of people accused of communism or of supporting Taiwanese independence, a period known as the White Terror. On 17 May 1951 the first large group of political prisoners arrived on Green Island, then called Burning Island (火燒島), at the New Life Correction Center (新生訓導處), where they did forced labour and political re-education. The camp closed in 1965. In 1972 the high-walled Oasis Villa prison opened for political prisoners, among them the writer Bo Yang and, after the 1979 Kaohsiung Incident, leaders of the democracy movement. The prison closed in 1987, the year martial law ended. A Human Rights Monument was unveiled in 1999, the site became a memorial park in 2002, and since 2018 it has been run by the National Human Rights Museum.",
+        "fr": "Sous la loi martiale (1949–1987), le gouvernement nationaliste arrêta des milliers de personnes accusées de communisme ou de soutien à l’indépendance de Taïwan, une période appelée la Terreur blanche. Le 17 mai 1951, le premier grand groupe de prisonniers politiques arriva sur l’île Verte, alors appelée île Brûlée (火燒島), au centre de rééducation « Vie nouvelle » (新生訓導處), où ils effectuaient travaux forcés et rééducation politique. Le camp ferma en 1965. En 1972 ouvrit la prison à hauts murs de la villa Oasis, destinée aux prisonniers politiques, parmi lesquels l’écrivain Bo Yang et, après l’incident de Kaohsiung en 1979, des dirigeants du mouvement démocratique. La prison ferma en 1987, l’année de la levée de la loi martiale. Un monument des droits de l’homme fut inauguré en 1999, le site devint un parc mémorial en 2002, et depuis 2018 il est géré par le Musée national des droits de l’homme."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1951",
+          "era_category": "Modern Era",
+          "event_zh": "5月17日首批政治犯抵達綠島新生訓導處。",
+          "event_en": "On 17 May the first political prisoners reach the New Life Correction Center.",
+          "event_fr": "Le 17 mai, les premiers prisonniers politiques arrivent au centre « Vie nouvelle »."
+        },
+        {
+          "year_or_era": "1965",
+          "era_category": "Modern Era",
+          "event_zh": "新生訓導處結束。",
+          "event_en": "The New Life Correction Center closes.",
+          "event_fr": "Fermeture du centre « Vie nouvelle »."
+        },
+        {
+          "year_or_era": "1972",
+          "era_category": "Modern Era",
+          "event_zh": "綠洲山莊啟用，關押政治犯。",
+          "event_en": "The Oasis Villa prison opens for political prisoners.",
+          "event_fr": "Ouverture de la prison de la villa Oasis pour les prisonniers politiques."
+        },
+        {
+          "year_or_era": "1987",
+          "era_category": "Modern Era",
+          "event_zh": "解嚴，綠洲山莊關閉。",
+          "event_en": "Martial law ends and the Oasis Villa closes.",
+          "event_fr": "Levée de la loi martiale et fermeture de la villa Oasis."
+        },
+        {
+          "year_or_era": "1999",
+          "era_category": "Modern Era",
+          "event_zh": "人權紀念碑揭幕。",
+          "event_en": "The Human Rights Monument is unveiled.",
+          "event_fr": "Inauguration du monument des droits de l’homme."
+        },
+        {
+          "year_or_era": "2018",
+          "era_category": "Modern Era",
+          "event_zh": "國家人權博物館成立，接管園區。",
+          "event_en": "The National Human Rights Museum is founded and takes over the park.",
+          "event_fr": "Création du Musée national des droits de l’homme, qui reprend le parc."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "這裡是戒嚴時期政治迫害最重要的實體記憶，來此參觀有助理解臺灣民主得來不易。",
+        "why_it_matters_en": "It is the main physical memory of political persecution under martial law, and a visit helps explain how hard-won Taiwan's democracy is.",
+        "why_it_matters_fr": "C’est la principale trace matérielle de la persécution politique sous la loi martiale, et la visite aide à comprendre combien la démocratie taïwanaise a été durement conquise.",
+        "architectural_highlights_zh": "重建的新生訓導處營舍，以及高牆環繞、牢房成排的混凝土監獄綠洲山莊；人權紀念碑嵌於面海的山坡。",
+        "architectural_highlights_en": "Reconstructed barracks of the New Life Correction Center and the Oasis Villa, a walled concrete prison with long rows of cells; the Human Rights Monument is set into a slope facing the sea.",
+        "architectural_highlights_fr": "Les baraquements reconstruits du centre « Vie nouvelle » et la villa Oasis, une prison de béton ceinte de murs aux longues rangées de cellules ; le monument des droits de l’homme est encastré dans une pente face à la mer.",
+        "intangible_culture_zh": "許多受難前輩回到這裡擔任導覽與見證者，他們的口述、書信與獄中創作都在展覽中呈現。",
+        "intangible_culture_en": "Former prisoners have returned as guides and witnesses; their testimonies, letters and prison art are shown in the exhibitions.",
+        "intangible_culture_fr": "D’anciens prisonniers sont revenus comme guides et témoins ; leurs témoignages, leurs lettres et leurs œuvres de prison sont présentés dans les expositions."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "This is a place of memory: be respectful in the cells and at the monument, and keep your voice low. Some exhibits contain distressing testimony. Ferries are often cancelled in bad weather, so leave a spare day in your plans.",
+        "etiquette_tips_zh": "這是記憶的場所：在牢房與紀念碑前請保持尊重、放低音量。部分展覽內容沉重。天候不佳時船班常停駛，行程請預留一天彈性。",
+        "etiquette_tips_fr": "C’est un lieu de mémoire : soyez respectueux dans les cellules et devant le monument, et parlez bas. Certaines expositions contiennent des témoignages éprouvants. Les ferries sont souvent annulés par mauvais temps : prévoyez une journée de marge.",
+        "must_see_spots_en": [
+          "Oasis Villa prison",
+          "New Life Correction Center",
+          "Human Rights Monument",
+          "Zhaori Hot Spring"
+        ],
+        "must_see_spots_zh": [
+          "綠洲山莊",
+          "新生訓導處",
+          "人權紀念碑",
+          "朝日溫泉"
+        ],
+        "must_see_spots_fr": [
+          "La prison de la villa Oasis",
+          "Centre de rééducation « Vie nouvelle »",
+          "Monument des droits de l’homme",
+          "Source chaude de Zhaori"
+        ],
+        "recommended_duration_min": 180,
+        "transportation_en": "Take a ferry from Fugang Harbour in Taitung (about 50 minutes) or a small plane from Taitung Airport; on the island, rent a scooter or e-bike and ride about 15 minutes north-east from Nanliao Harbour to the park.",
+        "transportation_zh": "從臺東富岡漁港搭船(約50分鐘)或從臺東機場搭小飛機前往；上島後租機車或電動自行車，從南寮漁港往東北騎約15分鐘即達園區。",
+        "transportation_fr": "Prenez un ferry depuis le port de Fugang, à Taitung (environ 50 minutes), ou un petit avion depuis l’aéroport de Taitung ; sur l’île, louez un scooter ou un vélo électrique et roulez environ 15 minutes vers le nord-est depuis le port de Nanliao jusqu’au parc.",
+        "best_time_to_visit": "April to October, when the sea is calmer; in the winter monsoon ferries often stop. Visit the park in the morning before the midday heat.",
+        "best_time_to_visit_zh": "4月至10月海象較穩定；冬季東北季風期間船班常停駛。上午參觀園區，避開正午炎熱。",
+        "best_time_to_visit_fr": "D’avril à octobre, quand la mer est plus calme ; pendant la mousson d’hiver, les ferries s’arrêtent souvent. Visitez le parc le matin, avant la chaleur de midi.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Oasis Villa prison",
+              "zh_TW": "綠洲山莊",
+              "fr": "La prison de la villa Oasis"
+            },
+            "why": {
+              "en": "The walled prison used from 1972 to 1987 for political prisoners. You can walk the cell blocks, see how small the cells were and read the names and stories of those held there.",
+              "zh_TW": "1972至1987年關押政治犯的高牆監獄，可走進牢房區，看見狹小的囚室，閱讀受難者的姓名與故事。",
+              "fr": "La prison à hauts murs utilisée de 1972 à 1987 pour les prisonniers politiques. On parcourt les blocs de cellules, on mesure leur exiguïté et on lit les noms et les histoires de ceux qui y furent enfermés."
+            }
+          },
+          {
+            "name": {
+              "en": "New Life Correction Center",
+              "zh_TW": "新生訓導處",
+              "fr": "Centre de rééducation « Vie nouvelle »"
+            },
+            "why": {
+              "en": "The camp of 1951–65, where prisoners lived in barracks, did forced labour, built walls from coral stone and sat through political classes. Reconstructed barracks and exhibits show daily life there.",
+              "zh_TW": "1951至1965年的營區，受難者住營舍、做勞役，用珊瑚礁石砌牆並接受思想教育；重建的營舍與展覽呈現當年生活。",
+              "fr": "Le camp de 1951–1965, où les prisonniers vivaient en baraquements, effectuaient des travaux forcés, bâtissaient des murs en pierre de corail et subissaient des cours politiques. Baraquements reconstruits et expositions montrent leur quotidien."
+            }
+          },
+          {
+            "name": {
+              "en": "Human Rights Monument",
+              "zh_TW": "人權紀念碑",
+              "fr": "Monument des droits de l’homme"
+            },
+            "why": {
+              "en": "Set into the hillside and inscribed with the names of political prisoners, it carries Bo Yang's words: 'In that era, how many mothers wept through long nights for their children imprisoned on this island.'",
+              "zh_TW": "嵌於山坡、刻有政治受難者姓名的紀念碑，碑文為柏楊所題：「在那個時代，有多少母親，為她們被囚禁在這個島上的孩子，長夜哭泣。」",
+              "fr": "Encastré dans la colline et gravé des noms de prisonniers politiques, il porte les mots de Bo Yang : « En ce temps-là, combien de mères ont pleuré de longues nuits pour leurs enfants emprisonnés sur cette île. »"
+            }
+          },
+          {
+            "name": {
+              "en": "Zhaori Hot Spring",
+              "zh_TW": "朝日溫泉",
+              "fr": "Source chaude de Zhaori"
+            },
+            "why": {
+              "en": "On the island's south-east coast, one of only a few seawater hot springs in the world, heated by volcanic rock beneath the reef. Soak in the open-air pools at sunrise or under the stars.",
+              "zh_TW": "位於島嶼東南岸，是世界上少數的海水溫泉之一，由礁岩下的火山熱源加熱；可在日出或星空下泡露天池。",
+              "fr": "Sur la côte sud-est de l’île, l’une des rares sources chaudes d’eau de mer au monde, chauffée par la roche volcanique sous le récif. Baignez-vous dans les bassins en plein air au lever du soleil ou sous les étoiles."
+            }
+          }
+        ]
+      },
+      "tags": [
+        "white_terror",
+        "human_rights",
+        "martial_law",
+        "outlying_island",
+        "memorial"
+      ],
+      "metadata": {
+        "source": "Wikipedia, CNA news on the 2018 handover and travel listings (place name, managing body, 17 May 1951 checked); other details from general knowledge, not yet checked",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Green_Island_White_Terror_Memorial_Park",
+          "https://www.cna.com.tw/news/firstnews/201805160040.aspx",
+          "https://www.nhrm.gov.tw/"
+        ],
+        "to_verify": [
+          "House number of the park address (將軍岩20號?)",
+          "Oasis Villa years (1972–1987) and which prisoners were held there",
+          "Exact wording of Bo Yang's inscription",
+          "Opening hours and whether entry is free",
+          "Ferry time and Nanliao–park ride time",
+          "Coordinates (approximate, from memory)"
+        ]
       }
     },
     {
@@ -3640,6 +4631,196 @@
       }
     },
     {
+      "id": "lotus-pond-dragon-tiger",
+      "name": {
+        "zh_TW": "蓮池潭與龍虎塔",
+        "en": "Lotus Pond & Dragon and Tiger Pagodas",
+        "fr": "Étang aux Lotus et pagodes du Dragon et du Tigre"
+      },
+      "location": {
+        "city_zh": "高雄市",
+        "city_en": "Kaohsiung City",
+        "city_fr": "Kaohsiung",
+        "district_zh": "左營區",
+        "district_en": "Zuoying District",
+        "district_fr": "District de Zuoying",
+        "address_zh": "高雄市左營區蓮潭路9號",
+        "address_en": "No. 9, Liantan Rd., Zuoying Dist., Kaohsiung City",
+        "coordinates": {
+          "lat": 22.6826,
+          "lng": 120.2955
+        }
+      },
+      "category": "temple_shrine",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1976,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Lotus Pond lay beside the Confucian temple of the Qing county town of Fengshan, today's Zuoying, whose 1826 stone gates still stand nearby; the pagodas were built in 1976 by the neighbouring Ciji Temple.",
+        "zh_TW": "蓮池潭原位於清代鳳山縣舊城(今左營)的孔廟旁，附近仍保存1826年興建的石造城門；龍虎塔則由一旁的慈濟宮於1976年興建。",
+        "fr": "L’étang aux Lotus bordait le temple confucéen de Fengshan, chef-lieu de district sous les Qing (l’actuel Zuoying), dont les portes de pierre de 1826 se dressent encore tout près ; les pagodes ont été construites en 1976 par le temple Ciji voisin."
+      },
+      "summary": {
+        "zh_TW": "高雄左營的湖泊，湖畔環繞色彩繽紛的廟宇與寶塔；在龍虎塔從龍口進、虎口出，象徵化凶為吉。",
+        "en": "A lake in Kaohsiung's Zuoying district ringed by colourful temples and pagodas; at the Dragon and Tiger Pagodas you walk in through the dragon's mouth and out through the tiger's to turn bad luck into good.",
+        "fr": "Un lac du district de Zuoying, à Kaohsiung, entouré de temples et de pagodes colorés ; aux pagodes du Dragon et du Tigre, on entre par la gueule du dragon et l’on sort par celle du tigre pour changer la malchance en bonne fortune."
+      },
+      "historical_narrative": {
+        "zh_TW": "左營是清代臺灣最早設立的三縣之一鳳山縣的縣治，1826年興建的石造城牆部分保存至今，列為國定古蹟。蓮池潭位於縣學孔廟旁，因潭中遍植蓮花而得名。二十世紀湖畔陸續興建許多廟宇。主祀醫神保生大帝的慈濟宮，相傳依神明透過乩童的指示，於1976年興建龍虎塔。兩座七層塔矗立水中，以九曲橋相連，據說邪靈只能直行，曲橋可阻擋其進入。附近的春秋閣建於1953年，奉祀關聖帝君。",
+        "en": "Zuoying was the seat of Fengshan County, one of the first three counties of Qing Taiwan; its stone city wall of 1826 partly survives as a National Historic Monument. Lotus Pond lay beside the county Confucian temple, and the lotus flowers that grew in it gave it its name. In the 20th century many temples were built along the shore. Ciji Temple, dedicated to Baosheng Dadi, the god of medicine, built the Dragon and Tiger Pagodas in 1976 after, the story goes, the god told his followers through a spirit medium to do so. The two seven-storey towers stand in the water and are reached by a zigzag bridge, meant to stop evil spirits, which can only travel in straight lines. Nearby, the Spring and Autumn Pavilions of 1953 honour Guan Yu.",
+        "fr": "Zuoying était le chef-lieu du district de Fengshan, l’un des trois premiers districts de Taïwan sous les Qing ; son enceinte de pierre de 1826 subsiste en partie comme monument historique national. L’étang aux Lotus bordait le temple confucéen du district, et les lotus qui y poussaient lui ont donné son nom. Au XXe siècle, de nombreux temples furent bâtis sur ses rives. Le temple Ciji, dédié à Baosheng Dadi, dieu de la médecine, construisit les pagodes du Dragon et du Tigre en 1976, après que, selon la tradition, le dieu en eut donné l’ordre à ses fidèles par la voix d’un médium. Les deux tours de sept étages se dressent dans l’eau et sont reliées à la rive par un pont en zigzag, censé arrêter les mauvais esprits, qui ne peuvent avancer qu’en ligne droite. Tout près, les pavillons du Printemps et de l’Automne, de 1953, honorent Guan Yu."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Late 17th century",
+          "era_category": "Qing Dynasty",
+          "event_zh": "鳳山縣設立，縣治於今左營，縣學孔廟旁有蓮池潭。",
+          "event_en": "Fengshan County is created with its seat at Zuoying; Lotus Pond lies beside its Confucian temple.",
+          "event_fr": "Création du district de Fengshan, avec Zuoying pour chef-lieu ; l’étang aux Lotus borde son temple confucéen."
+        },
+        {
+          "year_or_era": "1826",
+          "era_category": "Qing Dynasty",
+          "event_zh": "鳳山縣舊城改築為石造城牆。",
+          "event_en": "Fengshan's old town is rebuilt with stone walls and gates.",
+          "event_fr": "L’ancienne ville de Fengshan est reconstruite avec des murs et des portes de pierre."
+        },
+        {
+          "year_or_era": "1953",
+          "era_category": "Modern Era",
+          "event_zh": "春秋閣興建，奉祀關聖帝君。",
+          "event_en": "The Spring and Autumn Pavilions are built in honour of Guan Yu.",
+          "event_fr": "Construction des pavillons du Printemps et de l’Automne en l’honneur de Guan Yu."
+        },
+        {
+          "year_or_era": "1976",
+          "era_category": "Modern Era",
+          "event_zh": "慈濟宮興建的龍虎塔落成。",
+          "event_en": "Ciji Temple's Dragon and Tiger Pagodas are completed.",
+          "event_fr": "Achèvement des pagodes du Dragon et du Tigre du temple Ciji."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "這裡展現臺灣民間信仰最具戲劇性的一面，道教、佛教與儒家建築環繞同一座湖，又位於南臺灣最古老的縣城。",
+        "why_it_matters_en": "It shows Taiwanese folk religion at its most theatrical, with Taoist, Buddhist and Confucian buildings around one lake, in the oldest county town of southern Taiwan.",
+        "why_it_matters_fr": "Il montre la religion populaire taïwanaise sous son jour le plus théâtral, avec des édifices taoïstes, bouddhistes et confucéens autour d’un même lac, dans le plus ancien chef-lieu du sud de Taïwan.",
+        "architectural_highlights_zh": "兩座七層寶塔覆以琉璃瓦，由巨大的龍口與虎口進出；塔內壁畫描繪二十四孝等勸善故事。",
+        "architectural_highlights_en": "Twin seven-storey pagodas with glazed tiles, entered through the open mouths of a huge dragon and tiger; inside, painted walls tell moral tales such as the 24 Examples of Filial Piety.",
+        "architectural_highlights_fr": "Deux pagodes jumelles de sept étages couvertes de tuiles vernissées, où l’on entre par les gueules ouvertes d’un immense dragon et d’un tigre ; à l’intérieur, des fresques racontent des récits moraux comme les Vingt-quatre exemples de piété filiale.",
+        "intangible_culture_zh": "每年秋天的左營萬年季，湖畔有廟會遶境與火獅表演。",
+        "intangible_culture_en": "Each autumn the Zuoying Wannian Folk Festival brings temple processions and fire-lion performances to the lake.",
+        "intangible_culture_fr": "Chaque automne, la fête populaire Wannian de Zuoying amène processions de temples et danses du lion de feu au bord du lac."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Go in through the dragon's mouth and out through the tiger's, never the other way round. The stairs inside are narrow and steep. The pagodas were closed for renovation from 2023: check whether you can go inside before you visit.",
+        "etiquette_tips_zh": "請從龍口進、虎口出，切勿反向。塔內樓梯狹窄陡峭。龍虎塔自2023年起封塔整修，前往前請確認是否已開放入內。",
+        "etiquette_tips_fr": "Entrez par la gueule du dragon et sortez par celle du tigre, jamais l’inverse. Les escaliers intérieurs sont étroits et raides. Les pagodes ont été fermées pour rénovation à partir de 2023 : vérifiez avant de venir si l’on peut y entrer.",
+        "must_see_spots_en": [
+          "Dragon and Tiger Pagodas",
+          "Spring and Autumn Pavilions",
+          "Statue of Xuantian Shangdi",
+          "Old City of Fengshan"
+        ],
+        "must_see_spots_zh": [
+          "龍虎塔",
+          "春秋閣",
+          "北極亭玄天上帝像",
+          "鳳山縣舊城"
+        ],
+        "must_see_spots_fr": [
+          "Pagodes du Dragon et du Tigre",
+          "Pavillons du Printemps et de l’Automne",
+          "Statue de Xuantian Shangdi",
+          "Ancienne ville de Fengshan"
+        ],
+        "recommended_duration_min": 90,
+        "transportation_en": "Take a TRA train to Zuoying (Jiucheng) Station and walk about 10 minutes; from Kaohsiung MRT Ecological District Station it is about 15 minutes on foot or by YouBike.",
+        "transportation_zh": "搭臺鐵至左營(舊城)站步行約10分鐘；或從高雄捷運生態園區站步行或騎YouBike約15分鐘。",
+        "transportation_fr": "Prenez le train TRA jusqu’à la gare de Zuoying (Jiucheng) puis marchez environ 10 minutes ; depuis la station de métro Ecological District, comptez environ 15 minutes à pied ou en YouBike.",
+        "best_time_to_visit": "Late afternoon, for warm light on the lake and sunset behind the pagodas; avoid the midday heat in summer.",
+        "best_time_to_visit_zh": "傍晚前往，湖面光線溫暖，夕陽落在塔後；夏天避開正午炎熱。",
+        "best_time_to_visit_fr": "En fin d’après-midi, pour la lumière chaude sur le lac et le coucher du soleil derrière les pagodes ; évitez la chaleur de midi en été.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Dragon and Tiger Pagodas",
+              "zh_TW": "龍虎塔",
+              "fr": "Pagodes du Dragon et du Tigre"
+            },
+            "why": {
+              "en": "Walk in through the dragon's mouth and out through the tiger's to change bad luck into good. Inside, painted walls tell moral tales, and the upper floors look out over the lake and the zigzag bridge.",
+              "zh_TW": "從龍口進、虎口出，象徵去霉運、迎好運；塔內壁畫描繪勸善故事，登上高層可眺望蓮池潭與九曲橋。",
+              "fr": "Entrez par la gueule du dragon et sortez par celle du tigre pour changer la malchance en chance. À l’intérieur, des fresques racontent des récits moraux, et les étages supérieurs donnent sur le lac et le pont en zigzag."
+            }
+          },
+          {
+            "name": {
+              "en": "Spring and Autumn Pavilions",
+              "zh_TW": "春秋閣",
+              "fr": "Pavillons du Printemps et de l’Automne"
+            },
+            "why": {
+              "en": "Two pavilions built in 1953 in honour of Guan Yu, linked to the shore by a long walkway. In front stands a statue of Guanyin riding a dragon, after a legend that she appeared above the clouds on one.",
+              "zh_TW": "1953年為奉祀關聖帝君而建的兩座閣樓，以長廊與岸相連；前方有觀音騎龍像，傳說觀音曾乘龍現身雲端。",
+              "fr": "Deux pavillons bâtis en 1953 en l’honneur de Guan Yu, reliés à la rive par une longue passerelle. Devant se dresse une statue de Guanyin chevauchant un dragon, d’après la légende où elle serait apparue ainsi au-dessus des nuages."
+            }
+          },
+          {
+            "name": {
+              "en": "Statue of Xuantian Shangdi",
+              "zh_TW": "北極亭玄天上帝像",
+              "fr": "Statue de Xuantian Shangdi"
+            },
+            "why": {
+              "en": "A huge statue of the Taoist Emperor of the North stands over the water at the lake's northern end, holding his sword; it is said to be one of the tallest statues of this god in Asia.",
+              "zh_TW": "蓮池潭北側水上的巨大玄天上帝神像，手持寶劍，據稱是亞洲最高的玄天上帝像之一。",
+              "fr": "Une immense statue de l’empereur taoïste du Nord, l’épée à la main, domine l’eau à l’extrémité nord du lac ; ce serait l’une des plus hautes statues de ce dieu en Asie."
+            }
+          },
+          {
+            "name": {
+              "en": "Old City of Fengshan",
+              "zh_TW": "鳳山縣舊城",
+              "fr": "Ancienne ville de Fengshan"
+            },
+            "why": {
+              "en": "A few minutes away, the stone north gate and walls of the Qing county town, built in 1826, are among the best preserved in Taiwan and are a National Historic Monument; carved door gods guard the gate.",
+              "zh_TW": "步行數分鐘可達1826年建造的鳳山縣舊城北門與城牆，是臺灣保存最完整的清代城垣之一，列為國定古蹟，城門兩側有門神浮雕。",
+              "fr": "À quelques minutes, la porte nord et les murs de pierre du chef-lieu Qing, bâtis en 1826, comptent parmi les mieux conservés de Taïwan et sont classés monument historique national ; des dieux gardiens sculptés protègent la porte."
+            }
+          }
+        ]
+      },
+      "tags": [
+        "temple",
+        "pagodas",
+        "folk_religion",
+        "lake",
+        "zuoying"
+      ],
+      "metadata": {
+        "source": "Taiwan Tourism Administration page and news (address, 1976 date and renovation checked); other details from general knowledge, not yet checked",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://www.taiwan.net.tw/m1.aspx?id=2149&sno=0001121",
+          "https://newtalk.tw/news/view/2024-01-05/903833",
+          "https://zh.wikipedia.org/wiki/龍虎塔"
+        ],
+        "to_verify": [
+          "Whether the 2023 renovation is finished and the pagodas are open",
+          "Murals inside (二十四孝 in the dragon pagoda?)",
+          "Spring and Autumn Pavilions 1953",
+          "Xuantian Shangdi statue 'one of the tallest in Asia'",
+          "Station and walking times",
+          "Coordinates (from memory, not from a source)"
+        ]
+      }
+    },
+    {
       "id": "lukang-longshan-temple",
       "name": {
         "zh_TW": "鹿港龍山寺",
@@ -4200,6 +5381,401 @@
       }
     },
     {
+      "id": "mengjia-longshan-temple",
+      "name": {
+        "zh_TW": "艋舺龍山寺",
+        "en": "Mengjia Longshan Temple",
+        "fr": "Temple Longshan de Mengjia"
+      },
+      "location": {
+        "city_zh": "臺北市",
+        "city_en": "Taipei City",
+        "city_fr": "Taipei",
+        "district_zh": "萬華區",
+        "district_en": "Wanhua District",
+        "district_fr": "District de Wanhua",
+        "address_zh": "臺北市萬華區廣州街211號",
+        "address_en": "No. 211, Guangzhou St., Wanhua Dist., Taipei City",
+        "coordinates": {
+          "lat": 25.0372,
+          "lng": 121.4999
+        }
+      },
+      "category": "temple_shrine",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1738,
+      "heritage_status": "National Historic Monument (國定古蹟), designated 2018",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Founded in 1738 by settlers from three counties of Quanzhou, who brought incense from the Longshan Temple of Anhai in Fujian; rebuilt in 1919–24, its main hall was destroyed by an Allied bomb in 1945 while the Guanyin statue survived.",
+        "zh_TW": "1738年由泉州三邑(晉江、南安、惠安)移民自福建安海龍山寺分靈創建，1919至1924年改建；1945年正殿遭盟軍空襲炸毀，觀音像卻安然無恙。",
+        "fr": "Fondé en 1738 par des colons de trois districts de Quanzhou, qui apportèrent l’encens du temple Longshan d’Anhai, au Fujian ; reconstruit en 1919–1924, son hall principal fut détruit par une bombe alliée en 1945, mais la statue de Guanyin survécut."
+      },
+      "summary": {
+        "zh_TW": "臺北最知名的廟宇，位於舊河港艋舺(萬華)，主祀觀世音菩薩。從清晨到夜晚香客不斷，早晚課的誦經聲迴盪在中庭。",
+        "en": "Taipei's best-known temple, a busy temple to Guanyin in the old river-port district of Mengjia (Wanhua). Worshippers come from early morning until night, and the chanting at the morning and evening services fills the courtyard.",
+        "fr": "Le temple le plus connu de Taipei, un temple très fréquenté dédié à Guanyin dans l’ancien port fluvial de Mengjia (Wanhua). Les fidèles s’y succèdent du petit matin à la nuit, et les chants des offices du matin et du soir emplissent la cour."
+      },
+      "historical_narrative": {
+        "zh_TW": "艋舺位於淡水河畔，是今臺北最早的漢人市街，地名源自凱達格蘭語的「獨木舟」。泉州晉江、南安、惠安三邑移民於1738至1740年建廟，作為信仰與議事中心，地方糾紛也在此調解。1853年三邑人與同安人爆發「頂下郊拚」，龍山寺成為三邑人的據點。現今格局來自1919至1924年由惠安匠師王益順主持的改建。1945年盟軍空襲炸毀正殿，觀音像卻毫髮無傷，更加深地方信仰。戰後重建正殿，2018年由市定古蹟升格為國定古蹟。",
+        "en": "Mengjia, on the Tamsui River, was the first Han Chinese town in what is now Taipei; its name comes from the Ketagalan word for a canoe. Settlers from Jinjiang, Nan'an and Hui'an in Quanzhou, known as the Sanyi people, built the temple between 1738 and 1740 as their religious and community centre, where disputes were also settled. In 1853, during a bloody clan feud with the Tong'an settlers (頂下郊拚), the temple served as a Sanyi base. Its present form comes from a rebuild of 1919–24 led by the master builder Wang Yi-shun from Hui'an. In 1945 an Allied air raid destroyed the main hall; the statue of Guanyin was found unharmed, which deepened local devotion. The hall was rebuilt after the war, and in 2018 the temple was raised from a municipal to a National Historic Monument.",
+        "fr": "Mengjia, au bord de la rivière Tamsui, fut la première ville chinoise han de l’actuel Taipei ; son nom vient du mot ketagalan désignant une pirogue. Des colons de Jinjiang, Nan’an et Hui’an, à Quanzhou, appelés les gens des Sanyi, bâtirent le temple entre 1738 et 1740 comme centre religieux et communautaire, où l’on réglait aussi les différends. En 1853, lors d’une sanglante rivalité de clans avec les colons de Tong’an (頂下郊拚), le temple servit de base aux Sanyi. Sa forme actuelle date d’une reconstruction de 1919–1924 menée par le maître bâtisseur Wang Yi-shun, de Hui’an. En 1945, un raid aérien allié détruisit le hall principal ; la statue de Guanyin fut retrouvée intacte, ce qui renforça la ferveur locale. Le hall fut rebâti après la guerre, et en 2018 le temple passa du statut de monument municipal à celui de monument historique national."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1738",
+          "era_category": "Qing Dynasty",
+          "event_zh": "泉州三邑移民自安海龍山寺分靈，開始建廟，1740年落成。",
+          "event_en": "Sanyi settlers from Quanzhou bring incense from Anhai's Longshan Temple and begin building; it is finished in 1740.",
+          "event_fr": "Des colons Sanyi de Quanzhou apportent l’encens du temple Longshan d’Anhai et commencent la construction, achevée en 1740."
+        },
+        {
+          "year_or_era": "1853",
+          "era_category": "Qing Dynasty",
+          "event_zh": "頂下郊拚爆發，龍山寺成為三邑人據點。",
+          "event_en": "During the Ding–Xia clan feud the temple is the Sanyi base.",
+          "event_fr": "Pendant la rivalité de clans Ding–Xia, le temple sert de base aux Sanyi."
+        },
+        {
+          "year_or_era": "1919–1924",
+          "era_category": "Japanese Colonial Era",
+          "event_zh": "惠安匠師王益順主持大規模改建，奠定今日格局。",
+          "event_en": "Master builder Wang Yi-shun leads a full rebuild that gives the temple its present layout.",
+          "event_fr": "Le maître bâtisseur Wang Yi-shun dirige une reconstruction complète qui donne au temple son plan actuel."
+        },
+        {
+          "year_or_era": "1945",
+          "era_category": "Japanese Colonial Era",
+          "event_zh": "盟軍空襲炸毀正殿，觀音像倖存。",
+          "event_en": "An Allied air raid destroys the main hall; the Guanyin statue survives.",
+          "event_fr": "Un raid aérien allié détruit le hall principal ; la statue de Guanyin survit."
+        },
+        {
+          "year_or_era": "2018",
+          "era_category": "Modern Era",
+          "event_zh": "文化部公告升格為國定古蹟。",
+          "event_en": "The Ministry of Culture designates it a National Historic Monument.",
+          "event_fr": "Le ministère de la Culture le classe monument historique national."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "這裡最能說明移民如何以原鄉廟宇凝聚社群，而且至今仍是如此：殿內供奉觀音、媽祖、文昌帝君等眾多神明，信眾帶著各種祈願前來。",
+        "why_it_matters_en": "It is the clearest example in Taipei of how immigrant groups built their social life around a home-town temple, and it still works that way: many gods share its halls, from Guanyin to Mazu and the god of literature, so people come with every kind of prayer.",
+        "why_it_matters_fr": "C’est à Taipei l’exemple le plus clair de la façon dont les immigrants organisaient leur vie sociale autour d’un temple de leur terre d’origine, et il fonctionne toujours ainsi : de nombreux dieux partagent ses halls, de Guanyin à Mazu et au dieu des lettres, et l’on y vient pour toutes sortes de prières.",
+        "architectural_highlights_zh": "王益順的改建形成前殿、正殿、後殿圍繞中庭的「回」字形格局；前殿一對銅鑄龍柱據稱為全臺唯一，屋頂滿佈剪黏龍鳳與人物。",
+        "architectural_highlights_en": "Wang Yi-shun's rebuild gave it a 回-shaped plan of front hall, main hall and rear hall around courtyards; the front hall has a pair of bronze dragon pillars, said to be the only ones in Taiwan, and the roofs are crowded with dragons and figures in cut porcelain (jiannian).",
+        "architectural_highlights_fr": "La reconstruction de Wang Yi-shun lui a donné un plan en 回 : hall d’entrée, hall principal et hall arrière autour de cours ; le hall d’entrée possède une paire de colonnes de dragons en bronze, dites uniques à Taïwan, et les toits fourmillent de dragons et de personnages en porcelaine découpée (jiannian).",
+        "intangible_culture_zh": "早晚課誦經、擲筊問事，以及深受年輕人歡迎、求姻緣的月老。",
+        "intangible_culture_en": "Morning and evening chanting, moon-block divination (擲筊) and the altar of Yue Lao, the Matchmaker, popular with young people looking for love.",
+        "intangible_culture_fr": "Les chants du matin et du soir, la divination aux blocs de lune (擲筊) et l’autel de Yue Lao, le dieu des mariages, très prisé des jeunes en quête d’amour."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Enter by the right-hand Dragon Door and leave by the left-hand Tiger Door. Don't step on the raised thresholds, don't walk in front of people praying, and keep your voice low during chanting. The temple has cut back on incense: follow the staff and signs.",
+        "etiquette_tips_zh": "從右側龍門進、左側虎門出。不要踩門檻，不要從參拜者面前穿過，誦經時請放低音量。寺方已減少供香，請依現場人員與告示指示。",
+        "etiquette_tips_fr": "Entrez par la porte du Dragon, à droite, et sortez par la porte du Tigre, à gauche. Ne marchez pas sur les seuils surélevés, ne passez pas devant les personnes en prière et parlez bas pendant les chants. Le temple a réduit l’usage de l’encens : suivez les consignes du personnel et des panneaux.",
+        "must_see_spots_en": [
+          "Bronze dragon pillars of the front hall",
+          "Main hall of Guanyin",
+          "Rear hall: Mazu, Wenchang and the Matchmaker",
+          "Dragon and Tiger doors and the cut-porcelain roofs"
+        ],
+        "must_see_spots_zh": [
+          "三川殿銅鑄龍柱",
+          "正殿觀世音菩薩",
+          "後殿媽祖、文昌帝君與月老",
+          "龍虎門與剪黏屋脊"
+        ],
+        "must_see_spots_fr": [
+          "Colonnes de dragons en bronze du hall d’entrée",
+          "Hall principal de Guanyin",
+          "Hall arrière : Mazu, Wenchang et le dieu des mariages",
+          "Portes du Dragon et du Tigre et toits en porcelaine découpée"
+        ],
+        "recommended_duration_min": 60,
+        "transportation_en": "Taipei Metro Blue Line to Longshan Temple Station, Exit 1, then a 3-minute walk across Mengjia Park.",
+        "transportation_zh": "搭臺北捷運板南線至龍山寺站1號出口，穿過艋舺公園步行約3分鐘。",
+        "transportation_fr": "Ligne bleue du métro de Taipei jusqu’à la station Longshan Temple, sortie 1, puis 3 minutes à pied à travers le parc de Mengjia.",
+        "best_time_to_visit": "Early morning or early evening, for the chanting services; at Lunar New Year and on Guanyin's festival days it is extremely crowded.",
+        "best_time_to_visit_zh": "清晨或傍晚，可趕上誦經；農曆新年與觀音誕辰時人潮非常多。",
+        "best_time_to_visit_fr": "Tôt le matin ou en début de soirée, pour les offices chantés ; au Nouvel An lunaire et les jours de fête de Guanyin, la foule est immense.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Bronze dragon pillars of the front hall",
+              "zh_TW": "三川殿銅鑄龍柱",
+              "fr": "Colonnes de dragons en bronze du hall d’entrée"
+            },
+            "why": {
+              "en": "The pair of bronze dragon columns at the front hall are said to be the only bronze dragon pillars in Taiwan; most temples carve theirs in stone. Look for the coiling dragons and the small legendary figures cast around them.",
+              "zh_TW": "三川殿前一對銅鑄龍柱，據稱為全臺唯一，一般廟宇多用石雕；可細看盤龍與周圍的歷史人物故事。",
+              "fr": "La paire de colonnes de dragons en bronze du hall d’entrée serait la seule à Taïwan ; la plupart des temples sculptent les leurs dans la pierre. Observez les dragons enroulés et les petits personnages de légende coulés autour."
+            }
+          },
+          {
+            "name": {
+              "en": "Main hall of Guanyin",
+              "zh_TW": "正殿觀世音菩薩",
+              "fr": "Hall principal de Guanyin"
+            },
+            "why": {
+              "en": "The main hall houses the Guanyin statue that survived the 1945 bombing; the hall itself was rebuilt after the war. People offer flowers and fruit here, and the morning and evening chanting is held in front of it.",
+              "zh_TW": "正殿供奉1945年空襲後倖存的觀音像，殿宇為戰後重建；信眾在此獻花果，早晚課誦經也在殿前進行。",
+              "fr": "Le hall principal abrite la statue de Guanyin qui a survécu au bombardement de 1945 ; le hall lui-même a été rebâti après la guerre. On y offre fleurs et fruits, et les chants du matin et du soir ont lieu devant lui."
+            }
+          },
+          {
+            "name": {
+              "en": "Rear hall: Mazu, Wenchang and the Matchmaker",
+              "zh_TW": "後殿媽祖、文昌帝君與月老",
+              "fr": "Hall arrière : Mazu, Wenchang et le dieu des mariages"
+            },
+            "why": {
+              "en": "The rear hall gathers Taoist and folk gods: Mazu, protector of seafarers, Wenchang Dijun, prayed to by students before exams, and Yue Lao the Matchmaker, where young people ask for a partner and take a red thread.",
+              "zh_TW": "後殿供奉道教與民間神明：保佑航海的媽祖、考生必拜的文昌帝君，以及求姻緣的月老，年輕人常來此求紅線。",
+              "fr": "Le hall arrière réunit dieux taoïstes et populaires : Mazu, protectrice des marins, Wenchang Dijun, que prient les étudiants avant les examens, et Yue Lao, le dieu des mariages, à qui les jeunes demandent un partenaire et un fil rouge."
+            }
+          },
+          {
+            "name": {
+              "en": "Dragon and Tiger doors and the cut-porcelain roofs",
+              "zh_TW": "龍虎門與剪黏屋脊",
+              "fr": "Portes du Dragon et du Tigre et toits en porcelaine découpée"
+            },
+            "why": {
+              "en": "Entering on the dragon side and leaving on the tiger side is an old rule that brings luck. Look up at the roof ridges, covered with dragons, phoenixes and figures made from shards of coloured porcelain.",
+              "zh_TW": "從龍門入、虎門出是傳統習俗，可帶來好運；抬頭看屋脊上以彩色瓷片剪黏而成的龍鳳與人物。",
+              "fr": "Entrer côté dragon et sortir côté tigre est une vieille règle qui porte chance. Levez les yeux vers les faîtes, couverts de dragons, de phénix et de personnages faits d’éclats de porcelaine colorée."
+            }
+          }
+        ]
+      },
+      "tags": [
+        "temple",
+        "guanyin",
+        "qing_dynasty",
+        "national_monument",
+        "wanhua",
+        "folk_religion"
+      ],
+      "metadata": {
+        "source": "Taiwan Tourism Administration, Taipei education office and news of the 2018 designation (address and dates checked); other details from general knowledge",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://www.taiwan.net.tw/m1.aspx?id=93&sno=0001090",
+          "https://n.yam.com/Article/20181112470864",
+          "https://tpomec.tp.edu.tw/archive/file/6b6N5bGx5a_65u833k888.pdf"
+        ],
+        "to_verify": [
+          "Date of the 1945 air raid (8 June?)",
+          "Rebuild years 1919–24 and master builder 王益順",
+          "Bronze dragon pillars 'the only ones in Taiwan'",
+          "Current incense policy",
+          "Coordinates (from memory, not from a source)"
+        ]
+      }
+    },
+    {
+      "id": "national-palace-museum",
+      "name": {
+        "zh_TW": "國立故宮博物院",
+        "en": "National Palace Museum",
+        "fr": "Musée national du Palais"
+      },
+      "location": {
+        "city_zh": "臺北市",
+        "city_en": "Taipei City",
+        "city_fr": "Taipei",
+        "district_zh": "士林區",
+        "district_en": "Shilin District",
+        "district_fr": "District de Shilin",
+        "address_zh": "臺北市士林區至善路二段221號",
+        "address_en": "No. 221, Sec. 2, Zhishan Rd., Shilin Dist., Taipei City",
+        "coordinates": {
+          "lat": 25.1024,
+          "lng": 121.5485
+        }
+      },
+      "category": "memorial_museum",
+      "eras": [
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1965,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "The collection began as the Qing emperors' treasures in Beijing's Forbidden City, became a museum in 1925 and was shipped to Taiwan in 1948–49 during the civil war; this building opened in 1965.",
+        "zh_TW": "館藏源自北京紫禁城的清宮舊藏，1925年成立故宮博物院，國共內戰期間於1948至1949年運抵臺灣，外雙溪館舍於1965年開館。",
+        "fr": "La collection est née des trésors des empereurs Qing de la Cité interdite de Pékin, devenue musée en 1925, puis expédiée à Taïwan en 1948–1949 pendant la guerre civile ; ce bâtiment a ouvert en 1965."
+      },
+      "summary": {
+        "zh_TW": "世界重要的中華文物收藏之一，約70萬件藏品橫跨約八千年，從新石器時代玉器到清宮珍玩。展出的只是其中一小部分，展品定期輪替。",
+        "en": "One of the world's great collections of Chinese art, about 700,000 objects spanning some eight thousand years, from Neolithic jades to Qing imperial curios. Only a small part is on show at any time, so the galleries change.",
+        "fr": "L’une des grandes collections d’art chinois au monde : environ 700 000 objets couvrant quelque huit mille ans, des jades néolithiques aux curiosités impériales des Qing. Une petite partie seulement est exposée à la fois, et les salles changent."
+      },
+      "historical_narrative": {
+        "zh_TW": "1924年溥儀被逐出紫禁城，次年10月10日故宮博物院成立。1931年九一八事變後，國民政府將精品裝箱，1933年起南遷，十餘年間輾轉上海、南京與西南後方，躲過中日戰爭而大致無損。國共內戰末期，故宮文物約2,972箱於1948至1949年分三批運抵基隆，先存放於臺中霧峰北溝，1965年臺北外雙溪新館於國父誕辰開館。2015年南部院區於嘉義縣開館。",
+        "en": "When the last emperor, Puyi, was expelled from the Forbidden City in 1924, the palace and its contents opened to the public as the Palace Museum on 10 October 1925. After Japan seized Manchuria in 1931, the Nationalist government packed the finest pieces into crates and sent them south in 1933; for more than a decade they moved between Shanghai, Nanjing and the south-west, coming through the war with Japan almost intact. As the civil war turned against the Nationalists, some 2,972 crates from the Palace Museum were shipped to Keelung in three voyages in 1948–49. They were stored at Beigou in Taichung until the purpose-built museum at Waishuangxi in Taipei opened in 1965, on Sun Yat-sen's birthday. A Southern Branch opened in Chiayi County in 2015.",
+        "fr": "Lorsque le dernier empereur, Puyi, fut chassé de la Cité interdite en 1924, le palais et ses trésors ouvrirent au public sous le nom de musée du Palais le 10 octobre 1925. Après la prise de la Mandchourie par le Japon en 1931, le gouvernement nationaliste mit les plus belles pièces en caisses et les envoya vers le sud en 1933 ; pendant plus de dix ans, elles circulèrent entre Shanghai, Nankin et le sud-ouest, traversant presque intactes la guerre contre le Japon. Quand la guerre civile tourna en défaveur des nationalistes, quelque 2 972 caisses du musée furent expédiées à Keelung en trois voyages en 1948–1949. Elles furent entreposées à Beigou, près de Taichung, jusqu’à l’ouverture en 1965 du musée construit à Waishuangxi, à Taipei, le jour anniversaire de Sun Yat-sen. Une antenne sud a ouvert dans le comté de Chiayi en 2015."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1925",
+          "era_category": "Republic of China (Beijing)",
+          "event_zh": "故宮博物院於北京紫禁城成立。",
+          "event_en": "The Palace Museum opens in the Forbidden City in Beijing.",
+          "event_fr": "Le musée du Palais ouvre dans la Cité interdite, à Pékin."
+        },
+        {
+          "year_or_era": "1933",
+          "era_category": "War years",
+          "event_zh": "文物裝箱南遷，躲避戰火。",
+          "event_en": "The finest objects are crated and moved south, away from the war.",
+          "event_fr": "Les plus belles pièces sont mises en caisses et évacuées vers le sud, loin de la guerre."
+        },
+        {
+          "year_or_era": "1948–1949",
+          "era_category": "Civil war",
+          "event_zh": "約2,972箱故宮文物分三批運抵基隆。",
+          "event_en": "About 2,972 crates of Palace Museum objects reach Keelung in three shipments.",
+          "event_fr": "Environ 2 972 caisses d’objets du musée arrivent à Keelung en trois convois."
+        },
+        {
+          "year_or_era": "1965",
+          "era_category": "Modern Era",
+          "event_zh": "臺北外雙溪館舍開館。",
+          "event_en": "The museum building at Waishuangxi in Taipei opens.",
+          "event_fr": "Le bâtiment du musée ouvre à Waishuangxi, à Taipei."
+        },
+        {
+          "year_or_era": "2015",
+          "era_category": "Modern Era",
+          "event_zh": "南部院區於嘉義縣太保市開館。",
+          "event_en": "The Southern Branch opens in Taibao, Chiayi County.",
+          "event_fr": "L’antenne sud ouvre à Taibao, dans le comté de Chiayi."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "這裡收藏清宮舊藏的精華，是乾隆等歷代皇帝數百年累積的成果，為中國藝術史的重要依據；文物渡海來臺的經過，也是1949年歷史的一部分。",
+        "why_it_matters_en": "It holds the core of the Qing imperial collection, built up over centuries by emperors such as Qianlong, which makes it a reference point for Chinese art history. Its journey to Taiwan also makes it part of the story of 1949.",
+        "why_it_matters_fr": "Il conserve le cœur de la collection impériale des Qing, constituée au fil des siècles par des empereurs comme Qianlong, ce qui en fait une référence pour l’histoire de l’art chinois. Son voyage jusqu’à Taïwan fait aussi partie de l’histoire de 1949.",
+        "architectural_highlights_zh": "1965年的正館仿北方宮殿式建築，綠瓦黃脊，背倚外雙溪山巒；一旁的至善園仿宋明古典園林佈局。",
+        "architectural_highlights_en": "The main building of 1965 imitates a northern Chinese palace, with green-tiled roofs and yellow ridges set against the hills of Waishuangxi; the Zhishan Garden beside it is laid out in the manner of classical Song and Ming gardens.",
+        "architectural_highlights_fr": "Le bâtiment principal de 1965 imite un palais du nord de la Chine, avec des toits de tuiles vertes à faîtes jaunes, adossé aux collines de Waishuangxi ; le jardin Zhishan voisin reprend le style des jardins classiques Song et Ming.",
+        "intangible_culture_zh": "書法、繪畫與善本古籍呈現古代士大夫文化；脆弱的書畫採輪展，每次只展出數週。",
+        "intangible_culture_en": "Calligraphy, painting and rare books show the scholar-official culture of imperial China; fragile paintings are rotated and shown for only a few weeks at a time.",
+        "intangible_culture_fr": "Calligraphie, peinture et livres rares montrent la culture des lettrés-fonctionnaires de la Chine impériale ; les peintures fragiles sont présentées par rotation, quelques semaines seulement."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Large bags and umbrellas go in the lockers. No flash and no tripods, and some special exhibitions ban photography. Speak quietly in the galleries; the most famous pieces draw queues, so go at opening time.",
+        "etiquette_tips_zh": "大型背包與雨傘請寄放置物櫃。禁止閃光燈與腳架，部分特展禁止攝影。展廳內請輕聲細語；熱門國寶常需排隊，建議開館就到。",
+        "etiquette_tips_fr": "Les grands sacs et les parapluies vont dans les consignes. Pas de flash ni de trépied, et certaines expositions temporaires interdisent les photos. Parlez bas dans les salles ; les pièces les plus célèbres attirent des files d’attente, venez dès l’ouverture.",
+        "must_see_spots_en": [
+          "Jadeite Cabbage",
+          "Meat-shaped Stone",
+          "Mao Gong Ding bronze cauldron",
+          "Zhishan Garden"
+        ],
+        "must_see_spots_zh": [
+          "翠玉白菜",
+          "肉形石",
+          "毛公鼎",
+          "至善園"
+        ],
+        "must_see_spots_fr": [
+          "Le chou de jadéite",
+          "La pierre en forme de viande",
+          "Le tripode du duc Mao",
+          "Le jardin Zhishan"
+        ],
+        "recommended_duration_min": 180,
+        "transportation_en": "Taipei Metro Red Line to Shilin Station, then bus R30, 255, 304 or 815 to the National Palace Museum stop, about 15 minutes.",
+        "transportation_zh": "搭臺北捷運淡水信義線至士林站，轉乘公車紅30、255、304或815至「故宮博物院」站，約15分鐘。",
+        "transportation_fr": "Ligne rouge du métro de Taipei jusqu’à la station Shilin, puis bus R30, 255, 304 ou 815 jusqu’à l’arrêt « National Palace Museum », environ 15 minutes.",
+        "best_time_to_visit": "Weekday mornings right at opening, before tour groups arrive; allow half a day.",
+        "best_time_to_visit_zh": "平日早上一開館就到，趕在旅行團之前；建議預留半天。",
+        "best_time_to_visit_fr": "En semaine, dès l’ouverture le matin, avant les groupes ; prévoyez une demi-journée.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Jadeite Cabbage",
+              "zh_TW": "翠玉白菜",
+              "fr": "Le chou de jadéite"
+            },
+            "why": {
+              "en": "A piece of jadeite carved into a bok choy with two insects on its leaves, using the stone's natural green and white. It stood in Yonghe Palace in the Forbidden City. It is sometimes shown at the Southern Branch, so check where it is before you go.",
+              "zh_TW": "利用翡翠天然的綠白色澤雕成白菜，葉上還有兩隻昆蟲，原陳設於紫禁城永和宮。有時移至南部院區展出，出發前請先查詢。",
+              "fr": "Un morceau de jadéite sculpté en chou chinois, deux insectes posés sur ses feuilles, qui tire parti du vert et du blanc naturels de la pierre. Il se trouvait au palais Yonghe, dans la Cité interdite. Il est parfois exposé à l’antenne sud : vérifiez où il se trouve avant de venir."
+            }
+          },
+          {
+            "name": {
+              "en": "Meat-shaped Stone",
+              "zh_TW": "肉形石",
+              "fr": "La pierre en forme de viande"
+            },
+            "why": {
+              "en": "A banded stone stained and carved so that it looks like a cube of braised pork belly, down to the pores of the skin. Like the cabbage it is one of the most popular pieces and sometimes travels to Chiayi.",
+              "zh_TW": "以天然層理的石材染色雕琢，看起來就像一塊東坡肉，連皮上的毛孔都清楚可見；與翠玉白菜同為人氣國寶，有時在南院展出。",
+              "fr": "Une pierre veinée, teintée et sculptée pour ressembler à un cube de poitrine de porc braisée, jusqu’aux pores de la couenne. Comme le chou, c’est l’une des pièces les plus populaires, parfois exposée à Chiayi."
+            }
+          },
+          {
+            "name": {
+              "en": "Mao Gong Ding bronze cauldron",
+              "zh_TW": "毛公鼎",
+              "fr": "Le tripode du duc Mao"
+            },
+            "why": {
+              "en": "A late Western Zhou bronze cauldron, around 800 BC, with some 500 characters cast inside: the longest inscription on any known ancient Chinese bronze. It records a king's charge to the Duke of Mao.",
+              "zh_TW": "西周晚期青銅鼎，鼎內鑄有約500字銘文，是已知銘文最長的古代青銅器，記載周王對毛公的冊命。",
+              "fr": "Un chaudron de bronze de la fin des Zhou occidentaux, vers 800 av. J.-C., portant quelque 500 caractères coulés à l’intérieur : la plus longue inscription connue sur un bronze chinois ancien. Elle rapporte les instructions d’un roi au duc Mao."
+            }
+          },
+          {
+            "name": {
+              "en": "Zhishan Garden",
+              "zh_TW": "至善園",
+              "fr": "Le jardin Zhishan"
+            },
+            "why": {
+              "en": "A Chinese garden beside the museum, with ponds, pavilions and a winding corridor in the style of classical Song and Ming gardens. It is a quiet place to rest your eyes after hours in the galleries.",
+              "zh_TW": "博物院旁仿宋明古典園林的中式庭園，有水池、亭台與曲廊，看完展覽後可來此歇腳。",
+              "fr": "Un jardin chinois à côté du musée, avec bassins, pavillons et galerie sinueuse dans le style des jardins classiques Song et Ming. Un endroit calme pour reposer les yeux après des heures dans les salles."
+            }
+          }
+        ]
+      },
+      "tags": [
+        "museum",
+        "imperial_collection",
+        "qing_dynasty",
+        "chinese_art",
+        "1949"
+      ],
+      "metadata": {
+        "source": "Travel listings (address checked); history from general knowledge, not yet checked against the museum's pages",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://www.npm.gov.tw/",
+          "https://zh.wikipedia.org/wiki/國立故宮博物院",
+          "https://travel.yam.com/place/472"
+        ],
+        "to_verify": [
+          "Number of crates shipped from the Palace Museum (2,972) and the three voyages",
+          "Collection size (about 700,000) and 'eight thousand years'",
+          "Jadeite Cabbage provenance (永和宮) and current location (Taipei or Southern Branch)",
+          "Mao Gong Ding inscription length (about 500 characters) and date",
+          "Bus routes from Shilin Station; opening days (closed on Mondays?)",
+          "Coordinates (from memory, not from a source)"
+        ]
+      }
+    },
+    {
       "id": "penghu-erkan-village",
       "name": {
         "zh_TW": "二崁聚落",
@@ -4565,6 +6141,387 @@
         "author": "Jgfhhgf942zo",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "pingxi-shifen-old-street",
+      "name": {
+        "zh_TW": "平溪與十分老街",
+        "en": "Pingxi & Shifen Old Street",
+        "fr": "Pingxi et la vieille rue de Shifen"
+      },
+      "location": {
+        "city_zh": "新北市",
+        "city_en": "New Taipei City",
+        "city_fr": "Nouveau Taipei",
+        "district_zh": "平溪區",
+        "district_en": "Pingxi District",
+        "district_fr": "District de Pingxi",
+        "address_zh": "新北市平溪區十分街",
+        "address_en": "Shifen St., Pingxi Dist., New Taipei City",
+        "coordinates": {
+          "lat": 25.0414,
+          "lng": 121.7752
+        }
+      },
+      "category": "industrial_heritage",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1921,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Settlers in these hills are said to have used lanterns to tell families who had fled from bandits that the village was safe; the railway came in 1921 to carry coal for the Taiyang mining company, and Shifen grew up along its tracks.",
+        "zh_TW": "相傳清代墾民以燈火向避難山中的家人報平安，演變成放天燈的習俗；1921年台陽礦業為運煤興建鐵路，十分老街就沿著鐵軌發展。",
+        "fr": "On raconte que les colons de ces collines utilisaient des lanternes pour signaler aux familles qui avaient fui les bandits que le village était sûr ; le chemin de fer arriva en 1921 pour transporter le charbon de la compagnie minière Taiyang, et Shifen s’est développée le long des rails."
+      },
+      "summary": {
+        "zh_TW": "臺北東邊的舊煤礦山谷，火車至今仍從十分老街中間駛過，遊客在天燈上寫下心願後在鐵軌上施放；小小的平溪線串起昔日的礦業聚落。",
+        "en": "A former coal-mining valley east of Taipei where trains still run through the middle of Shifen Old Street and visitors write wishes on paper sky lanterns before releasing them over the tracks; the little Pingxi Line links the old mining villages.",
+        "fr": "Une ancienne vallée charbonnière à l’est de Taipei, où les trains passent encore au milieu de la vieille rue de Shifen et où les visiteurs écrivent leurs vœux sur des lanternes célestes en papier avant de les lâcher au-dessus des rails ; la petite ligne de Pingxi relie les anciens villages miniers."
+      },
+      "historical_narrative": {
+        "zh_TW": "清代漢人在基隆河上游山谷墾殖、伐樟。天燈習俗即與此有關：盜匪來襲時，居民躲入山中，留守者點燃燈火通知大家可以回家。二十世紀初發現煤礦，1921年台陽礦業興建三貂嶺至菁桐的鐵路運煤，1929年由總督府收購並開辦客運。十分、平溪、菁桐等礦業聚落一度繁榮，直到二十世紀後期煤礦陸續關閉。觀光接棒而起：元宵節的平溪天燈節吸引大批人潮，十分的房子至今仍緊貼鐵軌，火車來時店家便清出軌道。",
+        "en": "In the Qing era Han settlers farmed and cut camphor in the upper Keelung River valley. The sky-lantern custom is linked to that time: when bandits raided, families fled into the hills, and those who stayed behind lit lanterns to say it was safe to return. Coal was found in the early 20th century, and in 1921 the Taiyang mining company built a line from Sandiaoling to Jingtong to haul it out; the colonial government bought the line in 1929 and opened it to passengers. Mining villages such as Shifen, Pingxi and Jingtong prospered until the mines closed in the late 20th century. Tourism took over: the Pingxi Sky Lantern Festival at the Lantern Festival draws huge crowds, and Shifen's houses still sit so close to the rails that shopkeepers clear the track when the train comes.",
+        "fr": "À l’époque Qing, des colons han cultivaient et exploitaient le camphrier dans la haute vallée de la rivière Keelung. La coutume des lanternes célestes remonte à cette période : lors des raids de bandits, les familles fuyaient dans les collines, et ceux qui restaient allumaient des lanternes pour annoncer qu’on pouvait revenir. Le charbon fut découvert au début du XXe siècle, et en 1921 la compagnie minière Taiyang construisit une ligne de Sandiaoling à Jingtong pour l’évacuer ; le gouvernement colonial la racheta en 1929 et l’ouvrit aux voyageurs. Les villages miniers de Shifen, Pingxi et Jingtong prospérèrent jusqu’à la fermeture des mines à la fin du XXe siècle. Le tourisme a pris le relais : la fête des lanternes célestes de Pingxi, à la fête des Lanternes, attire des foules immenses, et les maisons de Shifen sont toujours si proches des rails que les commerçants dégagent la voie à l’arrivée du train."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Qing era",
+          "era_category": "Qing Dynasty",
+          "event_zh": "墾民以燈火報平安，相傳為天燈習俗的起源。",
+          "event_en": "Settlers signal safety with lanterns, the legendary origin of the sky lanterns.",
+          "event_fr": "Les colons signalent le retour au calme avec des lanternes, origine légendaire des lanternes célestes."
+        },
+        {
+          "year_or_era": "1921",
+          "era_category": "Japanese Colonial Era",
+          "event_zh": "台陽礦業的運煤鐵路通車。",
+          "event_en": "The Taiyang mining company's coal railway opens.",
+          "event_fr": "Ouverture de la ligne de charbon de la compagnie minière Taiyang."
+        },
+        {
+          "year_or_era": "1929",
+          "era_category": "Japanese Colonial Era",
+          "event_zh": "總督府收購鐵路，開辦客運。",
+          "event_en": "The colonial government buys the line and opens it to passengers.",
+          "event_fr": "Le gouvernement colonial rachète la ligne et l’ouvre aux voyageurs."
+        },
+        {
+          "year_or_era": "Late 20th century",
+          "era_category": "Modern Era",
+          "event_zh": "煤礦陸續關閉，地方轉向觀光。",
+          "event_en": "The coal mines close one after another and the valley turns to tourism.",
+          "event_fr": "Les mines ferment les unes après les autres et la vallée se tourne vers le tourisme."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "平溪說明煤礦與鐵路如何在臺灣山區造就聚落，以及礦坑關閉後聚落如何靠觀光延續；天燈也已成為臺灣在國際上的代表意象。",
+        "why_it_matters_en": "The valley shows how coal and a railway created towns in Taiwan's hills, and how those towns survived on tourism once the mines closed. The sky lantern has become an image of Taiwan abroad.",
+        "why_it_matters_fr": "La vallée montre comment le charbon et le chemin de fer ont créé des villes dans les collines de Taïwan, et comment elles ont survécu grâce au tourisme après la fermeture des mines. La lanterne céleste est devenue une image de Taïwan à l’étranger.",
+        "architectural_highlights_zh": "十分的單線鐵軌兩側排列著兩層樓的木造與磚造店屋；平溪線終點的菁桐車站是至今仍在使用的日治時期木造小站。",
+        "architectural_highlights_en": "Two-storey shophouses of wood and brick line both sides of the single track in Shifen; Jingtong Station at the end of the line is a small Japanese-era wooden station, still in use.",
+        "architectural_highlights_fr": "Des maisons-boutiques de deux niveaux, en bois et en brique, bordent les deux côtés de la voie unique à Shifen ; la gare de Jingtong, au bout de la ligne, est une petite gare en bois de l’époque japonaise, toujours en service.",
+        "intangible_culture_zh": "元宵節(農曆正月十五)的平溪天燈節會集體施放天燈；一年四季店家都賣天燈，不同顏色代表好運、健康或愛情。",
+        "intangible_culture_en": "At the Lantern Festival (15th day of the first lunar month) the Pingxi Sky Lantern Festival releases many lanterns at once; every day of the year shops sell lanterns in colours meaning luck, health or love.",
+        "intangible_culture_fr": "À la fête des Lanternes (15e jour du premier mois lunaire), la fête des lanternes célestes de Pingxi en lâche un grand nombre à la fois ; toute l’année, les boutiques vendent des lanternes dont les couleurs signifient chance, santé ou amour."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Step off the tracks as soon as you hear the train bell or a shopkeeper's warning. Lanterns come down in the hills and streams, so release one only where the shops do it, on the tracks, and leave no rubbish behind. The street is very crowded on weekends.",
+        "etiquette_tips_zh": "聽到火車鈴聲或店家提醒，請立即離開軌道。天燈最後會落在山林與溪流中，請只在店家指定的鐵軌處施放，不要留下垃圾。週末老街非常擁擠。",
+        "etiquette_tips_fr": "Quittez les rails dès que vous entendez la cloche du train ou l’avertissement d’un commerçant. Les lanternes retombent dans les collines et les ruisseaux : n’en lâchez qu’aux endroits prévus par les boutiques, sur les rails, et ne laissez aucun déchet. La rue est très encombrée le week-end.",
+        "must_see_spots_en": [
+          "Shifen Old Street and the passing train",
+          "Sky lantern release",
+          "Shifen Waterfall",
+          "Jingtong Station"
+        ],
+        "must_see_spots_zh": [
+          "十分老街與穿越的火車",
+          "施放天燈",
+          "十分瀑布",
+          "菁桐車站"
+        ],
+        "must_see_spots_fr": [
+          "La vieille rue de Shifen et le passage du train",
+          "Lâcher de lanterne céleste",
+          "Cascade de Shifen",
+          "Gare de Jingtong"
+        ],
+        "recommended_duration_min": 240,
+        "transportation_en": "Take a train to Ruifang, then change to the Pingxi Line (a one-day pass is sold) for Shifen, Pingxi and Jingtong; buses also run from Taipei Metro Muzha Station.",
+        "transportation_zh": "搭臺鐵至瑞芳，轉乘平溪線(有一日券)前往十分、平溪、菁桐；也可從臺北捷運木柵站搭公車前往。",
+        "transportation_fr": "Prenez le train jusqu’à Ruifang, puis la ligne de Pingxi (un pass journée est vendu) pour Shifen, Pingxi et Jingtong ; des bus partent aussi de la station de métro Muzha, à Taipei.",
+        "best_time_to_visit": "Weekday afternoons into dusk, when the lanterns glow against the sky; for the Sky Lantern Festival come at the Lantern Festival, but expect huge crowds.",
+        "best_time_to_visit_zh": "平日午後到黃昏，天燈在暮色中最亮；想看天燈節請於元宵節前往，但人潮極多。",
+        "best_time_to_visit_fr": "En semaine, de l’après-midi au crépuscule, quand les lanternes brillent dans le ciel ; pour la fête des lanternes célestes, venez à la fête des Lanternes, mais attendez-vous à une foule immense.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Shifen Old Street and the passing train",
+              "zh_TW": "十分老街與穿越的火車",
+              "fr": "La vieille rue de Shifen et le passage du train"
+            },
+            "why": {
+              "en": "The single track runs right between the shops, a metre from their doorsteps. When the Pingxi Line train comes, everyone steps aside and it passes close enough to touch; then the lanterns go up again.",
+              "zh_TW": "單線鐵軌就在店家門口，距離不到一公尺；平溪線火車經過時大家退到兩旁，車身近在咫尺，車一過又開始放天燈。",
+              "fr": "La voie unique passe juste entre les boutiques, à un mètre de leurs seuils. Quand le train de la ligne de Pingxi arrive, chacun s’écarte et il passe assez près pour être touché ; puis les lanternes s’envolent de nouveau."
+            }
+          },
+          {
+            "name": {
+              "en": "Sky lantern release",
+              "zh_TW": "施放天燈",
+              "fr": "Lâcher de lanterne céleste"
+            },
+            "why": {
+              "en": "Shops sell paper lanterns: you write wishes on the four sides with brush and ink, the staff light the fuel and you let it go over the rails. Each colour stands for a wish, such as health, money or love.",
+              "zh_TW": "店家販售天燈，用毛筆在四面寫上心願，由店員點火後在鐵軌上施放；不同顏色代表健康、財運或愛情等祈願。",
+              "fr": "Les boutiques vendent des lanternes en papier : on écrit ses vœux sur les quatre faces au pinceau et à l’encre, le personnel allume le combustible et on la lâche au-dessus des rails. Chaque couleur correspond à un vœu : santé, argent ou amour."
+            }
+          },
+          {
+            "name": {
+              "en": "Shifen Waterfall",
+              "zh_TW": "十分瀑布",
+              "fr": "Cascade de Shifen"
+            },
+            "why": {
+              "en": "A wide curtain waterfall on the Keelung River, about 25 minutes' walk from Shifen Station and often called Taiwan's Niagara. On sunny mornings a rainbow often appears in the spray.",
+              "zh_TW": "基隆河上寬闊的簾幕式瀑布，有「臺灣尼加拉瀑布」之稱，從十分車站步行約25分鐘，晴天上午常見彩虹。",
+              "fr": "Une large cascade en rideau sur la rivière Keelung, à environ 25 minutes à pied de la gare de Shifen, souvent appelée la Niagara de Taïwan. Les matins ensoleillés, un arc-en-ciel apparaît souvent dans les embruns."
+            }
+          },
+          {
+            "name": {
+              "en": "Jingtong Station",
+              "zh_TW": "菁桐車站",
+              "fr": "Gare de Jingtong"
+            },
+            "why": {
+              "en": "At the end of the line, a small Japanese-style wooden station still serves trains. Around it are the remains of the old coal-sorting plant and walls hung with bamboo tubes carrying visitors' wishes.",
+              "zh_TW": "平溪線終點的日式木造車站至今仍在使用，周邊有昔日選煤場遺跡，以及掛滿祈願竹筒的牆面。",
+              "fr": "Au bout de la ligne, une petite gare en bois de style japonais accueille toujours les trains. Autour se trouvent les vestiges de l’ancienne usine de tri du charbon et des murs couverts de tubes de bambou portant les vœux des visiteurs."
+            }
+          }
+        ],
+        "always_open": true
+      },
+      "tags": [
+        "sky_lanterns",
+        "railway",
+        "coal_mining",
+        "old_street",
+        "pingxi_line"
+      ],
+      "metadata": {
+        "source": "New Taipei travel pages and travel guides (street and transport checked); history from general knowledge, not yet checked",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://newtaipei.travel/file/1144",
+          "https://zh.wikipedia.org/wiki/平溪線",
+          "https://travel.yam.com/place/5668"
+        ],
+        "to_verify": [
+          "Pingxi Line history: 1921 opening by 台陽礦業 and 1929 purchase by the colonial government",
+          "When the last Pingxi coal mine closed",
+          "Jingtong Station building year (1929?) and heritage status",
+          "Bus route from Muzha (795?)",
+          "Coordinates (from memory, not from a source)"
+        ]
+      }
+    },
+    {
+      "id": "shennong-street",
+      "name": {
+        "zh_TW": "神農街",
+        "en": "Shennong Street",
+        "fr": "Rue Shennong"
+      },
+      "location": {
+        "city_zh": "臺南市",
+        "city_en": "Tainan City",
+        "city_fr": "Tainan",
+        "district_zh": "中西區",
+        "district_en": "West Central District",
+        "district_fr": "District Centre-Ouest",
+        "address_zh": "臺南市中西區神農街",
+        "address_en": "Shennong St., West Central Dist., Tainan City",
+        "coordinates": {
+          "lat": 22.9973,
+          "lng": 120.1964
+        }
+      },
+      "category": "historic_street_district",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Once called Beishi Street, it grew along one of the Five Channels (五條港), the waterways that brought goods into Qing-era Tainan; it was renamed after the Medicine King Temple at its end, dedicated to Shennong.",
+        "zh_TW": "舊稱北勢街，沿著清代府城五條港之一的北勢港發展；後因街尾主祀神農大帝的藥王廟而改名神農街。",
+        "fr": "Autrefois appelée rue Beishi, elle s’est développée le long de l’un des Cinq Canaux (五條港), les voies d’eau qui amenaient les marchandises dans la Tainan des Qing ; elle doit son nom actuel au temple du Roi de la médecine, à son extrémité, dédié à Shennong."
+      },
+      "summary": {
+        "zh_TW": "府城舊港區一條掛滿燈籠的短巷，兩旁是狹長的清代老屋，如今有小酒館、咖啡館、工作室與住家；傍晚時分最有氣氛。",
+        "en": "A short, lantern-lit lane of narrow Qing-era shophouses in Tainan's old canal-port district, now home to small bars, cafés, studios and residents; it is at its most atmospheric in the early evening.",
+        "fr": "Une courte ruelle éclairée de lanternes, bordée d’étroites maisons-boutiques de l’époque Qing, dans l’ancien quartier portuaire des canaux de Tainan ; elle abrite aujourd’hui petits bars, cafés, ateliers et habitants, et c’est en début de soirée qu’elle a le plus de charme."
+      },
+      "historical_narrative": {
+        "zh_TW": "十八、十九世紀時，海岸線比今日更靠近府城，五條港道從臺江內海伸入城中，讓船隻直達商家倉庫。北勢街沿最北的北勢港發展，兩旁是前臨街道、後通港道的狹長店屋。隨著臺江淤積，加上日治時期開闢新道路與臺南運河，商業重心外移，這裡成為安靜的住宅巷弄。後因街尾主祀神農大帝的藥王廟而改名神農街；神農是傳說中嚐百草、教民農耕的帝王。2000年代起藝術家與小店進駐，陸續修復老屋。",
+        "en": "In the 18th and 19th centuries the coast lay much closer to Tainan than it does now, and five channels, the Five Channels (五條港), cut inland from the lagoon so that boats could reach the merchants' warehouses. Beishi Street grew up along the northernmost, the Beishi channel, lined with long, narrow shophouses that faced the street at the front and the water at the back. As the lagoon silted up and the Japanese built new roads and the Tainan Canal, trade moved away and the street became a quiet residential lane. It was renamed Shennong Street after the Medicine King Temple (藥王廟) at its west end, dedicated to Shennong, the legendary emperor who tasted herbs and taught farming. From the 2000s artists and small shops began restoring the houses.",
+        "fr": "Aux XVIIIe et XIXe siècles, la côte était bien plus proche de Tainan qu’aujourd’hui, et cinq canaux, les Cinq Canaux (五條港), partaient de la lagune vers l’intérieur pour que les bateaux atteignent les entrepôts des marchands. La rue Beishi s’est développée le long du plus septentrional, le canal Beishi, bordée de longues maisons-boutiques étroites donnant sur la rue à l’avant et sur l’eau à l’arrière. Avec l’envasement de la lagune et la construction par les Japonais de nouvelles routes et du canal de Tainan, le commerce s’est déplacé et la rue est devenue une ruelle résidentielle tranquille. Elle a été rebaptisée rue Shennong d’après le temple du Roi de la médecine (藥王廟), à son extrémité ouest, dédié à Shennong, l’empereur légendaire qui goûta les plantes et enseigna l’agriculture. À partir des années 2000, artistes et petites boutiques ont commencé à restaurer les maisons."
+      },
+      "timeline": [
+        {
+          "year_or_era": "18th century",
+          "era_category": "Qing Dynasty",
+          "event_zh": "五條港形成，北勢街沿北勢港發展為商業街。",
+          "event_en": "The Five Channels take shape and Beishi Street grows into a trading street along the Beishi channel.",
+          "event_fr": "Les Cinq Canaux se forment et la rue Beishi devient une rue marchande le long du canal Beishi."
+        },
+        {
+          "year_or_era": "19th century",
+          "era_category": "Qing Dynasty",
+          "event_zh": "臺江內海逐漸淤積，港道功能衰退。",
+          "event_en": "The lagoon silts up and the channels lose their use.",
+          "event_fr": "La lagune s’envase et les canaux perdent leur utilité."
+        },
+        {
+          "year_or_era": "1926",
+          "era_category": "Japanese Colonial Era",
+          "event_zh": "臺南運河開通，商業重心外移。",
+          "event_en": "The Tainan Canal opens and trade moves away.",
+          "event_fr": "Ouverture du canal de Tainan ; le commerce se déplace."
+        },
+        {
+          "year_or_era": "2000s",
+          "era_category": "Modern Era",
+          "event_zh": "藝術家與小店進駐，老屋陸續修復。",
+          "event_en": "Artists and small shops move in and restore the old houses.",
+          "event_fr": "Artistes et petites boutiques s’installent et restaurent les vieilles maisons."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "這裡是五條港區保存最完整的一段，見證清代府城商業的繁華，也說明不只廟宇，一般店屋同樣承載城市的歷史。",
+        "why_it_matters_en": "It is the best-kept stretch of the Five Channels district, the merchant quarter that made Tainan rich in the Qing era, and shows how ordinary shophouses, not only temples, carry the city's history.",
+        "why_it_matters_fr": "C’est le tronçon le mieux conservé du quartier des Cinq Canaux, le quartier marchand qui fit la richesse de Tainan sous les Qing, et il montre que les simples maisons-boutiques, et pas seulement les temples, portent l’histoire de la ville.",
+        "architectural_highlights_zh": "狹長的竹篙厝，面寬僅一間卻縱深很長，有木造門面、雕花窗與二樓陽台；街中段的金華府是一座清代小廟。",
+        "architectural_highlights_en": "Narrow 'bamboo-pole' houses (竹篙厝), one bay wide but very deep, with wooden fronts, carved windows and upstairs balconies; Jinhua Temple (金華府), halfway along, is a small Qing-era temple.",
+        "architectural_highlights_fr": "D’étroites maisons dites « en perche de bambou » (竹篙厝), larges d’une seule travée mais très profondes, avec façades en bois, fenêtres sculptées et balcons à l’étage ; le temple Jinhua (金華府), à mi-chemin, est un petit temple de l’époque Qing.",
+        "intangible_culture_zh": "金華府等街廓廟宇至今仍舉行遶境與祭祀，居民掛起的紅燈籠構成巷弄的夜晚風景。",
+        "intangible_culture_en": "Neighbourhood temples such as Jinhua Temple still hold processions and offerings, and residents hang red lanterns that give the lane its evening look.",
+        "intangible_culture_fr": "Les temples de quartier comme le temple Jinhua organisent toujours processions et offrandes, et les habitants accrochent des lanternes rouges qui donnent à la ruelle son allure du soir."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "People live in many of these houses: keep your voice down, especially after dark, don't block doorways for photos and don't walk into houses that aren't shops. The lane is narrow, so watch for scooters.",
+        "etiquette_tips_zh": "許多老屋仍有人居住：請放低音量，尤其入夜後；拍照時不要擋住門口，不要擅入非店家的住宅。巷子狹窄，請留意機車。",
+        "etiquette_tips_fr": "Beaucoup de ces maisons sont habitées : parlez bas, surtout la nuit, ne bloquez pas les portes pour une photo et n’entrez pas dans les maisons qui ne sont pas des boutiques. La ruelle est étroite : attention aux scooters.",
+        "must_see_spots_en": [
+          "Restored shophouse fronts",
+          "Jinhua Temple",
+          "Medicine King Temple",
+          "Evening lanterns"
+        ],
+        "must_see_spots_zh": [
+          "老屋立面與竹篙厝",
+          "金華府",
+          "藥王廟",
+          "夜晚的燈籠街景"
+        ],
+        "must_see_spots_fr": [
+          "Façades restaurées des maisons-boutiques",
+          "Temple Jinhua",
+          "Temple du Roi de la médecine",
+          "Les lanternes du soir"
+        ],
+        "recommended_duration_min": 45,
+        "transportation_en": "About 20 minutes' walk west from Tainan Railway Station, or a short taxi ride; the lane runs west off Haian Road, Sec. 2, opposite the Shuixian Temple market.",
+        "transportation_zh": "從臺南火車站往西步行約20分鐘，或搭計程車；巷口位於海安路二段，水仙宮市場對面。",
+        "transportation_fr": "À environ 20 minutes à pied vers l’ouest depuis la gare de Tainan, ou un court trajet en taxi ; la ruelle part de la section 2 de la rue Haian, en face du marché du temple Shuixian.",
+        "best_time_to_visit": "Early evening, when the lanterns come on; combine it with dinner around Haian Road and Guohua Street.",
+        "best_time_to_visit_zh": "傍晚燈籠亮起時；可順道在海安路、國華街一帶用晚餐。",
+        "best_time_to_visit_fr": "En début de soirée, quand les lanternes s’allument ; à combiner avec un dîner autour des rues Haian et Guohua.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Restored shophouse fronts",
+              "zh_TW": "老屋立面與竹篙厝",
+              "fr": "Façades restaurées des maisons-boutiques"
+            },
+            "why": {
+              "en": "Walk slowly and look up: wooden shutters, upstairs balconies and old signs survive on houses only a few metres wide that stretch far back to where the channel once ran.",
+              "zh_TW": "放慢腳步抬頭看：木門窗、二樓陽台與老招牌保存完好，屋寬僅數公尺，卻一路縱深到昔日港道所在。",
+              "fr": "Marchez lentement et levez les yeux : volets de bois, balcons et vieilles enseignes subsistent sur des maisons larges de quelques mètres seulement, qui s’étirent loin vers l’arrière, là où passait le canal."
+            }
+          },
+          {
+            "name": {
+              "en": "Jinhua Temple",
+              "zh_TW": "金華府",
+              "fr": "Temple Jinhua"
+            },
+            "why": {
+              "en": "A small Qing-era temple halfway along the street, built by the local merchants. Its carved wooden doors and the statues inside show how each trading street once had its own temple.",
+              "zh_TW": "位於街中段的清代小廟，由當地商人所建；精緻的木雕門扇與神像，說明昔日每條商業街都有自己的廟宇。",
+              "fr": "Un petit temple de l’époque Qing à mi-chemin de la rue, bâti par les marchands du quartier. Ses portes en bois sculpté et ses statues montrent que chaque rue marchande avait autrefois son propre temple."
+            }
+          },
+          {
+            "name": {
+              "en": "Medicine King Temple",
+              "zh_TW": "藥王廟",
+              "fr": "Temple du Roi de la médecine"
+            },
+            "why": {
+              "en": "At the west end of the street, this temple to Shennong, the mythical emperor who tasted herbs and taught farming, gave the street its name. People come here to pray for good health.",
+              "zh_TW": "位於街尾，主祀嚐百草、教民農耕的神農大帝，神農街即因此得名，信眾多來此祈求健康。",
+              "fr": "À l’extrémité ouest de la rue, ce temple dédié à Shennong, l’empereur mythique qui goûta les plantes et enseigna l’agriculture, a donné son nom à la rue. On vient y prier pour sa santé."
+            }
+          },
+          {
+            "name": {
+              "en": "Evening lanterns",
+              "zh_TW": "夜晚的燈籠街景",
+              "fr": "Les lanternes du soir"
+            },
+            "why": {
+              "en": "After dark the red lanterns on the houses light up and the small bars and cafés open; this is when the lane is most photographed. Come early in the evening out of respect for the residents.",
+              "zh_TW": "入夜後家家戶戶的紅燈籠亮起，小酒館與咖啡館營業，是最常被拍攝的時刻；為尊重居民，建議傍晚早些前往。",
+              "fr": "À la nuit tombée, les lanternes rouges des maisons s’allument et les petits bars et cafés ouvrent ; c’est le moment le plus photographié. Venez en début de soirée, par respect pour les habitants."
+            }
+          }
+        ],
+        "always_open": true
+      },
+      "tags": [
+        "old_street",
+        "five_channels",
+        "qing_dynasty",
+        "lanterns",
+        "tainan_old_city"
+      ],
+      "metadata": {
+        "source": "School field-trip reports and travel guides (former name, temple and location checked); dates from general knowledge, not yet checked",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://genedu.stust.edu.tw/Sysid/genedu/files/踏查台南競賽/五條港文化園區.pdf",
+          "https://travel.yam.com/place/2681",
+          "https://zh.wikipedia.org/wiki/神農街"
+        ],
+        "to_verify": [
+          "When and why the street was renamed 神農街",
+          "Jinhua Temple founding year and heritage status",
+          "Tainan Canal opening year (1926)",
+          "Coordinates (from memory, not from a source)"
+        ]
       }
     },
     {
@@ -5325,6 +7282,181 @@
       }
     },
     {
+      "id": "taipei-101-xiangshan",
+      "name": {
+        "zh_TW": "臺北101與象山步道",
+        "en": "Taipei 101 & Elephant Mountain",
+        "fr": "Taipei 101 et le mont de l’Éléphant"
+      },
+      "location": {
+        "city_zh": "臺北市",
+        "city_en": "Taipei City",
+        "city_fr": "Taipei",
+        "district_zh": "信義區",
+        "district_en": "Xinyi District",
+        "district_fr": "District de Xinyi",
+        "address_zh": "臺北市信義區信義路五段7號",
+        "address_en": "No. 7, Sec. 5, Xinyi Rd., Xinyi Dist., Taipei City",
+        "coordinates": {
+          "lat": 25.0339,
+          "lng": 121.5645
+        }
+      },
+      "category": "natural_cultural_landscape",
+      "eras": [
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 2004,
+      "appeal": "pure",
+      "summary": {
+        "zh_TW": "高508公尺的臺北101曾於2004至2010年為世界第一高樓，內有觀景台與巨大的風阻尼器；附近的象山步道只要爬20分鐘，就能拍到101與市景的經典畫面。",
+        "en": "Taipei 101, 508 m tall and the world's tallest building from 2004 to 2010, has an observatory and a giant damper ball inside; nearby, a 20-minute climb up Elephant Mountain gives the classic view of the tower over the city.",
+        "fr": "Taipei 101, haute de 508 m et plus haute tour du monde de 2004 à 2010, abrite un observatoire et une énorme sphère amortissante ; tout près, 20 minutes de montée sur le mont de l’Éléphant offrent la vue classique de la tour au-dessus de la ville."
+      },
+      "historical_narrative": {
+        "zh_TW": "信義區原是稻田與軍方用地，1980年代臺北市規劃為新的商業中心。臺北101由李祖原聯合建築師事務所設計，2004年完工；八節、每節八層的造型象徵竹節與吉祥數字八，外牆的如意與古錢紋樣寓意富貴。由於臺北位於颱風與地震帶，塔頂附近懸掛一顆660公噸的鋼球以減緩晃動。每年跨年從塔身施放的煙火已成為臺北最大的慶典。象山海拔183公尺，是信義區東側「四獸山」之一，階梯步道通往六巨石觀景點。",
+        "en": "Xinyi was rice fields and military land until the city planned a new business district there in the 1980s. Taipei 101, designed by C.Y. Lee & Partners, was finished in 2004. Its eight segments of eight floors each recall a bamboo stalk and the lucky number eight, and ruyi and coin shapes on the facade stand for good fortune and wealth. Because Taipei lies in a typhoon and earthquake zone, a 660-tonne steel ball hangs near the top to damp the sway. The fireworks launched from the tower on New Year's Eve have become Taipei's biggest party. Elephant Mountain (183 m) is one of the 'Four Beasts' hills at the eastern edge of Xinyi, and its stepped trail leads to the Six Giant Rocks lookout.",
+        "fr": "Xinyi n’était que rizières et terrains militaires jusqu’à ce que la ville y planifie un nouveau quartier d’affaires dans les années 1980. Taipei 101, conçue par l’agence C.Y. Lee & Partners, fut achevée en 2004. Ses huit segments de huit étages évoquent une tige de bambou et le chiffre porte-bonheur huit, et les motifs de ruyi et de pièces de monnaie sur la façade symbolisent la chance et la richesse. Taipei se trouvant en zone de typhons et de séismes, une sphère d’acier de 660 tonnes suspendue près du sommet amortit les oscillations. Le feu d’artifice tiré depuis la tour le soir du Nouvel An est devenu la plus grande fête de Taipei. Le mont de l’Éléphant (183 m) est l’une des collines des « Quatre Bêtes » à l’est de Xinyi, et son sentier en escaliers mène au belvédère des Six Rochers géants."
+      },
+      "timeline": [
+        {
+          "year_or_era": "1980s",
+          "era_category": "Modern Era",
+          "event_zh": "臺北市規劃信義計畫區。",
+          "event_en": "Taipei plans the Xinyi business district.",
+          "event_fr": "Taipei planifie le quartier d’affaires de Xinyi."
+        },
+        {
+          "year_or_era": "2004",
+          "era_category": "Modern Era",
+          "event_zh": "臺北101完工，成為世界最高建築。",
+          "event_en": "Taipei 101 is completed and becomes the world's tallest building.",
+          "event_fr": "Taipei 101 est achevée et devient le plus haut bâtiment du monde."
+        },
+        {
+          "year_or_era": "2010",
+          "era_category": "Modern Era",
+          "event_zh": "杜拜哈里發塔落成，101讓出世界第一高樓的頭銜。",
+          "event_en": "Dubai's Burj Khalifa opens and takes the title of tallest building.",
+          "event_fr": "Le Burj Khalifa de Dubaï ouvre et lui ravit le titre de plus haute tour."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "101是現代臺北的象徵，常見於明信片與每年的跨年轉播；象山則是市民最愛的短程登山賞景步道。",
+        "why_it_matters_en": "It is the symbol of modern Taipei, on postcards and in every New Year's Eve broadcast, and Elephant Mountain is where locals go for a short hike with a view.",
+        "why_it_matters_fr": "C’est le symbole du Taipei moderne, sur les cartes postales et dans chaque retransmission du Nouvel An, et le mont de l’Éléphant est l’endroit où les habitants vont faire une courte randonnée avec vue.",
+        "architectural_highlights_zh": "八節、每節八層向外微張，宛如層疊的斗或竹節；塔內金色的風阻尼器可從觀景樓層看到。",
+        "architectural_highlights_en": "Eight segments of eight floors flare outward like a stack of bowls or bamboo nodes; inside, the gold-painted tuned mass damper can be seen from the observatory floors.",
+        "architectural_highlights_fr": "Huit segments de huit étages s’évasent comme une pile de bols ou des nœuds de bambou ; à l’intérieur, l’amortisseur harmonique peint en or se voit depuis les étages de l’observatoire.",
+        "intangible_culture_zh": "跨年夜從塔身施放的煙火吸引大批人潮到信義區與象山，象山在午夜前數小時就擠滿人。",
+        "intangible_culture_en": "The New Year's Eve fireworks fired from the sides of the tower draw crowds to Xinyi and to Elephant Mountain, which fills up hours before midnight.",
+        "intangible_culture_fr": "Le feu d’artifice du Nouvel An, tiré depuis les flancs de la tour, attire les foules à Xinyi et sur le mont de l’Éléphant, bondé des heures avant minuit."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Buy observatory tickets online to skip the queue. The Elephant Mountain trail is almost all steps: bring water, wear shoes with grip and keep to one side on narrow stretches. Don't climb on the fenced boulders at the top.",
+        "etiquette_tips_zh": "觀景台門票可先上網購買以免排隊。象山步道幾乎全是階梯，請帶水、穿止滑的鞋，狹窄處靠邊禮讓。山頂有圍欄的巨石請勿攀爬。",
+        "etiquette_tips_fr": "Achetez les billets de l’observatoire en ligne pour éviter la file. Le sentier du mont de l’Éléphant n’est presque que des marches : emportez de l’eau, portez des chaussures qui accrochent et serrez-vous sur les passages étroits. Ne grimpez pas sur les rochers clôturés au sommet.",
+        "must_see_spots_en": [
+          "89th-floor observatory",
+          "Tuned mass damper",
+          "Six Giant Rocks on Elephant Mountain",
+          "New Year's Eve fireworks"
+        ],
+        "must_see_spots_zh": [
+          "89樓觀景台",
+          "風阻尼器",
+          "象山六巨石",
+          "跨年煙火"
+        ],
+        "must_see_spots_fr": [
+          "Observatoire du 89e étage",
+          "Amortisseur harmonique",
+          "Les Six Rochers géants du mont de l’Éléphant",
+          "Feu d’artifice du Nouvel An"
+        ],
+        "recommended_duration_min": 180,
+        "transportation_en": "Taipei Metro Red Line to Taipei 101/World Trade Center Station for the tower. For Elephant Mountain go one stop further to Xiangshan Station, take Exit 2 and walk about 10 minutes through Xiangshan Park and along Lane 150, Sec. 5, Xinyi Rd. to the trailhead by Lingyun Temple.",
+        "transportation_zh": "搭臺北捷運淡水信義線至台北101/世貿站即可抵達101。往象山再坐一站到象山站，由2號出口穿過象山公園，沿信義路五段150巷步行約10分鐘至靈雲宮登山口。",
+        "transportation_fr": "Ligne rouge du métro de Taipei jusqu’à la station Taipei 101/World Trade Center pour la tour. Pour le mont de l’Éléphant, continuez d’un arrêt jusqu’à Xiangshan, sortie 2, puis 10 minutes à pied à travers le parc de Xiangshan et la ruelle 150, section 5 de la rue Xinyi, jusqu’au départ du sentier près du temple Lingyun.",
+        "best_time_to_visit": "Climb Elephant Mountain about an hour before sunset, then go up the tower after dark or on a clear morning; skip the observatory on cloudy days.",
+        "best_time_to_visit_zh": "日落前約一小時爬象山，入夜後或晴朗的早晨再上101；陰天不建議上觀景台。",
+        "best_time_to_visit_fr": "Montez le mont de l’Éléphant environ une heure avant le coucher du soleil, puis grimpez dans la tour à la nuit ou par un matin clair ; évitez l’observatoire par temps couvert.",
+        "must_see": [
+          {
+            "name": {
+              "en": "89th-floor observatory",
+              "zh_TW": "89樓觀景台",
+              "fr": "Observatoire du 89e étage"
+            },
+            "why": {
+              "en": "The indoor observatory gives a 360° view over the Taipei Basin to the hills of Yangmingshan. The lift up from the 5th floor is one of the fastest in the world and reaches the top in under 40 seconds.",
+              "zh_TW": "室內觀景台可360度俯瞰臺北盆地直到陽明山；從5樓直達的電梯是世界最快之一，不到40秒即可抵達。",
+              "fr": "L’observatoire intérieur offre une vue à 360° sur le bassin de Taipei jusqu’aux collines de Yangmingshan. L’ascenseur depuis le 5e étage, l’un des plus rapides du monde, arrive en haut en moins de 40 secondes."
+            }
+          },
+          {
+            "name": {
+              "en": "Tuned mass damper",
+              "zh_TW": "風阻尼器",
+              "fr": "Amortisseur harmonique"
+            },
+            "why": {
+              "en": "A 660-tonne gold-painted steel sphere hangs inside the top of the tower and swings to counter the sway from wind and earthquakes. In strong typhoons it can move about a metre.",
+              "zh_TW": "重660公噸的金色鋼球懸掛於塔樓上方，擺動以抵銷風與地震造成的搖晃；強颱時擺幅可達約1公尺。",
+              "fr": "Une sphère d’acier de 660 tonnes peinte en or est suspendue dans le haut de la tour et oscille pour contrer le balancement dû au vent et aux séismes. Lors de forts typhons, elle peut bouger d’environ un mètre."
+            }
+          },
+          {
+            "name": {
+              "en": "Six Giant Rocks on Elephant Mountain",
+              "zh_TW": "象山六巨石",
+              "fr": "Les Six Rochers géants du mont de l’Éléphant"
+            },
+            "why": {
+              "en": "About 20 minutes of steps from the trailhead, these boulders frame Taipei 101 against the city: the view on most postcards. At dusk you can watch the tower's lights come on as the sky darkens.",
+              "zh_TW": "從登山口沿階梯約20分鐘可達，巨石框住臺北101與市景，是明信片常見的角度；黃昏時可看著101亮燈。",
+              "fr": "À environ 20 minutes de marches du départ, ces rochers encadrent Taipei 101 sur fond de ville : la vue de la plupart des cartes postales. Au crépuscule, on voit la tour s’illuminer à mesure que le ciel s’assombrit."
+            }
+          },
+          {
+            "name": {
+              "en": "New Year's Eve fireworks",
+              "zh_TW": "跨年煙火",
+              "fr": "Feu d’artifice du Nouvel An"
+            },
+            "why": {
+              "en": "At midnight on 31 December fireworks are fired from the sides of the tower for a few minutes. Xinyi Road and Elephant Mountain are the best places to watch, but both fill up hours ahead.",
+              "zh_TW": "12月31日午夜，煙火從101塔身施放數分鐘；信義路與象山是熱門觀賞點，但數小時前就會擠滿人潮。",
+              "fr": "À minuit le 31 décembre, un feu d’artifice est tiré depuis les flancs de la tour pendant quelques minutes. La rue Xinyi et le mont de l’Éléphant sont les meilleurs points de vue, mais ils sont pleins des heures à l’avance."
+            }
+          }
+        ]
+      },
+      "tags": [
+        "skyscraper",
+        "viewpoint",
+        "hiking",
+        "night_view",
+        "xinyi"
+      ],
+      "metadata": {
+        "source": "Travel guides for the trailhead; Taipei 101 facts from general knowledge, not yet checked",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://www.taipei-101.com.tw/",
+          "https://travel.yam.com/article/125073",
+          "https://zh.wikipedia.org/wiki/台北101"
+        ],
+        "to_verify": [
+          "Taipei 101 address (信義路五段7號) against the official site",
+          "Damper weight (660 t) and observatory lift speed",
+          "Elephant Mountain height (183 m) and trailhead lane (150巷22弄?)",
+          "Coordinates (from memory, not from a source)"
+        ]
+      }
+    },
+    {
       "id": "taoyuan-daxi-old-street",
       "name": {
         "zh_TW": "大溪老街",
@@ -5531,6 +7663,211 @@
         "author": "Dquai",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "taroko-gorge",
+      "name": {
+        "zh_TW": "太魯閣峽谷與七星潭",
+        "en": "Taroko Gorge & Qixingtan Coast",
+        "fr": "Gorges de Taroko et côte de Qixingtan"
+      },
+      "location": {
+        "city_zh": "花蓮縣",
+        "city_en": "Hualien County",
+        "city_fr": "Comté de Hualien",
+        "district_zh": "秀林鄉",
+        "district_en": "Xiulin Township",
+        "district_fr": "Canton de Xiulin",
+        "address_zh": "花蓮縣秀林鄉富世村富世291號(太魯閣國家公園遊客中心)",
+        "address_en": "No. 291, Fushi, Fushi Village, Xiulin Township, Hualien County (Taroko National Park Visitor Center)",
+        "coordinates": {
+          "lat": 24.1588,
+          "lng": 121.6219
+        }
+      },
+      "category": "natural_cultural_landscape",
+      "eras": [
+        "Prehistoric & Indigenous",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 1986,
+      "heritage_status": "Taroko National Park (太魯閣國家公園), established 1986",
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "The gorge is the homeland of the Truku people, who fought the Japanese colonial army in the Truku War of 1914; the road through it, the Central Cross-Island Highway, was cut largely by hand by retired soldiers in 1956–60, at the cost of over 200 lives.",
+        "zh_TW": "峽谷是太魯閣族的家園，1914年曾與日本殖民軍爆發太魯閣戰役；穿越峽谷的中橫公路由退除役官兵於1956至1960年間以人力為主開鑿，二百餘人殉職。",
+        "fr": "Les gorges sont la terre des Truku, qui combattirent l’armée coloniale japonaise lors de la guerre de Truku en 1914 ; la route qui les traverse, la Central Cross-Island Highway, fut creusée en grande partie à la main par des soldats démobilisés en 1956–1960, au prix de plus de 200 vies."
+      },
+      "summary": {
+        "zh_TW": "立霧溪切穿大理石形成數百公尺高的峭壁，沿崖有步道，岩壁上有祠廟；附近海岸的七星潭是面向太平洋的弧形礫石灘。2024年地震重創峽谷，許多步道仍未開放。",
+        "en": "A marble gorge where the Liwu River has cut cliffs hundreds of metres high, with trails along its walls and shrines on its ledges; on the coast nearby, Qixingtan is a crescent pebble beach facing the Pacific. The 2024 earthquake badly damaged the gorge and many trails remain closed.",
+        "fr": "Des gorges de marbre où la rivière Liwu a creusé des falaises hautes de centaines de mètres, avec des sentiers à flanc de paroi et des sanctuaires sur les corniches ; sur la côte voisine, Qixingtan est une plage de galets en croissant face au Pacifique. Le séisme de 2024 a gravement endommagé les gorges et de nombreux sentiers restent fermés."
+      },
+      "historical_narrative": {
+        "zh_TW": "太魯閣族數百年前自中央山脈西側翻山遷來，在立霧溪沿岸台地建立部落。1914年日本殖民政府動員數千名軍警發動太魯閣戰役，戰後許多部落被迫遷往平地。1956至1960年中華民國以退除役官兵為主力、多靠人力開鑿穿越峽谷的中橫公路，212人殉職，長春祠即為紀念他們而建。1986年太魯閣國家公園成立，2004年太魯閣族正名為獨立的原住民族。2024年4月3日規模7.2的地震在峽谷引發大規模崩塌；遊客中心與部分步道已重新開放，但其他步道與部分公路仍封閉或僅白天通行。往南不遠、靠近花蓮市的七星潭，則是群山入海處的弧形礫石海岸。",
+        "en": "The Truku (Taroko) people crossed the mountains from the west several centuries ago and built villages on the terraces along the Liwu River. In 1914 the Japanese colonial government sent thousands of soldiers and police against them in the Truku War, after which many villages were moved down to the plain. From 1956 to 1960 the Republic of China built the Central Cross-Island Highway through the gorge, largely by hand, with retired soldiers; 212 workers died, and the Eternal Spring Shrine was built in their memory. Taroko National Park was founded in 1986, and the Truku were recognised as a distinct indigenous people in 2004. On 3 April 2024 a magnitude 7.2 earthquake set off huge landslides in the gorge; the visitor centre and some trails have reopened, but others, and parts of the highway, remain closed or open only by day. Qixingtan, a short drive south near Hualien city, is a curving pebble shore where the mountains meet the sea.",
+        "fr": "Les Truku (Taroko) franchirent les montagnes depuis l’ouest il y a plusieurs siècles et bâtirent des villages sur les terrasses de la rivière Liwu. En 1914, le gouvernement colonial japonais lança contre eux des milliers de soldats et de policiers lors de la guerre de Truku, après laquelle de nombreux villages furent déplacés vers la plaine. De 1956 à 1960, la République de Chine construisit à travers les gorges la Central Cross-Island Highway, en grande partie à la main, avec des soldats démobilisés ; 212 ouvriers y perdirent la vie, et le sanctuaire de l’Éternel Printemps fut bâti à leur mémoire. Le parc national de Taroko fut créé en 1986, et les Truku furent reconnus comme peuple autochtone distinct en 2004. Le 3 avril 2024, un séisme de magnitude 7,2 provoqua d’énormes glissements de terrain dans les gorges ; le centre d’accueil et certains sentiers ont rouvert, mais d’autres, ainsi que des tronçons de la route, restent fermés ou ouverts de jour seulement. Qixingtan, à peu de distance au sud près de la ville de Hualien, est un rivage de galets incurvé où la montagne rencontre la mer."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Centuries ago",
+          "era_category": "Indigenous",
+          "event_zh": "太魯閣族自中央山脈西側遷入立霧溪流域。",
+          "event_en": "The Truku move into the Liwu River valley from west of the Central Range.",
+          "event_fr": "Les Truku s’installent dans la vallée de la Liwu depuis l’ouest de la chaîne centrale."
+        },
+        {
+          "year_or_era": "1914",
+          "era_category": "Japanese Colonial Era",
+          "event_zh": "太魯閣戰役，部落其後被迫遷移。",
+          "event_en": "The Truku War; villages are later forced to move.",
+          "event_fr": "La guerre de Truku ; les villages sont ensuite contraints de se déplacer."
+        },
+        {
+          "year_or_era": "1956–1960",
+          "era_category": "Modern Era",
+          "event_zh": "中橫公路開鑿，212人殉職。",
+          "event_en": "The Central Cross-Island Highway is built; 212 workers die.",
+          "event_fr": "Construction de la Central Cross-Island Highway ; 212 ouvriers meurent."
+        },
+        {
+          "year_or_era": "1986",
+          "era_category": "Modern Era",
+          "event_zh": "太魯閣國家公園成立。",
+          "event_en": "Taroko National Park is established.",
+          "event_fr": "Création du parc national de Taroko."
+        },
+        {
+          "year_or_era": "2004",
+          "era_category": "Modern Era",
+          "event_zh": "太魯閣族正名為臺灣原住民族之一。",
+          "event_en": "The Truku are officially recognised as one of Taiwan's indigenous peoples.",
+          "event_fr": "Les Truku sont officiellement reconnus comme l’un des peuples autochtones de Taïwan."
+        },
+        {
+          "year_or_era": "2024",
+          "era_category": "Modern Era",
+          "event_zh": "4月3日花蓮大地震重創峽谷步道與公路。",
+          "event_en": "The 3 April Hualien earthquake badly damages the gorge's trails and road.",
+          "event_fr": "Le séisme de Hualien du 3 avril endommage gravement les sentiers et la route des gorges."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "這裡是臺灣最知名的自然景觀，原住民族歷史、殖民征服與戰後建設在同一條溪谷交會。",
+        "why_it_matters_en": "It is Taiwan's best-known natural landscape, and a place where indigenous history, colonial conquest and post-war nation-building meet along one river.",
+        "why_it_matters_fr": "C’est le paysage naturel le plus connu de Taïwan, et un lieu où se croisent, le long d’une même rivière, l’histoire autochtone, la conquête coloniale et la construction nationale d’après-guerre.",
+        "architectural_highlights_zh": "立霧溪切割出的大理石峭壁與燕子口等峽谷窄處；人文地標有瀑布上方的長春祠、開鑿隧道的公路與步道上的吊橋。",
+        "architectural_highlights_en": "Marble cliffs and narrows carved by the Liwu River, such as Swallow Grotto; man-made landmarks include the Eternal Spring Shrine above a waterfall, the tunnelled highway and suspension bridges along the trails.",
+        "architectural_highlights_fr": "Falaises de marbre et défilés creusés par la Liwu, comme la grotte des Hirondelles ; parmi les ouvrages humains, le sanctuaire de l’Éternel Printemps au-dessus d’une cascade, la route en tunnels et les ponts suspendus des sentiers.",
+        "intangible_culture_zh": "太魯閣族的織布、已不再施行的紋面傳統記憶，以及部落舉行的感恩祭(Mgay Bari)。",
+        "intangible_culture_en": "Truku weaving, the memory of facial tattooing (no longer practised) and the Mgay Bari thanksgiving festival held in Truku villages.",
+        "intangible_culture_fr": "Le tissage truku, le souvenir des tatouages faciaux (qui ne se pratiquent plus) et la fête d’action de grâce Mgay Bari célébrée dans les villages truku."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Check Taroko National Park's website on the day for which roads and trails are open; rockfall is a real risk, so wear a helmet where required and don't stop under cliffs. Some trails need permits booked ahead. At Qixingtan, don't swim: the beach drops steeply and the waves are dangerous.",
+        "etiquette_tips_zh": "出發當天請查太魯閣國家公園官網，確認哪些道路與步道開放；落石風險真實存在，規定處請戴安全帽，不要在崖下停留。部分步道需事先申請入園。七星潭請勿下水：海灘陡降、浪大危險。",
+        "etiquette_tips_fr": "Consultez le jour même le site du parc national de Taroko pour savoir quelles routes et quels sentiers sont ouverts ; le risque de chutes de pierres est réel : portez un casque là où c’est exigé et ne vous arrêtez pas sous les falaises. Certains sentiers demandent un permis à réserver à l’avance. À Qixingtan, ne vous baignez pas : la plage plonge brusquement et les vagues sont dangereuses.",
+        "must_see_spots_en": [
+          "Taroko Visitor Center and terrace trail",
+          "Swallow Grotto",
+          "Eternal Spring Shrine",
+          "Qixingtan Beach"
+        ],
+        "must_see_spots_zh": [
+          "太魯閣遊客中心與台地步道",
+          "燕子口",
+          "長春祠",
+          "七星潭"
+        ],
+        "must_see_spots_fr": [
+          "Centre d’accueil de Taroko et sentier du plateau",
+          "La grotte des Hirondelles",
+          "Sanctuaire de l’Éternel Printemps",
+          "Plage de Qixingtan"
+        ],
+        "recommended_duration_min": 360,
+        "transportation_en": "Take a train to Hualien or Xincheng (Taroko) Station, then bus 310 or 310A to the Taroko Visitor Center; Qixingtan is about 20 minutes by taxi from Hualien Station, and some 310 buses stop there too.",
+        "transportation_zh": "搭火車至花蓮站或新城(太魯閣)站，轉乘310或310A公車至太魯閣遊客中心；七星潭距花蓮站搭計程車約20分鐘，部分310班次也有停靠。",
+        "transportation_fr": "Prenez le train jusqu’à Hualien ou Xincheng (Taroko), puis le bus 310 ou 310A jusqu’au centre d’accueil de Taroko ; Qixingtan est à environ 20 minutes en taxi de la gare de Hualien, et certains bus 310 y passent aussi.",
+        "best_time_to_visit": "Spring and autumn mornings; avoid typhoon season and heavy rain, when roads close for rockfall. Go to Qixingtan at dawn for the sunrise.",
+        "best_time_to_visit_zh": "春秋兩季的早晨；避開颱風季與豪雨，道路常因落石封閉。清晨到七星潭看日出。",
+        "best_time_to_visit_fr": "Les matins de printemps et d’automne ; évitez la saison des typhons et les fortes pluies, quand les routes ferment pour chutes de pierres. Allez à Qixingtan à l’aube pour le lever du soleil.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Taroko Visitor Center and terrace trail",
+              "zh_TW": "太魯閣遊客中心與台地步道",
+              "fr": "Centre d’accueil de Taroko et sentier du plateau"
+            },
+            "why": {
+              "en": "The first stop at the mouth of the gorge, with exhibitions on the geology and the Truku people, up-to-date trail information and a short terrace walk looking into the gorge. It reopened after the 2024 earthquake.",
+              "zh_TW": "峽谷口的第一站，有地質與太魯閣族展示、最新步道資訊，以及可眺望峽谷的短程台地步道，2024年震後已重新開放。",
+              "fr": "Première étape à l’entrée des gorges, avec des expositions sur la géologie et les Truku, des informations à jour sur les sentiers et une courte promenade sur le plateau avec vue sur les gorges. Il a rouvert après le séisme de 2024."
+            }
+          },
+          {
+            "name": {
+              "en": "Swallow Grotto",
+              "zh_TW": "燕子口",
+              "fr": "La grotte des Hirondelles"
+            },
+            "why": {
+              "en": "Here the gorge is so narrow that the cliffs almost meet overhead, and swifts once nested in the holes in the marble walls. Check whether this section is open: it was hit hard by rockfall in 2024.",
+              "zh_TW": "此處峽谷極窄，兩岸峭壁幾乎相接，昔日雨燕在大理石壁的孔洞築巢；2024年落石嚴重，請先確認是否開放。",
+              "fr": "Ici, les gorges sont si étroites que les falaises se rejoignent presque au-dessus de la tête, et des martinets nichaient autrefois dans les trous des parois de marbre. Vérifiez si ce tronçon est ouvert : il a été durement touché par les chutes de pierres en 2024."
+            }
+          },
+          {
+            "name": {
+              "en": "Eternal Spring Shrine",
+              "zh_TW": "長春祠",
+              "fr": "Sanctuaire de l’Éternel Printemps"
+            },
+            "why": {
+              "en": "A shrine built over a waterfall in memory of the 212 workers who died building the Central Cross-Island Highway. It was damaged in the 2024 earthquake; view it from the roadside lookout when access is allowed.",
+              "zh_TW": "為紀念興建中橫公路殉職的212人而建，祠前有瀑布流瀉；2024年地震受損，開放時可在路旁觀景點眺望。",
+              "fr": "Un sanctuaire bâti au-dessus d’une cascade en mémoire des 212 ouvriers morts en construisant la Central Cross-Island Highway. Endommagé par le séisme de 2024, il se contemple depuis le belvédère au bord de la route quand l’accès est autorisé."
+            }
+          },
+          {
+            "name": {
+              "en": "Qixingtan Beach",
+              "zh_TW": "七星潭",
+              "fr": "Plage de Qixingtan"
+            },
+            "why": {
+              "en": "A long crescent of grey and white pebbles north of Hualien city, with the Central Range rising behind. People come for sunrise over the Pacific and to stack stones, not to swim: the shore drops off steeply.",
+              "zh_TW": "花蓮市北邊的弧形礫石海灣，背倚中央山脈；適合看太平洋日出、疊石頭，但海灘陡降、浪大，請勿下水。",
+              "fr": "Un long croissant de galets gris et blancs au nord de la ville de Hualien, adossé à la chaîne centrale. On y vient pour le lever du soleil sur le Pacifique et pour empiler des galets, pas pour se baigner : le rivage plonge brusquement."
+            }
+          }
+        ]
+      },
+      "tags": [
+        "gorge",
+        "national_park",
+        "truku",
+        "hiking",
+        "coast"
+      ],
+      "metadata": {
+        "source": "News on post-earthquake reopening and travel features (visitor-centre address, buses, Qixingtan checked); history from general knowledge, not yet checked",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://www.taroko.gov.tw/",
+          "https://smiletaiwan.cw.com.tw/article/6875",
+          "https://smiletaiwan.cw.com.tw/article/8397",
+          "https://www.taiwan.net.tw/m1.aspx?id=9488&sno=0001124"
+        ],
+        "to_verify": [
+          "Which trails and sections are open now (Swallow Grotto, Eternal Spring Shrine, Shakadang)",
+          "Highway death toll (212) and years",
+          "Truku recognition date (2004) and Mgay Bari",
+          "Coordinates (from memory, not from a source)"
+        ]
       }
     },
     {
@@ -5896,6 +8233,181 @@
       }
     },
     {
+      "id": "yehliu-geopark",
+      "name": {
+        "zh_TW": "野柳地質公園",
+        "en": "Yehliu Geopark",
+        "fr": "Géoparc de Yehliu"
+      },
+      "location": {
+        "city_zh": "新北市",
+        "city_en": "New Taipei City",
+        "city_fr": "Nouveau Taipei",
+        "district_zh": "萬里區",
+        "district_en": "Wanli District",
+        "district_fr": "District de Wanli",
+        "address_zh": "新北市萬里區港東路167-1號",
+        "address_en": "No. 167-1, Gangdong Rd., Wanli Dist., New Taipei City",
+        "coordinates": {
+          "lat": 25.2063,
+          "lng": 121.6905
+        }
+      },
+      "category": "natural_cultural_landscape",
+      "eras": [
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": null,
+      "appeal": "pure",
+      "summary": {
+        "zh_TW": "北海岸一處狹長的岬角，海浪與風把砂岩雕成蕈狀岩、燭台石與著名的女王頭；女王頭形似女王側影，頸部逐年變細。",
+        "en": "A narrow cape on the north coast where waves and wind have carved sandstone into mushroom rocks, candle rocks and the famous Queen's Head, a rock shaped like a queen's profile whose neck grows thinner every year.",
+        "fr": "Un cap étroit de la côte nord où les vagues et le vent ont sculpté le grès en rochers champignons, rochers chandelles et la célèbre Tête de la Reine, un rocher au profil de reine dont le cou s’amincit chaque année."
+      },
+      "historical_narrative": {
+        "zh_TW": "岬角由數百萬年前沉積於海底的砂岩構成，後因造就臺灣山脈的板塊擠壓而抬升。岩層軟硬不一、侵蝕速度不同：富含石灰質的堅硬頂部保護下方較軟的岩石，形成蕈狀岩；交錯的節理則侵蝕出蜂窩岩與薑石。1960年代起野柳成為觀光景點。1964年當地漁民林添禎為救落海學生而溺斃，岬角上立有他的銅像。最著名的女王頭頸部已細到地質學家預期終將斷裂，園方定期測量其尺寸。",
+        "en": "The cape is made of sandstone laid down on the sea floor millions of years ago and pushed up by the plate collision that also raised Taiwan's mountains. Its layers wear away at different speeds: harder, lime-rich caps protect the softer rock below, leaving mushroom-shaped pillars, while crossing cracks wear into honeycomb and 'ginger rock' patterns. The cape became a tourist site in the 1960s. In 1964 a local fisherman, Lin Tian-zhen, drowned trying to save a student who had fallen into the sea; a bronze statue of him stands on the cape. The Queen's Head, the most famous rock, has thinned so much at the neck that geologists expect it to break one day, and its size is measured regularly.",
+        "fr": "Le cap est fait de grès déposé au fond de la mer il y a des millions d’années, puis soulevé par la collision de plaques qui a aussi dressé les montagnes de Taïwan. Ses couches s’usent à des vitesses différentes : des chapeaux plus durs, riches en calcaire, protègent la roche tendre en dessous et laissent des colonnes en forme de champignon, tandis que des fissures croisées s’érodent en motifs alvéolés et en « rochers gingembre ». Le cap est devenu un site touristique dans les années 1960. En 1964, un pêcheur du lieu, Lin Tian-zhen, se noya en tentant de sauver un étudiant tombé à la mer ; une statue de bronze le rappelle sur le cap. La Tête de la Reine, le rocher le plus célèbre, s’est tant amincie au cou que les géologues s’attendent à ce qu’elle se brise un jour, et ses dimensions sont mesurées régulièrement."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Millions of years ago",
+          "era_category": "Geological",
+          "event_zh": "砂岩於海底沉積，後隨造山運動抬升。",
+          "event_en": "Sandstone is laid down on the sea floor, later raised by mountain building.",
+          "event_fr": "Le grès se dépose au fond de la mer, puis est soulevé par l’orogenèse."
+        },
+        {
+          "year_or_era": "1964",
+          "era_category": "Modern Era",
+          "event_zh": "漁民林添禎為救落海學生殉難。",
+          "event_en": "Fisherman Lin Tian-zhen dies saving a student who fell into the sea.",
+          "event_fr": "Le pêcheur Lin Tian-zhen meurt en sauvant un étudiant tombé à la mer."
+        },
+        {
+          "year_or_era": "Today",
+          "era_category": "Modern Era",
+          "event_zh": "女王頭頸部持續變細，園方定期監測。",
+          "event_en": "The Queen's Head keeps thinning at the neck and is monitored regularly.",
+          "event_fr": "Le cou de la Tête de la Reine continue de s’amincir et fait l’objet d’un suivi régulier."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "在野柳走一小時，就能看懂海水如何雕塑岩石；女王頭數十年來都是明信片上的國民地標。",
+        "why_it_matters_en": "Yehliu is one of the few places where an hour's walk shows how the sea shapes rock, and the Queen's Head has been a national icon on postcards for decades.",
+        "why_it_matters_fr": "Yehliu est l’un des rares endroits où une heure de marche montre comment la mer façonne la roche, et la Tête de la Reine est depuis des décennies une icône nationale des cartes postales.",
+        "architectural_highlights_zh": "頂部堅硬的蕈狀岩、頂端有圓形結核的燭台石、被節理切割的薑石，以及崖壁上的蜂窩岩。",
+        "architectural_highlights_en": "Mushroom rocks with lime-hardened caps, candle rocks with a round concretion at the tip, ginger rocks cut by joints and honeycomb weathering on the cliff faces.",
+        "architectural_highlights_fr": "Rochers champignons à chapeau durci par le calcaire, rochers chandelles coiffés d’une concrétion ronde, rochers gingembre découpés par les fissures et alvéoles d’érosion sur les falaises.",
+        "intangible_culture_zh": "為救陌生人而犧牲的漁民林添禎，他的故事常被講給來訪的學生聽，作為勇氣的典範。",
+        "intangible_culture_en": "The story of Lin Tian-zhen, the fisherman who died saving a stranger, is told to school groups as a lesson in courage.",
+        "intangible_culture_fr": "L’histoire de Lin Tian-zhen, le pêcheur mort pour sauver un inconnu, est racontée aux groupes scolaires comme une leçon de courage."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Stay inside the red lines painted on the rock: beyond them waves and slippery surfaces are dangerous. Don't touch, climb or sit on the formations, especially the Queen's Head. There is little shade, so bring a hat and water.",
+        "etiquette_tips_zh": "請待在岩面紅線以內，線外浪大且濕滑危險。不要觸摸、攀爬或坐在奇岩上，尤其是女王頭。園區少有遮蔭，請帶帽子與飲水。",
+        "etiquette_tips_fr": "Restez à l’intérieur des lignes rouges peintes sur la roche : au-delà, les vagues et les surfaces glissantes sont dangereuses. Ne touchez pas les formations, n’y grimpez pas et ne vous y asseyez pas, surtout sur la Tête de la Reine. Il y a peu d’ombre : prenez un chapeau et de l’eau.",
+        "must_see_spots_en": [
+          "Queen's Head",
+          "Mushroom and candle rocks",
+          "Fairy's Shoe and ginger rocks",
+          "Lin Tian-zhen statue"
+        ],
+        "must_see_spots_zh": [
+          "女王頭",
+          "蕈狀岩與燭台石",
+          "仙女鞋與薑石",
+          "林添禎塑像"
+        ],
+        "must_see_spots_fr": [
+          "La Tête de la Reine",
+          "Rochers champignons et rochers chandelles",
+          "La Chaussure de la fée et les rochers gingembre",
+          "Statue de Lin Tian-zhen"
+        ],
+        "recommended_duration_min": 120,
+        "transportation_en": "From Taipei Main Station, take a Kuo-Kuang bus towards Jinshan (route 1815) to the Yehliu stop, about 1.5 hours, then walk 10 minutes; from Keelung, local buses run along the north coast.",
+        "transportation_zh": "從臺北車站搭國光客運往金山方向(1815)至「野柳」站，約1.5小時，再步行10分鐘；從基隆也有沿北海岸的公車。",
+        "transportation_fr": "Depuis la gare principale de Taipei, prenez un bus Kuo-Kuang vers Jinshan (ligne 1815) jusqu’à l’arrêt Yehliu, environ 1 h 30, puis 10 minutes à pied ; depuis Keelung, des bus locaux longent la côte nord.",
+        "best_time_to_visit": "Weekday mornings around opening time, before the tour buses, or late afternoon for softer light; autumn and winter are cooler but windier.",
+        "best_time_to_visit_zh": "平日早上開園時段，趕在遊覽車之前，或傍晚光線柔和時；秋冬較涼但風大。",
+        "best_time_to_visit_fr": "En semaine, à l’ouverture le matin, avant les cars, ou en fin d’après-midi pour une lumière plus douce ; l’automne et l’hiver sont plus frais mais plus venteux.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Queen's Head",
+              "zh_TW": "女王頭",
+              "fr": "La Tête de la Reine"
+            },
+            "why": {
+              "en": "A mushroom rock whose profile looks like a queen with a tall hairstyle, often compared to Nefertiti. Its 'neck' thins by erosion every year and may one day break, so there is usually a queue for a photo.",
+              "zh_TW": "外形像梳著高髮髻的女王側影，常被比作埃及娜芙蒂蒂王后；頸部每年因侵蝕變細，未來可能斷裂，拍照常需排隊。",
+              "fr": "Un rocher champignon dont le profil évoque une reine à haute coiffure, souvent comparée à Néfertiti. Son « cou » s’amincit chaque année sous l’érosion et pourrait un jour se briser ; il faut généralement faire la queue pour la photo."
+            }
+          },
+          {
+            "name": {
+              "en": "Mushroom and candle rocks",
+              "zh_TW": "蕈狀岩與燭台石",
+              "fr": "Rochers champignons et rochers chandelles"
+            },
+            "why": {
+              "en": "Dozens of mushroom rocks stand in the first zone, each at a different stage of erosion. The candle rocks further on carry a hard round concretion on top, like a flame, ringed by eroded rock.",
+              "zh_TW": "第一區有數十座蕈狀岩，各處於不同侵蝕階段；稍遠的燭台石頂端有一顆堅硬的圓形結核，像燭火，周圍環繞侵蝕的岩盤。",
+              "fr": "Des dizaines de rochers champignons se dressent dans la première zone, chacun à un stade d’érosion différent. Plus loin, les rochers chandelles portent une dure concrétion ronde, comme une flamme, cernée de roche érodée."
+            }
+          },
+          {
+            "name": {
+              "en": "Fairy's Shoe and ginger rocks",
+              "zh_TW": "仙女鞋與薑石",
+              "fr": "La Chaussure de la fée et les rochers gingembre"
+            },
+            "why": {
+              "en": "The Fairy's Shoe is a rock shaped like an old-fashioned embroidered slipper. The ginger rocks nearby are lumpy blocks that look like ginger roots, formed where the sandstone was cut by crossing cracks.",
+              "zh_TW": "仙女鞋形似古代繡花鞋；附近的薑石凹凸不平，像一塊塊生薑，是砂岩受交錯節理切割而成。",
+              "fr": "La Chaussure de la fée a la forme d’une ancienne pantoufle brodée. Tout près, les rochers gingembre sont des blocs bosselés qui ressemblent à des racines de gingembre, formés là où des fissures croisées ont découpé le grès."
+            }
+          },
+          {
+            "name": {
+              "en": "Lin Tian-zhen statue",
+              "zh_TW": "林添禎塑像",
+              "fr": "Statue de Lin Tian-zhen"
+            },
+            "why": {
+              "en": "A bronze statue on the cape remembers the local fisherman who jumped into the sea in 1964 to save a student swept off the rocks, and drowned. It is also a reminder of why the red safety lines matter.",
+              "zh_TW": "紀念1964年跳海救落海學生而溺斃的當地漁民林添禎，也提醒遊客遵守安全紅線。",
+              "fr": "Une statue de bronze sur le cap rappelle le pêcheur qui sauta à la mer en 1964 pour sauver un étudiant emporté depuis les rochers, et se noya. Elle rappelle aussi pourquoi les lignes rouges comptent."
+            }
+          }
+        ]
+      },
+      "tags": [
+        "geology",
+        "coast",
+        "rock_formations",
+        "north_coast"
+      ],
+      "metadata": {
+        "source": "Travel guides and news (address checked); geology and history from general knowledge, not yet checked",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://www.ylgeopark.org.tw/",
+          "https://www.northguan-nsa.gov.tw/",
+          "https://smiletaiwan.cw.com.tw/article/4319"
+        ],
+        "to_verify": [
+          "Age of the sandstone (Daliao formation?)",
+          "Lin Tian-zhen 1964 details",
+          "Bus route 1815 and travel time",
+          "Ticket and opening hours",
+          "Coordinates (from memory, not from a source)"
+        ]
+      }
+    },
+    {
       "id": "yilan-lanyang-museum",
       "name": {
         "zh_TW": "蘭陽博物館",
@@ -6099,6 +8611,190 @@
         "author": "周秉宇 (PCC) / Ping-yu Chou",
         "license": "CC BY-SA 2.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    },
+    {
+      "id": "yilan-ncfta",
+      "name": {
+        "zh_TW": "國立傳統藝術中心宜蘭傳藝園區",
+        "en": "National Center for Traditional Arts (Yilan)",
+        "fr": "Centre national des arts traditionnels (Yilan)"
+      },
+      "location": {
+        "city_zh": "宜蘭縣",
+        "city_en": "Yilan County",
+        "city_fr": "Comté de Yilan",
+        "district_zh": "五結鄉",
+        "district_en": "Wujie Township",
+        "district_fr": "Canton de Wujie",
+        "address_zh": "宜蘭縣五結鄉五濱路二段201號",
+        "address_en": "No. 201, Sec. 2, Wubin Rd., Wujie Township, Yilan County",
+        "coordinates": {
+          "lat": 24.6862,
+          "lng": 121.8247
+        }
+      },
+      "category": "historic_street_district",
+      "eras": [
+        "Qing Dynasty (1683–1895)",
+        "Japanese Colonial Era (1895–1945)",
+        "Post-WWII & Modern Era (1945–present)"
+      ],
+      "established_year": 2002,
+      "appeal": "heritage",
+      "heritage_note": {
+        "en": "Yilan is the birthplace of Taiwanese opera (gezaixi), which grew out of local folk songs in the early 20th century; this park on the Dongshan River keeps it and other traditional crafts and performing arts alive.",
+        "zh_TW": "宜蘭是歌仔戲的發源地，二十世紀初由本地民謠小調發展而成；這座冬山河畔的園區保存並傳承歌仔戲與各項傳統工藝和表演藝術。",
+        "fr": "Yilan est le berceau de l’opéra taïwanais (gezaixi), né des chansons populaires locales au début du XXe siècle ; ce parc au bord de la rivière Dongshan fait vivre cet art et d’autres artisanats et arts de la scène traditionnels."
+      },
+      "summary": {
+        "zh_TW": "羅東附近的河畔園區，有仿清代街景的工藝街坊、傳統建築，每天上演歌仔戲、布袋戲與民俗音樂。",
+        "en": "A riverside park near Luodong with a Qing-style street of craft workshops, historic-style buildings and daily performances of Taiwanese opera, puppetry and folk music.",
+        "fr": "Un parc au bord de la rivière, près de Luodong, avec une rue d’ateliers d’artisans de style Qing, des bâtiments de style ancien et des représentations quotidiennes d’opéra taïwanais, de marionnettes et de musique populaire."
+      },
+      "historical_narrative": {
+        "zh_TW": "清代漢人移民把閩南民謠小調帶到蘭陽平原。二十世紀初，宜蘭一帶的農民在節慶時以這些曲調搬演故事，稱為「本地歌仔」，後發展為歌仔戲，日治時期傳遍全臺，成為以臺語演唱、臺灣自己的戲曲。為保存傳統藝術，政府成立國立傳統藝術中心，宜蘭園區在冬山河畔開園。園內有仿清代街屋的民藝街坊，工藝師在此製作玻璃、木雕、刺繡、捏麵與童玩；有重建的舉人宅第等傳統建築；也有上演歌仔戲、布袋戲與雜技的舞台。",
+        "en": "Han settlers brought the folk tunes of southern Fujian to the Lanyang plain in the Qing era. In the early 20th century farmers around Yilan began to act out stories to these tunes at festivals, a form known as 'local gezaixi' (本地歌仔), which grew into Taiwanese opera and spread across the island in the Japanese era, becoming Taiwan's own opera form, sung in Taiwanese. To preserve such arts the government set up the National Center for Traditional Arts, whose Yilan park opened on the banks of the Dongshan River. It has a Folk Arts Street of shops in Qing style where artisans make glass, wood carvings, embroidery, sugar figures and toys; a reconstructed scholar's house and other traditional buildings; and stages where opera, glove-puppet shows and acrobatics are performed.",
+        "fr": "Sous les Qing, les colons han apportèrent les airs populaires du sud du Fujian dans la plaine de Lanyang. Au début du XXe siècle, les paysans des environs de Yilan se mirent à jouer des histoires sur ces airs lors des fêtes, une forme appelée « gezaixi local » (本地歌仔), devenue l’opéra taïwanais, qui se répandit dans toute l’île à l’époque japonaise et devint l’opéra propre à Taïwan, chanté en taïwanais. Pour préserver ces arts, le gouvernement créa le Centre national des arts traditionnels, dont le parc de Yilan ouvrit sur les rives de la rivière Dongshan. On y trouve une rue des arts populaires aux boutiques de style Qing où des artisans travaillent le verre, sculptent le bois, brodent et façonnent figurines en sucre et jouets ; une maison de lettré reconstruite et d’autres bâtiments traditionnels ; et des scènes où se jouent opéra, marionnettes à gaine et acrobaties."
+      },
+      "timeline": [
+        {
+          "year_or_era": "Qing era",
+          "era_category": "Qing Dynasty",
+          "event_zh": "漢人移民將閩南民謠帶入蘭陽平原。",
+          "event_en": "Han settlers bring southern Fujian folk tunes to the Lanyang plain.",
+          "event_fr": "Les colons han apportent les airs populaires du sud du Fujian dans la plaine de Lanyang."
+        },
+        {
+          "year_or_era": "Early 20th century",
+          "era_category": "Japanese Colonial Era",
+          "event_zh": "宜蘭「本地歌仔」發展為歌仔戲，傳遍全臺。",
+          "event_en": "Yilan's 'local gezaixi' grows into Taiwanese opera and spreads island-wide.",
+          "event_fr": "Le « gezaixi local » de Yilan devient l’opéra taïwanais et se répand dans toute l’île."
+        },
+        {
+          "year_or_era": "2002",
+          "era_category": "Modern Era",
+          "event_zh": "國立傳統藝術中心宜蘭園區開園。",
+          "event_en": "The National Center for Traditional Arts park in Yilan opens.",
+          "event_fr": "Ouverture du parc du Centre national des arts traditionnels à Yilan."
+        }
+      ],
+      "cultural_significance": {
+        "why_it_matters_zh": "這裡是少數每天都能一次看到臺灣傳統表演藝術與工藝的地方，而且就在歌仔戲的發源地。",
+        "why_it_matters_en": "It is one of the few places where Taiwan's traditional performing arts and crafts can be seen every day in one place, in the county where Taiwanese opera was born.",
+        "why_it_matters_fr": "C’est l’un des rares endroits où l’on peut voir chaque jour, en un même lieu, les arts de la scène et l’artisanat traditionnels de Taïwan, dans le comté même où est né l’opéra taïwanais.",
+        "architectural_highlights_zh": "民藝街坊仿清代臺灣街屋，有紅磚亭仔腳與木造店面；園區另有重建的傳統宅第與廟宇建築，環繞河畔的水池配置。",
+        "architectural_highlights_en": "The Folk Arts Street copies a Qing-era Taiwanese street with red-brick arcades and wooden shopfronts; the park also has a reconstructed traditional mansion and temple buildings set around ponds by the river.",
+        "architectural_highlights_fr": "La rue des arts populaires reproduit une rue taïwanaise de l’époque Qing, avec arcades de brique rouge et devantures en bois ; le parc compte aussi une demeure traditionnelle reconstruite et des bâtiments de temple disposés autour de bassins au bord de la rivière.",
+        "intangible_culture_zh": "歌仔戲、布袋戲、舞獅，以及捏麵、木雕、紙燈籠等工藝，部分可參加體驗課程。",
+        "intangible_culture_en": "Taiwanese opera, glove puppetry (布袋戲), lion dance and crafts such as sugar-figure making, wood carving and paper lanterns, several taught in hands-on workshops.",
+        "intangible_culture_fr": "Opéra taïwanais, marionnettes à gaine (布袋戲), danse du lion et artisanats comme les figurines en sucre, la sculpture sur bois et les lanternes en papier, dont plusieurs s’apprennent en atelier."
+      },
+      "foreign_visitor_guide": {
+        "etiquette_tips_en": "Check the day's performance schedule at the entrance and arrive early for good seats. Ask before photographing artisans at work, and don't use flash during shows. An entry ticket is needed and some workshops cost extra.",
+        "etiquette_tips_zh": "入園時先查看當日演出時刻，提早入座。拍攝工藝師工作前請先詢問，演出時勿使用閃光燈。入園需購票，部分體驗課程另外收費。",
+        "etiquette_tips_fr": "Consultez le programme des spectacles du jour à l’entrée et arrivez tôt pour être bien placé. Demandez avant de photographier les artisans au travail, et pas de flash pendant les spectacles. L’entrée est payante et certains ateliers coûtent en supplément.",
+        "must_see_spots_en": [
+          "Folk Arts Street",
+          "Taiwanese opera performance",
+          "Scholar's mansion",
+          "Dongshan River banks"
+        ],
+        "must_see_spots_zh": [
+          "民藝街坊",
+          "歌仔戲演出",
+          "舉人宅第",
+          "冬山河畔"
+        ],
+        "must_see_spots_fr": [
+          "Rue des arts populaires",
+          "Spectacle d’opéra taïwanais",
+          "Demeure du lettré",
+          "Les berges de la rivière Dongshan"
+        ],
+        "recommended_duration_min": 180,
+        "transportation_en": "Take a train to Luodong Station, then a bus or the Taiwan Tourist Shuttle to the centre, about 30 minutes; from Taipei, buses also run to Luodong.",
+        "transportation_zh": "搭火車至羅東站，轉乘公車或台灣好行至傳藝園區，約30分鐘；從臺北也可搭客運到羅東。",
+        "transportation_fr": "Prenez le train jusqu’à la gare de Luodong, puis un bus ou la navette Taiwan Tourist Shuttle jusqu’au centre, environ 30 minutes ; depuis Taipei, des cars desservent aussi Luodong.",
+        "best_time_to_visit": "A weekday, arriving mid-morning to catch the first performances; avoid typhoon days, as much of it is outdoors.",
+        "best_time_to_visit_zh": "平日上午稍晚抵達，可趕上第一場演出；颱風天不宜，園區大多為戶外空間。",
+        "best_time_to_visit_fr": "Un jour de semaine, en arrivant en milieu de matinée pour les premiers spectacles ; évitez les jours de typhon, car le parc est en grande partie en plein air.",
+        "must_see": [
+          {
+            "name": {
+              "en": "Folk Arts Street",
+              "zh_TW": "民藝街坊",
+              "fr": "Rue des arts populaires"
+            },
+            "why": {
+              "en": "A long street of Qing-style shops where craftspeople work in the open: glass, wood carving, embroidery and traditional sweets and toys. You can watch them work and buy straight from the makers.",
+              "zh_TW": "仿清代街景的長街，工藝師傅在店內現場製作玻璃、木雕、刺繡與傳統糖果玩具，可觀賞並直接向師傅購買。",
+              "fr": "Une longue rue de boutiques de style Qing où les artisans travaillent à la vue de tous : verre, sculpture sur bois, broderie, confiseries et jouets traditionnels. On peut les regarder et acheter directement aux fabricants."
+            }
+          },
+          {
+            "name": {
+              "en": "Taiwanese opera performance",
+              "zh_TW": "歌仔戲演出",
+              "fr": "Spectacle d’opéra taïwanais"
+            },
+            "why": {
+              "en": "Gezaixi was born in Yilan, so a performance here, with sung dialogue in Taiwanese, bright costumes and stylised gestures, means seeing the art in its home county. Shows are short and suit newcomers.",
+              "zh_TW": "歌仔戲發源於宜蘭，在此觀賞以臺語唱念、服飾華麗、身段講究的演出，等於在發源地看戲；演出精簡，適合初次觀賞。",
+              "fr": "Le gezaixi est né à Yilan : y voir un spectacle, avec ses dialogues chantés en taïwanais, ses costumes éclatants et ses gestes stylisés, c’est voir cet art sur sa terre natale. Les spectacles sont courts et conviennent aux néophytes."
+            }
+          },
+          {
+            "name": {
+              "en": "Scholar's mansion",
+              "zh_TW": "舉人宅第",
+              "fr": "Demeure du lettré"
+            },
+            "why": {
+              "en": "A reconstruction of a 19th-century Yilan scholar-official's house, with a front courtyard, ancestral hall and carved woodwork, which shows how the family of a successful examination candidate lived.",
+              "zh_TW": "重建的十九世紀宜蘭舉人宅第，有前埕、正廳與精緻木雕，呈現科舉功名家族的生活樣貌。",
+              "fr": "Une reconstitution de la maison d’un lettré-fonctionnaire de Yilan au XIXe siècle, avec cour d’entrée, hall des ancêtres et boiseries sculptées, qui montre comment vivait la famille d’un lauréat des examens impériaux."
+            }
+          },
+          {
+            "name": {
+              "en": "Dongshan River banks",
+              "zh_TW": "冬山河畔",
+              "fr": "Les berges de la rivière Dongshan"
+            },
+            "why": {
+              "en": "The park lies on the Dongshan River, one of Taiwan's first rivers restored for leisure; walk along the bank at dusk, when the water reflects the old-style rooftops.",
+              "zh_TW": "園區緊鄰冬山河，這條河是臺灣最早整治為休閒親水空間的河川之一；黃昏沿河岸散步，水面倒映仿古屋頂。",
+              "fr": "Le parc borde la rivière Dongshan, l’une des premières rivières de Taïwan aménagées pour les loisirs ; promenez-vous sur la berge au crépuscule, quand l’eau reflète les toits de style ancien."
+            }
+          }
+        ]
+      },
+      "tags": [
+        "taiwanese_opera",
+        "crafts",
+        "folk_arts",
+        "yilan",
+        "performing_arts"
+      ],
+      "metadata": {
+        "source": "Travel guides (address checked); opening year and history from general knowledge, not yet checked",
+        "generated_by": "Claude draft — pending owner review",
+        "last_updated": "2026-12-11",
+        "sources": [
+          "https://www.ncfta.gov.tw/",
+          "https://travel.yam.com/place/29642",
+          "https://zh.wikipedia.org/wiki/國立傳統藝術中心"
+        ],
+        "to_verify": [
+          "Opening year of the Yilan park (2002)",
+          "Origin of gezaixi in Yilan (員山結頭份?) and dating",
+          "Name and status of the scholar's mansion (黃舉人宅?)",
+          "Ticket price and opening hours",
+          "Bus route from Luodong",
+          "Coordinates (from memory, not from a source)"
+        ]
       }
     }
   ]

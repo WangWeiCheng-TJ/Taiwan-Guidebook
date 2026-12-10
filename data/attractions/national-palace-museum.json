@@ -1,0 +1,196 @@
+{
+  "id": "national-palace-museum",
+  "name": {
+    "zh_TW": "國立故宮博物院",
+    "en": "National Palace Museum",
+    "fr": "Musée national du Palais"
+  },
+  "location": {
+    "city_zh": "臺北市",
+    "city_en": "Taipei City",
+    "city_fr": "Taipei",
+    "district_zh": "士林區",
+    "district_en": "Shilin District",
+    "district_fr": "District de Shilin",
+    "address_zh": "臺北市士林區至善路二段221號",
+    "address_en": "No. 221, Sec. 2, Zhishan Rd., Shilin Dist., Taipei City",
+    "coordinates": {
+      "lat": 25.1024,
+      "lng": 121.5485
+    }
+  },
+  "category": "memorial_museum",
+  "eras": [
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1965,
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "The collection began as the Qing emperors' treasures in Beijing's Forbidden City, became a museum in 1925 and was shipped to Taiwan in 1948–49 during the civil war; this building opened in 1965.",
+    "zh_TW": "館藏源自北京紫禁城的清宮舊藏，1925年成立故宮博物院，國共內戰期間於1948至1949年運抵臺灣，外雙溪館舍於1965年開館。",
+    "fr": "La collection est née des trésors des empereurs Qing de la Cité interdite de Pékin, devenue musée en 1925, puis expédiée à Taïwan en 1948–1949 pendant la guerre civile ; ce bâtiment a ouvert en 1965."
+  },
+  "summary": {
+    "zh_TW": "世界重要的中華文物收藏之一，約70萬件藏品橫跨約八千年，從新石器時代玉器到清宮珍玩。展出的只是其中一小部分，展品定期輪替。",
+    "en": "One of the world's great collections of Chinese art, about 700,000 objects spanning some eight thousand years, from Neolithic jades to Qing imperial curios. Only a small part is on show at any time, so the galleries change.",
+    "fr": "L’une des grandes collections d’art chinois au monde : environ 700 000 objets couvrant quelque huit mille ans, des jades néolithiques aux curiosités impériales des Qing. Une petite partie seulement est exposée à la fois, et les salles changent."
+  },
+  "historical_narrative": {
+    "zh_TW": "1924年溥儀被逐出紫禁城，次年10月10日故宮博物院成立。1931年九一八事變後，國民政府將精品裝箱，1933年起南遷，十餘年間輾轉上海、南京與西南後方，躲過中日戰爭而大致無損。國共內戰末期，故宮文物約2,972箱於1948至1949年分三批運抵基隆，先存放於臺中霧峰北溝，1965年臺北外雙溪新館於國父誕辰開館。2015年南部院區於嘉義縣開館。",
+    "en": "When the last emperor, Puyi, was expelled from the Forbidden City in 1924, the palace and its contents opened to the public as the Palace Museum on 10 October 1925. After Japan seized Manchuria in 1931, the Nationalist government packed the finest pieces into crates and sent them south in 1933; for more than a decade they moved between Shanghai, Nanjing and the south-west, coming through the war with Japan almost intact. As the civil war turned against the Nationalists, some 2,972 crates from the Palace Museum were shipped to Keelung in three voyages in 1948–49. They were stored at Beigou in Taichung until the purpose-built museum at Waishuangxi in Taipei opened in 1965, on Sun Yat-sen's birthday. A Southern Branch opened in Chiayi County in 2015.",
+    "fr": "Lorsque le dernier empereur, Puyi, fut chassé de la Cité interdite en 1924, le palais et ses trésors ouvrirent au public sous le nom de musée du Palais le 10 octobre 1925. Après la prise de la Mandchourie par le Japon en 1931, le gouvernement nationaliste mit les plus belles pièces en caisses et les envoya vers le sud en 1933 ; pendant plus de dix ans, elles circulèrent entre Shanghai, Nankin et le sud-ouest, traversant presque intactes la guerre contre le Japon. Quand la guerre civile tourna en défaveur des nationalistes, quelque 2 972 caisses du musée furent expédiées à Keelung en trois voyages en 1948–1949. Elles furent entreposées à Beigou, près de Taichung, jusqu’à l’ouverture en 1965 du musée construit à Waishuangxi, à Taipei, le jour anniversaire de Sun Yat-sen. Une antenne sud a ouvert dans le comté de Chiayi en 2015."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1925",
+      "era_category": "Republic of China (Beijing)",
+      "event_zh": "故宮博物院於北京紫禁城成立。",
+      "event_en": "The Palace Museum opens in the Forbidden City in Beijing.",
+      "event_fr": "Le musée du Palais ouvre dans la Cité interdite, à Pékin."
+    },
+    {
+      "year_or_era": "1933",
+      "era_category": "War years",
+      "event_zh": "文物裝箱南遷，躲避戰火。",
+      "event_en": "The finest objects are crated and moved south, away from the war.",
+      "event_fr": "Les plus belles pièces sont mises en caisses et évacuées vers le sud, loin de la guerre."
+    },
+    {
+      "year_or_era": "1948–1949",
+      "era_category": "Civil war",
+      "event_zh": "約2,972箱故宮文物分三批運抵基隆。",
+      "event_en": "About 2,972 crates of Palace Museum objects reach Keelung in three shipments.",
+      "event_fr": "Environ 2 972 caisses d’objets du musée arrivent à Keelung en trois convois."
+    },
+    {
+      "year_or_era": "1965",
+      "era_category": "Modern Era",
+      "event_zh": "臺北外雙溪館舍開館。",
+      "event_en": "The museum building at Waishuangxi in Taipei opens.",
+      "event_fr": "Le bâtiment du musée ouvre à Waishuangxi, à Taipei."
+    },
+    {
+      "year_or_era": "2015",
+      "era_category": "Modern Era",
+      "event_zh": "南部院區於嘉義縣太保市開館。",
+      "event_en": "The Southern Branch opens in Taibao, Chiayi County.",
+      "event_fr": "L’antenne sud ouvre à Taibao, dans le comté de Chiayi."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "這裡收藏清宮舊藏的精華，是乾隆等歷代皇帝數百年累積的成果，為中國藝術史的重要依據；文物渡海來臺的經過，也是1949年歷史的一部分。",
+    "why_it_matters_en": "It holds the core of the Qing imperial collection, built up over centuries by emperors such as Qianlong, which makes it a reference point for Chinese art history. Its journey to Taiwan also makes it part of the story of 1949.",
+    "why_it_matters_fr": "Il conserve le cœur de la collection impériale des Qing, constituée au fil des siècles par des empereurs comme Qianlong, ce qui en fait une référence pour l’histoire de l’art chinois. Son voyage jusqu’à Taïwan fait aussi partie de l’histoire de 1949.",
+    "architectural_highlights_zh": "1965年的正館仿北方宮殿式建築，綠瓦黃脊，背倚外雙溪山巒；一旁的至善園仿宋明古典園林佈局。",
+    "architectural_highlights_en": "The main building of 1965 imitates a northern Chinese palace, with green-tiled roofs and yellow ridges set against the hills of Waishuangxi; the Zhishan Garden beside it is laid out in the manner of classical Song and Ming gardens.",
+    "architectural_highlights_fr": "Le bâtiment principal de 1965 imite un palais du nord de la Chine, avec des toits de tuiles vertes à faîtes jaunes, adossé aux collines de Waishuangxi ; le jardin Zhishan voisin reprend le style des jardins classiques Song et Ming.",
+    "intangible_culture_zh": "書法、繪畫與善本古籍呈現古代士大夫文化；脆弱的書畫採輪展，每次只展出數週。",
+    "intangible_culture_en": "Calligraphy, painting and rare books show the scholar-official culture of imperial China; fragile paintings are rotated and shown for only a few weeks at a time.",
+    "intangible_culture_fr": "Calligraphie, peinture et livres rares montrent la culture des lettrés-fonctionnaires de la Chine impériale ; les peintures fragiles sont présentées par rotation, quelques semaines seulement."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Large bags and umbrellas go in the lockers. No flash and no tripods, and some special exhibitions ban photography. Speak quietly in the galleries; the most famous pieces draw queues, so go at opening time.",
+    "etiquette_tips_zh": "大型背包與雨傘請寄放置物櫃。禁止閃光燈與腳架，部分特展禁止攝影。展廳內請輕聲細語；熱門國寶常需排隊，建議開館就到。",
+    "etiquette_tips_fr": "Les grands sacs et les parapluies vont dans les consignes. Pas de flash ni de trépied, et certaines expositions temporaires interdisent les photos. Parlez bas dans les salles ; les pièces les plus célèbres attirent des files d’attente, venez dès l’ouverture.",
+    "must_see_spots_en": [
+      "Jadeite Cabbage",
+      "Meat-shaped Stone",
+      "Mao Gong Ding bronze cauldron",
+      "Zhishan Garden"
+    ],
+    "must_see_spots_zh": [
+      "翠玉白菜",
+      "肉形石",
+      "毛公鼎",
+      "至善園"
+    ],
+    "must_see_spots_fr": [
+      "Le chou de jadéite",
+      "La pierre en forme de viande",
+      "Le tripode du duc Mao",
+      "Le jardin Zhishan"
+    ],
+    "recommended_duration_min": 180,
+    "transportation_en": "Taipei Metro Red Line to Shilin Station, then bus R30, 255, 304 or 815 to the National Palace Museum stop, about 15 minutes.",
+    "transportation_zh": "搭臺北捷運淡水信義線至士林站，轉乘公車紅30、255、304或815至「故宮博物院」站，約15分鐘。",
+    "transportation_fr": "Ligne rouge du métro de Taipei jusqu’à la station Shilin, puis bus R30, 255, 304 ou 815 jusqu’à l’arrêt « National Palace Museum », environ 15 minutes.",
+    "best_time_to_visit": "Weekday mornings right at opening, before tour groups arrive; allow half a day.",
+    "best_time_to_visit_zh": "平日早上一開館就到，趕在旅行團之前；建議預留半天。",
+    "best_time_to_visit_fr": "En semaine, dès l’ouverture le matin, avant les groupes ; prévoyez une demi-journée.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Jadeite Cabbage",
+          "zh_TW": "翠玉白菜",
+          "fr": "Le chou de jadéite"
+        },
+        "why": {
+          "en": "A piece of jadeite carved into a bok choy with two insects on its leaves, using the stone's natural green and white. It stood in Yonghe Palace in the Forbidden City. It is sometimes shown at the Southern Branch, so check where it is before you go.",
+          "zh_TW": "利用翡翠天然的綠白色澤雕成白菜，葉上還有兩隻昆蟲，原陳設於紫禁城永和宮。有時移至南部院區展出，出發前請先查詢。",
+          "fr": "Un morceau de jadéite sculpté en chou chinois, deux insectes posés sur ses feuilles, qui tire parti du vert et du blanc naturels de la pierre. Il se trouvait au palais Yonghe, dans la Cité interdite. Il est parfois exposé à l’antenne sud : vérifiez où il se trouve avant de venir."
+        }
+      },
+      {
+        "name": {
+          "en": "Meat-shaped Stone",
+          "zh_TW": "肉形石",
+          "fr": "La pierre en forme de viande"
+        },
+        "why": {
+          "en": "A banded stone stained and carved so that it looks like a cube of braised pork belly, down to the pores of the skin. Like the cabbage it is one of the most popular pieces and sometimes travels to Chiayi.",
+          "zh_TW": "以天然層理的石材染色雕琢，看起來就像一塊東坡肉，連皮上的毛孔都清楚可見；與翠玉白菜同為人氣國寶，有時在南院展出。",
+          "fr": "Une pierre veinée, teintée et sculptée pour ressembler à un cube de poitrine de porc braisée, jusqu’aux pores de la couenne. Comme le chou, c’est l’une des pièces les plus populaires, parfois exposée à Chiayi."
+        }
+      },
+      {
+        "name": {
+          "en": "Mao Gong Ding bronze cauldron",
+          "zh_TW": "毛公鼎",
+          "fr": "Le tripode du duc Mao"
+        },
+        "why": {
+          "en": "A late Western Zhou bronze cauldron, around 800 BC, with some 500 characters cast inside: the longest inscription on any known ancient Chinese bronze. It records a king's charge to the Duke of Mao.",
+          "zh_TW": "西周晚期青銅鼎，鼎內鑄有約500字銘文，是已知銘文最長的古代青銅器，記載周王對毛公的冊命。",
+          "fr": "Un chaudron de bronze de la fin des Zhou occidentaux, vers 800 av. J.-C., portant quelque 500 caractères coulés à l’intérieur : la plus longue inscription connue sur un bronze chinois ancien. Elle rapporte les instructions d’un roi au duc Mao."
+        }
+      },
+      {
+        "name": {
+          "en": "Zhishan Garden",
+          "zh_TW": "至善園",
+          "fr": "Le jardin Zhishan"
+        },
+        "why": {
+          "en": "A Chinese garden beside the museum, with ponds, pavilions and a winding corridor in the style of classical Song and Ming gardens. It is a quiet place to rest your eyes after hours in the galleries.",
+          "zh_TW": "博物院旁仿宋明古典園林的中式庭園，有水池、亭台與曲廊，看完展覽後可來此歇腳。",
+          "fr": "Un jardin chinois à côté du musée, avec bassins, pavillons et galerie sinueuse dans le style des jardins classiques Song et Ming. Un endroit calme pour reposer les yeux après des heures dans les salles."
+        }
+      }
+    ]
+  },
+  "tags": [
+    "museum",
+    "imperial_collection",
+    "qing_dynasty",
+    "chinese_art",
+    "1949"
+  ],
+  "metadata": {
+    "source": "Travel listings (address checked); history from general knowledge, not yet checked against the museum's pages",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://www.npm.gov.tw/",
+      "https://zh.wikipedia.org/wiki/國立故宮博物院",
+      "https://travel.yam.com/place/472"
+    ],
+    "to_verify": [
+      "Number of crates shipped from the Palace Museum (2,972) and the three voyages",
+      "Collection size (about 700,000) and 'eight thousand years'",
+      "Jadeite Cabbage provenance (永和宮) and current location (Taipei or Southern Branch)",
+      "Mao Gong Ding inscription length (about 500 characters) and date",
+      "Bus routes from Shilin Station; opening days (closed on Mondays?)",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}

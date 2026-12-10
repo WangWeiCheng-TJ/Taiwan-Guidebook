@@ -1,0 +1,175 @@
+{
+  "id": "taipei-101-xiangshan",
+  "name": {
+    "zh_TW": "臺北101與象山步道",
+    "en": "Taipei 101 & Elephant Mountain",
+    "fr": "Taipei 101 et le mont de l’Éléphant"
+  },
+  "location": {
+    "city_zh": "臺北市",
+    "city_en": "Taipei City",
+    "city_fr": "Taipei",
+    "district_zh": "信義區",
+    "district_en": "Xinyi District",
+    "district_fr": "District de Xinyi",
+    "address_zh": "臺北市信義區信義路五段7號",
+    "address_en": "No. 7, Sec. 5, Xinyi Rd., Xinyi Dist., Taipei City",
+    "coordinates": {
+      "lat": 25.0339,
+      "lng": 121.5645
+    }
+  },
+  "category": "natural_cultural_landscape",
+  "eras": [
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 2004,
+  "appeal": "pure",
+  "summary": {
+    "zh_TW": "高508公尺的臺北101曾於2004至2010年為世界第一高樓，內有觀景台與巨大的風阻尼器；附近的象山步道只要爬20分鐘，就能拍到101與市景的經典畫面。",
+    "en": "Taipei 101, 508 m tall and the world's tallest building from 2004 to 2010, has an observatory and a giant damper ball inside; nearby, a 20-minute climb up Elephant Mountain gives the classic view of the tower over the city.",
+    "fr": "Taipei 101, haute de 508 m et plus haute tour du monde de 2004 à 2010, abrite un observatoire et une énorme sphère amortissante ; tout près, 20 minutes de montée sur le mont de l’Éléphant offrent la vue classique de la tour au-dessus de la ville."
+  },
+  "historical_narrative": {
+    "zh_TW": "信義區原是稻田與軍方用地，1980年代臺北市規劃為新的商業中心。臺北101由李祖原聯合建築師事務所設計，2004年完工；八節、每節八層的造型象徵竹節與吉祥數字八，外牆的如意與古錢紋樣寓意富貴。由於臺北位於颱風與地震帶，塔頂附近懸掛一顆660公噸的鋼球以減緩晃動。每年跨年從塔身施放的煙火已成為臺北最大的慶典。象山海拔183公尺，是信義區東側「四獸山」之一，階梯步道通往六巨石觀景點。",
+    "en": "Xinyi was rice fields and military land until the city planned a new business district there in the 1980s. Taipei 101, designed by C.Y. Lee & Partners, was finished in 2004. Its eight segments of eight floors each recall a bamboo stalk and the lucky number eight, and ruyi and coin shapes on the facade stand for good fortune and wealth. Because Taipei lies in a typhoon and earthquake zone, a 660-tonne steel ball hangs near the top to damp the sway. The fireworks launched from the tower on New Year's Eve have become Taipei's biggest party. Elephant Mountain (183 m) is one of the 'Four Beasts' hills at the eastern edge of Xinyi, and its stepped trail leads to the Six Giant Rocks lookout.",
+    "fr": "Xinyi n’était que rizières et terrains militaires jusqu’à ce que la ville y planifie un nouveau quartier d’affaires dans les années 1980. Taipei 101, conçue par l’agence C.Y. Lee & Partners, fut achevée en 2004. Ses huit segments de huit étages évoquent une tige de bambou et le chiffre porte-bonheur huit, et les motifs de ruyi et de pièces de monnaie sur la façade symbolisent la chance et la richesse. Taipei se trouvant en zone de typhons et de séismes, une sphère d’acier de 660 tonnes suspendue près du sommet amortit les oscillations. Le feu d’artifice tiré depuis la tour le soir du Nouvel An est devenu la plus grande fête de Taipei. Le mont de l’Éléphant (183 m) est l’une des collines des « Quatre Bêtes » à l’est de Xinyi, et son sentier en escaliers mène au belvédère des Six Rochers géants."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1980s",
+      "era_category": "Modern Era",
+      "event_zh": "臺北市規劃信義計畫區。",
+      "event_en": "Taipei plans the Xinyi business district.",
+      "event_fr": "Taipei planifie le quartier d’affaires de Xinyi."
+    },
+    {
+      "year_or_era": "2004",
+      "era_category": "Modern Era",
+      "event_zh": "臺北101完工，成為世界最高建築。",
+      "event_en": "Taipei 101 is completed and becomes the world's tallest building.",
+      "event_fr": "Taipei 101 est achevée et devient le plus haut bâtiment du monde."
+    },
+    {
+      "year_or_era": "2010",
+      "era_category": "Modern Era",
+      "event_zh": "杜拜哈里發塔落成，101讓出世界第一高樓的頭銜。",
+      "event_en": "Dubai's Burj Khalifa opens and takes the title of tallest building.",
+      "event_fr": "Le Burj Khalifa de Dubaï ouvre et lui ravit le titre de plus haute tour."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "101是現代臺北的象徵，常見於明信片與每年的跨年轉播；象山則是市民最愛的短程登山賞景步道。",
+    "why_it_matters_en": "It is the symbol of modern Taipei, on postcards and in every New Year's Eve broadcast, and Elephant Mountain is where locals go for a short hike with a view.",
+    "why_it_matters_fr": "C’est le symbole du Taipei moderne, sur les cartes postales et dans chaque retransmission du Nouvel An, et le mont de l’Éléphant est l’endroit où les habitants vont faire une courte randonnée avec vue.",
+    "architectural_highlights_zh": "八節、每節八層向外微張，宛如層疊的斗或竹節；塔內金色的風阻尼器可從觀景樓層看到。",
+    "architectural_highlights_en": "Eight segments of eight floors flare outward like a stack of bowls or bamboo nodes; inside, the gold-painted tuned mass damper can be seen from the observatory floors.",
+    "architectural_highlights_fr": "Huit segments de huit étages s’évasent comme une pile de bols ou des nœuds de bambou ; à l’intérieur, l’amortisseur harmonique peint en or se voit depuis les étages de l’observatoire.",
+    "intangible_culture_zh": "跨年夜從塔身施放的煙火吸引大批人潮到信義區與象山，象山在午夜前數小時就擠滿人。",
+    "intangible_culture_en": "The New Year's Eve fireworks fired from the sides of the tower draw crowds to Xinyi and to Elephant Mountain, which fills up hours before midnight.",
+    "intangible_culture_fr": "Le feu d’artifice du Nouvel An, tiré depuis les flancs de la tour, attire les foules à Xinyi et sur le mont de l’Éléphant, bondé des heures avant minuit."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Buy observatory tickets online to skip the queue. The Elephant Mountain trail is almost all steps: bring water, wear shoes with grip and keep to one side on narrow stretches. Don't climb on the fenced boulders at the top.",
+    "etiquette_tips_zh": "觀景台門票可先上網購買以免排隊。象山步道幾乎全是階梯，請帶水、穿止滑的鞋，狹窄處靠邊禮讓。山頂有圍欄的巨石請勿攀爬。",
+    "etiquette_tips_fr": "Achetez les billets de l’observatoire en ligne pour éviter la file. Le sentier du mont de l’Éléphant n’est presque que des marches : emportez de l’eau, portez des chaussures qui accrochent et serrez-vous sur les passages étroits. Ne grimpez pas sur les rochers clôturés au sommet.",
+    "must_see_spots_en": [
+      "89th-floor observatory",
+      "Tuned mass damper",
+      "Six Giant Rocks on Elephant Mountain",
+      "New Year's Eve fireworks"
+    ],
+    "must_see_spots_zh": [
+      "89樓觀景台",
+      "風阻尼器",
+      "象山六巨石",
+      "跨年煙火"
+    ],
+    "must_see_spots_fr": [
+      "Observatoire du 89e étage",
+      "Amortisseur harmonique",
+      "Les Six Rochers géants du mont de l’Éléphant",
+      "Feu d’artifice du Nouvel An"
+    ],
+    "recommended_duration_min": 180,
+    "transportation_en": "Taipei Metro Red Line to Taipei 101/World Trade Center Station for the tower. For Elephant Mountain go one stop further to Xiangshan Station, take Exit 2 and walk about 10 minutes through Xiangshan Park and along Lane 150, Sec. 5, Xinyi Rd. to the trailhead by Lingyun Temple.",
+    "transportation_zh": "搭臺北捷運淡水信義線至台北101/世貿站即可抵達101。往象山再坐一站到象山站，由2號出口穿過象山公園，沿信義路五段150巷步行約10分鐘至靈雲宮登山口。",
+    "transportation_fr": "Ligne rouge du métro de Taipei jusqu’à la station Taipei 101/World Trade Center pour la tour. Pour le mont de l’Éléphant, continuez d’un arrêt jusqu’à Xiangshan, sortie 2, puis 10 minutes à pied à travers le parc de Xiangshan et la ruelle 150, section 5 de la rue Xinyi, jusqu’au départ du sentier près du temple Lingyun.",
+    "best_time_to_visit": "Climb Elephant Mountain about an hour before sunset, then go up the tower after dark or on a clear morning; skip the observatory on cloudy days.",
+    "best_time_to_visit_zh": "日落前約一小時爬象山，入夜後或晴朗的早晨再上101；陰天不建議上觀景台。",
+    "best_time_to_visit_fr": "Montez le mont de l’Éléphant environ une heure avant le coucher du soleil, puis grimpez dans la tour à la nuit ou par un matin clair ; évitez l’observatoire par temps couvert.",
+    "must_see": [
+      {
+        "name": {
+          "en": "89th-floor observatory",
+          "zh_TW": "89樓觀景台",
+          "fr": "Observatoire du 89e étage"
+        },
+        "why": {
+          "en": "The indoor observatory gives a 360° view over the Taipei Basin to the hills of Yangmingshan. The lift up from the 5th floor is one of the fastest in the world and reaches the top in under 40 seconds.",
+          "zh_TW": "室內觀景台可360度俯瞰臺北盆地直到陽明山；從5樓直達的電梯是世界最快之一，不到40秒即可抵達。",
+          "fr": "L’observatoire intérieur offre une vue à 360° sur le bassin de Taipei jusqu’aux collines de Yangmingshan. L’ascenseur depuis le 5e étage, l’un des plus rapides du monde, arrive en haut en moins de 40 secondes."
+        }
+      },
+      {
+        "name": {
+          "en": "Tuned mass damper",
+          "zh_TW": "風阻尼器",
+          "fr": "Amortisseur harmonique"
+        },
+        "why": {
+          "en": "A 660-tonne gold-painted steel sphere hangs inside the top of the tower and swings to counter the sway from wind and earthquakes. In strong typhoons it can move about a metre.",
+          "zh_TW": "重660公噸的金色鋼球懸掛於塔樓上方，擺動以抵銷風與地震造成的搖晃；強颱時擺幅可達約1公尺。",
+          "fr": "Une sphère d’acier de 660 tonnes peinte en or est suspendue dans le haut de la tour et oscille pour contrer le balancement dû au vent et aux séismes. Lors de forts typhons, elle peut bouger d’environ un mètre."
+        }
+      },
+      {
+        "name": {
+          "en": "Six Giant Rocks on Elephant Mountain",
+          "zh_TW": "象山六巨石",
+          "fr": "Les Six Rochers géants du mont de l’Éléphant"
+        },
+        "why": {
+          "en": "About 20 minutes of steps from the trailhead, these boulders frame Taipei 101 against the city: the view on most postcards. At dusk you can watch the tower's lights come on as the sky darkens.",
+          "zh_TW": "從登山口沿階梯約20分鐘可達，巨石框住臺北101與市景，是明信片常見的角度；黃昏時可看著101亮燈。",
+          "fr": "À environ 20 minutes de marches du départ, ces rochers encadrent Taipei 101 sur fond de ville : la vue de la plupart des cartes postales. Au crépuscule, on voit la tour s’illuminer à mesure que le ciel s’assombrit."
+        }
+      },
+      {
+        "name": {
+          "en": "New Year's Eve fireworks",
+          "zh_TW": "跨年煙火",
+          "fr": "Feu d’artifice du Nouvel An"
+        },
+        "why": {
+          "en": "At midnight on 31 December fireworks are fired from the sides of the tower for a few minutes. Xinyi Road and Elephant Mountain are the best places to watch, but both fill up hours ahead.",
+          "zh_TW": "12月31日午夜，煙火從101塔身施放數分鐘；信義路與象山是熱門觀賞點，但數小時前就會擠滿人潮。",
+          "fr": "À minuit le 31 décembre, un feu d’artifice est tiré depuis les flancs de la tour pendant quelques minutes. La rue Xinyi et le mont de l’Éléphant sont les meilleurs points de vue, mais ils sont pleins des heures à l’avance."
+        }
+      }
+    ]
+  },
+  "tags": [
+    "skyscraper",
+    "viewpoint",
+    "hiking",
+    "night_view",
+    "xinyi"
+  ],
+  "metadata": {
+    "source": "Travel guides for the trailhead; Taipei 101 facts from general knowledge, not yet checked",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://www.taipei-101.com.tw/",
+      "https://travel.yam.com/article/125073",
+      "https://zh.wikipedia.org/wiki/台北101"
+    ],
+    "to_verify": [
+      "Taipei 101 address (信義路五段7號) against the official site",
+      "Damper weight (660 t) and observatory lift speed",
+      "Elephant Mountain height (183 m) and trailhead lane (150巷22弄?)",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}

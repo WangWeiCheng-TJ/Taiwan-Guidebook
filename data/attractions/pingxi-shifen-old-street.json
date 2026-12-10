@@ -1,0 +1,191 @@
+{
+  "id": "pingxi-shifen-old-street",
+  "name": {
+    "zh_TW": "平溪與十分老街",
+    "en": "Pingxi & Shifen Old Street",
+    "fr": "Pingxi et la vieille rue de Shifen"
+  },
+  "location": {
+    "city_zh": "新北市",
+    "city_en": "New Taipei City",
+    "city_fr": "Nouveau Taipei",
+    "district_zh": "平溪區",
+    "district_en": "Pingxi District",
+    "district_fr": "District de Pingxi",
+    "address_zh": "新北市平溪區十分街",
+    "address_en": "Shifen St., Pingxi Dist., New Taipei City",
+    "coordinates": {
+      "lat": 25.0414,
+      "lng": 121.7752
+    }
+  },
+  "category": "industrial_heritage",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1921,
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Settlers in these hills are said to have used lanterns to tell families who had fled from bandits that the village was safe; the railway came in 1921 to carry coal for the Taiyang mining company, and Shifen grew up along its tracks.",
+    "zh_TW": "相傳清代墾民以燈火向避難山中的家人報平安，演變成放天燈的習俗；1921年台陽礦業為運煤興建鐵路，十分老街就沿著鐵軌發展。",
+    "fr": "On raconte que les colons de ces collines utilisaient des lanternes pour signaler aux familles qui avaient fui les bandits que le village était sûr ; le chemin de fer arriva en 1921 pour transporter le charbon de la compagnie minière Taiyang, et Shifen s’est développée le long des rails."
+  },
+  "summary": {
+    "zh_TW": "臺北東邊的舊煤礦山谷，火車至今仍從十分老街中間駛過，遊客在天燈上寫下心願後在鐵軌上施放；小小的平溪線串起昔日的礦業聚落。",
+    "en": "A former coal-mining valley east of Taipei where trains still run through the middle of Shifen Old Street and visitors write wishes on paper sky lanterns before releasing them over the tracks; the little Pingxi Line links the old mining villages.",
+    "fr": "Une ancienne vallée charbonnière à l’est de Taipei, où les trains passent encore au milieu de la vieille rue de Shifen et où les visiteurs écrivent leurs vœux sur des lanternes célestes en papier avant de les lâcher au-dessus des rails ; la petite ligne de Pingxi relie les anciens villages miniers."
+  },
+  "historical_narrative": {
+    "zh_TW": "清代漢人在基隆河上游山谷墾殖、伐樟。天燈習俗即與此有關：盜匪來襲時，居民躲入山中，留守者點燃燈火通知大家可以回家。二十世紀初發現煤礦，1921年台陽礦業興建三貂嶺至菁桐的鐵路運煤，1929年由總督府收購並開辦客運。十分、平溪、菁桐等礦業聚落一度繁榮，直到二十世紀後期煤礦陸續關閉。觀光接棒而起：元宵節的平溪天燈節吸引大批人潮，十分的房子至今仍緊貼鐵軌，火車來時店家便清出軌道。",
+    "en": "In the Qing era Han settlers farmed and cut camphor in the upper Keelung River valley. The sky-lantern custom is linked to that time: when bandits raided, families fled into the hills, and those who stayed behind lit lanterns to say it was safe to return. Coal was found in the early 20th century, and in 1921 the Taiyang mining company built a line from Sandiaoling to Jingtong to haul it out; the colonial government bought the line in 1929 and opened it to passengers. Mining villages such as Shifen, Pingxi and Jingtong prospered until the mines closed in the late 20th century. Tourism took over: the Pingxi Sky Lantern Festival at the Lantern Festival draws huge crowds, and Shifen's houses still sit so close to the rails that shopkeepers clear the track when the train comes.",
+    "fr": "À l’époque Qing, des colons han cultivaient et exploitaient le camphrier dans la haute vallée de la rivière Keelung. La coutume des lanternes célestes remonte à cette période : lors des raids de bandits, les familles fuyaient dans les collines, et ceux qui restaient allumaient des lanternes pour annoncer qu’on pouvait revenir. Le charbon fut découvert au début du XXe siècle, et en 1921 la compagnie minière Taiyang construisit une ligne de Sandiaoling à Jingtong pour l’évacuer ; le gouvernement colonial la racheta en 1929 et l’ouvrit aux voyageurs. Les villages miniers de Shifen, Pingxi et Jingtong prospérèrent jusqu’à la fermeture des mines à la fin du XXe siècle. Le tourisme a pris le relais : la fête des lanternes célestes de Pingxi, à la fête des Lanternes, attire des foules immenses, et les maisons de Shifen sont toujours si proches des rails que les commerçants dégagent la voie à l’arrivée du train."
+  },
+  "timeline": [
+    {
+      "year_or_era": "Qing era",
+      "era_category": "Qing Dynasty",
+      "event_zh": "墾民以燈火報平安，相傳為天燈習俗的起源。",
+      "event_en": "Settlers signal safety with lanterns, the legendary origin of the sky lanterns.",
+      "event_fr": "Les colons signalent le retour au calme avec des lanternes, origine légendaire des lanternes célestes."
+    },
+    {
+      "year_or_era": "1921",
+      "era_category": "Japanese Colonial Era",
+      "event_zh": "台陽礦業的運煤鐵路通車。",
+      "event_en": "The Taiyang mining company's coal railway opens.",
+      "event_fr": "Ouverture de la ligne de charbon de la compagnie minière Taiyang."
+    },
+    {
+      "year_or_era": "1929",
+      "era_category": "Japanese Colonial Era",
+      "event_zh": "總督府收購鐵路，開辦客運。",
+      "event_en": "The colonial government buys the line and opens it to passengers.",
+      "event_fr": "Le gouvernement colonial rachète la ligne et l’ouvre aux voyageurs."
+    },
+    {
+      "year_or_era": "Late 20th century",
+      "era_category": "Modern Era",
+      "event_zh": "煤礦陸續關閉，地方轉向觀光。",
+      "event_en": "The coal mines close one after another and the valley turns to tourism.",
+      "event_fr": "Les mines ferment les unes après les autres et la vallée se tourne vers le tourisme."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "平溪說明煤礦與鐵路如何在臺灣山區造就聚落，以及礦坑關閉後聚落如何靠觀光延續；天燈也已成為臺灣在國際上的代表意象。",
+    "why_it_matters_en": "The valley shows how coal and a railway created towns in Taiwan's hills, and how those towns survived on tourism once the mines closed. The sky lantern has become an image of Taiwan abroad.",
+    "why_it_matters_fr": "La vallée montre comment le charbon et le chemin de fer ont créé des villes dans les collines de Taïwan, et comment elles ont survécu grâce au tourisme après la fermeture des mines. La lanterne céleste est devenue une image de Taïwan à l’étranger.",
+    "architectural_highlights_zh": "十分的單線鐵軌兩側排列著兩層樓的木造與磚造店屋；平溪線終點的菁桐車站是至今仍在使用的日治時期木造小站。",
+    "architectural_highlights_en": "Two-storey shophouses of wood and brick line both sides of the single track in Shifen; Jingtong Station at the end of the line is a small Japanese-era wooden station, still in use.",
+    "architectural_highlights_fr": "Des maisons-boutiques de deux niveaux, en bois et en brique, bordent les deux côtés de la voie unique à Shifen ; la gare de Jingtong, au bout de la ligne, est une petite gare en bois de l’époque japonaise, toujours en service.",
+    "intangible_culture_zh": "元宵節(農曆正月十五)的平溪天燈節會集體施放天燈；一年四季店家都賣天燈，不同顏色代表好運、健康或愛情。",
+    "intangible_culture_en": "At the Lantern Festival (15th day of the first lunar month) the Pingxi Sky Lantern Festival releases many lanterns at once; every day of the year shops sell lanterns in colours meaning luck, health or love.",
+    "intangible_culture_fr": "À la fête des Lanternes (15e jour du premier mois lunaire), la fête des lanternes célestes de Pingxi en lâche un grand nombre à la fois ; toute l’année, les boutiques vendent des lanternes dont les couleurs signifient chance, santé ou amour."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Step off the tracks as soon as you hear the train bell or a shopkeeper's warning. Lanterns come down in the hills and streams, so release one only where the shops do it, on the tracks, and leave no rubbish behind. The street is very crowded on weekends.",
+    "etiquette_tips_zh": "聽到火車鈴聲或店家提醒，請立即離開軌道。天燈最後會落在山林與溪流中，請只在店家指定的鐵軌處施放，不要留下垃圾。週末老街非常擁擠。",
+    "etiquette_tips_fr": "Quittez les rails dès que vous entendez la cloche du train ou l’avertissement d’un commerçant. Les lanternes retombent dans les collines et les ruisseaux : n’en lâchez qu’aux endroits prévus par les boutiques, sur les rails, et ne laissez aucun déchet. La rue est très encombrée le week-end.",
+    "must_see_spots_en": [
+      "Shifen Old Street and the passing train",
+      "Sky lantern release",
+      "Shifen Waterfall",
+      "Jingtong Station"
+    ],
+    "must_see_spots_zh": [
+      "十分老街與穿越的火車",
+      "施放天燈",
+      "十分瀑布",
+      "菁桐車站"
+    ],
+    "must_see_spots_fr": [
+      "La vieille rue de Shifen et le passage du train",
+      "Lâcher de lanterne céleste",
+      "Cascade de Shifen",
+      "Gare de Jingtong"
+    ],
+    "recommended_duration_min": 240,
+    "transportation_en": "Take a train to Ruifang, then change to the Pingxi Line (a one-day pass is sold) for Shifen, Pingxi and Jingtong; buses also run from Taipei Metro Muzha Station.",
+    "transportation_zh": "搭臺鐵至瑞芳，轉乘平溪線(有一日券)前往十分、平溪、菁桐；也可從臺北捷運木柵站搭公車前往。",
+    "transportation_fr": "Prenez le train jusqu’à Ruifang, puis la ligne de Pingxi (un pass journée est vendu) pour Shifen, Pingxi et Jingtong ; des bus partent aussi de la station de métro Muzha, à Taipei.",
+    "best_time_to_visit": "Weekday afternoons into dusk, when the lanterns glow against the sky; for the Sky Lantern Festival come at the Lantern Festival, but expect huge crowds.",
+    "best_time_to_visit_zh": "平日午後到黃昏，天燈在暮色中最亮；想看天燈節請於元宵節前往，但人潮極多。",
+    "best_time_to_visit_fr": "En semaine, de l’après-midi au crépuscule, quand les lanternes brillent dans le ciel ; pour la fête des lanternes célestes, venez à la fête des Lanternes, mais attendez-vous à une foule immense.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Shifen Old Street and the passing train",
+          "zh_TW": "十分老街與穿越的火車",
+          "fr": "La vieille rue de Shifen et le passage du train"
+        },
+        "why": {
+          "en": "The single track runs right between the shops, a metre from their doorsteps. When the Pingxi Line train comes, everyone steps aside and it passes close enough to touch; then the lanterns go up again.",
+          "zh_TW": "單線鐵軌就在店家門口，距離不到一公尺；平溪線火車經過時大家退到兩旁，車身近在咫尺，車一過又開始放天燈。",
+          "fr": "La voie unique passe juste entre les boutiques, à un mètre de leurs seuils. Quand le train de la ligne de Pingxi arrive, chacun s’écarte et il passe assez près pour être touché ; puis les lanternes s’envolent de nouveau."
+        }
+      },
+      {
+        "name": {
+          "en": "Sky lantern release",
+          "zh_TW": "施放天燈",
+          "fr": "Lâcher de lanterne céleste"
+        },
+        "why": {
+          "en": "Shops sell paper lanterns: you write wishes on the four sides with brush and ink, the staff light the fuel and you let it go over the rails. Each colour stands for a wish, such as health, money or love.",
+          "zh_TW": "店家販售天燈，用毛筆在四面寫上心願，由店員點火後在鐵軌上施放；不同顏色代表健康、財運或愛情等祈願。",
+          "fr": "Les boutiques vendent des lanternes en papier : on écrit ses vœux sur les quatre faces au pinceau et à l’encre, le personnel allume le combustible et on la lâche au-dessus des rails. Chaque couleur correspond à un vœu : santé, argent ou amour."
+        }
+      },
+      {
+        "name": {
+          "en": "Shifen Waterfall",
+          "zh_TW": "十分瀑布",
+          "fr": "Cascade de Shifen"
+        },
+        "why": {
+          "en": "A wide curtain waterfall on the Keelung River, about 25 minutes' walk from Shifen Station and often called Taiwan's Niagara. On sunny mornings a rainbow often appears in the spray.",
+          "zh_TW": "基隆河上寬闊的簾幕式瀑布，有「臺灣尼加拉瀑布」之稱，從十分車站步行約25分鐘，晴天上午常見彩虹。",
+          "fr": "Une large cascade en rideau sur la rivière Keelung, à environ 25 minutes à pied de la gare de Shifen, souvent appelée la Niagara de Taïwan. Les matins ensoleillés, un arc-en-ciel apparaît souvent dans les embruns."
+        }
+      },
+      {
+        "name": {
+          "en": "Jingtong Station",
+          "zh_TW": "菁桐車站",
+          "fr": "Gare de Jingtong"
+        },
+        "why": {
+          "en": "At the end of the line, a small Japanese-style wooden station still serves trains. Around it are the remains of the old coal-sorting plant and walls hung with bamboo tubes carrying visitors' wishes.",
+          "zh_TW": "平溪線終點的日式木造車站至今仍在使用，周邊有昔日選煤場遺跡，以及掛滿祈願竹筒的牆面。",
+          "fr": "Au bout de la ligne, une petite gare en bois de style japonais accueille toujours les trains. Autour se trouvent les vestiges de l’ancienne usine de tri du charbon et des murs couverts de tubes de bambou portant les vœux des visiteurs."
+        }
+      }
+    ],
+    "always_open": true
+  },
+  "tags": [
+    "sky_lanterns",
+    "railway",
+    "coal_mining",
+    "old_street",
+    "pingxi_line"
+  ],
+  "metadata": {
+    "source": "New Taipei travel pages and travel guides (street and transport checked); history from general knowledge, not yet checked",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://newtaipei.travel/file/1144",
+      "https://zh.wikipedia.org/wiki/平溪線",
+      "https://travel.yam.com/place/5668"
+    ],
+    "to_verify": [
+      "Pingxi Line history: 1921 opening by 台陽礦業 and 1929 purchase by the colonial government",
+      "When the last Pingxi coal mine closed",
+      "Jingtong Station building year (1929?) and heritage status",
+      "Bus route from Muzha (795?)",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}

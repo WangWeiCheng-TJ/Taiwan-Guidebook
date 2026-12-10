@@ -46,8 +46,12 @@ test('buildAskPrompt: a Chinese custom area brings in the guidebook places', () 
 test('areaPlaces: 新北投 (Xinbeitou, in Taipei City) is not New Taipei; 新北 on its own still is', () => {
   const newTaipei = inCity('New Taipei City');
   assert.ok(newTaipei.length > 0);
-  assert.deepEqual(ids('新北投溫泉'), []);
-  assert.deepEqual(ids('新北投'), []);
-  for (const text of ['新北', '新北市', '新北 淡水', '先去新北投，再去新北市']) assert.deepEqual(ids(text), newTaipei, text);
-  assert.deepEqual(ids('新北投和淡水'), ['fort-san-domingo'], 'a district core still matches next to it');
+  // 新北投 holds the Beitou district core (北投), so Beitou's own places match, and only those.
+  const beitou = places.filter(p => p.location.district_zh === '北投區').map(p => p.id).sort();
+  assert.ok(beitou.every(id => !newTaipei.includes(id)));
+  assert.deepEqual(ids('新北投溫泉'), beitou);
+  assert.deepEqual(ids('新北投'), beitou);
+  for (const text of ['新北', '新北市', '新北 淡水']) assert.deepEqual(ids(text), newTaipei, text);
+  assert.deepEqual(ids('先去新北投，再去新北市'), [...newTaipei, ...beitou].sort());
+  assert.deepEqual(ids('新北投和淡水'), ['fort-san-domingo', ...beitou].sort(), 'a district core still matches next to it');
 });

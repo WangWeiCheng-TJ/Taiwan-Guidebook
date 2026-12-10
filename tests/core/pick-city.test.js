@@ -15,8 +15,11 @@ const pick = city => ({ ...cityCenter(places, city), source: 'pick', label: city
 const newTaipei = pick('New Taipei City');
 const inCity = city => places.filter(p => p.location.city_en === city).map(p => p.id).sort();
 
-test('the New Taipei centre is far from both of its places (why distances from it mislead)', () => {
-  for (const p of places.filter(x => x.location.city_en === 'New Taipei City')) assert.ok(distanceTo(p, newTaipei) > 15, p.id);
+test('the New Taipei centre is near none of its places (why distances from it mislead)', () => {
+  const away = places.filter(x => x.location.city_en === 'New Taipei City').map(p => [p.id, distanceTo(p, newTaipei)]);
+  assert.ok(away.length >= 2);
+  for (const [id, km] of away) assert.ok(km > 5, id);
+  assert.ok(away.some(([, km]) => km > 15), 'some of its places are far from it');
 });
 
 test('gpsDistance: from GPS only', () => {
@@ -80,14 +83,15 @@ test('Explore: a picked city shows "I\'m in" and no distances; GPS shows them', 
 });
 
 test('Explore under "All": a picked city\'s own places come first, the rest by distance from it', () => {
-  // From the New Taipei centre, a place in another city (Keelung, Taipei) is nearer than either New Taipei place.
+  // From the New Taipei centre, a place in another city (Keelung, Taipei) is nearer than any New Taipei place.
   const sorted = [...places].sort((a, b) => distanceTo(a, newTaipei) - distanceTo(b, newTaipei));
   assert.notEqual(sorted[0].location.city_en, 'New Taipei City');
   const html = render(s => renderExplore(s), { pos: newTaipei, exploreCity: 'all' });
   const order = [...html.matchAll(/href="#\/place\/([^"]+)"/g)].map(m => m[1]);
   assert.equal(order.length, places.length);
-  assert.deepEqual(order.slice(0, 2).sort(), inCity('New Taipei City'));
-  assert.equal(order[2], sorted[0].id);
+  const own = inCity('New Taipei City');
+  assert.deepEqual(order.slice(0, own.length).sort(), own);
+  assert.equal(order[own.length], sorted[0].id);
   assert.deepEqual(distances(html), []);
 });
 

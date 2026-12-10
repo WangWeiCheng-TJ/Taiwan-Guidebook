@@ -1,0 +1,199 @@
+{
+  "id": "mengjia-longshan-temple",
+  "name": {
+    "zh_TW": "艋舺龍山寺",
+    "en": "Mengjia Longshan Temple",
+    "fr": "Temple Longshan de Mengjia"
+  },
+  "location": {
+    "city_zh": "臺北市",
+    "city_en": "Taipei City",
+    "city_fr": "Taipei",
+    "district_zh": "萬華區",
+    "district_en": "Wanhua District",
+    "district_fr": "District de Wanhua",
+    "address_zh": "臺北市萬華區廣州街211號",
+    "address_en": "No. 211, Guangzhou St., Wanhua Dist., Taipei City",
+    "coordinates": {
+      "lat": 25.0372,
+      "lng": 121.4999
+    }
+  },
+  "category": "temple_shrine",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1738,
+  "heritage_status": "National Historic Monument (國定古蹟), designated 2018",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Founded in 1738 by settlers from three counties of Quanzhou, who brought incense from the Longshan Temple of Anhai in Fujian; rebuilt in 1919–24, its main hall was destroyed by an Allied bomb in 1945 while the Guanyin statue survived.",
+    "zh_TW": "1738年由泉州三邑(晉江、南安、惠安)移民自福建安海龍山寺分靈創建，1919至1924年改建；1945年正殿遭盟軍空襲炸毀，觀音像卻安然無恙。",
+    "fr": "Fondé en 1738 par des colons de trois districts de Quanzhou, qui apportèrent l’encens du temple Longshan d’Anhai, au Fujian ; reconstruit en 1919–1924, son hall principal fut détruit par une bombe alliée en 1945, mais la statue de Guanyin survécut."
+  },
+  "summary": {
+    "zh_TW": "臺北最知名的廟宇，位於舊河港艋舺(萬華)，主祀觀世音菩薩。從清晨到夜晚香客不斷，早晚課的誦經聲迴盪在中庭。",
+    "en": "Taipei's best-known temple, a busy temple to Guanyin in the old river-port district of Mengjia (Wanhua). Worshippers come from early morning until night, and the chanting at the morning and evening services fills the courtyard.",
+    "fr": "Le temple le plus connu de Taipei, un temple très fréquenté dédié à Guanyin dans l’ancien port fluvial de Mengjia (Wanhua). Les fidèles s’y succèdent du petit matin à la nuit, et les chants des offices du matin et du soir emplissent la cour."
+  },
+  "historical_narrative": {
+    "zh_TW": "艋舺位於淡水河畔，是今臺北最早的漢人市街，地名源自凱達格蘭語的「獨木舟」。泉州晉江、南安、惠安三邑移民於1738至1740年建廟，作為信仰與議事中心，地方糾紛也在此調解。1853年三邑人與同安人爆發「頂下郊拚」，龍山寺成為三邑人的據點。現今格局來自1919至1924年由惠安匠師王益順主持的改建。1945年盟軍空襲炸毀正殿，觀音像卻毫髮無傷，更加深地方信仰。戰後重建正殿，2018年由市定古蹟升格為國定古蹟。",
+    "en": "Mengjia, on the Tamsui River, was the first Han Chinese town in what is now Taipei; its name comes from the Ketagalan word for a canoe. Settlers from Jinjiang, Nan'an and Hui'an in Quanzhou, known as the Sanyi people, built the temple between 1738 and 1740 as their religious and community centre, where disputes were also settled. In 1853, during a bloody clan feud with the Tong'an settlers (頂下郊拚), the temple served as a Sanyi base. Its present form comes from a rebuild of 1919–24 led by the master builder Wang Yi-shun from Hui'an. In 1945 an Allied air raid destroyed the main hall; the statue of Guanyin was found unharmed, which deepened local devotion. The hall was rebuilt after the war, and in 2018 the temple was raised from a municipal to a National Historic Monument.",
+    "fr": "Mengjia, au bord de la rivière Tamsui, fut la première ville chinoise han de l’actuel Taipei ; son nom vient du mot ketagalan désignant une pirogue. Des colons de Jinjiang, Nan’an et Hui’an, à Quanzhou, appelés les gens des Sanyi, bâtirent le temple entre 1738 et 1740 comme centre religieux et communautaire, où l’on réglait aussi les différends. En 1853, lors d’une sanglante rivalité de clans avec les colons de Tong’an (頂下郊拚), le temple servit de base aux Sanyi. Sa forme actuelle date d’une reconstruction de 1919–1924 menée par le maître bâtisseur Wang Yi-shun, de Hui’an. En 1945, un raid aérien allié détruisit le hall principal ; la statue de Guanyin fut retrouvée intacte, ce qui renforça la ferveur locale. Le hall fut rebâti après la guerre, et en 2018 le temple passa du statut de monument municipal à celui de monument historique national."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1738",
+      "era_category": "Qing Dynasty",
+      "event_zh": "泉州三邑移民自安海龍山寺分靈，開始建廟，1740年落成。",
+      "event_en": "Sanyi settlers from Quanzhou bring incense from Anhai's Longshan Temple and begin building; it is finished in 1740.",
+      "event_fr": "Des colons Sanyi de Quanzhou apportent l’encens du temple Longshan d’Anhai et commencent la construction, achevée en 1740."
+    },
+    {
+      "year_or_era": "1853",
+      "era_category": "Qing Dynasty",
+      "event_zh": "頂下郊拚爆發，龍山寺成為三邑人據點。",
+      "event_en": "During the Ding–Xia clan feud the temple is the Sanyi base.",
+      "event_fr": "Pendant la rivalité de clans Ding–Xia, le temple sert de base aux Sanyi."
+    },
+    {
+      "year_or_era": "1919–1924",
+      "era_category": "Japanese Colonial Era",
+      "event_zh": "惠安匠師王益順主持大規模改建，奠定今日格局。",
+      "event_en": "Master builder Wang Yi-shun leads a full rebuild that gives the temple its present layout.",
+      "event_fr": "Le maître bâtisseur Wang Yi-shun dirige une reconstruction complète qui donne au temple son plan actuel."
+    },
+    {
+      "year_or_era": "1945",
+      "era_category": "Japanese Colonial Era",
+      "event_zh": "盟軍空襲炸毀正殿，觀音像倖存。",
+      "event_en": "An Allied air raid destroys the main hall; the Guanyin statue survives.",
+      "event_fr": "Un raid aérien allié détruit le hall principal ; la statue de Guanyin survit."
+    },
+    {
+      "year_or_era": "2018",
+      "era_category": "Modern Era",
+      "event_zh": "文化部公告升格為國定古蹟。",
+      "event_en": "The Ministry of Culture designates it a National Historic Monument.",
+      "event_fr": "Le ministère de la Culture le classe monument historique national."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "這裡最能說明移民如何以原鄉廟宇凝聚社群，而且至今仍是如此：殿內供奉觀音、媽祖、文昌帝君等眾多神明，信眾帶著各種祈願前來。",
+    "why_it_matters_en": "It is the clearest example in Taipei of how immigrant groups built their social life around a home-town temple, and it still works that way: many gods share its halls, from Guanyin to Mazu and the god of literature, so people come with every kind of prayer.",
+    "why_it_matters_fr": "C’est à Taipei l’exemple le plus clair de la façon dont les immigrants organisaient leur vie sociale autour d’un temple de leur terre d’origine, et il fonctionne toujours ainsi : de nombreux dieux partagent ses halls, de Guanyin à Mazu et au dieu des lettres, et l’on y vient pour toutes sortes de prières.",
+    "architectural_highlights_zh": "王益順的改建形成前殿、正殿、後殿圍繞中庭的「回」字形格局；前殿一對銅鑄龍柱據稱為全臺唯一，屋頂滿佈剪黏龍鳳與人物。",
+    "architectural_highlights_en": "Wang Yi-shun's rebuild gave it a 回-shaped plan of front hall, main hall and rear hall around courtyards; the front hall has a pair of bronze dragon pillars, said to be the only ones in Taiwan, and the roofs are crowded with dragons and figures in cut porcelain (jiannian).",
+    "architectural_highlights_fr": "La reconstruction de Wang Yi-shun lui a donné un plan en 回 : hall d’entrée, hall principal et hall arrière autour de cours ; le hall d’entrée possède une paire de colonnes de dragons en bronze, dites uniques à Taïwan, et les toits fourmillent de dragons et de personnages en porcelaine découpée (jiannian).",
+    "intangible_culture_zh": "早晚課誦經、擲筊問事，以及深受年輕人歡迎、求姻緣的月老。",
+    "intangible_culture_en": "Morning and evening chanting, moon-block divination (擲筊) and the altar of Yue Lao, the Matchmaker, popular with young people looking for love.",
+    "intangible_culture_fr": "Les chants du matin et du soir, la divination aux blocs de lune (擲筊) et l’autel de Yue Lao, le dieu des mariages, très prisé des jeunes en quête d’amour."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Enter by the right-hand Dragon Door and leave by the left-hand Tiger Door. Don't step on the raised thresholds, don't walk in front of people praying, and keep your voice low during chanting. The temple has cut back on incense: follow the staff and signs.",
+    "etiquette_tips_zh": "從右側龍門進、左側虎門出。不要踩門檻，不要從參拜者面前穿過，誦經時請放低音量。寺方已減少供香，請依現場人員與告示指示。",
+    "etiquette_tips_fr": "Entrez par la porte du Dragon, à droite, et sortez par la porte du Tigre, à gauche. Ne marchez pas sur les seuils surélevés, ne passez pas devant les personnes en prière et parlez bas pendant les chants. Le temple a réduit l’usage de l’encens : suivez les consignes du personnel et des panneaux.",
+    "must_see_spots_en": [
+      "Bronze dragon pillars of the front hall",
+      "Main hall of Guanyin",
+      "Rear hall: Mazu, Wenchang and the Matchmaker",
+      "Dragon and Tiger doors and the cut-porcelain roofs"
+    ],
+    "must_see_spots_zh": [
+      "三川殿銅鑄龍柱",
+      "正殿觀世音菩薩",
+      "後殿媽祖、文昌帝君與月老",
+      "龍虎門與剪黏屋脊"
+    ],
+    "must_see_spots_fr": [
+      "Colonnes de dragons en bronze du hall d’entrée",
+      "Hall principal de Guanyin",
+      "Hall arrière : Mazu, Wenchang et le dieu des mariages",
+      "Portes du Dragon et du Tigre et toits en porcelaine découpée"
+    ],
+    "recommended_duration_min": 60,
+    "transportation_en": "Taipei Metro Blue Line to Longshan Temple Station, Exit 1, then a 3-minute walk across Mengjia Park.",
+    "transportation_zh": "搭臺北捷運板南線至龍山寺站1號出口，穿過艋舺公園步行約3分鐘。",
+    "transportation_fr": "Ligne bleue du métro de Taipei jusqu’à la station Longshan Temple, sortie 1, puis 3 minutes à pied à travers le parc de Mengjia.",
+    "best_time_to_visit": "Early morning or early evening, for the chanting services; at Lunar New Year and on Guanyin's festival days it is extremely crowded.",
+    "best_time_to_visit_zh": "清晨或傍晚，可趕上誦經；農曆新年與觀音誕辰時人潮非常多。",
+    "best_time_to_visit_fr": "Tôt le matin ou en début de soirée, pour les offices chantés ; au Nouvel An lunaire et les jours de fête de Guanyin, la foule est immense.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Bronze dragon pillars of the front hall",
+          "zh_TW": "三川殿銅鑄龍柱",
+          "fr": "Colonnes de dragons en bronze du hall d’entrée"
+        },
+        "why": {
+          "en": "The pair of bronze dragon columns at the front hall are said to be the only bronze dragon pillars in Taiwan; most temples carve theirs in stone. Look for the coiling dragons and the small legendary figures cast around them.",
+          "zh_TW": "三川殿前一對銅鑄龍柱，據稱為全臺唯一，一般廟宇多用石雕；可細看盤龍與周圍的歷史人物故事。",
+          "fr": "La paire de colonnes de dragons en bronze du hall d’entrée serait la seule à Taïwan ; la plupart des temples sculptent les leurs dans la pierre. Observez les dragons enroulés et les petits personnages de légende coulés autour."
+        }
+      },
+      {
+        "name": {
+          "en": "Main hall of Guanyin",
+          "zh_TW": "正殿觀世音菩薩",
+          "fr": "Hall principal de Guanyin"
+        },
+        "why": {
+          "en": "The main hall houses the Guanyin statue that survived the 1945 bombing; the hall itself was rebuilt after the war. People offer flowers and fruit here, and the morning and evening chanting is held in front of it.",
+          "zh_TW": "正殿供奉1945年空襲後倖存的觀音像，殿宇為戰後重建；信眾在此獻花果，早晚課誦經也在殿前進行。",
+          "fr": "Le hall principal abrite la statue de Guanyin qui a survécu au bombardement de 1945 ; le hall lui-même a été rebâti après la guerre. On y offre fleurs et fruits, et les chants du matin et du soir ont lieu devant lui."
+        }
+      },
+      {
+        "name": {
+          "en": "Rear hall: Mazu, Wenchang and the Matchmaker",
+          "zh_TW": "後殿媽祖、文昌帝君與月老",
+          "fr": "Hall arrière : Mazu, Wenchang et le dieu des mariages"
+        },
+        "why": {
+          "en": "The rear hall gathers Taoist and folk gods: Mazu, protector of seafarers, Wenchang Dijun, prayed to by students before exams, and Yue Lao the Matchmaker, where young people ask for a partner and take a red thread.",
+          "zh_TW": "後殿供奉道教與民間神明：保佑航海的媽祖、考生必拜的文昌帝君，以及求姻緣的月老，年輕人常來此求紅線。",
+          "fr": "Le hall arrière réunit dieux taoïstes et populaires : Mazu, protectrice des marins, Wenchang Dijun, que prient les étudiants avant les examens, et Yue Lao, le dieu des mariages, à qui les jeunes demandent un partenaire et un fil rouge."
+        }
+      },
+      {
+        "name": {
+          "en": "Dragon and Tiger doors and the cut-porcelain roofs",
+          "zh_TW": "龍虎門與剪黏屋脊",
+          "fr": "Portes du Dragon et du Tigre et toits en porcelaine découpée"
+        },
+        "why": {
+          "en": "Entering on the dragon side and leaving on the tiger side is an old rule that brings luck. Look up at the roof ridges, covered with dragons, phoenixes and figures made from shards of coloured porcelain.",
+          "zh_TW": "從龍門入、虎門出是傳統習俗，可帶來好運；抬頭看屋脊上以彩色瓷片剪黏而成的龍鳳與人物。",
+          "fr": "Entrer côté dragon et sortir côté tigre est une vieille règle qui porte chance. Levez les yeux vers les faîtes, couverts de dragons, de phénix et de personnages faits d’éclats de porcelaine colorée."
+        }
+      }
+    ]
+  },
+  "tags": [
+    "temple",
+    "guanyin",
+    "qing_dynasty",
+    "national_monument",
+    "wanhua",
+    "folk_religion"
+  ],
+  "metadata": {
+    "source": "Taiwan Tourism Administration, Taipei education office and news of the 2018 designation (address and dates checked); other details from general knowledge",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=93&sno=0001090",
+      "https://n.yam.com/Article/20181112470864",
+      "https://tpomec.tp.edu.tw/archive/file/6b6N5bGx5a_65u833k888.pdf"
+    ],
+    "to_verify": [
+      "Date of the 1945 air raid (8 June?)",
+      "Rebuild years 1919–24 and master builder 王益順",
+      "Bronze dragon pillars 'the only ones in Taiwan'",
+      "Current incense policy",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}

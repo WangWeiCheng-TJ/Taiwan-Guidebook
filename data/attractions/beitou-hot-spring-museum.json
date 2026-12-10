@@ -1,0 +1,198 @@
+{
+  "id": "beitou-hot-spring-museum",
+  "name": {
+    "zh_TW": "北投溫泉博物館與地熱谷",
+    "en": "Beitou Hot Spring Museum & Thermal Valley",
+    "fr": "Musée des sources chaudes de Beitou et vallée thermale"
+  },
+  "location": {
+    "city_zh": "臺北市",
+    "city_en": "Taipei City",
+    "city_fr": "Taipei",
+    "district_zh": "北投區",
+    "district_en": "Beitou District",
+    "district_fr": "District de Beitou",
+    "address_zh": "臺北市北投區中山路2號",
+    "address_en": "No. 2, Zhongshan Rd., Beitou Dist., Taipei City",
+    "coordinates": {
+      "lat": 25.1366,
+      "lng": 121.5068
+    }
+  },
+  "category": "colonial_architecture",
+  "eras": [
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": 1913,
+  "heritage_status": "Municipal Historic Monument (市定古蹟)",
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Built in 1913 by the Japanese colonial government as the Beitou public bathhouse; it fell into ruin after the war, was rediscovered by local schoolchildren and teachers in 1994 and reopened as a museum in 1998.",
+    "zh_TW": "1913年日本殖民政府興建的北投公共浴場，戰後逐漸荒廢，1994年由北投國小師生重新發現並推動保存，1998年以博物館重新開放。",
+    "fr": "Construit en 1913 par le gouvernement colonial japonais comme bain public de Beitou ; tombé en ruine après la guerre, il fut redécouvert par des écoliers et leurs enseignants en 1994 et rouvrit comme musée en 1998."
+  },
+  "summary": {
+    "zh_TW": "北投公園內的日治時期磚木浴場，現為免費參觀的溫泉博物館；沿溪往上走幾分鐘就是冒著白煙的地熱谷，是北投許多溫泉的源頭。",
+    "en": "A Japanese-era bathhouse of brick and timber in Beitou Park, now a free museum about the hot-spring town; a short walk upstream is Thermal Valley, a steaming green pool that feeds many of Beitou's springs.",
+    "fr": "Un bain public de l’époque japonaise en brique et bois, dans le parc de Beitou, devenu un musée gratuit consacré à la ville thermale ; à quelques minutes en amont, la vallée thermale est un bassin vert et fumant qui alimente nombre de sources de Beitou."
+  },
+  "historical_narrative": {
+    "zh_TW": "北投的硫磺溫泉早為凱達格蘭族與清代採硫者所知。1896年，日本領臺次年，平田源吾在此開設第一家溫泉旅館「天狗庵」，北投成為軍人與官員的休養地。1913年殖民政府在北投公園內興建公共浴場，規模號稱當時東亞最大。戰後建築幾經轉用而荒廢。1994年北投國小師生進行鄉土教學時，在圍籬後發現這棟建築並發起保存運動，1997年指定為古蹟，1998年以博物館開放。上游的地熱谷是一座酸性溫泉湖，水溫可達近100°C；下游北投溪中則沉積出北投石，是唯一以臺灣地名命名的礦物。",
+    "en": "Beitou's sulphur springs were known to the Ketagalan people and to Qing sulphur miners. In 1896, a year after Japan took Taiwan, the businessman Hirata Gengo opened the first hot-spring inn here, and the area became a resort for soldiers and officials. In 1913 the colonial government built the public bathhouse in Beitou Park, then one of the largest in East Asia. After 1945 the building served various uses and decayed. In 1994 teachers and pupils of Beitou Elementary School, exploring local history, found it behind a fence and campaigned to save it; it was designated a historic site in 1997 and opened as a museum in 1998. Upstream, Thermal Valley (地熱谷) is a crater pool of acidic water at up to about 100 °C. Below it, in Beitou Stream, forms hokutolite, the only mineral named after a place in Taiwan.",
+    "fr": "Les sources sulfureuses de Beitou étaient connues des Ketagalan et des mineurs de soufre de l’époque Qing. En 1896, un an après la prise de Taïwan par le Japon, l’homme d’affaires Hirata Gengo y ouvrit la première auberge thermale, et le lieu devint une station de repos pour militaires et fonctionnaires. En 1913, le gouvernement colonial construisit le bain public dans le parc de Beitou, alors l’un des plus grands d’Asie orientale. Après 1945, le bâtiment changea plusieurs fois d’usage et se dégrada. En 1994, des enseignants et des élèves de l’école primaire de Beitou, partis explorer l’histoire locale, le découvrirent derrière une clôture et firent campagne pour le sauver ; il fut classé site historique en 1997 et ouvrit comme musée en 1998. En amont, la vallée thermale (地熱谷) est un bassin de cratère aux eaux acides pouvant atteindre près de 100 °C. En aval, dans le ruisseau de Beitou, se forme la hokutolite, seul minéral portant le nom d’un lieu de Taïwan."
+  },
+  "timeline": [
+    {
+      "year_or_era": "1896",
+      "era_category": "Japanese Colonial Era",
+      "event_zh": "平田源吾開設北投第一家溫泉旅館「天狗庵」。",
+      "event_en": "Hirata Gengo opens Beitou's first hot-spring inn, Tenguan.",
+      "event_fr": "Hirata Gengo ouvre Tenguan, la première auberge thermale de Beitou."
+    },
+    {
+      "year_or_era": "1913",
+      "era_category": "Japanese Colonial Era",
+      "event_zh": "北投公共浴場落成。",
+      "event_en": "The Beitou public bathhouse is completed.",
+      "event_fr": "Achèvement du bain public de Beitou."
+    },
+    {
+      "year_or_era": "1994",
+      "era_category": "Modern Era",
+      "event_zh": "北投國小師生發現荒廢的浴場並發起保存運動。",
+      "event_en": "Beitou Elementary School teachers and pupils find the derelict bathhouse and campaign to save it.",
+      "event_fr": "Des enseignants et élèves de l’école primaire de Beitou découvrent le bain abandonné et font campagne pour le sauver."
+    },
+    {
+      "year_or_era": "1997",
+      "era_category": "Modern Era",
+      "event_zh": "指定為古蹟。",
+      "event_en": "The building is designated a historic site.",
+      "event_fr": "Le bâtiment est classé site historique."
+    },
+    {
+      "year_or_era": "1998",
+      "era_category": "Modern Era",
+      "event_zh": "北投溫泉博物館開館。",
+      "event_en": "The Beitou Hot Spring Museum opens.",
+      "event_fr": "Ouverture du musée des sources chaudes de Beitou."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "這裡說明日本人如何把泡湯文化帶到臺灣、將北投打造成溫泉鄉，也見證1990年代地方居民在古蹟保存尚不普及時，成功搶救一棟殖民時期建築。",
+    "why_it_matters_en": "It shows how the Japanese brought their bathing culture to Taiwan and turned Beitou into a resort, and how a local campaign in the 1990s saved a colonial building at a time when few such sites were protected.",
+    "why_it_matters_fr": "Il montre comment les Japonais ont apporté leur culture du bain à Taïwan et fait de Beitou une station thermale, et comment une mobilisation locale des années 1990 a sauvé un bâtiment colonial à une époque où peu de sites étaient protégés.",
+    "architectural_highlights_zh": "兩層樓建築，下層紅磚、上層木造，融合英國鄉間別墅與日式風格；一樓大浴池四周為羅馬式拱廊與彩繪玻璃，二樓為寬敞的榻榻米大廣間。",
+    "architectural_highlights_en": "A two-storey building, brick below and half-timbered above in a mix of English country-house and Japanese styles; the ground-floor main bath is ringed by Roman-style arches with stained-glass windows, and upstairs is a large tatami hall.",
+    "architectural_highlights_fr": "Un bâtiment de deux niveaux, en brique en bas et à colombages en haut, mêlant style de maison de campagne anglaise et style japonais ; au rez-de-chaussée, le grand bassin est entouré d’arcades à la romaine et de vitraux, et l’étage abrite une vaste salle en tatamis.",
+    "intangible_culture_zh": "日式公共泡湯文化延續於隔壁的千禧湯，每年秋天舉辦北投溫泉季。",
+    "intangible_culture_en": "Japanese-style communal bathing lives on at the public Millennium Hot Spring next door, and the Beitou Hot Spring Festival is held each autumn.",
+    "intangible_culture_fr": "La tradition japonaise du bain collectif se perpétue aux bains publics Millennium voisins, et le festival des sources chaudes de Beitou a lieu chaque automne."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "Take off your shoes at the entrance and put them in the lockers; the tatami hall is for sitting, not lying down. Thermal Valley's water is close to boiling and acidic: stay behind the railings and never touch it. Both are closed on Mondays.",
+    "etiquette_tips_zh": "入館請脫鞋並放入鞋櫃；榻榻米大廣間可坐不可躺。地熱谷水溫接近沸點且具酸性，請待在欄杆後，切勿觸碰。兩處週一皆休館。",
+    "etiquette_tips_fr": "Retirez vos chaussures à l’entrée et rangez-les dans les casiers ; dans la salle en tatamis, on s’assoit sans s’allonger. L’eau de la vallée thermale est presque bouillante et acide : restez derrière les rambardes et n’y touchez jamais. Les deux sites ferment le lundi.",
+    "must_see_spots_en": [
+      "Ground-floor Roman-style bath",
+      "Upstairs tatami hall",
+      "Hokutolite",
+      "Thermal Valley"
+    ],
+    "must_see_spots_zh": [
+      "一樓羅馬式大浴池",
+      "二樓榻榻米大廣間",
+      "北投石",
+      "地熱谷"
+    ],
+    "must_see_spots_fr": [
+      "Grand bassin à la romaine du rez-de-chaussée",
+      "Grande salle en tatamis à l’étage",
+      "La hokutolite",
+      "La vallée thermale"
+    ],
+    "recommended_duration_min": 90,
+    "transportation_en": "Taipei Metro Red Line to Beitou, change to the branch line for Xinbeitou Station, then walk about 5 minutes through Beitou Park; Thermal Valley is another 10 minutes uphill along Zhongshan Road.",
+    "transportation_zh": "搭臺北捷運淡水信義線至北投站，轉乘新北投支線至新北投站，穿過北投公園步行約5分鐘；地熱谷再沿中山路上行約10分鐘。",
+    "transportation_fr": "Ligne rouge du métro de Taipei jusqu’à Beitou, puis la ligne secondaire jusqu’à Xinbeitou, et 5 minutes à pied à travers le parc de Beitou ; la vallée thermale est à 10 minutes de plus en montant par la rue Zhongshan.",
+    "best_time_to_visit": "A weekday morning, or a cool winter afternoon when the steam over Thermal Valley is thickest; finish with a soak in one of Beitou's baths.",
+    "best_time_to_visit_zh": "平日早上，或涼爽的冬日午後，地熱谷的蒸氣最濃；最後可到北投的溫泉泡湯。",
+    "best_time_to_visit_fr": "Un matin de semaine, ou un après-midi frais d’hiver, quand la vapeur au-dessus de la vallée thermale est la plus dense ; terminez par un bain dans l’une des sources de Beitou.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Ground-floor Roman-style bath",
+          "zh_TW": "一樓羅馬式大浴池",
+          "fr": "Grand bassin à la romaine du rez-de-chaussée"
+        },
+        "why": {
+          "en": "The large bath on the ground floor is ringed by arched colonnades, with stained-glass windows showing Japanese motifs. It was the heart of the 1913 bathhouse, and you can still see the steps down into the pool.",
+          "zh_TW": "一樓大浴池四周為羅馬式拱廊，彩繪玻璃窗帶有日式圖案，是1913年浴場的核心，仍可看到入池的階梯。",
+          "fr": "Le grand bassin du rez-de-chaussée est entouré de colonnades en arc et de vitraux aux motifs japonais. C’était le cœur du bain de 1913, et l’on voit encore les marches qui descendent dans le bassin."
+        }
+      },
+      {
+        "name": {
+          "en": "Upstairs tatami hall",
+          "zh_TW": "二樓榻榻米大廣間",
+          "fr": "Grande salle en tatamis à l’étage"
+        },
+        "why": {
+          "en": "After bathing, guests rested in this large tatami room, drank tea and watched performances. Today you can sit on the mats and look out over Beitou Park from the wooden veranda.",
+          "zh_TW": "泡湯後客人在此休憩、喝茶、看表演；今日可坐在榻榻米上，從木造迴廊眺望北投公園。",
+          "fr": "Après le bain, les clients se reposaient dans cette grande salle, buvaient du thé et assistaient à des spectacles. Aujourd’hui, on peut s’asseoir sur les tatamis et regarder le parc de Beitou depuis la véranda en bois."
+        }
+      },
+      {
+        "name": {
+          "en": "Hokutolite",
+          "zh_TW": "北投石",
+          "fr": "La hokutolite"
+        },
+        "why": {
+          "en": "Hokutolite is the only mineral named after a place in Taiwan. It builds up very slowly from the acidic spring water in Beitou Stream; the museum shows a sample, and the stream bed where it forms is protected.",
+          "zh_TW": "北投石是唯一以臺灣地名命名的礦物，由酸性溫泉水在北投溪中極緩慢地沉積而成；館內有標本，產地溪床受到保護。",
+          "fr": "La hokutolite est le seul minéral portant le nom d’un lieu de Taïwan. Elle se dépose très lentement à partir de l’eau acide des sources dans le ruisseau de Beitou ; le musée en expose un échantillon, et le lit du ruisseau où elle se forme est protégé."
+        }
+      },
+      {
+        "name": {
+          "en": "Thermal Valley",
+          "zh_TW": "地熱谷",
+          "fr": "La vallée thermale"
+        },
+        "why": {
+          "en": "A ten-minute walk upstream, a sulphur-green pool steams in a hollow among the trees, close to boiling. In the Japanese era it was called Hell Valley; it is the source of the acidic 'green sulphur' water used by many of Beitou's baths.",
+          "zh_TW": "沿溪往上走約十分鐘，林間凹地中的青磺泉池冒著白煙，水溫接近沸點；日治時期稱「地獄谷」，是北投許多溫泉的源頭。",
+          "fr": "À dix minutes en amont, un bassin vert soufre fume dans un creux boisé, presque à ébullition. À l’époque japonaise, on l’appelait la vallée de l’Enfer ; c’est la source de l’eau acide « soufre vert » utilisée par nombre de bains de Beitou."
+        }
+      }
+    ],
+    "free_entry": true
+  },
+  "tags": [
+    "hot_spring",
+    "japanese_era",
+    "bathhouse",
+    "beitou",
+    "geothermal"
+  ],
+  "metadata": {
+    "source": "Taipei education office leaflet and news features (address, hours, free entry, 1913/1998 dates checked); other details from general knowledge",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://tpomec.tp.edu.tw/archive/file/5YyX5oqV5rqr5rOJ5Y2a54mp6aSo5u835z188.pdf",
+      "https://hotspringmuseum.gov.taipei/",
+      "https://supertaste.tvbs.com.tw/travel/311995"
+    ],
+    "to_verify": [
+      "Heritage grade (市定古蹟) and year of designation (1997)",
+      "'One of the largest in East Asia' claim",
+      "Hirata Gengo and Tenguan (1896)",
+      "Thermal Valley opening days and water temperature",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}

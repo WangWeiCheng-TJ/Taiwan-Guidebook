@@ -1,0 +1,190 @@
+{
+  "id": "shennong-street",
+  "name": {
+    "zh_TW": "神農街",
+    "en": "Shennong Street",
+    "fr": "Rue Shennong"
+  },
+  "location": {
+    "city_zh": "臺南市",
+    "city_en": "Tainan City",
+    "city_fr": "Tainan",
+    "district_zh": "中西區",
+    "district_en": "West Central District",
+    "district_fr": "District Centre-Ouest",
+    "address_zh": "臺南市中西區神農街",
+    "address_en": "Shennong St., West Central Dist., Tainan City",
+    "coordinates": {
+      "lat": 22.9973,
+      "lng": 120.1964
+    }
+  },
+  "category": "historic_street_district",
+  "eras": [
+    "Qing Dynasty (1683–1895)",
+    "Japanese Colonial Era (1895–1945)",
+    "Post-WWII & Modern Era (1945–present)"
+  ],
+  "established_year": null,
+  "appeal": "heritage",
+  "heritage_note": {
+    "en": "Once called Beishi Street, it grew along one of the Five Channels (五條港), the waterways that brought goods into Qing-era Tainan; it was renamed after the Medicine King Temple at its end, dedicated to Shennong.",
+    "zh_TW": "舊稱北勢街，沿著清代府城五條港之一的北勢港發展；後因街尾主祀神農大帝的藥王廟而改名神農街。",
+    "fr": "Autrefois appelée rue Beishi, elle s’est développée le long de l’un des Cinq Canaux (五條港), les voies d’eau qui amenaient les marchandises dans la Tainan des Qing ; elle doit son nom actuel au temple du Roi de la médecine, à son extrémité, dédié à Shennong."
+  },
+  "summary": {
+    "zh_TW": "府城舊港區一條掛滿燈籠的短巷，兩旁是狹長的清代老屋，如今有小酒館、咖啡館、工作室與住家；傍晚時分最有氣氛。",
+    "en": "A short, lantern-lit lane of narrow Qing-era shophouses in Tainan's old canal-port district, now home to small bars, cafés, studios and residents; it is at its most atmospheric in the early evening.",
+    "fr": "Une courte ruelle éclairée de lanternes, bordée d’étroites maisons-boutiques de l’époque Qing, dans l’ancien quartier portuaire des canaux de Tainan ; elle abrite aujourd’hui petits bars, cafés, ateliers et habitants, et c’est en début de soirée qu’elle a le plus de charme."
+  },
+  "historical_narrative": {
+    "zh_TW": "十八、十九世紀時，海岸線比今日更靠近府城，五條港道從臺江內海伸入城中，讓船隻直達商家倉庫。北勢街沿最北的北勢港發展，兩旁是前臨街道、後通港道的狹長店屋。隨著臺江淤積，加上日治時期開闢新道路與臺南運河，商業重心外移，這裡成為安靜的住宅巷弄。後因街尾主祀神農大帝的藥王廟而改名神農街；神農是傳說中嚐百草、教民農耕的帝王。2000年代起藝術家與小店進駐，陸續修復老屋。",
+    "en": "In the 18th and 19th centuries the coast lay much closer to Tainan than it does now, and five channels, the Five Channels (五條港), cut inland from the lagoon so that boats could reach the merchants' warehouses. Beishi Street grew up along the northernmost, the Beishi channel, lined with long, narrow shophouses that faced the street at the front and the water at the back. As the lagoon silted up and the Japanese built new roads and the Tainan Canal, trade moved away and the street became a quiet residential lane. It was renamed Shennong Street after the Medicine King Temple (藥王廟) at its west end, dedicated to Shennong, the legendary emperor who tasted herbs and taught farming. From the 2000s artists and small shops began restoring the houses.",
+    "fr": "Aux XVIIIe et XIXe siècles, la côte était bien plus proche de Tainan qu’aujourd’hui, et cinq canaux, les Cinq Canaux (五條港), partaient de la lagune vers l’intérieur pour que les bateaux atteignent les entrepôts des marchands. La rue Beishi s’est développée le long du plus septentrional, le canal Beishi, bordée de longues maisons-boutiques étroites donnant sur la rue à l’avant et sur l’eau à l’arrière. Avec l’envasement de la lagune et la construction par les Japonais de nouvelles routes et du canal de Tainan, le commerce s’est déplacé et la rue est devenue une ruelle résidentielle tranquille. Elle a été rebaptisée rue Shennong d’après le temple du Roi de la médecine (藥王廟), à son extrémité ouest, dédié à Shennong, l’empereur légendaire qui goûta les plantes et enseigna l’agriculture. À partir des années 2000, artistes et petites boutiques ont commencé à restaurer les maisons."
+  },
+  "timeline": [
+    {
+      "year_or_era": "18th century",
+      "era_category": "Qing Dynasty",
+      "event_zh": "五條港形成，北勢街沿北勢港發展為商業街。",
+      "event_en": "The Five Channels take shape and Beishi Street grows into a trading street along the Beishi channel.",
+      "event_fr": "Les Cinq Canaux se forment et la rue Beishi devient une rue marchande le long du canal Beishi."
+    },
+    {
+      "year_or_era": "19th century",
+      "era_category": "Qing Dynasty",
+      "event_zh": "臺江內海逐漸淤積，港道功能衰退。",
+      "event_en": "The lagoon silts up and the channels lose their use.",
+      "event_fr": "La lagune s’envase et les canaux perdent leur utilité."
+    },
+    {
+      "year_or_era": "1926",
+      "era_category": "Japanese Colonial Era",
+      "event_zh": "臺南運河開通，商業重心外移。",
+      "event_en": "The Tainan Canal opens and trade moves away.",
+      "event_fr": "Ouverture du canal de Tainan ; le commerce se déplace."
+    },
+    {
+      "year_or_era": "2000s",
+      "era_category": "Modern Era",
+      "event_zh": "藝術家與小店進駐，老屋陸續修復。",
+      "event_en": "Artists and small shops move in and restore the old houses.",
+      "event_fr": "Artistes et petites boutiques s’installent et restaurent les vieilles maisons."
+    }
+  ],
+  "cultural_significance": {
+    "why_it_matters_zh": "這裡是五條港區保存最完整的一段，見證清代府城商業的繁華，也說明不只廟宇，一般店屋同樣承載城市的歷史。",
+    "why_it_matters_en": "It is the best-kept stretch of the Five Channels district, the merchant quarter that made Tainan rich in the Qing era, and shows how ordinary shophouses, not only temples, carry the city's history.",
+    "why_it_matters_fr": "C’est le tronçon le mieux conservé du quartier des Cinq Canaux, le quartier marchand qui fit la richesse de Tainan sous les Qing, et il montre que les simples maisons-boutiques, et pas seulement les temples, portent l’histoire de la ville.",
+    "architectural_highlights_zh": "狹長的竹篙厝，面寬僅一間卻縱深很長，有木造門面、雕花窗與二樓陽台；街中段的金華府是一座清代小廟。",
+    "architectural_highlights_en": "Narrow 'bamboo-pole' houses (竹篙厝), one bay wide but very deep, with wooden fronts, carved windows and upstairs balconies; Jinhua Temple (金華府), halfway along, is a small Qing-era temple.",
+    "architectural_highlights_fr": "D’étroites maisons dites « en perche de bambou » (竹篙厝), larges d’une seule travée mais très profondes, avec façades en bois, fenêtres sculptées et balcons à l’étage ; le temple Jinhua (金華府), à mi-chemin, est un petit temple de l’époque Qing.",
+    "intangible_culture_zh": "金華府等街廓廟宇至今仍舉行遶境與祭祀，居民掛起的紅燈籠構成巷弄的夜晚風景。",
+    "intangible_culture_en": "Neighbourhood temples such as Jinhua Temple still hold processions and offerings, and residents hang red lanterns that give the lane its evening look.",
+    "intangible_culture_fr": "Les temples de quartier comme le temple Jinhua organisent toujours processions et offrandes, et les habitants accrochent des lanternes rouges qui donnent à la ruelle son allure du soir."
+  },
+  "foreign_visitor_guide": {
+    "etiquette_tips_en": "People live in many of these houses: keep your voice down, especially after dark, don't block doorways for photos and don't walk into houses that aren't shops. The lane is narrow, so watch for scooters.",
+    "etiquette_tips_zh": "許多老屋仍有人居住：請放低音量，尤其入夜後；拍照時不要擋住門口，不要擅入非店家的住宅。巷子狹窄，請留意機車。",
+    "etiquette_tips_fr": "Beaucoup de ces maisons sont habitées : parlez bas, surtout la nuit, ne bloquez pas les portes pour une photo et n’entrez pas dans les maisons qui ne sont pas des boutiques. La ruelle est étroite : attention aux scooters.",
+    "must_see_spots_en": [
+      "Restored shophouse fronts",
+      "Jinhua Temple",
+      "Medicine King Temple",
+      "Evening lanterns"
+    ],
+    "must_see_spots_zh": [
+      "老屋立面與竹篙厝",
+      "金華府",
+      "藥王廟",
+      "夜晚的燈籠街景"
+    ],
+    "must_see_spots_fr": [
+      "Façades restaurées des maisons-boutiques",
+      "Temple Jinhua",
+      "Temple du Roi de la médecine",
+      "Les lanternes du soir"
+    ],
+    "recommended_duration_min": 45,
+    "transportation_en": "About 20 minutes' walk west from Tainan Railway Station, or a short taxi ride; the lane runs west off Haian Road, Sec. 2, opposite the Shuixian Temple market.",
+    "transportation_zh": "從臺南火車站往西步行約20分鐘，或搭計程車；巷口位於海安路二段，水仙宮市場對面。",
+    "transportation_fr": "À environ 20 minutes à pied vers l’ouest depuis la gare de Tainan, ou un court trajet en taxi ; la ruelle part de la section 2 de la rue Haian, en face du marché du temple Shuixian.",
+    "best_time_to_visit": "Early evening, when the lanterns come on; combine it with dinner around Haian Road and Guohua Street.",
+    "best_time_to_visit_zh": "傍晚燈籠亮起時；可順道在海安路、國華街一帶用晚餐。",
+    "best_time_to_visit_fr": "En début de soirée, quand les lanternes s’allument ; à combiner avec un dîner autour des rues Haian et Guohua.",
+    "must_see": [
+      {
+        "name": {
+          "en": "Restored shophouse fronts",
+          "zh_TW": "老屋立面與竹篙厝",
+          "fr": "Façades restaurées des maisons-boutiques"
+        },
+        "why": {
+          "en": "Walk slowly and look up: wooden shutters, upstairs balconies and old signs survive on houses only a few metres wide that stretch far back to where the channel once ran.",
+          "zh_TW": "放慢腳步抬頭看：木門窗、二樓陽台與老招牌保存完好，屋寬僅數公尺，卻一路縱深到昔日港道所在。",
+          "fr": "Marchez lentement et levez les yeux : volets de bois, balcons et vieilles enseignes subsistent sur des maisons larges de quelques mètres seulement, qui s’étirent loin vers l’arrière, là où passait le canal."
+        }
+      },
+      {
+        "name": {
+          "en": "Jinhua Temple",
+          "zh_TW": "金華府",
+          "fr": "Temple Jinhua"
+        },
+        "why": {
+          "en": "A small Qing-era temple halfway along the street, built by the local merchants. Its carved wooden doors and the statues inside show how each trading street once had its own temple.",
+          "zh_TW": "位於街中段的清代小廟，由當地商人所建；精緻的木雕門扇與神像，說明昔日每條商業街都有自己的廟宇。",
+          "fr": "Un petit temple de l’époque Qing à mi-chemin de la rue, bâti par les marchands du quartier. Ses portes en bois sculpté et ses statues montrent que chaque rue marchande avait autrefois son propre temple."
+        }
+      },
+      {
+        "name": {
+          "en": "Medicine King Temple",
+          "zh_TW": "藥王廟",
+          "fr": "Temple du Roi de la médecine"
+        },
+        "why": {
+          "en": "At the west end of the street, this temple to Shennong, the mythical emperor who tasted herbs and taught farming, gave the street its name. People come here to pray for good health.",
+          "zh_TW": "位於街尾，主祀嚐百草、教民農耕的神農大帝，神農街即因此得名，信眾多來此祈求健康。",
+          "fr": "À l’extrémité ouest de la rue, ce temple dédié à Shennong, l’empereur mythique qui goûta les plantes et enseigna l’agriculture, a donné son nom à la rue. On vient y prier pour sa santé."
+        }
+      },
+      {
+        "name": {
+          "en": "Evening lanterns",
+          "zh_TW": "夜晚的燈籠街景",
+          "fr": "Les lanternes du soir"
+        },
+        "why": {
+          "en": "After dark the red lanterns on the houses light up and the small bars and cafés open; this is when the lane is most photographed. Come early in the evening out of respect for the residents.",
+          "zh_TW": "入夜後家家戶戶的紅燈籠亮起，小酒館與咖啡館營業，是最常被拍攝的時刻；為尊重居民，建議傍晚早些前往。",
+          "fr": "À la nuit tombée, les lanternes rouges des maisons s’allument et les petits bars et cafés ouvrent ; c’est le moment le plus photographié. Venez en début de soirée, par respect pour les habitants."
+        }
+      }
+    ],
+    "always_open": true
+  },
+  "tags": [
+    "old_street",
+    "five_channels",
+    "qing_dynasty",
+    "lanterns",
+    "tainan_old_city"
+  ],
+  "metadata": {
+    "source": "School field-trip reports and travel guides (former name, temple and location checked); dates from general knowledge, not yet checked",
+    "generated_by": "Claude draft — pending owner review",
+    "last_updated": "2026-12-11",
+    "sources": [
+      "https://genedu.stust.edu.tw/Sysid/genedu/files/踏查台南競賽/五條港文化園區.pdf",
+      "https://travel.yam.com/place/2681",
+      "https://zh.wikipedia.org/wiki/神農街"
+    ],
+    "to_verify": [
+      "When and why the street was renamed 神農街",
+      "Jinhua Temple founding year and heritage status",
+      "Tainan Canal opening year (1926)",
+      "Coordinates (from memory, not from a source)"
+    ]
+  }
+}
