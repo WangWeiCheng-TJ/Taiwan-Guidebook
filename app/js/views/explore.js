@@ -8,6 +8,7 @@ import { renderTodayCard } from './trip.js';
 import { stayHereRow } from './stay.js';
 import { renderFoodBrowse } from './food.js';
 import { isSaved, placeKey } from '../saved.js';
+import { buildExploreGpx, buildSavedGpx } from '../gpx.js';
 import { emptyFilters, filterPlaces, filterFood, areaCenter, activeCount, PLACE_GROUPS, FOOD_GROUPS, ERA_FILTERS,
   APPEAL_FILTERS, AREA_MODES, RADII, mappableFood } from '../filter.js';
 
@@ -95,6 +96,7 @@ export function savedOf(s) {
  * - data-action="radius-km" data-km (aria-pressed), in 'gps' and 'pin' modes
  * - data-change="district" (a select), in 'city' mode with a city picked
  * - form data-form="pin" with fields lat and lng, in 'pin' mode
+ * - data-action="export-gpx" (downloads exploreGpx as GPX_FILE)
  * @param {import('../state.js').AppState} s
  * @returns {string}
  */
@@ -118,7 +120,24 @@ export function renderFilterPanel(s) {
     ${show === 'places' ? '' : group('foods', tr(L, 'filter.foods'), Object.keys(FOOD_GROUPS).map(g => chip('foods', g, tr(L, `filter.food.${g}`), f.foods.includes(g))).join('') + veg)}
     ${group('appeal', tr(L, 'filter.appeal'), APPEAL_FILTERS.map(a => chip('appeal', a, tr(L, a === 'heritage' ? 'appeal.heritage' : 'appeal.placePure'), f.appeal.includes(a))).join(''))}
     ${group('eras', tr(L, 'filter.eras'), ERA_FILTERS.map(e => chip('eras', e, tr(L, `era.${e}`), f.eras.includes(e))).join(''))}
+    <div class="filter-group">
+      <button class="btn small" data-action="export-gpx" aria-describedby="gpx-hint"><span aria-hidden="true">⤓</span> ${tr(L, 'gpx.export')}</button>
+      <p class="muted small" id="gpx-hint">${tr(L, 'gpx.hint')}</p>
+    </div>
   </section>`;
+}
+
+/**
+ * The GPX file of what Explore shows (data-action="export-gpx"): with the Saved toggle on, the whole "Want to go"
+ * list (buildSavedGpx); otherwise the filtered places and food picks, as the Places / Food switch says.
+ * @param {import('../state.js').AppState} s
+ * @returns {{ gpx: string, count: number }}
+ */
+export function exploreGpx(s) {
+  const L = s.lang;
+  if (filtersOf(s).saved) return buildSavedGpx(savedOf(s), places(), s.data?.food || [], L);
+  const show = EXPLORE_VIEWS.includes(s.exploreView) ? s.exploreView : 'all';
+  return buildExploreGpx(show === 'food' ? [] : explorePlaces(s), show === 'places' ? [] : exploreFood(s), L);
 }
 
 /**

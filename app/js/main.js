@@ -14,7 +14,8 @@ import { toast, announce, copyText, showBig, hideBig, flipBig, sayOnCard, wakeAg
 import { esc } from './util.js';
 import { tr, trMsg, LANG_KEY, nextLang, localized } from './lang.js';
 import { renderExplore, renderFilterPanel, renderExploreNotes, renderExploreResults, renderMapCount, explorePlaces,
-  exploreFood, filtersOf } from './views/explore.js';
+  exploreFood, filtersOf, exploreGpx } from './views/explore.js';
+import { GPX_FILE, GPX_TYPE } from './gpx.js';
 import { emptyFilters, toggleChip, areaCenter, parsePin, AREA_MODES, RADII } from './filter.js';
 import { mapPoints, drawMap, paintMap, updateMap, liveMapElement, dropMap, refitMap } from './mapview.js';
 import { renderPlace, driverCard, driverSay } from './views/place.js';
@@ -645,12 +646,25 @@ async function exportLog() {
 }
 
 /**
- * Save text as a file through a temporary link.
- * @param {string} json
- * @param {string} name
+ * Download Explore's places and food picks, or the "Want to go" list with Saved on, as a GPX file for an offline
+ * map app (exploreGpx). Nothing with a position: no file, a toast says so.
  */
-function download(json, name) {
-  const blob = new Blob([json], { type: 'application/json' });
+function exportGpx() {
+  const L = state.lang;
+  const { gpx, count } = exploreGpx(state);
+  if (!count) { toast(tr(L, 'gpx.none')); return; }
+  download(gpx, GPX_FILE, GPX_TYPE);
+  toast(tr(L, 'gpx.done', { n: count }));
+}
+
+/**
+ * Save text as a file through a temporary link.
+ * @param {string} text
+ * @param {string} name
+ * @param {string} [type]
+ */
+function download(text, name, type = 'application/json') {
+  const blob = new Blob([text], { type });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
   a.download = name;
@@ -697,6 +711,7 @@ const actions = {
     el.innerHTML = saveButtonLabel(on, state.lang);
     announce(tr(state.lang, on ? 'saved.added' : 'saved.removed'));
   },
+  'export-gpx': () => exportGpx(),
   'filter-saved': () => {
     state.filters = { ...state.filters, saved: !state.filters.saved };
     render();
