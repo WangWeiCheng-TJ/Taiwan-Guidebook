@@ -5,7 +5,7 @@ import { state, places } from './state.js';
 import { today } from './util.js';
 import { writeJSON } from './storage.js';
 import { loadGuidebook, placeById, cityCenter } from './data.js';
-import { LOG_KEY, emptyDraft, draftDate, validateDraft, makeEntry, newId, removeEntry, mergeImport, exportPayload, notesFor,
+import { LOG_KEY, emptyDraft, draftDate, validateDraft, makeEntry, newId, removeEntry, mergeImport, notesFor,
   withLabels, trackedIds, goneFromGuide, guideUpdatedMessage } from './triplog.js';
 import { buildPlacePrompt, defaultQuestion, areaLabel, buildExplainPrompt, buildPhotoPrompt } from './prompt.js';
 import { TRIP_KEY, tripUrlFrom, loadTrip } from './trip.js';
@@ -28,10 +28,11 @@ import { renderApps } from './views/apps.js';
 import { renderLearn, timelinePrompt } from './views/learn.js';
 import { PHRASE_GROUPS, phrasesIn } from './phrases.js';
 import { PARTY_KEY, clampParty, withParty } from './party.js';
-import { BACKUP_KEY, backupFileName, backupMark, bumpMark, backupExtras, planChoice } from './backup.js';
+import { BACKUP_KEY, backupFileName, backupMark, bumpMark, backupExtras, planChoice, backupPayload, backupSaved } from './backup.js';
+import { SAVED_KEY, toggleSaved, isSaved, mergeSaved } from './saved.js';
 import { STAY_KEY, emptyStay, normalizeStay, validateStay, putStay, removeStay, staySay, stayCity } from './stay.js';
 import { stayCard } from './views/stay.js';
-import { cityName, placeName } from './views/common.js';
+import { cityName, placeName, saveButtonClass, saveButtonLabel } from './views/common.js';
 import { ASK_LATER_KEY, laterItem, addLater, removeLater, markCopied, waitingCount, laterLabel } from './asklater.js';
 import { foodSheet, findPick, dishSheet, foodDriverCard, foodDriverSay, menuShop, menuPromptSheet, renderFoodResults,
   foodResultCount } from './views/food.js';
@@ -601,6 +602,12 @@ async function importLog(input) {
     said.push(tr(L, 'planLoaded', { t: trip.title }));
   }
   if (badTrip) said.push(tr(L, 'backup.badPlan'));
+  const saved = mergeSaved(state.saved, backupSaved(parsed)); // a file without saved keys adds none
+  if (saved.length > state.saved.length) {
+    said.push(tr(L, 'saved.imported', { n: saved.length - state.saved.length }));
+    state.saved = saved;
+    ok = writeJSON(SAVED_KEY, saved) && ok;
+  }
   if (party !== null && !state.partySet) {
     state.party = party;
     state.partySet = true;
@@ -611,14 +618,14 @@ async function importLog(input) {
 }
 
 /**
- * Export the backup (exportPayload version 2: notes, plan, party size; never My stay). Where the browser can
+ * Export the backup (backupPayload, version 2: notes, plan, party size, saved keys; never My stay). Where the browser can
  * share the file, the share sheet sends it to the traveller's own chat or mail; elsewhere it downloads. A
  * cancelled share is no backup; a share that fails otherwise falls back to the download. Afterwards the
  * mark (BACKUP_KEY) records the backup, for the line on My trip.
  */
 async function exportLog() {
   const L = state.lang;
-  const payload = exportPayload(state.log, new Date(), { trip: state.trip, party: state.partySet ? state.party : null });
+  const payload = backupPayload(state.log, new Date(), { trip: state.trip, party: state.partySet ? state.party : null, saved: state.saved });
   const json = JSON.stringify(payload, null, 2);
   const name = backupFileName(today());
   const file = typeof File === 'function' ? new File([json], name, { type: 'application/json' }) : null;
@@ -676,7 +683,24 @@ const actions = {
   'big-flip': el => el.setAttribute('aria-pressed', String(flipBig())),
   'food-sheet': el => {
     const f = findPick(state.data.food, el.dataset.city, el.dataset.id);
-    if (f) sheet(tr(state.lang, 'foodPick'), foodSheet(f.city, f.pick, state.lang));
+    if (f) sheet(tr(state.lang, 'foodPick'), foodSheet(f.city, f.pick, state.lang, state.saved));
+  },
+  // "Want to go" on a place page or a food sheet: the button flips in place (focus stays on it, a sheet stays
+  // open) and the change is announced.
+  save: el => {
+    const key = el.dataset.key;
+    state.saved = toggleSaved(state.saved, key);
+    const on = isSaved(state.saved, key);
+    if (!writeJSON(SAVED_KEY, state.saved)) toast(tr(state.lang, 'storageFail'));
+    el.className = saveButtonClass(on);
+    el.setAttribute('aria-pressed', String(on));
+    el.innerHTML = saveButtonLabel(on, state.lang);
+    announce(tr(state.lang, on ? 'saved.added' : 'saved.removed'));
+  },
+  'filter-saved': () => {
+    state.filters = { ...state.filters, saved: !state.filters.saved };
+    render();
+    announceFood();
   },
   'dish-sheet': el => {
     const c = foodFor(state.data.food, el.dataset.city);

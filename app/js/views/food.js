@@ -3,8 +3,9 @@
 import { esc } from '../util.js';
 import { tr, localized } from '../lang.js';
 import { foodFor, foodMapsLink } from '../data.js';
-import { aiLinks, sayButton, appealBadge, heritageNote } from './common.js';
+import { aiLinks, sayButton, appealBadge, heritageNote, saveButton } from './common.js';
 import { filterFood, emptyFilters } from '../filter.js';
+import { isSaved, foodKey } from '../saved.js';
 
 export const FOOD_KINDS = ['taiwanese', 'hotpot', 'beef_noodles', 'ramen', 'japanese', 'international', 'sweets', 'drinks', 'bar'];
 
@@ -28,7 +29,7 @@ export function renderFoodSection(s) {
       <p class="muted small">${tr(L, 'foodIntro')}</p>
       ${groups.map(([k, list]) => `
         <div class="food-kind${k === 'local' ? ' local' : ''}">${esc(label(k))}</div>
-        ${list.map(p => pickRow(c, p, L)).join('')}
+        ${list.map(p => pickRow(c, p, L, s.saved)).join('')}
         ${k === 'local' ? toTry.map(d => dishRow(c, d, L)).join('') : ''}`).join('')}
     </details>`;
   }).join('');
@@ -41,19 +42,21 @@ export function renderFoodSection(s) {
  * @returns {import('../data.js').FoodCity[]}
  */
 function foodCities(s) {
-  return filterFood(s.data.food || [], s.filters || emptyFilters(), s.exploreCity, s.pos);
+  return filterFood(s.data.food || [], s.filters || emptyFilters(), s.exploreCity, s.pos, Array.isArray(s.saved) ? s.saved : []);
 }
 
 /**
- * A pick's row: opens its sheet (data-action="food-sheet").
+ * A pick's row: opens its sheet (data-action="food-sheet"). A saved pick shows a ★ badge.
  * @param {import('../data.js').FoodCity} c
  * @param {import('../data.js').FoodPick} p
  * @param {import('../lang.js').Lang} L
+ * @param {string[]} [saved]  the saved keys
  * @returns {string}
  */
-function pickRow(c, p, L) {
+function pickRow(c, p, L, saved = []) {
+  const star = isSaved(saved, foodKey(c.city_en, p.id)) ? ` <span class="badge">★ ${tr(L, 'saved.on')}</span>` : '';
   return `<button class="phrase-row" data-action="food-sheet" data-city="${esc(c.city_en)}" data-id="${esc(p.id)}">
-          <span><span class="zh-inline" lang="zh-TW">${esc(p.name)}</span>${p.dish ? ` <span class="muted small">${esc(localized(p, 'dish', L))}</span>` : ''}${p.appeal ? ` ${appealBadge(p, 'food', L)}` : ''}</span><span class="chev" aria-hidden="true">›</span>
+          <span><span class="zh-inline" lang="zh-TW">${esc(p.name)}</span>${p.dish ? ` <span class="muted small">${esc(localized(p, 'dish', L))}</span>` : ''}${p.appeal ? ` ${appealBadge(p, 'food', L)}` : ''}${star}</span><span class="chev" aria-hidden="true">›</span>
         </button>`;
 }
 
@@ -153,7 +156,7 @@ export function renderFoodResults(s) {
   if (!found.length) return `<p class="muted">${tr(L, 'foodBrowse.none')}</p>`;
   return `<div class="card food-hits">${found.map(({ city, picks, dishes }) => `
     <div class="food-kind">${esc(localized(city, 'city', L))} <span class="count">${picks.length + dishes.length}</span></div>
-    ${picks.map(p => pickRow(city, p, L)).join('')}
+    ${picks.map(p => pickRow(city, p, L, s.saved)).join('')}
     ${dishes.map(d => dishRow(city, d, L)).join('')}`).join('')}
   </div>`;
 }
@@ -174,13 +177,16 @@ export function foodResultCount(s) {
 /**
  * Sheet body for one pick: name, kind, appeal badge, address (address_zh), hint, historical roots (heritage_note),
  * Navigate (Google Maps search), Show to driver, and "Ask AI about the menu" (data-action="ask-menu" data-city
- * data-id data-kind="pick"). The "no address" line shows only for a pick without address_zh.
+ * data-id data-kind="pick"), and "Want to go" (saveButton, key foodKey(city_en, id)). The "no address" line shows
+ * only for a pick without address_zh.
  * @param {import('../data.js').FoodCity} city
  * @param {import('../data.js').FoodPick} p
  * @param {import('../lang.js').Lang} L
+ * @param {string[]} [saved]  the saved keys (AppState.saved)
  * @returns {string}
  */
-export function foodSheet(city, p, L) {
+export function foodSheet(city, p, L, saved = []) {
+  const key = foodKey(city.city_en, p.id);
   const hint = localized(p, 'hint', L);
   return `
     <div class="big-name"><span lang="zh-TW">${esc(p.name)}</span> ${sayButton(p.name, L)}</div>
@@ -193,6 +199,7 @@ export function foodSheet(city, p, L) {
       <a class="btn primary" href="${esc(foodMapsLink(p, city))}" target="_blank" rel="noopener">${tr(L, 'navigate')}</a>
       <button class="btn" data-action="food-driver" data-city="${esc(city.city_en)}" data-id="${esc(p.id)}">${tr(L, 'driver')}</button>
       ${askMenuButton(city, p.id, 'pick', L)}
+      ${saveButton(key, isSaved(saved, key), L)}
     </div>
     ${p.address_zh ? '' : `<p class="muted small">${tr(L, 'foodNoAddress')}</p>`}`;
 }

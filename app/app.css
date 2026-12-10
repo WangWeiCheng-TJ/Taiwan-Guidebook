@@ -210,6 +210,8 @@ h2 { font-size: 17px; margin: 24px 0 8px; }
 .btn.soft { background: var(--accent-soft); border-color: transparent; color: var(--accent); font-weight: 600; }
 .btn.small { padding: 5px 10px; font-size: 14px; min-height: 44px; min-width: 44px; justify-content: center; }
 .btn.danger { color: var(--danger); }
+/* "Want to go" pressed: Saved on a place page or a food sheet, and Explore's Saved toggle */
+.btn.save-on { border-color: var(--accent); color: var(--accent); font-weight: 600; }
 .btn:disabled { opacity: .5; }
 
 /* The row scrolls sideways; its right edge fades so a cut-off chip reads as "more this way", and the end

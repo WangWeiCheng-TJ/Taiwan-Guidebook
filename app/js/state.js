@@ -11,6 +11,7 @@ import { ASK_LATER_KEY, readLater } from './asklater.js';
 import { THEME_KEY, readTheme } from './theme.js';
 import { emptyFilters } from './filter.js';
 import { DIET_KEY, readDiet } from './diet.js';
+import { SAVED_KEY, readSaved } from './saved.js';
 
 /** @typedef {import('./types.js').Guidebook} Guidebook */
 /** @typedef {import('./types.js').Pos} Pos */
@@ -53,6 +54,8 @@ import { DIET_KEY, readDiet } from './diet.js';
  * @property {{ value: string, unit: import('./numbers.js').NumberUnit }} numbers  the Numbers & prices helper's
  *                                   field and unit (not persisted)
  * @property {string[]} diet         What I don't eat: the ticked DIET_LINES ids, persisted under DIET_KEY
+ * @property {string[]} saved        "Want to go": saved place and food pick keys (saved.js), persisted under SAVED_KEY
+ *                                   and carried in the backup file
  * @property {import('./theme.js').Theme} theme  colour theme, persisted under THEME_KEY
  * @property {LogDraft} draft        the log form, survives tab switches; draft.date "" follows today's date
  * @property {{ mode: 'near'|'plan'|'photo', radius: number, area: string, customArea: string,
@@ -92,6 +95,7 @@ export const state = {
   exploreLayout: 'list',
   numbers: { value: '', unit: 'plain' },
   diet: readDiet(readJSON(DIET_KEY, [])), // re-validated, like the plan
+  saved: readSaved(readJSON(SAVED_KEY, [])), // re-validated, like the plan
   theme: readTheme(readJSON(THEME_KEY, null)),
   draft: emptyDraft(''), // not today(): an app left open past midnight would log under yesterday
   ask: { mode: 'near', radius: 3, area: '', customArea: '', day: 'tomorrow', question: null, includeLog: true, wantPlan: false,

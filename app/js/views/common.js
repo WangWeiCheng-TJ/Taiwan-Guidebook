@@ -132,3 +132,35 @@ export function sayButton(text, lang) {
   if (typeof speechSynthesis === 'undefined' || !text) return '';
   return `<button class="say-btn" type="button" data-action="say" data-say="${esc(text)}" aria-label="${esc(tr(lang, 'listen'))}" title="${esc(tr(lang, 'listen'))}">🔊</button>`;
 }
+
+/**
+ * "Want to go" toggle of a place page or a food sheet (data-action="save" data-key, a saved.js key): ☆ Save, or
+ * ★ Saved with aria-pressed="true". main.js flips it in place (saveButtonClass, saveButtonLabel), so focus stays
+ * on it and a sheet stays open, and announces the change.
+ * @param {string} key
+ * @param {boolean} on  the key is saved
+ * @param {import('../lang.js').Lang} L
+ * @returns {string}
+ */
+export function saveButton(key, on, L) {
+  return `<button class="${saveButtonClass(on)}" type="button" data-action="save" data-key="${esc(key)}" aria-pressed="${on}">${saveButtonLabel(on, L)}</button>`;
+}
+
+/**
+ * The Save button's class.
+ * @param {boolean} on
+ * @returns {string}
+ */
+export function saveButtonClass(on) {
+  return on ? 'btn save-on' : 'btn';
+}
+
+/**
+ * The Save button's content: the star (hidden from screen readers: aria-pressed says it) and Save or Saved.
+ * @param {boolean} on
+ * @param {import('../lang.js').Lang} L
+ * @returns {string}
+ */
+export function saveButtonLabel(on, L) {
+  return `<span aria-hidden="true">${on ? '★' : '☆'}</span> ${tr(L, on ? 'saved.on' : 'saved.off')}`;
+}

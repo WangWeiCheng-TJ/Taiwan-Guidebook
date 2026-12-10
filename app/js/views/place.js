@@ -8,7 +8,8 @@ import { isHttps } from './apps.js';
 import { notesFor } from '../triplog.js';
 import { places } from '../state.js';
 import { tr, localized, localizedList, otherLang } from '../lang.js';
-import { placeName, sayButton, langTag, phraseMeaning, appealBadge, heritageNote } from './common.js';
+import { placeName, sayButton, langTag, phraseMeaning, appealBadge, heritageNote, saveButton } from './common.js';
+import { isSaved, placeKey } from '../saved.js';
 import { phrasesForPlace, mainGroupForPlace } from '../phrases.js';
 import { withParty } from '../party.js';
 
@@ -17,7 +18,7 @@ import { withParty } from '../party.js';
  * (heritage_note) of a heritage place, action buttons, the user's notes,
  * practical sections with a collapsed map (online only), then the story and timeline collapsed (the timeline ends
  * with a link to the timeline of all places, #/learn/timeline), and "Learn more" topics. Content follows s.lang (falls back to English).
- * Emits: data-action="driver" | "copy-place" (data-id = place id).
+ * Emits: data-action="driver" | "copy-place" (data-id = place id), data-action="save" (saveButton: "Want to go").
  * Links: Google Maps directions, Apple Maps, #/log/<id> ("I was here" prefills the log form).
  * @param {import('../state.js').AppState} s
  * @param {string} id  place id from the route
@@ -58,6 +59,7 @@ export function renderPlace(s, id) {
       <button class="btn soft" data-action="driver" data-id="${esc(p.id)}">${tr(L, 'driver')}</button>
       <a class="btn" href="#/log/${esc(p.id)}">${tr(L, 'wasHere')}</a>
       <button class="btn" data-action="copy-place" data-id="${esc(p.id)}">${tr(L, 'copyAi')}</button>
+      ${saveButton(placeKey(p.id), isSaved(s.saved, placeKey(p.id)), L)}
     </div>
     ${isAppleDevice() ? `<p class="small"><a href="${esc(links.apple)}" target="_blank" rel="noopener">${tr(L, 'appleMaps')}</a></p>` : ''}
 

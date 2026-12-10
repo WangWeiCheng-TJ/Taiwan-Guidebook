@@ -4,6 +4,7 @@
 
 import { km } from './geo.js';
 import { ERA_KEYS } from './timeline.js';
+import { placeKey, foodKey } from './saved.js';
 
 /** @typedef {import('./types.js').Place} Place */
 /** @typedef {import('./types.js').FoodCity} FoodCity */
@@ -46,6 +47,7 @@ export const RADII = Object.freeze([1, 3, 5, 10, 25, 50]);
  * @property {string[]} cats     PLACE_GROUPS keys
  * @property {string[]} foods    FOOD_GROUPS keys
  * @property {boolean} veg       only picks marked vegetarian: true in the data (nothing is guessed)
+ * @property {boolean} saved     only the places and picks the traveler saved (AppState.saved, saved.js)
  * @property {string[]} eras     ERA_FILTERS entries
  * @property {string[]} appeal   APPEAL_FILTERS entries
  * @property {'all'|'gps'|'city'|'pin'} area
@@ -56,7 +58,7 @@ export const RADII = Object.freeze([1, 3, 5, 10, 25, 50]);
 
 /** @returns {Filters} nothing filtered */
 export function emptyFilters() {
-  return { cats: [], foods: [], veg: false, eras: [], appeal: [], area: 'all', radiusKm: 5, district: '', pin: null };
+  return { cats: [], foods: [], veg: false, saved: false, eras: [], appeal: [], area: 'all', radiusKm: 5, district: '', pin: null };
 }
 
 /**
@@ -86,14 +88,14 @@ export function toggleChip(f, dim, value) {
 }
 
 /**
- * How many filters are on, for the badge on the Filters button: one per chip, one for vegetarian, one for an area
- * other than all Taiwan (a picked city counts as an area).
+ * How many filters are on, for the badge on the Filters button: one per chip, one for vegetarian, one for Saved,
+ * one for an area other than all Taiwan (a picked city counts as an area).
  * @param {Filters} f
  * @param {string} city  Explore's city ("all" or a city_en)
  * @returns {number}
  */
 export function activeCount(f, city) {
-  return f.cats.length + f.foods.length + f.eras.length + f.appeal.length + (f.veg ? 1 : 0)
+  return f.cats.length + f.foods.length + f.eras.length + f.appeal.length + (f.veg ? 1 : 0) + (f.saved ? 1 : 0)
     + (f.area !== 'all' || city !== 'all' ? 1 : 0);
 }
 
@@ -151,9 +153,11 @@ function eraNames(keys) {
  * @param {Filters} f
  * @param {string} city   "all" or a city_en
  * @param {LatLng|null} center  areaCenter()
+ * @param {string[]} [saved]  the saved keys (saved.js), used when f.saved is on
  * @returns {boolean}
  */
-export function placeMatches(p, f, city, center) {
+export function placeMatches(p, f, city, center, saved = []) {
+  if (f.saved && !saved.includes(placeKey(p.id))) return false;
   if (f.cats.length && !f.cats.some(g => (PLACE_GROUPS[/** @type {keyof typeof PLACE_GROUPS} */ (g)] || []).includes(p.category))) return false;
   if (f.eras.length) {
     const want = eraNames(f.eras);
@@ -172,11 +176,12 @@ export function placeMatches(p, f, city, center) {
  * @param {Filters} f
  * @param {string} city
  * @param {import('./types.js').Pos|null} pos
+ * @param {string[]} [saved]  the saved keys, for the Saved filter
  * @returns {Place[]}
  */
-export function filterPlaces(places, f, city, pos) {
+export function filterPlaces(places, f, city, pos, saved = []) {
   const center = areaCenter(f, pos);
-  return places.filter(p => placeMatches(p, f, city, center));
+  return places.filter(p => placeMatches(p, f, city, center, saved));
 }
 
 /**
@@ -229,20 +234,22 @@ export function inFoodGroup(p, group) {
 /**
  * The food cities with only the picks (and dishes to try) that pass the filters; cities left with none are dropped.
  * A city with nothing filtered out is returned as it is. A dish to try has no shop, kind, appeal or coordinates:
- * it stays only while no filter it cannot pass is on (a food group other than street, vegetarian, appeal, radius).
+ * it stays only while no filter it cannot pass is on (a food group other than street, vegetarian, appeal, radius,
+ * Saved: a dish to try cannot be saved).
  * @param {FoodCity[]} food
  * @param {Filters} f
  * @param {string} city   "all" or a city_en
  * @param {import('./types.js').Pos|null} pos
+ * @param {string[]} [saved]  the saved keys, for the Saved filter
  * @returns {FoodCity[]}
  */
-export function filterFood(food, f, city, pos) {
+export function filterFood(food, f, city, pos, saved = []) {
   const center = areaCenter(f, pos);
-  const dishesOk = (!f.foods.length || f.foods.includes('street')) && !f.veg && !f.appeal.length && !radiusOn(f, center);
+  const dishesOk = (!f.foods.length || f.foods.includes('street')) && !f.veg && !f.saved && !f.appeal.length && !radiusOn(f, center);
   return (food || [])
     .filter(c => city === 'all' || c.city_en === city)
     .map(c => {
-      const picks = c.picks.filter(p => pickMatches(p, f, center));
+      const picks = c.picks.filter(p => pickMatches(p, f, center) && (!f.saved || saved.includes(foodKey(c.city_en, p.id))));
       const toTry = dishesOk ? c.to_try || [] : [];
       if (picks.length === c.picks.length && toTry.length === (c.to_try || []).length) return c;
       return { ...c, picks, ...(c.to_try ? { to_try: toTry } : {}) };

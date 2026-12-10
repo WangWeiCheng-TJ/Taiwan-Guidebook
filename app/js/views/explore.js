@@ -7,6 +7,7 @@ import { locationPanel, placeName, langTag, appealBadge, cityName } from './comm
 import { renderTodayCard } from './trip.js';
 import { stayHereRow } from './stay.js';
 import { renderFoodBrowse } from './food.js';
+import { isSaved, placeKey } from '../saved.js';
 import { emptyFilters, filterPlaces, filterFood, areaCenter, activeCount, PLACE_GROUPS, FOOD_GROUPS, ERA_FILTERS,
   APPEAL_FILTERS, AREA_MODES, RADII, mappableFood } from '../filter.js';
 
@@ -21,7 +22,9 @@ import { emptyFilters, filterPlaces, filterFood, areaCenter, activeCount, PLACE_
  * then the others by distance from its centre.
  * A card shows the place's appeal badge (appealBadge), and a "Visited" badge when the log has an entry for the place.
  * Emits: data-action="city" data-city="<city_en|all>" (the filter key stays English; labels follow s.lang;
- * aria-pressed on the chosen one); the filter controls listed at renderFilterPanel.
+ * aria-pressed on the chosen one); data-action="filter-saved" (the Saved toggle in the filter bar, aria-pressed:
+ * only the places and picks saved with "Want to go", in the list and on the map); the filter controls listed at
+ * renderFilterPanel. A saved place's card shows a ★ badge.
  * @param {import('../state.js').AppState} s
  * @returns {string}
  */
@@ -51,6 +54,7 @@ export function renderExplore(s) {
     <div class="seg" role="group" aria-label="${esc(tr(L, 'explore.show'))}">${seg}</div>
     <div class="filter-bar">
       <button class="btn small" data-action="filter-toggle" aria-expanded="${!!s.filterOpen}" aria-controls="filter-panel">☰ ${tr(L, 'filter.button')}${n ? ` <span class="count">${n}</span>` : ''}</button>
+      <button class="btn small${f.saved ? ' save-on' : ''}" data-action="filter-saved" aria-pressed="${!!f.saved}"><span aria-hidden="true">${f.saved ? '★' : '☆'}</span> ${tr(L, 'saved.filter')}${savedOf(s).length ? ` <span class="count">${savedOf(s).length}</span>` : ''}</button>
       ${n ? `<button class="btn small" data-action="filter-reset">${tr(L, 'filter.reset')}</button>` : ''}
       <div class="seg" role="group" aria-label="${esc(tr(L, 'explore.layout'))}">${layoutSeg}</div>
     </div>
@@ -72,6 +76,15 @@ export const EXPLORE_VIEWS = ['all', 'places', 'food'];
  */
 export function filtersOf(s) {
   return s.filters || emptyFilters();
+}
+
+/**
+ * The saved keys (a view model made without them, as in older tests, has none).
+ * @param {import('../state.js').AppState} s
+ * @returns {string[]}
+ */
+export function savedOf(s) {
+  return Array.isArray(s.saved) ? s.saved : [];
 }
 
 /**
@@ -158,6 +171,7 @@ export function renderExploreNotes(s) {
   if (center && food) notes.push('area.foodNote');
   if (f.eras.length && food) notes.push('filter.eraFoodNote');
   if (f.veg && food) notes.push('filter.vegNote');
+  if (f.saved && !savedOf(s).length) notes.push('saved.none');
   return notes.map(k => `<p class="muted small">${tr(L, k)}</p>`).join('');
 }
 
@@ -193,7 +207,7 @@ export function renderMapCount(s) {
 export function explorePlaces(s) {
   const f = filtersOf(s);
   const center = areaCenter(f, s.pos);
-  const kept = filterPlaces(places(), f, s.exploreCity, s.pos);
+  const kept = filterPlaces(places(), f, s.exploreCity, s.pos, savedOf(s));
   const from = f.area === 'pin' && center ? center : s.pos;
   const sorted = from ? [...kept].sort((a, b) => km(from, a.location.coordinates) - km(from, b.location.coordinates)) : kept;
   const picked = !center && s.pos?.source === 'pick' ? s.pos.city : null;
@@ -208,7 +222,7 @@ export function explorePlaces(s) {
  * @returns {import('../types.js').FoodCity[]}
  */
 export function exploreFood(s) {
-  return filterFood(s.data?.food || [], filtersOf(s), s.exploreCity, s.pos);
+  return filterFood(s.data?.food || [], filtersOf(s), s.exploreCity, s.pos, savedOf(s));
 }
 
 /**
@@ -250,7 +264,7 @@ function placeCards(s, list, visited, other, filtered) {
       return `<a class="card" href="#/place/${esc(p.id)}">
         <div class="row spread">
           <span class="title">${esc(placeName(p, L))}</span>
-          <span>${appealBadge(p, 'place', L)}${visited.has(p.id) ? ` <span class="badge">${tr(L, 'visited')}</span>` : ''}</span>
+          <span>${appealBadge(p, 'place', L)}${visited.has(p.id) ? ` <span class="badge">${tr(L, 'visited')}</span>` : ''}${isSaved(savedOf(s), placeKey(p.id)) ? ` <span class="badge">★ ${tr(L, 'saved.on')}</span>` : ''}</span>
         </div>
         <div class="meta"><span lang="${langTag(other)}">${esc(placeName(p, other))}</span> · ${esc(localized(p.location, 'district', L))}, ${esc(localized(p.location, 'city', L))}${d != null ? ` · <b>${fmtKm(d)}</b>` : ''}</div>
         <p>${esc(clip(localized(p, 'summary', L), 150))}</p>

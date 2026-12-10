@@ -1,4 +1,5 @@
-// The backup file (export payload version 2: notes, plan, party size) and the "Last backup" line on My trip.
+// The backup file (export payload version 2: notes, plan, party size, and the "Want to go" keys) and the
+// "Last backup" line on My trip.
 // Pure: no DOM, no storage. main.js writes BACKUP_KEY, shares or downloads the file and reads it back in.
 // Contract tests: tests/core/backup.test.js
 
@@ -6,6 +7,8 @@ import { parseTrip } from './trip.js';
 import { partyChosen, clampParty } from './party.js';
 import { daysBetween, today } from './util.js';
 import { tr } from './lang.js';
+import { exportPayload } from './triplog.js';
+import { readSaved } from './saved.js';
 
 /** @typedef {import('./types.js').Trip} Trip */
 /** @typedef {import('./lang.js').Lang} Lang */
@@ -110,6 +113,29 @@ export function backupExtras(parsed) {
   const given = p.trip !== undefined && p.trip !== null;
   const trip = given ? parseTrip(p.trip).trip : null;
   return { trip, party: partyChosen(p.party) ? clampParty(p.party) : null, badTrip: given && !trip };
+}
+
+/**
+ * The backup file: exportPayload (notes, plan, party size) plus the "Want to go" keys (saved.js). An older app
+ * reads such a file as before: it ignores `saved`.
+ * @param {import('./types.js').LogEntry[]} log
+ * @param {Date} now
+ * @param {{ trip?: Trip|null, party?: number|null, saved?: string[] }} [extras]
+ * @returns {ReturnType<typeof exportPayload> & { saved: string[] }}
+ */
+export function backupPayload(log, now, { trip = null, party = null, saved = [] } = {}) {
+  return { ...exportPayload(log, now, { trip, party }), saved: readSaved(saved) };
+}
+
+/**
+ * The "Want to go" keys of an imported file, re-validated (readSaved). A file from before they were backed up
+ * (no `saved`), a version 1 file or a bare array has none: [].
+ * @param {unknown} parsed  JSON.parse result of the file
+ * @returns {string[]}
+ */
+export function backupSaved(parsed) {
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return [];
+  return readSaved(/** @type {Record<string, unknown>} */ (parsed).saved);
 }
 
 /**
