@@ -531,6 +531,7 @@ button.linklike.small { font-size: 14px; }
 
 /* Explore's map (Map view): Leaflet draws into the box when online; the legend's swatches match the markers */
 .map-box {
+  position: relative; z-index: 0; isolation: isolate;
   height: 58vh; min-height: 280px; max-height: 520px; margin: 0 0 6px;
   border-radius: var(--radius); background: var(--accent-soft); overflow: hidden;
 }
