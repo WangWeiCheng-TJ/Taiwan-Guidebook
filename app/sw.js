@@ -3,7 +3,7 @@
 // When guidebook.json changes in the background, open pages get a 'data-updated' message.
 // Bump CACHE when the SHELL list changes.
 
-const CACHE = 'tg-v36';
+const CACHE = 'tg-v37';
 const DATA = 'data/guidebook.json';
 const SHELL = [
   './',
@@ -49,6 +49,7 @@ const SHELL = [
   'js/backup.js',
   'js/asklater.js',
   'js/numbers.js',
+  'js/diet.js',
   'js/theme.js',
   'js/filter.js',
   'js/mapview.js',

@@ -143,6 +143,15 @@ const STRINGS = {
     'numbers.mean.items': '{n} items', 'numbers.mean.digits': 'No. {n}, digit by digit',
     'numbers.written': 'Written {w}',
     'numbers.note': '兩 (liǎng) replaces 二 before 百, 千, 萬 and a measure word. 塊 is the everyday word for NT dollars; price tags write 元.',
+    // What I don't eat (#/phrases/diet)
+    'diet.title': 'What I don’t eat',
+    'diet.intro': 'Tick what you don’t eat, then show it to the staff when you order. Your choice stays on this device.',
+    'diet.show': 'Show to staff (給店員看)', 'diet.none': 'Tick at least one line first.', 'diet.picked': 'Your lines',
+    'diet.warn': 'Taiwanese broths and sauces often hold hidden pork, bonito (fish) flakes or lard, even in dishes that look meat-free. With a severe allergy, ask again and check before eating.',
+    // Emergency numbers (top of #/tips)
+    'sos.title': 'Emergency: tap to call',
+    'sos.police': 'Police', 'sos.fire': 'Ambulance & fire', 'sos.112': 'Emergency (mobile)',
+    'sos.1990': 'Foreigners in Taiwan hotline', 'sos.tourism': '24h tourism hotline',
     listen: 'Listen', noSpeech: 'This device can’t play speech.', tapToHear: 'Tap a character to hear it.',
     askAbout: '✦ Ask AI: “{t}”', explainTitle: 'Ask AI', explainCopied: 'Copied. Paste it into your AI app.',
     guideUpdated: 'Guide updated.', tapClose: 'Tap Close to close the card', close: 'Close', bigCard: 'Large text to show',
@@ -316,6 +325,15 @@ const STRINGS = {
     'numbers.mean.items': '{n} 個', 'numbers.mean.digits': '{n} 號（逐字唸）',
     'numbers.written': '寫作 {w}',
     'numbers.note': '在百、千、萬和量詞前，「二」說成「兩」。口語說價錢用「塊」，價目表寫「元」。',
+    // What I don't eat (#/phrases/diet)
+    'diet.title': '我不吃的食物',
+    'diet.intro': '勾選不吃的東西，點餐時給店員看。選擇只存在這台裝置上。',
+    'diet.show': '給店員看', 'diet.none': '請先勾選至少一項。', 'diet.picked': '已勾選的句子',
+    'diet.warn': '台灣的湯頭和醬料常含看不出來的豬肉、柴魚或豬油，看似無肉的菜也可能有。嚴重過敏者請再次確認後再吃。',
+    // Emergency numbers (top of #/tips)
+    'sos.title': '緊急電話：點一下就撥',
+    'sos.police': '報案', 'sos.fire': '救護車與消防', 'sos.112': '手機緊急求救',
+    'sos.1990': '外來人士在臺生活諮詢熱線', 'sos.tourism': '觀光 24 小時旅遊諮詢',
     listen: '聽發音', noSpeech: '這台裝置無法播放語音。', tapToHear: '點單一個字可以聽它的發音。',
     askAbout: '✦ 問 AI：「{t}」', explainTitle: '問 AI', explainCopied: '已複製，貼到你的 AI 就可以問了。',
     guideUpdated: '手冊已更新。', tapClose: '點「關閉」收起字卡', close: '關閉', bigCard: '放大給對方看的字卡',
@@ -490,6 +508,15 @@ const STRINGS = {
     'numbers.mean.items': '{n} objets', 'numbers.mean.digits': 'N° {n}, chiffre par chiffre',
     'numbers.written': 'Écrit {w}',
     'numbers.note': '兩 (liǎng) remplace 二 devant 百, 千, 萬 et un classificateur. 塊 est le mot courant pour le dollar taïwanais ; les étiquettes de prix écrivent 元.',
+    // What I don't eat (#/phrases/diet)
+    'diet.title': 'Ce que je ne mange pas',
+    'diet.intro': 'Cochez ce que vous ne mangez pas, puis montrez-le au personnel en commandant. Votre choix reste sur cet appareil.',
+    'diet.show': 'Montrer au personnel (給店員看)', 'diet.none': 'Cochez d’abord au moins une ligne.', 'diet.picked': 'Vos phrases',
+    'diet.warn': 'Les bouillons et sauces taïwanais contiennent souvent du porc, de la bonite séchée ou du saindoux cachés, même dans des plats qui semblent sans viande. En cas d’allergie grave, redemandez et vérifiez avant de manger.',
+    // Emergency numbers (top of #/tips)
+    'sos.title': 'Urgences : touchez pour appeler',
+    'sos.police': 'Police', 'sos.fire': 'Urgences médicales et pompiers', 'sos.112': 'Numéro d’urgence (mobile)',
+    'sos.1990': 'Ligne d’assistance aux étrangers', 'sos.tourism': 'Hotline tourisme 24 h/24',
     listen: 'Écouter', noSpeech: 'Cet appareil ne peut pas lire la synthèse vocale.', tapToHear: 'Touchez un caractère pour l’entendre.',
     askAbout: '✦ Demander à l’IA : « {t} »', explainTitle: 'Demander à l’IA', explainCopied: 'Copié. Collez-le dans votre app d’IA.',
     guideUpdated: 'Guide mis à jour.', tapClose: 'Touchez Fermer pour fermer la carte', close: 'Fermer', bigCard: 'Texte en grand à montrer',

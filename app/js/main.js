@@ -20,8 +20,9 @@ import { mapPoints, drawMap, paintMap, updateMap, liveMapElement, dropMap, refit
 import { renderPlace, driverCard, driverSay } from './views/place.js';
 import { renderLog } from './views/log.js';
 import { renderAsk, currentPrompt, photoContext, renderLater, laterInfo } from './views/ask.js';
-import { renderPhrases, renderTips, phraseCard, phraseCardFull, phraseSay, numberResult, numberCard } from './views/reference.js';
+import { renderPhrases, renderTips, phraseCard, phraseCardFull, phraseSay, numberResult, numberCard, dietCard } from './views/reference.js';
 import { readNumber } from './numbers.js';
+import { DIET_KEY, setDiet, dietSay } from './diet.js';
 import { THEME_KEY, nextTheme, themeAttr } from './theme.js';
 import { renderApps } from './views/apps.js';
 import { renderLearn, timelinePrompt } from './views/learn.js';
@@ -735,6 +736,10 @@ const actions = {
     const r = readNumber(state.numbers.value, state.numbers.unit);
     if (r) big(numberCard(r, state.numbers.unit, state.lang), r.zh);
   },
+  'diet-big': () => {
+    if (!state.diet.length) return toast(tr(state.lang, 'diet.none'));
+    big(dietCard(state.diet, state.lang), dietSay(state.diet));
+  },
   driver: el => {
     const p = placeById(places(), el.dataset.id);
     if (p) big(driverCard(p), driverSay(p));
@@ -969,6 +974,11 @@ view.addEventListener('change', async e => {
     case 'include-log': state.ask.includeLog = el.checked; refreshPreview(); break;
     case 'want-plan': state.ask.wantPlan = el.checked; refreshPreview(); break;
     case 'photo-kind': state.ask.photo = el.value; refreshPreview(); break; // a radio: no re-render, focus stays
+    case 'diet':
+      state.diet = setDiet(state.diet, el.dataset.id, el.checked);
+      if (!writeJSON(DIET_KEY, state.diet)) toast(tr(state.lang, 'storageFail'));
+      render(); // the ticked lines with their Zhuyin follow; focus goes back to this checkbox
+      break;
     case 'import': await importLog(el); break;
   }
   if (el.form?.dataset.form === 'log' && el.name) {

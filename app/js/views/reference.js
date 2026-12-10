@@ -7,6 +7,7 @@ import { PHRASE_GROUPS, phrasesIn } from '../phrases.js';
 import { PARTY_MIN, PARTY_MAX, withParty } from '../party.js';
 import { phraseMeaning, langTag } from './common.js';
 import { NUMBER_UNITS, readNumber } from '../numbers.js';
+import { DIET_LINES, dietLines } from '../diet.js';
 
 const TONE_MARK = { 1: '', 2: 'ˊ', 3: 'ˇ', 4: 'ˋ', 5: '˙' };
 
@@ -81,6 +82,7 @@ function sayText(aligned, spoken, i) {
 export function renderPhrases(s, group) {
   const L = s.lang;
   if (group === NUMBERS_ROUTE) return renderNumbers(s);
+  if (group === DIET_ROUTE) return renderDiet(s);
   const known = PHRASE_GROUPS.find(g => g.id === group);
   if (!known) {
     return `
@@ -96,6 +98,11 @@ export function renderPhrases(s, group) {
           <span class="tile-icon">🔢</span>
           <span class="tile-label">${tr(L, 'numbers.title')}</span>
           <span class="tile-count" lang="zh-TW">350 → 三百五十</span>
+        </a>
+        <a class="tile featured" href="#/phrases/${DIET_ROUTE}">
+          <span class="tile-icon">🥢</span>
+          <span class="tile-label">${tr(L, 'diet.title')}</span>
+          <span class="tile-count" lang="zh-TW">我不吃豬肉</span>
         </a>
       </div>`;
   }
@@ -205,6 +212,74 @@ export function numberCard(r, unit, L) {
     <div class="hint" lang="${langTag(L)}">${esc(numberMeaning(r, unit, L))}</div>`;
 }
 
+/** #/phrases/diet: the "What I don't eat" card, linked from a tile under the phrase categories. */
+export const DIET_ROUTE = 'diet';
+
+/**
+ * A diet line's meaning in the UI language: the Chinese itself in the Chinese UI, else French or English.
+ * @param {import('../diet.js').DietLine} d
+ * @param {import('../lang.js').Lang} L
+ * @returns {{ text: string, tag: string }}
+ */
+export function dietMeaning(d, L) {
+  return L === 'zh_TW' ? { text: d.zh_TW, tag: 'zh-TW' } : L === 'fr' ? { text: d.fr, tag: 'fr' } : { text: d.en, tag: 'en' };
+}
+
+/**
+ * What I don't eat (#/phrases/diet): a checkbox per DIET_LINES entry (data-change="diet" data-id, checked when in
+ * s.diet), Show to staff (data-action="diet-big"), a warning about hidden pork, bonito and lard, then the ticked
+ * lines with ▶ Play (data-action="say", only when speechSynthesis exists) and their Zhuyin.
+ * @param {import('../state.js').AppState} s
+ * @returns {string}
+ */
+export function renderDiet(s) {
+  const L = s.lang;
+  const canSpeak = typeof speechSynthesis !== 'undefined';
+  const picked = dietLines(s.diet);
+  return `
+    <div class="back"><a href="#/phrases" class="small">${tr(L, 'allCategories')}</a></div>
+    <h1>🥢 ${tr(L, 'diet.title')}</h1>
+    <p class="muted small">${tr(L, 'diet.intro')}</p>
+    <div class="card">${DIET_LINES.map(d => {
+      const m = dietMeaning(d, L);
+      return `
+      <label class="row check" style="color:var(--text)">
+        <input type="checkbox" data-change="diet" data-id="${esc(d.id)}" ${s.diet.includes(d.id) ? 'checked' : ''}>
+        <span lang="${m.tag}">${esc(m.text)}</span>${L === 'zh_TW' ? '' : ` <span class="muted" lang="zh-TW">${esc(d.zh_TW)}</span>`}
+      </label>`;
+    }).join('')}
+    </div>
+    <p><button class="btn primary" data-action="diet-big">${tr(L, 'diet.show')}</button></p>
+    <p class="muted small" role="note">⚠️ ${tr(L, 'diet.warn')}</p>
+    ${picked.length ? `<h2>${tr(L, 'diet.picked')}</h2>
+    <p class="muted small">${canSpeak ? `${tr(L, 'tapToHear')}<br>` : ''}${tr(L, 'toneLegend')}</p>` : ''}
+    ${picked.map(d => {
+      const m = dietMeaning(d, L);
+      return `<div class="card phrase">
+      <div class="row spread">
+        <span class="meta" lang="${m.tag}">${esc(m.text)}</span>
+        ${canSpeak ? `<button class="btn small" data-action="say" data-say="${esc(d.zh_TW)}">${tr(L, 'play')}</button>` : ''}
+      </div>
+      ${zhuyinBlock(d)}
+    </div>`;
+    }).join('')}`;
+}
+
+/**
+ * The big card for the ticked diet lines: each line in Chinese (giant for one or two lines, a size smaller for more,
+ * so the card stays readable without much scrolling), then their meanings in the UI language. "" for none.
+ * @param {string[]} ids
+ * @param {import('../lang.js').Lang} L
+ * @returns {string}
+ */
+export function dietCard(ids, L) {
+  const lines = dietLines(ids);
+  if (!lines.length) return '';
+  const size = lines.length <= 2 ? 'big' : 'mid';
+  const hint = L === 'zh_TW' ? '' : `<div class="hint" lang="${langTag(L)}">${lines.map(d => esc(dietMeaning(d, L).text)).join(' · ')}</div>`;
+  return `${lines.map(d => `<div class="${size}" lang="zh-TW">${esc(d.zh_TW)}</div>`).join('')}${hint}`;
+}
+
 /**
  * One phrase: meaning, buttons, then Chinese with Zhuyin and per-symbol pronunciation.
  * Emits: data-action="speak" (only when speechSynthesis exists) | "show-phrase", data-id = phrase id.
@@ -284,6 +359,7 @@ export function renderTips(s) {
   };
   return `
     <h1>${tr(L, 'tips')}</h1>
+    ${emergencyCard(L)}
     <div class="tiles">${tiles.map(t => `
       <a class="tile" href="${t.href}">
         <span class="tile-icon">${t.icon}</span>
@@ -297,4 +373,27 @@ export function renderTips(s) {
       ${tipGroups(s.data.tips.filter(t => scopesOf(t).includes(city)), L)}
     `).join('')}
   `;
+}
+
+/** Emergency numbers on the Tips tab: what is shown, what is dialled (tel:) and the label key in lang.js. */
+export const EMERGENCY_NUMBERS = Object.freeze([
+  { n: '110', tel: '110', key: 'sos.police' },
+  { n: '119', tel: '119', key: 'sos.fire' },
+  { n: '112', tel: '112', key: 'sos.112' },
+  { n: '1990', tel: '1990', key: 'sos.1990' },
+  { n: '0800-011-765', tel: '0800011765', key: 'sos.tourism' },
+]);
+
+/**
+ * The emergency card at the top of the Tips tab: one tel: link per EMERGENCY_NUMBERS entry, number first.
+ * @param {import('../lang.js').Lang} L
+ * @returns {string}
+ */
+export function emergencyCard(L) {
+  return `<div class="card">
+    <div class="title">🆘 ${tr(L, 'sos.title')}</div>
+    <div class="row" style="margin-top:8px">${EMERGENCY_NUMBERS.map(e => `
+      <a class="btn" href="tel:${e.tel}"><b>${e.n}</b> ${tr(L, e.key)}</a>`).join('')}
+    </div>
+  </div>`;
 }
