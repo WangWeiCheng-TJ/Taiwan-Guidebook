@@ -87,6 +87,13 @@ From a research pass over how other travel apps work (ranked by value, fit and r
 
 ## Food picks
 
+- **奶酥（奶酥厚片／奶酥吐司／奶酥麵包）**：值得推薦給外國旅客的台灣限定口味（早餐店烤奶酥厚片、老麵包店奶酥麵包或人氣抹醬店），跨縣市待整理進推薦清單或專題介紹。
+- **全球品牌的台灣特有種**：連鎖品牌在台灣才有、或在台灣特別有名的品項，值得推薦給外國旅客；跨縣市，待整理進推薦清單或專題介紹。「特有」是口語，有些品項亞洲其他地區也有，查證前不寫成「台灣限定」。吃法來自網路搜尋（2026-12-10），都是網友和媒體轉述，未經查證，不是官方建議。
+  - 麥當勞：
+    - 玉米濃湯：免費向店員要奶精球和黑胡椒粉加進去（有人給比例：小杯奶精 2、胡椒 1；大杯奶精 3、胡椒 1）；薯條泡湯（湯會變鹹）；麵包蓋在湯上當酥皮濃湯；加番茄醬當羅宋湯；淋在鐵板牛排或鐵板飯上。有一篇報導說日本、澳洲麥當勞沒有這品項，只有單一來源，待交叉確認。來源：[TVBS 食尚玩家](https://supertaste.tvbs.com.tw/food/336781)、[TVBS 食尚玩家](https://supertaste.tvbs.com.tw/food/332216)
+    - 無敵豬肉滿福堡加蛋：官網上是兩層香煎豬肉片加太陽蛋和切達起司（[官網](https://www.mcdonalds.com/tw/zh-tw/product/mega-mcmuffin.html)）。夾薯餅是網友吃法，說薯餅讓堡不那麼乾，用薯餅小紙袋夾進去比較不弄髒手（[Dcard](https://www.dcard.tw/@luckyrabbit/post/261658069)）。早餐時段限定（官網寫上午 10:30 前，部分門市不供應）。
+    - 豬肉蛋堡：待確認是麥當勞的單層豬肉滿福堡加蛋（[官網](https://www.mcdonalds.com/tw/zh-tw/product/sausage-mcmuffin-with-egg.html)），還是早餐店的豬肉蛋堡。
+  - 肯德基蛋塔：烤箱回烤讓外皮回酥，再放一球冰淇淋（部落格分享，[momo](https://www.momoshop.com.tw/blog/food/116137/?amp=1)）。有報導說原味蛋撻改版為「超極酥」版本，日期不明，吃之前確認現行版本（[TVBS 食尚玩家](https://supertaste.tvbs.com.tw/esg/360245) 為相關報導）。
 - Names are Chinese only; an English line per pick (what it is / what to order) would help European readers.
 - Coordinates (`coordinates: {lat, lng}`, checked by the build to lie in Taiwan) are only on the 12 Tainan picks whose Google Maps coordinates are in [notes/tainan.md](notes/tainan.md) (柯家蚵嗲's is only the street corner). The other Tainan picks and all Taipei and New Taipei picks still need coordinates from a source (Google Maps or a geocoder run from the owner's terminal: Claude's sandbox had no web access in Wave G1); picks without them are left off the map and out of a radius.
 - `vegetarian: true` is set only on tea, coffee and juice shops (Taipei: 果汁先生, VWI, SIMPLE KAFFA, 春山, 高記; Tainan: 木子樑室, 奉茶). Vegetarian restaurants and dessert shops need the owner's check.

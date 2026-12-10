@@ -113,7 +113,9 @@ export async function drawMap(el, pts, pick) {
     if (paintedPinMode && onPick) onPick({ lat: round(e.latlng.lat), lng: round(e.latlng.lng) });
   });
   const refit = fitNext || pts.fitKey !== lastFit || !kept;
-  if (!refit && kept) map.setView(kept.center, kept.zoom);
+  // Start from where the traveler was (all Taiwan on the first open), then fly to the new area
+  const from = kept || { center: L.latLng(TAIWAN_VIEW.center.lat, TAIWAN_VIEW.center.lng), zoom: TAIWAN_VIEW.zoom };
+  map.setView(from.center, from.zoom, { animate: false });
   paintMap(pts);
   if (refit) fit(L, pts);
   // Remember the view as the traveler leaves it (read once the map is gone, it would be wrong)
@@ -122,6 +124,51 @@ export async function drawMap(el, pts, pick) {
   fitNext = false;
   lastFit = pts.fitKey;
 }
+
+/** The map container Leaflet is drawn in, or null: main.js moves it into the next render of Explore. */
+export function liveMapElement() {
+  return map && map.getContainer().isConnected ? map.getContainer() : null;
+}
+
+/**
+ * The map is already on screen (its element was kept across a render): redraw the markers, and fly to the new
+ * area only when it changed.
+ * @param {MapPoints} pts
+ * @param {(at: LatLng) => void} pick
+ */
+export function updateMap(pts, pick) {
+  const L = /** @type {any} */ (globalThis).L;
+  if (!map || !L) return;
+  onPick = pick;
+  map.invalidateSize({ animate: false });
+  const refit = fitNext || pts.fitKey !== lastFit;
+  paintMap(pts);
+  if (refit) fit(L, pts);
+  fitNext = false;
+  lastFit = pts.fitKey;
+}
+
+/**
+ * Where "fit the area" goes: the radius circle, else the markers, else all Taiwan. Pure.
+ * @param {MapPoints} pts
+ * @returns {{ kind: 'circle', at: LatLng, meters: number } | { kind: 'markers', points: [number, number][] } | { kind: 'taiwan' }}
+ */
+export function fitTarget(pts) {
+  if (pts.center) return { kind: 'circle', at: pts.center, meters: pts.radiusKm * 2000 };
+  const points = /** @type {[number, number][]} */ ([...pts.places, ...pts.food].map(p => [p.at.lat, p.at.lng]));
+  return points.length ? { kind: 'markers', points } : { kind: 'taiwan' };
+}
+
+/**
+ * Leaflet options for the zoom: a smooth flight, or none when the traveler asked for reduced motion. Pure.
+ * @param {boolean} reduced  prefers-reduced-motion: reduce
+ * @param {{ padding: [number, number], maxZoom?: number }} base
+ */
+export function flightOptions(reduced, base) {
+  return reduced ? { ...base, animate: false } : { ...base, duration: 0.85, easeLinearity: 0.25 };
+}
+
+const prefersReducedMotion = () => !!globalThis.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
 
 /** @param {number} x */
 const round = x => Math.round(x * 1e5) / 1e5;
@@ -150,22 +197,27 @@ export function paintMap(pts) {
     L.circle(c, { radius: pts.radiusKm * 1000, color: MARKER.pin, weight: 2, fillOpacity: 0.06, interactive: false }).addTo(layer);
     L.circleMarker(c, { radius: 6, color: MARKER.pin, weight: 3, fillColor: '#ffffff', fillOpacity: 1, interactive: false }).addTo(layer);
   }
-  lastFit = pts.fitKey;
 }
 
 /**
- * Zoom to the radius circle, else to the markers, else to Taiwan.
+ * Fly to the radius circle, else to the markers, else back out to Taiwan (jumps instead when motion is reduced).
  * @param {any} L
  * @param {MapPoints} pts
  */
 function fit(L, pts) {
-  if (pts.center) {
-    map.fitBounds(L.latLng(pts.center.lat, pts.center.lng).toBounds(pts.radiusKm * 2000), { padding: [12, 12] });
+  const reduced = prefersReducedMotion();
+  const t = fitTarget(pts);
+  if (t.kind === 'taiwan') {
+    const c = [TAIWAN_VIEW.center.lat, TAIWAN_VIEW.center.lng];
+    if (reduced) map.setView(c, TAIWAN_VIEW.zoom, { animate: false });
+    else map.flyTo(c, TAIWAN_VIEW.zoom, { duration: 0.8 });
     return;
   }
-  const all = [...pts.places, ...pts.food].map(p => [p.at.lat, p.at.lng]);
-  if (all.length) map.fitBounds(L.latLngBounds(all), { padding: [24, 24], maxZoom: 15 });
-  else map.setView([TAIWAN_VIEW.center.lat, TAIWAN_VIEW.center.lng], TAIWAN_VIEW.zoom);
+  const bounds = t.kind === 'circle' ? L.latLng(t.at.lat, t.at.lng).toBounds(t.meters) : L.latLngBounds(t.points);
+  const base = t.kind === 'circle' ? { padding: [12, 12] } : { padding: [24, 24], maxZoom: 15 };
+  const opts = flightOptions(reduced, /** @type {any} */ (base));
+  if (reduced) map.fitBounds(bounds, opts);
+  else map.flyToBounds(bounds, opts);
 }
 
 /** Forget the map when Explore no longer shows it (its element is gone). */

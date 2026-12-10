@@ -6,7 +6,7 @@ import { state } from '../../app/js/state.js';
 import { PLACE_GROUPS, FOOD_GROUPS, ERA_FILTERS, APPEAL_FILTERS, AREA_MODES, RADII, FILTER_DIMS, emptyFilters, toggleChip,
   activeCount, areaCenter, validLatLng, parsePin, placeMatches, filterPlaces, pickMatches, inFoodGroup, filterFood,
   mappableFood } from '../../app/js/filter.js';
-import { mapPoints, TAIWAN_VIEW, MARKER } from '../../app/js/mapview.js';
+import { mapPoints, fitTarget, flightOptions, TAIWAN_VIEW, MARKER } from '../../app/js/mapview.js';
 import { ERA_KEYS } from '../../app/js/timeline.js';
 import { km } from '../../app/js/geo.js';
 import { FOOD_KINDS } from '../../app/js/views/food.js';
@@ -397,6 +397,29 @@ test('mapview.js does not load Leaflet at import, nor at boot: only main.js moun
   assert.match(main, /function mountMap\(\)[\s\S]*?isOffline\(\)[\s\S]*?map\.offline/);
   const index = readFileSync(new URL('../../app/index.html', import.meta.url), 'utf8');
   assert.ok(!/leaflet/i.test(index), 'index.html does not load Leaflet');
+});
+
+test('map zoom: fitTarget picks circle, markers or Taiwan; flightOptions flies unless motion is reduced', () => {
+  const base = { places: [], food: [], center: null, radiusKm: 1, pinMode: false, fitKey: 'k' };
+  assert.deepEqual(fitTarget(base), { kind: 'taiwan' });
+  const at = { lat: 23, lng: 120.2 };
+  assert.deepEqual(fitTarget({ ...base, places: [{ id: 'a', name: 'A', at }] }), { kind: 'markers', points: [[23, 120.2]] });
+  assert.deepEqual(fitTarget({ ...base, center: at, radiusKm: 3 }), { kind: 'circle', at, meters: 6000 });
+  const pad = { padding: [24, 24], maxZoom: 15 };
+  const fly = flightOptions(false, pad);
+  assert.ok(fly.duration > 0 && fly.easeLinearity && !('animate' in fly));
+  assert.equal(flightOptions(true, pad).animate, false);
+  assert.ok(!('duration' in flightOptions(true, pad)));
+});
+
+test('map zoom: updateMap flies only when the fit key changed; main.js keeps the live map element across renders', () => {
+  const src = readFileSync(new URL('../../app/js/mapview.js', import.meta.url), 'utf8');
+  assert.match(src, /export function updateMap[\s\S]*?pts\.fitKey !== lastFit[\s\S]*?fit\(L, pts\)/);
+  assert.match(src, /prefers-reduced-motion: reduce/);
+  assert.match(src, /flyToBounds/);
+  const main = readFileSync(new URL('../../app/js/main.js', import.meta.url), 'utf8');
+  assert.match(main, /liveMapElement\(\)[\s\S]*?replaceWith\(liveMap\)/);
+  assert.match(main, /el === liveMapElement\(\)\) return updateMap/);
 });
 
 test('sw.js precaches filter.js and mapview.js', () => {

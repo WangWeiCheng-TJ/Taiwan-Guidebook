@@ -16,7 +16,7 @@ import { tr, trMsg, LANG_KEY, nextLang, localized } from './lang.js';
 import { renderExplore, renderFilterPanel, renderExploreNotes, renderExploreResults, renderMapCount, explorePlaces,
   exploreFood, filtersOf } from './views/explore.js';
 import { emptyFilters, toggleChip, areaCenter, parsePin, AREA_MODES, RADII } from './filter.js';
-import { mapPoints, drawMap, paintMap, dropMap, refitMap } from './mapview.js';
+import { mapPoints, drawMap, paintMap, updateMap, liveMapElement, dropMap, refitMap } from './mapview.js';
 import { renderPlace, driverCard, driverSay } from './views/place.js';
 import { renderLog } from './views/log.js';
 import { renderAsk, currentPrompt, photoContext, renderLater, laterInfo } from './views/ask.js';
@@ -85,7 +85,12 @@ function render(nav = false, returnTo = null) {
   };
   const focus = nav ? returnTo : focusedControl();
   renderedDay = today();
+  // Keep the Leaflet map across a render of Explore (a chip, a filter): it flies to the new area, tiles stay
+  const liveMap = (views[tab] ? tab : 'explore') === 'explore' && state.exploreLayout === 'map' ? liveMapElement() : null;
+  liveMap?.remove();
   view.innerHTML = (views[tab] || views.explore)();
+  const slot = liveMap && document.getElementById('explore-map');
+  if (slot) slot.replaceWith(liveMap);
   if (focus) refocus(focus);
   else if (nav) focusHeading();
   mountMap();
@@ -109,6 +114,7 @@ function currentMapPoints() {
 function mountMap() {
   const el = document.getElementById('explore-map');
   if (!el) return dropMap();
+  if (el === liveMapElement()) return updateMap(currentMapPoints(), movePin); // kept by render(): fly, no redraw
   if (isOffline()) {
     el.innerHTML = `<p class="muted small">${tr(state.lang, 'map.offline')}</p>`;
     return;
