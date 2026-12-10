@@ -182,5 +182,12 @@
       "Bus route from Qingshui (178?)",
       "Coordinates (from memory, not from a source)"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Gaomei_Wetland_Huang_Chung_Yu_02.jpg/1280px-Gaomei_Wetland_Huang_Chung_Yu_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gaomei_Wetland_Huang_Chung_Yu_02.jpg",
+    "author": "黃中佑 Huang Chung Yu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }

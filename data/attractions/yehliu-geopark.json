@@ -171,5 +171,12 @@
       "Ticket and opening hours",
       "Coordinates (from memory, not from a source)"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Queen%27s_Head%2C_Yehliu_20060405.jpg/1280px-Queen%27s_Head%2C_Yehliu_20060405.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Queen%27s_Head,_Yehliu_20060405.jpg",
+    "author": "David Monniaux",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
   }
 }

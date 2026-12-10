@@ -105,7 +105,8 @@ From a research pass over how other travel apps work (ranked by value, fit and r
 ## App
 
 - Test on real phones: install from a URL under Status on an iPhone and an Android phone and open it offline; the other "on a real phone" checks (zhuyin size, device voices) can go along.
-- The place page can show a photo, but no place has one yet: add `photo` `{ src, author, license, ... }` per place (licensing; the credit is mandatory).
+- Photos: all 46 places have a Wikimedia Commons `photo` (author and license read from the Commons API; Wave J6 added the 14 Wave I5 places). Owner: glance at the J6 picks (Shifen and Taroko especially) and swap any that show the wrong scene.
+- Learn topic `taiwanese-breakfast-and-naisu` (Wave J6) is a draft pending owner review; its `metadata.to_verify` lists the unchecked claims and a Tainan naisu-toast shop candidate (吃甜甜 Eat sweet) not yet added as a food pick.
 
 ## Infra
 

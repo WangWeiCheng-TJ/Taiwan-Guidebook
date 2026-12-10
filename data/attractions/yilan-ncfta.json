@@ -180,5 +180,12 @@
       "Bus route from Luodong",
       "Coordinates (from memory, not from a source)"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/National_Center_for_Traditional_Arts_02.jpg/1280px-National_Center_for_Traditional_Arts_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Center_for_Traditional_Arts_02.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
   }
 }

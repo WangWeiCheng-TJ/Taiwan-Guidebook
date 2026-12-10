@@ -194,5 +194,12 @@
       "Thermal Valley opening days and water temperature",
       "Coordinates (from memory, not from a source)"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Beitou_Hotspring_Museum_2015.jpg/1280px-Beitou_Hotspring_Museum_2015.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beitou_Hotspring_Museum_2015.jpg",
+    "author": "Wing1990hk",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/"
   }
 }

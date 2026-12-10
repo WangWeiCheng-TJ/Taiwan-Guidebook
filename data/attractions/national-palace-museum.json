@@ -192,5 +192,12 @@
       "Bus routes from Shilin Station; opening days (closed on Mondays?)",
       "Coordinates (from memory, not from a source)"
     ]
+  },
+  "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/National_Palace_Museum%2C_Taipei.jpg/1280px-National_Palace_Museum%2C_Taipei.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Palace_Museum,_Taipei.jpg",
+    "author": "Jason Zhang",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   }
 }
